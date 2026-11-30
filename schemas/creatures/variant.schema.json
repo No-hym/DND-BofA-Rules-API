@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["slug", "name"],
+  "properties": {
+    "slug": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "name": {"$ref": "../common/object.schema.json#/$defs/localized"},
+    "threat_level": {"type": "integer", "minimum": 0},
+    "max_hp": {"type": "integer", "minimum": 1},
+    "ac": {"type": "integer"},
+    "attributes": {"$ref": "../common/attributes.schema.json"},
+    "skills": {"type": "object", "patternProperties": {"^[a-z][a-z0-9_]*$": {"type": "integer"}}, "additionalProperties": false},
+    "saving_throws": {"type": "object", "additionalProperties": false,
+      "properties": {
+        "strength": {"type": "integer"}, "dexterity": {"type": "integer"},
+        "constitution": {"type": "integer"}, "intelligence": {"type": "integer"},
+        "wisdom": {"type": "integer"}, "charisma": {"type": "integer"}
+      }},
+    "action_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+    "active_action_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+    "passive_effect_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+    "passive_descriptions": {"type": "array", "items": {"$ref": "../common/object.schema.json#/$defs/localized"}},
+    "spell_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+    "resource_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+    "equipment_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+    "resistances": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/damage_type.schema.json"}},
+    "vulnerabilities": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/damage_type.schema.json"}},
+    "immunities": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/damage_type.schema.json"}},
+    "condition_immunities": {"type": "array", "uniqueItems": true, "items": {"type": "string"}}
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["dice_count", "dice_size"],
+  "properties": {
+    "dice_count": {"type": "integer", "minimum": 1},
+    "dice_size": {"type": "integer", "minimum": 2},
+    "flat_bonus": {"type": "integer"}
+  }
+}

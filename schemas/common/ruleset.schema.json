@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/No-hym/DND-BofA-Rules-API/schemas/common/ruleset.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["entries"],
+  "properties": {
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"},
+          "name": {"$ref": "object.schema.json#/$defs/localized"},
+          "base_value": {"type": "integer", "minimum": 1},
+          "capacity": {"type": "integer", "minimum": 1}
+        }
+      }
+    }
+  }
+}

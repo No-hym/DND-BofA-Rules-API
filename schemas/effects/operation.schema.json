@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["type"],
+  "properties": {
+    "type": {"enum": ["damage", "healing", "temporary_hp", "apply_modifier", "remove_modifier", "add_resource", "spend_resource", "restore_resource", "apply_condition", "end_condition", "change_action_count", "summon_creature", "move_target", "start_concentration", "end_concentration"]},
+    "damage": {"type": "array", "items": {"$ref": "../common/damage.schema.json"}},
+    "healing": {"type": "array", "items": {"$ref": "../common/healing.schema.json"}},
+    "modifier": {"$ref": "../common/modifier.schema.json"},
+    "modifier_group": {"type": "string", "minLength": 1},
+    "resource_id": {"type": "string"},
+    "condition_id": {"type": "string"},
+    "creature_id": {"type": "string"},
+    "amount": {"type": "integer", "minimum": 0},
+    "distance_m": {"type": "number", "minimum": 0}
+  },
+  "allOf": [
+    {"if": {"required": ["type"], "properties": {"type": {"const": "damage"}}}, "then": {"required": ["damage"]}},
+    {"if": {"required": ["type"], "properties": {"type": {"const": "healing"}}}, "then": {"required": ["healing"]}},
+    {"if": {"required": ["type"], "properties": {"type": {"enum": ["temporary_hp", "change_action_count"]}}}, "then": {"required": ["amount"]}},
+    {"if": {"required": ["type"], "properties": {"type": {"const": "apply_modifier"}}}, "then": {"required": ["modifier"]}},
+    {"if": {"required": ["type"], "properties": {"type": {"const": "remove_modifier"}}}, "then": {"required": ["modifier_group"]}},
+    {"if": {"required": ["type"], "properties": {"type": {"enum": ["add_resource", "spend_resource", "restore_resource"]}}}, "then": {"required": ["resource_id", "amount"]}},
+    {"if": {"required": ["type"], "properties": {"type": {"enum": ["apply_condition", "end_condition"]}}}, "then": {"required": ["condition_id"]}},
+    {"if": {"required": ["type"], "properties": {"type": {"const": "summon_creature"}}}, "then": {"required": ["creature_id"]}},
+    {"if": {"required": ["type"], "properties": {"type": {"const": "move_target"}}}, "then": {"required": ["distance_m"]}}
+  ]
+}

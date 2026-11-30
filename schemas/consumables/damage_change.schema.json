@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["operation", "group"],
+  "properties": {
+    "operation": {"enum": ["add", "replace"]},
+    "group": {"$ref": "../common/damage.schema.json"},
+    "replaces_group_id": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"}
+  },
+  "allOf": [
+    {"if": {"required": ["operation"], "properties": {"operation": {"const": "replace"}}}, "then": {"required": ["replaces_group_id"]}}
+  ]
+}

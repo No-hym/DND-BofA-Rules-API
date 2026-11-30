@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format_version",
+    "ruleset",
+    "version",
+    "languages",
+    "status",
+    "description",
+    "packages",
+    "object_count",
+    "catalog_ids"
+  ],
+  "properties": {
+    "format_version": {
+      "const": 1
+    },
+    "ruleset": {
+      "const": "bofa"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^(?:0|[1-9][0-9]*)\\.(?:0|[1-9][0-9]*)\\.(?:0|[1-9][0-9]*)$"
+    },
+    "languages": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "ru",
+          "en"
+        ]
+      }
+    },
+    "status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string"
+    },
+    "packages": {
+      "type": "object",
+      "required": [
+        "foundation"
+      ],
+      "additionalProperties": false,
+      "patternProperties": {
+        "^(?:foundation|(?:equipment|consumables|creatures|spells|actions|effects|resources)-[0-9]{3})$": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "file",
+            "sha256",
+            "size_bytes"
+          ],
+          "properties": {
+            "file": {
+              "type": "string",
+              "pattern": "^bofa-[a-z0-9.-]+\\.zip$"
+            },
+            "sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "size_bytes": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        }
+      }
+    },
+    "object_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "catalog_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^bofa:[a-z][a-z0-9_-]*:[a-z0-9]+(?:-[a-z0-9]+)*$"
+      }
+    }
+  }
+}

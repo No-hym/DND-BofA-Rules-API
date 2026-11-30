@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["unit"],
+  "properties": {
+    "unit": {"enum": ["instant", "rounds", "seconds", "minutes", "hours", "days", "until_short_rest", "until_long_rest", "until_condition"]},
+    "value": {"type": "integer", "minimum": 1},
+    "condition_id": {"type": "string"}
+  },
+  "allOf": [
+    {"if": {"required": ["unit"], "properties": {"unit": {"enum": ["rounds", "seconds", "minutes", "hours", "days"]}}}, "then": {"required": ["value"]}},
+    {"if": {"required": ["unit"], "properties": {"unit": {"const": "until_condition"}}}, "then": {"required": ["condition_id"]}}
+  ]
+}

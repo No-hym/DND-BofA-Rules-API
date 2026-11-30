@@ -1,0 +1,30 @@
+{
+  "id": "bofa:effect:test-effect",
+  "version": 1,
+  "kind": "effect",
+  "name": {
+    "ru": "Тестовый эффект",
+    "en": "Test effect"
+  },
+  "description": {
+    "ru": "Только проверка.",
+    "en": "Test only."
+  },
+  "references": [],
+  "mechanics": {
+    "operations": [
+      {
+        "type": "healing",
+        "healing": [
+          {
+            "dice_count": 1,
+            "dice_size": 4
+          }
+        ]
+      }
+    ],
+    "duration": {
+      "unit": "instant"
+    }
+  }
+}

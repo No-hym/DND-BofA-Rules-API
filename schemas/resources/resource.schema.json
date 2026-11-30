@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "allOf": [
+    {"$ref": "../common/object.schema.json"},
+    {"type": "object", "properties": {"kind": {"const": "resource"}, "mechanics": {
+      "type": "object", "additionalProperties": false,
+      "required": ["maximum"],
+      "properties": {
+        "maximum": {"type": "integer", "minimum": 0},
+        "restore_on": {"enum": ["turn_start", "short_rest", "long_rest", "manual"]},
+        "restore_amount": {"type": "integer", "minimum": 0}
+      }
+    }}}
+  ]
+}

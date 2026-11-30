@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["fixed_bonus"],
+  "properties": {
+    "fixed_bonus": {"type": "integer"},
+    "scaling_attribute": {"enum": ["strength", "dexterity", "constitution", "intelligence", "wisdom", "charisma"]},
+    "uses_proficiency": {"type": "boolean"},
+    "critical_threshold": {"type": "integer", "minimum": 1, "maximum": 20}
+  }
+}

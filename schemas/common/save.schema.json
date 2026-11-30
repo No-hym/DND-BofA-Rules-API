@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["ability"],
+  "properties": {
+    "ability": {"enum": ["strength", "dexterity", "constitution", "intelligence", "wisdom", "charisma"]},
+    "dc_base": {"type": "integer"},
+    "dc_scaling_attribute": {"enum": ["strength", "dexterity", "constitution", "intelligence", "wisdom", "charisma"]},
+    "uses_proficiency": {"type": "boolean"},
+    "on_success_effect_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+    "on_failure_effect_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string"}}
+  }
+}

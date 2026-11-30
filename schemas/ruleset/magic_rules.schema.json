@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "rules"
+  ],
+  "properties": {
+    "rules": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ritual_spends_spell_slot",
+        "slot_spent_on_miss",
+        "concentration_dc_minimum",
+        "concentration_half_damage_rounding",
+        "separate_concentration_checks_per_spell"
+      ],
+      "properties": {
+        "ritual_spends_spell_slot": {
+          "const": false
+        },
+        "slot_spent_on_miss": {
+          "const": true
+        },
+        "concentration_dc_minimum": {
+          "const": 10
+        },
+        "concentration_half_damage_rounding": {
+          "const": "floor"
+        },
+        "separate_concentration_checks_per_spell": {
+          "const": true
+        }
+      }
+    }
+  }
+}

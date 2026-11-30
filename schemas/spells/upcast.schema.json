@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["slot_level"],
+  "properties": {
+    "slot_level": {"type": "integer", "minimum": 1},
+    "damage": {"type": "array", "items": {"$ref": "../common/damage.schema.json"}},
+    "healing": {"type": "array", "items": {"$ref": "../common/healing.schema.json"}},
+    "target_count": {"type": "integer", "minimum": 1},
+    "projectile_count": {"type": "integer", "minimum": 1},
+    "duration": {"$ref": "../common/duration.schema.json"}
+  }
+}

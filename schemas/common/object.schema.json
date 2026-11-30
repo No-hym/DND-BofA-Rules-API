@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/No-hym/DND-BofA-Rules-API/schemas/common/object.schema.json",
+  "title": "BofA catalog object",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "version", "kind", "name", "description", "references", "mechanics"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^bofa:[a-z][a-z0-9_-]*:[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "version": {"type": "integer", "minimum": 1},
+    "kind": {"enum": ["equipment", "consumable", "creature", "spell", "action", "effect", "resource"]},
+    "name": {"$ref": "#/$defs/localized"},
+    "description": {"$ref": "#/$defs/localized"},
+    "references": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^bofa:[a-z][a-z0-9_-]*:[a-z0-9]+(?:-[a-z0-9]+)*$"}
+    },
+    "mechanics": {"type": "object", "description": "Validated further by the category schema; never interpreted as executable code."}
+  },
+  "$defs": {
+    "localized": {
+      "type": "object",
+      "required": ["ru", "en"],
+      "additionalProperties": false,
+      "properties": {"ru": {"type": "string", "minLength": 1}, "en": {"type": "string", "minLength": 1}}
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "allOf": [
+    {"$ref": "../common/object.schema.json"},
+    {
+      "type": "object",
+      "properties": {
+        "kind": {"const": "equipment"},
+        "mechanics": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["category", "level", "weight_kg", "price"],
+          "properties": {
+            "category": {"enum": ["helmet", "cloak", "gloves", "armor", "pants", "boots", "weapon", "shield", "item", "accessory", "relic"]},
+            "subcategory": {"type": "string", "minLength": 1},
+            "level": {"type": "integer", "minimum": 0},
+            "rarity": {"type": ["string", "null"]},
+            "weight_kg": {"type": "number", "minimum": 0},
+            "price": {"$ref": "../common/price.schema.json"},
+            "requirements": {"$ref": "../common/requirements.schema.json"},
+            "base_ac": {"type": "integer"},
+            "ac_scaling_attributes": {"type": "array", "uniqueItems": true, "items": {"enum": ["strength", "dexterity", "constitution", "intelligence", "wisdom", "charisma"]}},
+            "attack_action_id": {"type": "string"},
+            "action_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+            "hands_required": {"enum": [1, 2]},
+            "compatible_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+            "effect_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+            "unique_properties": {"type": "array", "items": {"$ref": "../common/object.schema.json#/$defs/localized"}},
+            "modifiers": {"type": "array", "items": {"$ref": "../common/modifier.schema.json"}}
+          },
+          "allOf": [
+            {"if": {"required": ["category"], "properties": {"category": {"const": "armor"}}}, "then": {"required": ["base_ac"]}},
+            {"if": {"required": ["category"], "properties": {"category": {"const": "weapon"}}}, "then": {"required": ["attack_action_id", "hands_required"]}}
+          ]
+        }
+      }
+    }
+  ]
+}

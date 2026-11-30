@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": ["object", "null"],
+  "description": "null means unknown price; an object of zeros means free.",
+  "propertyNames": {"enum": ["copper", "silver", "gold", "platinum", "ancient"]},
+  "patternProperties": {".*": {"type": "integer", "minimum": 0}},
+  "minProperties": 1
+}
