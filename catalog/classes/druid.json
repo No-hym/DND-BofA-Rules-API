@@ -1,0 +1,89 @@
+{
+  "id": "bofa:class:druid",
+  "version": 1,
+  "kind": "class",
+  "name": {"ru": "Друид", "en": "Druid"},
+  "description": {
+    "ru": "Хранитель природы, друид черпает силу из земли и принимает облик зверей.",
+    "en": "A guardian of nature, the druid draws power from the land and assumes the shape of beasts."
+  },
+  "references": [],
+  "data": {
+    "category": "magical",
+    "recommended_attributes": ["wisdom", "constitution"],
+    "hp_start": 8,
+    "hp_per_level": 5,
+    "hp_minimum": 8,
+    "ac": {"base": 10, "scaling_attributes": ["dexterity"]},
+    "initiative_attribute": "dexterity",
+    "proficiencies": [
+      {"type": "armor", "category": "light"},
+      {"type": "armor", "category": "medium"},
+      {"type": "shield"},
+      {"type": "weapon", "category": "blades"},
+      {"type": "weapon", "category": "bludgeons"},
+      {"type": "weapon", "category": "polearms"},
+      {"type": "weapon", "category": "thrown"},
+      {"type": "weapon", "category": "unarmed"}
+    ],
+    "saving_throws": [
+      {"type": "saving_throw", "attribute": "intelligence"},
+      {"type": "saving_throw", "attribute": "wisdom"}
+    ],
+    "spellcasting": {"attribute": "wisdom"},
+    "concentration_limit": 1,
+    "starting_currency": {"amounts": {"gold": 25}},
+    "features": [
+      {"name": {"ru": "Владение навыками", "en": "Skill Proficiencies"},
+       "description": {"ru": "Выберите два навыка из: Магия, Уход за животными, Проницательность, Медицина, Природа, Восприятие, Религия, Выживание.", "en": "Choose two skills from Arcana, Animal Handling, Insight, Medicine, Nature, Perception, Religion, Survival."}}
+    ],
+    "levels": [
+      {"level": 1, "features": [
+        {"name": {"ru": "Использование заклинаний", "en": "Spellcasting"},
+         "description": {"ru": "Вы получаете заклинания друида и ячейки на основе Мудрости.", "en": "You gain druid spells and slots based on Wisdom."}},
+        {"name": {"ru": "Язык друидов", "en": "Druidic"},
+         "description": {"ru": "Вы знаете тайный язык друидов.", "en": "You know the secret language of druids."}}
+      ]},
+      {"level": 2, "features": [
+        {"name": {"ru": "Дикая форма", "en": "Wild Shape"},
+         "description": {"ru": "Вы можете принимать облик зверя (дважды в короткий отдых).", "en": "You can assume the shape of a beast (twice per short rest)."}},
+        {"name": {"ru": "Круг друидов", "en": "Druid Circle"},
+         "description": {"ru": "Выберите подкласс (круг).", "en": "Choose a subclass (circle)."}}
+      ]},
+      {"level": 3, "features": [{"name": {"ru": "Новые заклинания", "en": "New Spells"}, "description": {"ru": "Вы получаете доступ к заклинаниям 2-го уровня.", "en": "You gain access to 2nd-level spells."}}]},
+      {"level": 4, "features": [
+        {"name": {"ru": "Увеличение характеристик", "en": "Ability Score Increase"}, "description": {"ru": "+2 к одной характеристике или +1 к двум (или черта).", "en": "+2 to one ability score or +1 to two (or a feat)."}},
+        {"name": {"ru": "Дикая форма (плавание)", "en": "Wild Shape (Swim)"},
+         "description": {"ru": "Вы можете принимать облик существ с плавательной скоростью.", "en": "You can take the form of creatures with a swimming speed."}}
+      ]},
+      {"level": 5, "features": [{"name": {"ru": "Новые заклинания", "en": "New Spells"}, "description": {"ru": "Вы получаете доступ к заклинаниям 3-го уровня.", "en": "You gain access to 3rd-level spells."}}]},
+      {"level": 6, "features": [{"name": {"ru": "Особенность круга", "en": "Circle Feature"}, "description": {"ru": "Вы получаете способность вашего круга.", "en": "You gain a feature of your circle."}}]},
+      {"level": 7, "features": [{"name": {"ru": "Новые заклинания", "en": "New Spells"}, "description": {"ru": "Вы получаете доступ к заклинаниям 4-го уровня.", "en": "You gain access to 4th-level spells."}}]},
+      {"level": 8, "features": [
+        {"name": {"ru": "Увеличение характеристик", "en": "Ability Score Increase"}, "description": {"ru": "+2 к одной характеристике или +1 к двум (или черта).", "en": "+2 to one ability score or +1 to two (or a feat)."}},
+        {"name": {"ru": "Дикая форма (полёт)", "en": "Wild Shape (Fly)"},
+         "description": {"ru": "Вы можете принимать облик существ с полётной скоростью.", "en": "You can take the form of creatures with a flying speed."}}
+      ]},
+      {"level": 9, "features": [{"name": {"ru": "Новые заклинания", "en": "New Spells"}, "description": {"ru": "Вы получаете доступ к заклинаниям 5-го уровня.", "en": "You gain access to 5th-level spells."}}]},
+      {"level": 10, "features": [{"name": {"ru": "Особенность круга", "en": "Circle Feature"}, "description": {"ru": "Вы получаете способность вашего круга.", "en": "You gain a feature of your circle."}}]},
+      {"level": 11, "features": [{"name": {"ru": "Новые заклинания", "en": "New Spells"}, "description": {"ru": "Вы получаете доступ к заклинаниям 6-го уровня.", "en": "You gain access to 6th-level spells."}}]},
+      {"level": 12, "features": [{"name": {"ru": "Увеличение характеристик", "en": "Ability Score Increase"}, "description": {"ru": "+2 к одной характеристике или +1 к двум (или черта).", "en": "+2 to one ability score or +1 to two (or a feat)."}}]},
+      {"level": 13, "features": [{"name": {"ru": "Новые заклинания", "en": "New Spells"}, "description": {"ru": "Вы получаете доступ к заклинаниям 7-го уровня.", "en": "You gain access to 7th-level spells."}}]},
+      {"level": 14, "features": [{"name": {"ru": "Особенность круга", "en": "Circle Feature"}, "description": {"ru": "Вы получаете способность вашего круга.", "en": "You gain a feature of your circle."}}]},
+      {"level": 15, "features": [{"name": {"ru": "Новые заклинания", "en": "New Spells"}, "description": {"ru": "Вы получаете доступ к заклинаниям 8-го уровня.", "en": "You gain access to 8th-level spells."}}]},
+      {"level": 16, "features": [{"name": {"ru": "Увеличение характеристик", "en": "Ability Score Increase"}, "description": {"ru": "+2 к одной характеристике или +1 к двум (или черта).", "en": "+2 to one ability score or +1 to two (or a feat)."}}]},
+      {"level": 17, "features": [{"name": {"ru": "Новые заклинания", "en": "New Spells"}, "description": {"ru": "Вы получаете доступ к заклинаниям 9-го уровня.", "en": "You gain access to 9th-level spells."}}]},
+      {"level": 18, "features": [
+        {"name": {"ru": "Безвременное тело", "en": "Timeless Body"},
+         "description": {"ru": "Вы стареете в 10 раз медленнее.", "en": "You age ten times more slowly."}},
+        {"name": {"ru": "Заклинания зверей", "en": "Beast Spells"},
+         "description": {"ru": "Вы можете применять заклинания, находясь в дикой форме.", "en": "You can cast spells while in Wild Shape."}}
+      ]},
+      {"level": 19, "features": [{"name": {"ru": "Увеличение характеристик", "en": "Ability Score Increase"}, "description": {"ru": "+2 к одной характеристике или +1 к двум (или черта).", "en": "+2 to one ability score or +1 to two (or a feat)."}}]},
+      {"level": 20, "features": [
+        {"name": {"ru": "Верховный друид", "en": "Archdruid"},
+         "description": {"ru": "Вы можете использовать дикую форму неограниченно и игнорируете вербальные/соматические/материальные компоненты без стоимости.", "en": "You can use Wild Shape unlimited times and ignore non-costly verbal, somatic and material components."}}
+      ]}
+    ]
+  }
+}

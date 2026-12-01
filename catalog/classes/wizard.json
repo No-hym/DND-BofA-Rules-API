@@ -1,0 +1,74 @@
+{
+  "id": "bofa:class:wizard",
+  "version": 1,
+  "kind": "class",
+  "name": {"ru": "Волшебник", "en": "Wizard"},
+  "description": {
+    "ru": "Учёный-маг, волшебник овладевает тайнами магии через изучение и книгу заклинаний.",
+    "en": "A scholarly mage, the wizard masters arcane secrets through study and a spellbook."
+  },
+  "references": [],
+  "data": {
+    "category": "magical",
+    "recommended_attributes": ["intelligence", "constitution"],
+    "hp_start": 6,
+    "hp_per_level": 4,
+    "hp_minimum": 6,
+    "ac": {"base": 10, "scaling_attributes": ["dexterity"]},
+    "initiative_attribute": "dexterity",
+    "proficiencies": [
+      {"type": "weapon", "category": "blades"},
+      {"type": "weapon", "category": "bludgeons"},
+      {"type": "weapon", "category": "ranged"},
+      {"type": "weapon", "category": "thrown"},
+      {"type": "weapon", "category": "unarmed"}
+    ],
+    "saving_throws": [
+      {"type": "saving_throw", "attribute": "intelligence"},
+      {"type": "saving_throw", "attribute": "wisdom"}
+    ],
+    "spellcasting": {"attribute": "intelligence"},
+    "concentration_limit": 1,
+    "starting_currency": {"amounts": {"gold": 25}},
+    "features": [
+      {"name": {"ru": "Владение навыками", "en": "Skill Proficiencies"},
+       "description": {"ru": "Выберите два навыка из: Магия, История, Проницательность, Расследование, Медицина, Религия.", "en": "Choose two skills from Arcana, History, Insight, Investigation, Medicine, Religion."}}
+    ],
+    "levels": [
+      {"level": 1, "features": [
+        {"name": {"ru": "Использование заклинаний", "en": "Spellcasting"},
+         "description": {"ru": "Вы получаете заклинания волшебника и ячейки на основе Интеллекта; вы готовите заклинания из своей книги заклинаний.", "en": "You gain wizard spells and slots based on Intelligence; you prepare spells from your spellbook."}},
+        {"name": {"ru": "Тайное восстановление", "en": "Arcane Recovery"},
+         "description": {"ru": "После короткого отдыха вы восстанавливаете ячейки, суммарный уровень которых равен половине вашего уровня волшебника.", "en": "On a short rest you recover spell slots whose combined level equals half your wizard level."}}
+      ]},
+      {"level": 2, "features": [
+        {"name": {"ru": "Магическая традиция", "en": "Arcane Tradition"},
+         "description": {"ru": "Выберите подкласс (традицию).", "en": "Choose a subclass (tradition)."}}
+      ]},
+      {"level": 3, "features": [{"name": {"ru": "Новые заклинания", "en": "New Spells"}, "description": {"ru": "Вы получаете доступ к заклинаниям 2-го уровня.", "en": "You gain access to 2nd-level spells."}}]},
+      {"level": 4, "features": [{"name": {"ru": "Увеличение характеристик", "en": "Ability Score Increase"}, "description": {"ru": "+2 к одной характеристике или +1 к двум (или черта).", "en": "+2 to one ability score or +1 to two (or a feat)."}}]},
+      {"level": 5, "features": [{"name": {"ru": "Новые заклинания", "en": "New Spells"}, "description": {"ru": "Вы получаете доступ к заклинаниям 3-го уровня.", "en": "You gain access to 3rd-level spells."}}]},
+      {"level": 6, "features": [{"name": {"ru": "Особенность традиции", "en": "Tradition Feature"}, "description": {"ru": "Вы получаете способность вашей традиции.", "en": "You gain a feature of your tradition."}}]},
+      {"level": 7, "features": [{"name": {"ru": "Новые заклинания", "en": "New Spells"}, "description": {"ru": "Вы получаете доступ к заклинаниям 4-го уровня.", "en": "You gain access to 4th-level spells."}}]},
+      {"level": 8, "features": [{"name": {"ru": "Увеличение характеристик", "en": "Ability Score Increase"}, "description": {"ru": "+2 к одной характеристике или +1 к двум (или черта).", "en": "+2 to one ability score or +1 to two (or a feat)."}}]},
+      {"level": 9, "features": [{"name": {"ru": "Новые заклинания", "en": "New Spells"}, "description": {"ru": "Вы получаете доступ к заклинаниям 5-го уровня.", "en": "You gain access to 5th-level spells."}}]},
+      {"level": 10, "features": [{"name": {"ru": "Особенность традиции", "en": "Tradition Feature"}, "description": {"ru": "Вы получаете способность вашей традиции.", "en": "You gain a feature of your tradition."}}]},
+      {"level": 11, "features": [{"name": {"ru": "Новые заклинания", "en": "New Spells"}, "description": {"ru": "Вы получаете доступ к заклинаниям 6-го уровня.", "en": "You gain access to 6th-level spells."}}]},
+      {"level": 12, "features": [{"name": {"ru": "Увеличение характеристик", "en": "Ability Score Increase"}, "description": {"ru": "+2 к одной характеристике или +1 к двум (или черта).", "en": "+2 to one ability score or +1 to two (or a feat)."}}]},
+      {"level": 13, "features": [{"name": {"ru": "Новые заклинания", "en": "New Spells"}, "description": {"ru": "Вы получаете доступ к заклинаниям 7-го уровня.", "en": "You gain access to 7th-level spells."}}]},
+      {"level": 14, "features": [{"name": {"ru": "Особенность традиции", "en": "Tradition Feature"}, "description": {"ru": "Вы получаете способность вашей традиции.", "en": "You gain a feature of your tradition."}}]},
+      {"level": 15, "features": [{"name": {"ru": "Новые заклинания", "en": "New Spells"}, "description": {"ru": "Вы получаете доступ к заклинаниям 8-го уровня.", "en": "You gain access to 8th-level spells."}}]},
+      {"level": 16, "features": [{"name": {"ru": "Увеличение характеристик", "en": "Ability Score Increase"}, "description": {"ru": "+2 к одной характеристике или +1 к двум (или черта).", "en": "+2 to one ability score or +1 to two (or a feat)."}}]},
+      {"level": 17, "features": [{"name": {"ru": "Новые заклинания", "en": "New Spells"}, "description": {"ru": "Вы получаете доступ к заклинаниям 9-го уровня.", "en": "You gain access to 9th-level spells."}}]},
+      {"level": 18, "features": [
+        {"name": {"ru": "Мастерство заклинаний", "en": "Spell Mastery"},
+         "description": {"ru": "Вы выбираете заклинание 1-го и 2-го уровня и можете применять их без ячеек.", "en": "You choose a 1st- and 2nd-level spell and can cast them without spell slots."}}
+      ]},
+      {"level": 19, "features": [{"name": {"ru": "Увеличение характеристик", "en": "Ability Score Increase"}, "description": {"ru": "+2 к одной характеристике или +1 к двум (или черта).", "en": "+2 to one ability score or +1 to two (or a feat)."}}]},
+      {"level": 20, "features": [
+        {"name": {"ru": "Фирменные заклинания", "en": "Signature Spells"},
+         "description": {"ru": "Вы выбираете два заклинания 3-го уровня и можете применять их один раз без ячейки в короткий отдых.", "en": "You choose two 3rd-level spells and can cast them once each without a slot per short rest."}}
+      ]}
+    ]
+  }
+}

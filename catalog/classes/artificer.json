@@ -1,0 +1,100 @@
+{
+  "id": "bofa:class:artificer",
+  "version": 1,
+  "kind": "class",
+  "name": {"ru": "Изобретатель", "en": "Artificer"},
+  "description": {
+    "ru": "Мастер-ремесленник и маг, изобретатель вкладывает магию в предметы и устройства.",
+    "en": "A master craftsman and mage, the artificer infuses magic into items and devices."
+  },
+  "references": [],
+  "data": {
+    "category": "hybrid",
+    "recommended_attributes": ["intelligence", "dexterity"],
+    "hp_start": 8,
+    "hp_per_level": 5,
+    "hp_minimum": 8,
+    "ac": {"base": 10, "scaling_attributes": ["dexterity"]},
+    "initiative_attribute": "dexterity",
+    "proficiencies": [
+      {"type": "armor", "category": "light"},
+      {"type": "armor", "category": "medium"},
+      {"type": "shield"},
+      {"type": "weapon", "category": "blades"},
+      {"type": "weapon", "category": "bludgeons"},
+      {"type": "weapon", "category": "ranged"},
+      {"type": "weapon", "category": "thrown"},
+      {"type": "weapon", "category": "unarmed"},
+      {"type": "tool", "category": "artisan"}
+    ],
+    "saving_throws": [
+      {"type": "saving_throw", "attribute": "constitution"},
+      {"type": "saving_throw", "attribute": "intelligence"}
+    ],
+    "spellcasting": {"attribute": "intelligence"},
+    "starting_currency": {"amounts": {"gold": 25}},
+    "features": [
+      {"name": {"ru": "Владение навыками", "en": "Skill Proficiencies"},
+       "description": {"ru": "Выберите два навыка из: Магия, История, Расследование, Медицина, Природа, Восприятие, Ловкость рук.", "en": "Choose two skills from Arcana, History, Investigation, Medicine, Nature, Perception, Sleight of Hand."}}
+    ],
+    "levels": [
+      {"level": 1, "features": [
+        {"name": {"ru": "Волшебный ремесленный навык", "en": "Magical Tinkering"},
+         "description": {"ru": "Вы вкладываете в предметы простые магические свойства.", "en": "You imbue items with simple magical properties."}},
+        {"name": {"ru": "Использование заклинаний", "en": "Spellcasting"},
+         "description": {"ru": "Вы получаете заклинания изобретателя и ячейки, основанные на Интеллекте; вы используете инструменты как фокус.", "en": "You gain artificer spells and slots based on Intelligence; you use tools as a focus."}}
+      ]},
+      {"level": 2, "features": [
+        {"name": {"ru": "Насыщение предметов", "en": "Infuse Item"},
+         "description": {"ru": "Вы можете насыщать обычные предметы выбранными магическими свойствами.", "en": "You can infuse mundane items with selected magical properties."}}
+      ]},
+      {"level": 3, "features": [
+        {"name": {"ru": "Специализация", "en": "Specialization"},
+         "description": {"ru": "Выберите подкласс (специализацию).", "en": "Choose a subclass (specialization)."}},
+        {"name": {"ru": "Инструментальная экспертиза", "en": "Tool Expertise"},
+         "description": {"ru": "Вы добавляете двойной бонус мастерства к проверкам с инструментами, которыми владеете.", "en": "You add double your proficiency bonus to checks with tools you are proficient with."}}
+      ]},
+      {"level": 4, "features": [{"name": {"ru": "Увеличение характеристик", "en": "Ability Score Increase"}, "description": {"ru": "+2 к одной характеристике или +1 к двум (или черта).", "en": "+2 to one ability score or +1 to two (or a feat)."}}]},
+      {"level": 5, "features": [
+        {"name": {"ru": "Особенность специализации", "en": "Specialization Feature"},
+         "description": {"ru": "Вы получаете способность вашей специализации.", "en": "You gain a feature of your specialization."}}
+      ]},
+      {"level": 6, "features": [
+        {"name": {"ru": "Инструментальная экспертиза (2)", "en": "Tool Expertise (2)"},
+         "description": {"ru": "Вы получаете дополнительную экспертизу инструментов.", "en": "You gain additional tool expertise."}}
+      ]},
+      {"level": 7, "features": [
+        {"name": {"ru": "Вспышка гения", "en": "Flash of Genius"},
+         "description": {"ru": "Реакцией вы добавляете свой модификатор Интеллекта к проверке или спасброску существа.", "en": "As a reaction you add your Intelligence modifier to a creature's check or saving throw."}}
+      ]},
+      {"level": 8, "features": [{"name": {"ru": "Увеличение характеристик", "en": "Ability Score Increase"}, "description": {"ru": "+2 к одной характеристике или +1 к двум (или черта).", "en": "+2 to one ability score or +1 to two (or a feat)."}}]},
+      {"level": 9, "features": [{"name": {"ru": "Особенность специализации", "en": "Specialization Feature"}, "description": {"ru": "Вы получаете способность вашей специализации.", "en": "You gain a feature of your specialization."}}]},
+      {"level": 10, "features": [
+        {"name": {"ru": "Волшебное снаряжение", "en": "Magic Item Adept"},
+         "description": {"ru": "Вы можете использовать до четырёх насыщенных предметов и создаёте магические предметы быстрее.", "en": "You can use up to four infused items and craft magic items faster."}}
+      ]},
+      {"level": 11, "features": [
+        {"name": {"ru": "Хранилище заклинаний", "en": "Spell-Storing Item"},
+         "description": {"ru": "Вы вкладываете заклинание в предмет, который можно использовать как предмет.", "en": "You store a spell in an item that can be used like an item."}}
+      ]},
+      {"level": 12, "features": [{"name": {"ru": "Увеличение характеристик", "en": "Ability Score Increase"}, "description": {"ru": "+2 к одной характеристике или +1 к двум (или черта).", "en": "+2 to one ability score or +1 to two (or a feat)."}}]},
+      {"level": 13, "features": [{"name": {"ru": "Особенность специализации", "en": "Specialization Feature"}, "description": {"ru": "Вы получаете способность вашей специализации.", "en": "You gain a feature of your specialization."}}]},
+      {"level": 14, "features": [
+        {"name": {"ru": "Магические предметы", "en": "Magic Item Savant"},
+         "description": {"ru": "Вы можете использовать до пяти насыщенных предметов и игнорируете требования классов к магическим предметам.", "en": "You can use up to five infused items and ignore class requirements for magic items."}}
+      ]},
+      {"level": 15, "features": [{"name": {"ru": "Особенность специализации", "en": "Specialization Feature"}, "description": {"ru": "Вы получаете способность вашей специализации.", "en": "You gain a feature of your specialization."}}]},
+      {"level": 16, "features": [{"name": {"ru": "Увеличение характеристик", "en": "Ability Score Increase"}, "description": {"ru": "+2 к одной характеристике или +1 к двум (или черта).", "en": "+2 to one ability score or +1 to two (or a feat)."}}]},
+      {"level": 17, "features": [{"name": {"ru": "Особенность специализации", "en": "Specialization Feature"}, "description": {"ru": "Вы получаете способность вашей специализации.", "en": "You gain a feature of your specialization."}}]},
+      {"level": 18, "features": [
+        {"name": {"ru": "Мастер магических предметов", "en": "Magic Item Master"},
+         "description": {"ru": "Вы можете использовать до шести насыщенных предметов одновременно.", "en": "You can attune to and use up to six infused items at once."}}
+      ]},
+      {"level": 19, "features": [{"name": {"ru": "Увеличение характеристик", "en": "Ability Score Increase"}, "description": {"ru": "+2 к одной характеристике или +1 к двум (или черта).", "en": "+2 to one ability score or +1 to two (or a feat)."}}]},
+      {"level": 20, "features": [
+        {"name": {"ru": "Душа ремесленника", "en": "Soul of Artifice"},
+         "description": {"ru": "Вы получаете +1 к спасброскам за каждый насыщенный предмет и можете использовать насыщение, чтобы не упасть до 0 HP.", "en": "You gain +1 to saving throws per attuned infused item and can use an infusion to avoid dropping to 0 HP."}}
+      ]}
+    ]
+  }
+}

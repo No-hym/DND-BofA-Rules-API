@@ -1,0 +1,96 @@
+{
+  "id": "bofa:class:rogue",
+  "version": 1,
+  "kind": "class",
+  "name": {"ru": "Плут", "en": "Rogue"},
+  "description": {
+    "ru": "Ловкий и скрытный, плут наносит смертельные удары из тени и мастерски избегает опасностей.",
+    "en": "Nimble and stealthy, the rogue strikes deadly blows from the shadows and masterfully avoids danger."
+  },
+  "references": [],
+  "data": {
+    "category": "specialist",
+    "recommended_attributes": ["dexterity", "intelligence"],
+    "hp_start": 8,
+    "hp_per_level": 5,
+    "hp_minimum": 8,
+    "ac": {"base": 10, "scaling_attributes": ["dexterity"]},
+    "initiative_attribute": "dexterity",
+    "proficiencies": [
+      {"type": "armor", "category": "light"},
+      {"type": "weapon", "category": "blades"},
+      {"type": "weapon", "category": "bludgeons"},
+      {"type": "weapon", "category": "ranged"},
+      {"type": "weapon", "category": "thrown"},
+      {"type": "weapon", "category": "unarmed"}
+    ],
+    "saving_throws": [
+      {"type": "saving_throw", "attribute": "dexterity"},
+      {"type": "saving_throw", "attribute": "intelligence"}
+    ],
+    "starting_currency": {"amounts": {"gold": 25}},
+    "features": [
+      {"name": {"ru": "Владение навыками", "en": "Skill Proficiencies"},
+       "description": {"ru": "Выберите четыре навыка из: Акробатика, Атлетика, Обман, Проницательность, Запугивание, Расследование, Восприятие, Выступление, Убеждение, Ловкость рук, Скрытность.", "en": "Choose four skills from Acrobatics, Athletics, Deception, Insight, Intimidation, Investigation, Perception, Performance, Persuasion, Sleight of Hand, Stealth."}}
+    ],
+    "levels": [
+      {"level": 1, "features": [
+        {"name": {"ru": "Экспертиза", "en": "Expertise"},
+         "description": {"ru": "Выберите два владения навыками или инструментами; для них бонус мастерства удваивается.", "en": "Choose two skill or tool proficiencies; your proficiency bonus is doubled for them."}},
+        {"name": {"ru": "Скрытая атака", "en": "Sneak Attack"},
+         "description": {"ru": "Раз в ход вы наносите дополнительный 1d6 урона при преимуществе или наличии союзника рядом с целью.", "en": "Once per turn you deal an extra 1d6 damage when you have advantage or an ally is adjacent to the target."}},
+        {"name": {"ru": "Воровской жаргон", "en": "Thieves' Cant"},
+         "description": {"ru": "Вы знаете тайный воровской жаргон.", "en": "You know the secret thieves' cant."}}
+      ]},
+      {"level": 2, "features": [
+        {"name": {"ru": "Хитрое действие", "en": "Cunning Action"},
+         "description": {"ru": "Дополнительным действием вы можете совершить Рывок, Отход или Скрытность.", "en": "As a bonus action you can Dash, Disengage or Hide."}}
+      ]},
+      {"level": 3, "features": [
+        {"name": {"ru": "Плутовской архетип", "en": "Roguish Archetype"},
+         "description": {"ru": "Выберите подкласс (архетип).", "en": "Choose a subclass (archetype)."}}
+      ]},
+      {"level": 4, "features": [{"name": {"ru": "Увеличение характеристик", "en": "Ability Score Increase"}, "description": {"ru": "+2 к одной характеристике или +1 к двум (или черта).", "en": "+2 to one ability score or +1 to two (or a feat)."}}]},
+      {"level": 5, "features": [
+        {"name": {"ru": "Непредсказуемое уклонение", "en": "Uncanny Dodge"},
+         "description": {"ru": "Реакцией вы уменьшаете вдвое урон от видимой атаки.", "en": "As a reaction you halve the damage of a visible attack."}}
+      ]},
+      {"level": 6, "features": [
+        {"name": {"ru": "Экспертиза (2)", "en": "Expertise (2)"},
+         "description": {"ru": "Выберите ещё два владения для удвоенного бонуса мастерства.", "en": "Choose two more proficiencies for double proficiency bonus."}}
+      ]},
+      {"level": 7, "features": [
+        {"name": {"ru": "Уклонение", "en": "Evasion"},
+         "description": {"ru": "При спасбросках Ловкости вы получаете полный эффект на успехе и половину на провале.", "en": "On Dexterity saves you take full effect on success and half on failure."}}
+      ]},
+      {"level": 8, "features": [{"name": {"ru": "Увеличение характеристик", "en": "Ability Score Increase"}, "description": {"ru": "+2 к одной характеристике или +1 к двум (или черта).", "en": "+2 to one ability score or +1 to two (or a feat)."}}]},
+      {"level": 9, "features": [{"name": {"ru": "Особенность архетипа", "en": "Archetype Feature"}, "description": {"ru": "Вы получаете способность вашего архетипа.", "en": "You gain a feature of your archetype."}}]},
+      {"level": 10, "features": [{"name": {"ru": "Увеличение характеристик", "en": "Ability Score Increase"}, "description": {"ru": "+2 к одной характеристике или +1 к двум (или черта).", "en": "+2 to one ability score or +1 to two (or a feat)."}}]},
+      {"level": 11, "features": [
+        {"name": {"ru": "Надёжный талант", "en": "Reliable Talent"},
+         "description": {"ru": "Для проверок, к которым применяется бонус мастерства, результат ниже 10 считается за 10.", "en": "For checks using your proficiency bonus, any result below 10 counts as 10."}}
+      ]},
+      {"level": 12, "features": [{"name": {"ru": "Увеличение характеристик", "en": "Ability Score Increase"}, "description": {"ru": "+2 к одной характеристике или +1 к двум (или черта).", "en": "+2 to one ability score or +1 to two (or a feat)."}}]},
+      {"level": 13, "features": [{"name": {"ru": "Особенность архетипа", "en": "Archetype Feature"}, "description": {"ru": "Вы получаете способность вашего архетипа.", "en": "You gain a feature of your archetype."}}]},
+      {"level": 14, "features": [
+        {"name": {"ru": "Слепое чувство", "en": "Blindsense"},
+         "description": {"ru": "Вы ощущаете присутствие невидимых существ в радиусе 3 метров.", "en": "You sense invisible creatures within 3 metres."}}
+      ]},
+      {"level": 15, "features": [
+        {"name": {"ru": "Изворотливый ум", "en": "Slippery Mind"},
+         "description": {"ru": "Вы получаете владение спасбросками Мудрости.", "en": "You gain proficiency in Wisdom saving throws."}}
+      ]},
+      {"level": 16, "features": [{"name": {"ru": "Увеличение характеристик", "en": "Ability Score Increase"}, "description": {"ru": "+2 к одной характеристике или +1 к двум (или черта).", "en": "+2 to one ability score or +1 to two (or a feat)."}}]},
+      {"level": 17, "features": [{"name": {"ru": "Особенность архетипа", "en": "Archetype Feature"}, "description": {"ru": "Вы получаете способность вашего архетипа.", "en": "You gain a feature of your archetype."}}]},
+      {"level": 18, "features": [
+        {"name": {"ru": "Неуловимость", "en": "Elusive"},
+         "description": {"ru": "Ни одна атака не имеет против вас преимущества, пока вы не недееспособны.", "en": "No attack has advantage against you while you are not incapacitated."}}
+      ]},
+      {"level": 19, "features": [{"name": {"ru": "Увеличение характеристик", "en": "Ability Score Increase"}, "description": {"ru": "+2 к одной характеристике или +1 к двум (или черта).", "en": "+2 to one ability score or +1 to two (or a feat)."}}]},
+      {"level": 20, "features": [
+        {"name": {"ru": "Удача", "en": "Stroke of Luck"},
+         "description": {"ru": "Раз в короткий отдых вы можете превратить промах в попадание или заменить проверку на 20.", "en": "Once per short rest you can turn a miss into a hit or replace a check with a 20."}}
+      ]}
+    ]
+  }
+}

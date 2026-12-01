@@ -1,0 +1,88 @@
+{
+  "id": "bofa:class:cleric",
+  "version": 1,
+  "kind": "class",
+  "name": {"ru": "Жрец", "en": "Cleric"},
+  "description": {
+    "ru": "Служитель божества, жрец направляет божественную силу на исцеление и защиту союзников.",
+    "en": "A servant of a deity, the cleric channels divine power to heal and protect allies."
+  },
+  "references": [],
+  "data": {
+    "category": "magical",
+    "recommended_attributes": ["wisdom", "constitution"],
+    "hp_start": 8,
+    "hp_per_level": 5,
+    "hp_minimum": 8,
+    "ac": {"base": 10, "scaling_attributes": ["dexterity"]},
+    "initiative_attribute": "dexterity",
+    "proficiencies": [
+      {"type": "armor", "category": "light"},
+      {"type": "armor", "category": "medium"},
+      {"type": "shield"},
+      {"type": "weapon", "category": "blades"},
+      {"type": "weapon", "category": "bludgeons"},
+      {"type": "weapon", "category": "ranged"},
+      {"type": "weapon", "category": "thrown"},
+      {"type": "weapon", "category": "unarmed"}
+    ],
+    "saving_throws": [
+      {"type": "saving_throw", "attribute": "wisdom"},
+      {"type": "saving_throw", "attribute": "charisma"}
+    ],
+    "spellcasting": {"attribute": "wisdom"},
+    "concentration_limit": 1,
+    "starting_currency": {"amounts": {"gold": 25}},
+    "features": [
+      {"name": {"ru": "Владение навыками", "en": "Skill Proficiencies"},
+       "description": {"ru": "Выберите два навыка из: История, Проницательность, Медицина, Убеждение, Религия.", "en": "Choose two skills from History, Insight, Medicine, Persuasion, Religion."}}
+    ],
+    "levels": [
+      {"level": 1, "features": [
+        {"name": {"ru": "Использование заклинаний", "en": "Spellcasting"},
+         "description": {"ru": "Вы получаете божественные заклинания и ячейки на основе Мудрости; вы готовите заклинания из всего списка жреца.", "en": "You gain divine spells and slots based on Wisdom; you prepare spells from the whole cleric list."}},
+        {"name": {"ru": "Божественный домен", "en": "Divine Domain"},
+         "description": {"ru": "Выберите подкласс (домен).", "en": "Choose a subclass (domain)."}}
+      ]},
+      {"level": 2, "features": [
+        {"name": {"ru": "Направление божественности", "en": "Channel Divinity"},
+         "description": {"ru": "Вы получаете способность вашего домена направлять божественную силу.", "en": "You gain your domain's ability to channel divine power."}}
+      ]},
+      {"level": 3, "features": [{"name": {"ru": "Новые заклинания", "en": "New Spells"}, "description": {"ru": "Вы получаете доступ к заклинаниям 2-го уровня.", "en": "You gain access to 2nd-level spells."}}]},
+      {"level": 4, "features": [{"name": {"ru": "Увеличение характеристик", "en": "Ability Score Increase"}, "description": {"ru": "+2 к одной характеристике или +1 к двум (или черта).", "en": "+2 to one ability score or +1 to two (or a feat)."}}]},
+      {"level": 5, "features": [
+        {"name": {"ru": "Уничтожение нежити", "en": "Destroy Undead"},
+         "description": {"ru": "Направление божественности уничтожает слабую нежить.", "en": "Your Channel Divinity destroys weaker undead."}},
+        {"name": {"ru": "Новые заклинания", "en": "New Spells"}, "description": {"ru": "Вы получаете доступ к заклинаниям 3-го уровня.", "en": "You gain access to 3rd-level spells."}}
+      ]},
+      {"level": 6, "features": [{"name": {"ru": "Особенность домена", "en": "Domain Feature"}, "description": {"ru": "Вы получаете способность вашего домена.", "en": "You gain a feature of your domain."}}]},
+      {"level": 7, "features": [{"name": {"ru": "Новые заклинания", "en": "New Spells"}, "description": {"ru": "Вы получаете доступ к заклинаниям 4-го уровня.", "en": "You gain access to 4th-level spells."}}]},
+      {"level": 8, "features": [
+        {"name": {"ru": "Увеличение характеристик", "en": "Ability Score Increase"}, "description": {"ru": "+2 к одной характеристике или +1 к двум (или черта).", "en": "+2 to one ability score or +1 to two (or a feat)."}},
+        {"name": {"ru": "Божественная мощь", "en": "Divine Strikes"},
+         "description": {"ru": "Ваши удары оружием наносят дополнительный урон.", "en": "Your weapon attacks deal extra damage."}}
+      ]},
+      {"level": 9, "features": [{"name": {"ru": "Новые заклинания", "en": "New Spells"}, "description": {"ru": "Вы получаете доступ к заклинаниям 5-го уровня.", "en": "You gain access to 5th-level spells."}}]},
+      {"level": 10, "features": [
+        {"name": {"ru": "Божественное вмешательство", "en": "Divine Intervention"},
+         "description": {"ru": "Вы можете воззвать к божеству о помощи (вероятность растёт с уровнем).", "en": "You can call on your deity for aid (the chance rises with level)."}}
+      ]},
+      {"level": 11, "features": [{"name": {"ru": "Новые заклинания", "en": "New Spells"}, "description": {"ru": "Вы получаете доступ к заклинаниям 6-го уровня.", "en": "You gain access to 6th-level spells."}}]},
+      {"level": 12, "features": [{"name": {"ru": "Увеличение характеристик", "en": "Ability Score Increase"}, "description": {"ru": "+2 к одной характеристике или +1 к двум (или черта).", "en": "+2 to one ability score or +1 to two (or a feat)."}}]},
+      {"level": 13, "features": [{"name": {"ru": "Новые заклинания", "en": "New Spells"}, "description": {"ru": "Вы получаете доступ к заклинаниям 7-го уровня.", "en": "You gain access to 7th-level spells."}}]},
+      {"level": 14, "features": [{"name": {"ru": "Особенность домена", "en": "Domain Feature"}, "description": {"ru": "Вы получаете способность вашего домена.", "en": "You gain a feature of your domain."}}]},
+      {"level": 15, "features": [{"name": {"ru": "Новые заклинания", "en": "New Spells"}, "description": {"ru": "Вы получаете доступ к заклинаниям 8-го уровня.", "en": "You gain access to 8th-level spells."}}]},
+      {"level": 16, "features": [{"name": {"ru": "Увеличение характеристик", "en": "Ability Score Increase"}, "description": {"ru": "+2 к одной характеристике или +1 к двум (или черта).", "en": "+2 to one ability score or +1 to two (or a feat)."}}]},
+      {"level": 17, "features": [
+        {"name": {"ru": "Особенность домена", "en": "Domain Feature"}, "description": {"ru": "Вы получаете способность вашего домена.", "en": "You gain a feature of your domain."}},
+        {"name": {"ru": "Новые заклинания", "en": "New Spells"}, "description": {"ru": "Вы получаете доступ к заклинаниям 9-го уровня.", "en": "You gain access to 9th-level spells."}}
+      ]},
+      {"level": 18, "features": [{"name": {"ru": "Особенность домена", "en": "Domain Feature"}, "description": {"ru": "Вы получаете способность вашего домена.", "en": "You gain a feature of your domain."}}]},
+      {"level": 19, "features": [{"name": {"ru": "Увеличение характеристик", "en": "Ability Score Increase"}, "description": {"ru": "+2 к одной характеристике или +1 к двум (или черта).", "en": "+2 to one ability score or +1 to two (or a feat)."}}]},
+      {"level": 20, "features": [
+        {"name": {"ru": "Совершенное божественное вмешательство", "en": "Improved Divine Intervention"},
+         "description": {"ru": "Ваше божественное вмешательство срабатывает автоматически.", "en": "Your Divine Intervention succeeds automatically."}}
+      ]}
+    ]
+  }
+}
