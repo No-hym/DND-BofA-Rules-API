@@ -1,16 +1,45 @@
 {
   "id": "bofa:spell:longstrider",
-  "version": 1,
+  "version": 3,
   "kind": "spell",
-  "name": {"ru": "Долгий шаг", "en": "Longstrider"},
-  "description": {"ru": "Скорость существа увеличивается.", "en": "A creature's speed increases."},
+  "name": {
+    "ru": "Долгий шаг",
+    "en": "Longstrider"
+  },
+  "description": {
+    "ru": "Скорость существа увеличивается.",
+    "en": "A creature's speed increases."
+  },
   "references": [],
   "data": {
     "level": 1,
     "school": "transmutation",
     "type": "movement",
-    "class_ids": ["bofa:class:wizard", "bofa:class:druid", "bofa:class:bard", "bofa:class:ranger"],
-    "action": {"type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "duration": {"unit": "hours", "amount": 1}},
-    "components": {"verbal": true, "somatic": true}
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:druid",
+      "bofa:class:bard",
+      "bofa:class:ranger"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "creature",
+        "range": 1.5
+      },
+      "duration": {
+        "unit": "hours",
+        "amount": 1
+      }
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "short_description": {
+      "ru": "Увеличивает скорость существа на 3 м на 1 час.",
+      "en": "Increases a creature's speed by 3 m for 1 hour."
+    }
   }
 }

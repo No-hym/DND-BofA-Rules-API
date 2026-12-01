@@ -1,22 +1,57 @@
 {
   "id": "bofa:spell:hold-monster",
-  "version": 1,
+  "version": 3,
   "kind": "spell",
-  "name": {"ru": "Удержание чудовища", "en": "Hold Monster"},
-  "description": {"ru": "Вы парализуете существо магической хваткой.", "en": "You paralyse a creature with a magical grip."},
+  "name": {
+    "ru": "Удержание чудовища",
+    "en": "Hold Monster"
+  },
+  "description": {
+    "ru": "Вы парализуете существо магической хваткой.",
+    "en": "You paralyse a creature with a magical grip."
+  },
   "references": [],
   "data": {
     "level": 5,
     "school": "enchantment",
     "type": "control",
-    "class_ids": ["bofa:class:wizard", "bofa:class:cleric", "bofa:class:bard"],
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:cleric",
+      "bofa:class:bard"
+    ],
     "action": {
-      "type": "action", "cost": 1,
-      "target": {"kind": "creature", "range": 27},
-      "saving_throw": {"attribute": "wisdom", "on_success": {"apply_effects": false}, "on_failure": {"condition_ids": ["paralyzed"], "apply_effects": true}},
-      "duration": {"unit": "minutes", "amount": 1}
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "creature",
+        "range": 27
+      },
+      "saving_throw": {
+        "attribute": "wisdom",
+        "on_success": {
+          "apply_effects": false
+        },
+        "on_failure": {
+          "condition_ids": [
+            "paralyzed"
+          ],
+          "apply_effects": true
+        }
+      },
+      "duration": {
+        "unit": "minutes",
+        "amount": 1
+      }
     },
-    "components": {"verbal": true, "somatic": true},
-    "concentration": true
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "concentration": true,
+    "short_description": {
+      "ru": "При провале накладывает состояние парализованный.",
+      "en": "On a failed save, applies the paralyzed condition."
+    }
   }
 }

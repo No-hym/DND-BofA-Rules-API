@@ -1,22 +1,54 @@
 {
   "id": "bofa:spell:bane",
-  "version": 1,
+  "version": 3,
   "kind": "spell",
-  "name": {"ru": "Проклятие", "en": "Bane"},
-  "description": {"ru": "Враги получают −1d4 к атакам и спасброскам.", "en": "Enemies take −1d4 to attacks and saving throws."},
+  "name": {
+    "ru": "Проклятие",
+    "en": "Bane"
+  },
+  "description": {
+    "ru": "Враги получают −1d4 к атакам и спасброскам.",
+    "en": "Enemies take −1d4 to attacks and saving throws."
+  },
   "references": [],
   "data": {
     "level": 1,
     "school": "enchantment",
     "type": "debuff",
-    "class_ids": ["bofa:class:cleric", "bofa:class:bard"],
+    "class_ids": [
+      "bofa:class:cleric",
+      "bofa:class:bard"
+    ],
     "action": {
-      "type": "action", "cost": 1,
-      "target": {"kind": "creature", "range": 9, "count": 3},
-      "saving_throw": {"attribute": "charisma", "on_success": {"apply_effects": false}, "on_failure": {"apply_effects": true}},
-      "duration": {"unit": "minutes", "amount": 1}
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "creature",
+        "range": 9,
+        "count": 3
+      },
+      "saving_throw": {
+        "attribute": "charisma",
+        "on_success": {
+          "apply_effects": false
+        },
+        "on_failure": {
+          "apply_effects": true
+        }
+      },
+      "duration": {
+        "unit": "minutes",
+        "amount": 1
+      }
     },
-    "components": {"verbal": true, "somatic": true},
-    "concentration": true
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "concentration": true,
+    "short_description": {
+      "ru": "Враги вычитают 1d4 из атак и спасбросков.",
+      "en": "Foes subtract 1d4 from attacks and saving throws."
+    }
   }
 }

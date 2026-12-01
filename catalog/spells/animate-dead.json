@@ -1,16 +1,39 @@
 {
   "id": "bofa:spell:animate-dead",
-  "version": 1,
+  "version": 3,
   "kind": "spell",
-  "name": {"ru": "Поднятие мертвецов", "en": "Animate Dead"},
-  "description": {"ru": "Вы поднимаете скелеты или зомби из костей и трупов.", "en": "You raise skeletons or zombies from bones and corpses."},
+  "name": {
+    "ru": "Поднятие мертвецов",
+    "en": "Animate Dead"
+  },
+  "description": {
+    "ru": "Вы поднимаете скелеты или зомби из костей и трупов.",
+    "en": "You raise skeletons or zombies from bones and corpses."
+  },
   "references": [],
   "data": {
     "level": 3,
     "school": "necromancy",
     "type": "summoning",
-    "class_ids": ["bofa:class:wizard", "bofa:class:cleric"],
-    "action": {"type": "action", "cost": 1, "target": {"kind": "area", "range": 3}},
-    "components": {"verbal": true, "somatic": true}
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:cleric"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "area",
+        "range": 3
+      }
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "short_description": {
+      "ru": "Поднимает скелета или зомби под вашим контролем.",
+      "en": "Raises a skeleton or zombie under your control."
+    }
   }
 }

@@ -1,16 +1,39 @@
 {
   "id": "bofa:spell:counterspell",
-  "version": 1,
+  "version": 3,
   "kind": "spell",
-  "name": {"ru": "Контрзаклинание", "en": "Counterspell"},
-  "description": {"ru": "Вы пытаетесь прервать чужое заклинание в момент его применения.", "en": "You attempt to interrupt another spell as it is cast."},
+  "name": {
+    "ru": "Контрзаклинание",
+    "en": "Counterspell"
+  },
+  "description": {
+    "ru": "Вы пытаетесь прервать чужое заклинание в момент его применения.",
+    "en": "You attempt to interrupt another spell as it is cast."
+  },
   "references": [],
   "data": {
     "level": 3,
     "school": "abjuration",
     "type": "protection",
-    "class_ids": ["bofa:class:wizard", "bofa:class:sorcerer", "bofa:class:warlock"],
-    "action": {"type": "reaction", "cost": 1, "target": {"kind": "creature", "range": 18}},
-    "components": {"somatic": true}
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:sorcerer",
+      "bofa:class:warlock"
+    ],
+    "action": {
+      "type": "reaction",
+      "cost": 1,
+      "target": {
+        "kind": "creature",
+        "range": 18
+      }
+    },
+    "components": {
+      "somatic": true
+    },
+    "short_description": {
+      "ru": "Прерывает заклинание врага реакцией.",
+      "en": "Interrupts an enemy spell as a reaction."
+    }
   }
 }

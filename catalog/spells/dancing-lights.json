@@ -1,17 +1,46 @@
 {
   "id": "bofa:spell:dancing-lights",
-  "version": 1,
+  "version": 3,
   "kind": "spell",
-  "name": {"ru": "Пляшущие огоньки", "en": "Dancing Lights"},
-  "description": {"ru": "Вы создаёте парящие огоньки, освещающие пространство.", "en": "You create floating lights that illuminate an area."},
+  "name": {
+    "ru": "Пляшущие огоньки",
+    "en": "Dancing Lights"
+  },
+  "description": {
+    "ru": "Вы создаёте парящие огоньки, освещающие пространство.",
+    "en": "You create floating lights that illuminate an area."
+  },
   "references": [],
   "data": {
     "level": 0,
     "school": "evocation",
     "type": "utility",
-    "class_ids": ["bofa:class:wizard", "bofa:class:sorcerer", "bofa:class:bard", "bofa:class:artificer"],
-    "action": {"type": "action", "cost": 1, "target": {"kind": "area", "range": 36}, "duration": {"unit": "minutes", "amount": 1}},
-    "components": {"verbal": true, "somatic": true},
-    "concentration": true
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:sorcerer",
+      "bofa:class:bard",
+      "bofa:class:artificer"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "area",
+        "range": 36
+      },
+      "duration": {
+        "unit": "minutes",
+        "amount": 1
+      }
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "concentration": true,
+    "short_description": {
+      "ru": "Создаёт парящие огоньки, освещающие пространство.",
+      "en": "Creates floating lights that illuminate an area."
+    }
   }
 }

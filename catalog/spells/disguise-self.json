@@ -1,16 +1,44 @@
 {
   "id": "bofa:spell:disguise-self",
-  "version": 1,
+  "version": 3,
   "kind": "spell",
-  "name": {"ru": "Маскировка", "en": "Disguise Self"},
-  "description": {"ru": "Вы меняете внешность с помощью иллюзии.", "en": "You alter your appearance with an illusion."},
+  "name": {
+    "ru": "Маскировка",
+    "en": "Disguise Self"
+  },
+  "description": {
+    "ru": "Вы меняете внешность с помощью иллюзии.",
+    "en": "You alter your appearance with an illusion."
+  },
   "references": [],
   "data": {
     "level": 1,
     "school": "illusion",
     "type": "illusion",
-    "class_ids": ["bofa:class:wizard", "bofa:class:sorcerer", "bofa:class:bard", "bofa:class:artificer"],
-    "action": {"type": "action", "cost": 1, "target": {"kind": "self"}, "duration": {"unit": "hours", "amount": 1}},
-    "components": {"verbal": true, "somatic": true}
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:sorcerer",
+      "bofa:class:bard",
+      "bofa:class:artificer"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "self"
+      },
+      "duration": {
+        "unit": "hours",
+        "amount": 1
+      }
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "short_description": {
+      "ru": "Меняет вашу внешность иллюзией на 1 час.",
+      "en": "Alters your appearance with illusion for 1 hour."
+    }
   }
 }

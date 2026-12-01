@@ -1,21 +1,48 @@
 {
   "id": "bofa:spell:chromatic-orb",
-  "version": 1,
+  "version": 3,
   "kind": "spell",
-  "name": {"ru": "Хроматический шар", "en": "Chromatic Orb"},
-  "description": {"ru": "Вы бросаете сферу энергии выбранного типа урона.", "en": "You hurl a sphere of energy of a chosen damage type."},
+  "name": {
+    "ru": "Хроматический шар",
+    "en": "Chromatic Orb"
+  },
+  "description": {
+    "ru": "Вы бросаете сферу энергии выбранного типа урона.",
+    "en": "You hurl a sphere of energy of a chosen damage type."
+  },
   "references": [],
   "data": {
     "level": 1,
     "school": "evocation",
     "type": "damage",
-    "class_ids": ["bofa:class:wizard", "bofa:class:sorcerer"],
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:sorcerer"
+    ],
     "action": {
-      "type": "action", "cost": 1,
-      "target": {"kind": "creature", "range": 27},
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "creature",
+        "range": 27
+      },
       "attack": {},
-      "damage": [{"id": "orb", "dice_count": 3, "dice_size": 8, "damage_type": "fire"}]
+      "damage": [
+        {
+          "id": "orb",
+          "dice_count": 3,
+          "dice_size": 8,
+          "damage_type": "fire"
+        }
+      ]
     },
-    "components": {"verbal": true, "somatic": true}
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "short_description": {
+      "ru": "При попадании наносит 3d8 урона выбранным типом.",
+      "en": "On a hit, deals 3d8 damage of a chosen type."
+    }
   }
 }

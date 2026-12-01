@@ -1,22 +1,57 @@
 {
   "id": "bofa:spell:gust-of-wind",
-  "version": 1,
+  "version": 3,
   "kind": "spell",
-  "name": {"ru": "Порыв ветра", "en": "Gust of Wind"},
-  "description": {"ru": "Мощный ветер бьёт по линии, отталкивая существ.", "en": "A powerful wind blows along a line, pushing creatures back."},
+  "name": {
+    "ru": "Порыв ветра",
+    "en": "Gust of Wind"
+  },
+  "description": {
+    "ru": "Мощный ветер бьёт по линии, отталкивая существ.",
+    "en": "A powerful wind blows along a line, pushing creatures back."
+  },
   "references": [],
   "data": {
     "level": 2,
     "school": "evocation",
     "type": "control",
-    "class_ids": ["bofa:class:wizard", "bofa:class:druid", "bofa:class:sorcerer"],
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:druid",
+      "bofa:class:sorcerer"
+    ],
     "action": {
-      "type": "action", "cost": 1,
-      "target": {"kind": "area", "area": {"shape": "line", "size": 18}},
-      "saving_throw": {"attribute": "strength", "on_success": {"apply_effects": false}, "on_failure": {"apply_effects": true}},
-      "duration": {"unit": "minutes", "amount": 1}
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "area",
+        "area": {
+          "shape": "line",
+          "size": 18
+        }
+      },
+      "saving_throw": {
+        "attribute": "strength",
+        "on_success": {
+          "apply_effects": false
+        },
+        "on_failure": {
+          "apply_effects": true
+        }
+      },
+      "duration": {
+        "unit": "minutes",
+        "amount": 1
+      }
     },
-    "components": {"verbal": true, "somatic": true},
-    "concentration": true
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "concentration": true,
+    "short_description": {
+      "ru": "Мощный ветер бьёт по линии, отталкивая существ.",
+      "en": "A powerful wind blows along a line, pushing creatures back."
+    }
   }
 }

@@ -1,22 +1,48 @@
 {
   "id": "bofa:spell:greater-invisibility",
-  "version": 1,
+  "version": 3,
   "kind": "spell",
-  "name": {"ru": "Высшая невидимость", "en": "Greater Invisibility"},
-  "description": {"ru": "Существо остаётся невидимым даже при атаке.", "en": "A creature stays invisible even while attacking."},
+  "name": {
+    "ru": "Высшая невидимость",
+    "en": "Greater Invisibility"
+  },
+  "description": {
+    "ru": "Существо остаётся невидимым даже при атаке.",
+    "en": "A creature stays invisible even while attacking."
+  },
   "references": [],
   "data": {
     "level": 4,
     "school": "illusion",
     "type": "illusion",
-    "class_ids": ["bofa:class:wizard", "bofa:class:sorcerer", "bofa:class:bard"],
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:sorcerer",
+      "bofa:class:bard"
+    ],
     "action": {
-      "type": "action", "cost": 1,
-      "target": {"kind": "creature", "range": 1.5},
-      "condition_ids": ["invisible"],
-      "duration": {"unit": "minutes", "amount": 1}
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "creature",
+        "range": 1.5
+      },
+      "condition_ids": [
+        "invisible"
+      ],
+      "duration": {
+        "unit": "minutes",
+        "amount": 1
+      }
     },
-    "components": {"verbal": true, "somatic": true},
-    "concentration": true
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "concentration": true,
+    "short_description": {
+      "ru": "Накладывает состояние невидимый.",
+      "en": "Applies the invisible condition."
+    }
   }
 }

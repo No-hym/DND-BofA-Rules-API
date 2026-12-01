@@ -1,17 +1,45 @@
 {
   "id": "bofa:spell:bless",
-  "version": 1,
+  "version": 3,
   "kind": "spell",
-  "name": {"ru": "Благословение", "en": "Bless"},
-  "description": {"ru": "Союзники получают +1d4 к атакам и спасброскам.", "en": "Allies gain +1d4 to attacks and saving throws."},
+  "name": {
+    "ru": "Благословение",
+    "en": "Bless"
+  },
+  "description": {
+    "ru": "Союзники получают +1d4 к атакам и спасброскам.",
+    "en": "Allies gain +1d4 to attacks and saving throws."
+  },
   "references": [],
   "data": {
     "level": 1,
     "school": "enchantment",
     "type": "buff",
-    "class_ids": ["bofa:class:cleric", "bofa:class:paladin"],
-    "action": {"type": "action", "cost": 1, "target": {"kind": "creature", "range": 9, "count": 3}, "duration": {"unit": "minutes", "amount": 1}},
-    "components": {"verbal": true, "somatic": true},
-    "concentration": true
+    "class_ids": [
+      "bofa:class:cleric",
+      "bofa:class:paladin"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "creature",
+        "range": 9,
+        "count": 3
+      },
+      "duration": {
+        "unit": "minutes",
+        "amount": 1
+      }
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "concentration": true,
+    "short_description": {
+      "ru": "Союзники добавляют 1d4 к атакам и спасброскам.",
+      "en": "Allies add 1d4 to attacks and saving throws."
+    }
   }
 }

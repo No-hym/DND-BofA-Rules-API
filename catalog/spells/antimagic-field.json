@@ -1,17 +1,43 @@
 {
   "id": "bofa:spell:antimagic-field",
-  "version": 1,
+  "version": 3,
   "kind": "spell",
-  "name": {"ru": "Поле антимагии", "en": "Antimagic Field"},
-  "description": {"ru": "Вокруг вас образуется зона без магии.", "en": "A zone of no magic surrounds you."},
+  "name": {
+    "ru": "Поле антимагии",
+    "en": "Antimagic Field"
+  },
+  "description": {
+    "ru": "Вокруг вас образуется зона без магии.",
+    "en": "A zone of no magic surrounds you."
+  },
   "references": [],
   "data": {
     "level": 8,
     "school": "abjuration",
     "type": "protection",
-    "class_ids": ["bofa:class:cleric", "bofa:class:wizard"],
-    "action": {"type": "action", "cost": 1, "target": {"kind": "self"}, "duration": {"unit": "hours", "amount": 1}},
-    "components": {"verbal": true, "somatic": true},
-    "concentration": true
+    "class_ids": [
+      "bofa:class:cleric",
+      "bofa:class:wizard"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "self"
+      },
+      "duration": {
+        "unit": "hours",
+        "amount": 1
+      }
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "concentration": true,
+    "short_description": {
+      "ru": "Подавляет магию в области вокруг вас.",
+      "en": "Suppresses magic in an area around you."
+    }
   }
 }

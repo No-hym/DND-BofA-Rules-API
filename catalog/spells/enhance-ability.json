@@ -1,17 +1,47 @@
 {
   "id": "bofa:spell:enhance-ability",
-  "version": 1,
+  "version": 3,
   "kind": "spell",
-  "name": {"ru": "Усиление способности", "en": "Enhance Ability"},
-  "description": {"ru": "Вы усиливаете одну характеристику существа.", "en": "You enhance one ability of a creature."},
+  "name": {
+    "ru": "Усиление способности",
+    "en": "Enhance Ability"
+  },
+  "description": {
+    "ru": "Вы усиливаете одну характеристику существа.",
+    "en": "You enhance one ability of a creature."
+  },
   "references": [],
   "data": {
     "level": 2,
     "school": "transmutation",
     "type": "buff",
-    "class_ids": ["bofa:class:wizard", "bofa:class:sorcerer", "bofa:class:druid", "bofa:class:bard", "bofa:class:cleric"],
-    "action": {"type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "duration": {"unit": "hours", "amount": 1}},
-    "components": {"verbal": true, "somatic": true},
-    "concentration": true
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:sorcerer",
+      "bofa:class:druid",
+      "bofa:class:bard",
+      "bofa:class:cleric"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "creature",
+        "range": 1.5
+      },
+      "duration": {
+        "unit": "hours",
+        "amount": 1
+      }
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "concentration": true,
+    "short_description": {
+      "ru": "Усиливает одну характеристику существа на 1 час.",
+      "en": "Enhances one ability of a creature for 1 hour."
+    }
   }
 }

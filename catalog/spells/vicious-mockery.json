@@ -1,21 +1,54 @@
 {
   "id": "bofa:spell:vicious-mockery",
-  "version": 1,
+  "version": 3,
   "kind": "spell",
-  "name": {"ru": "Злая насмешка", "en": "Vicious Mockery"},
-  "description": {"ru": "Едкая насмешка ранит разум и подрывает боевой дух.", "en": "A cutting taunt wounds the mind and undermines morale."},
+  "name": {
+    "ru": "Злая насмешка",
+    "en": "Vicious Mockery"
+  },
+  "description": {
+    "ru": "Едкая насмешка ранит разум и подрывает боевой дух.",
+    "en": "A cutting taunt wounds the mind and undermines morale."
+  },
   "references": [],
   "data": {
     "level": 0,
     "school": "enchantment",
     "type": "debuff",
-    "class_ids": ["bofa:class:bard"],
+    "class_ids": [
+      "bofa:class:bard"
+    ],
     "action": {
-      "type": "action", "cost": 1,
-      "target": {"kind": "creature", "range": 18},
-      "saving_throw": {"attribute": "wisdom", "on_success": {"damage": "none"}, "on_failure": {"damage": "full"}},
-      "damage": [{"id": "psychic", "dice_count": 1, "dice_size": 4, "damage_type": "psychic"}]
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "creature",
+        "range": 18
+      },
+      "saving_throw": {
+        "attribute": "wisdom",
+        "on_success": {
+          "damage": "none"
+        },
+        "on_failure": {
+          "damage": "full"
+        }
+      },
+      "damage": [
+        {
+          "id": "psychic",
+          "dice_count": 1,
+          "dice_size": 4,
+          "damage_type": "psychic"
+        }
+      ]
     },
-    "components": {"verbal": true}
+    "components": {
+      "verbal": true
+    },
+    "short_description": {
+      "ru": "Наносит 1d4 урона психической энергией. При успешном спасброске урона нет. Урон увеличивается на 1d4 урона психической энергией на 5, 11 и 17 уровнях.",
+      "en": "Deals 1d4 psychic damage. No damage on a successful save. Damage increases by 1d4 psychic damage at 5th, 11th, and 17th level."
+    }
   }
 }

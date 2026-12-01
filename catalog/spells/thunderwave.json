@@ -1,21 +1,61 @@
 {
   "id": "bofa:spell:thunderwave",
-  "version": 1,
+  "version": 3,
   "kind": "spell",
-  "name": {"ru": "Громовая волна", "en": "Thunderwave"},
-  "description": {"ru": "Волна звука отбрасывает существ вокруг вас.", "en": "A wave of sound pushes creatures away from you."},
+  "name": {
+    "ru": "Громовая волна",
+    "en": "Thunderwave"
+  },
+  "description": {
+    "ru": "Волна звука отбрасывает существ вокруг вас.",
+    "en": "A wave of sound pushes creatures away from you."
+  },
   "references": [],
   "data": {
     "level": 1,
     "school": "evocation",
     "type": "damage",
-    "class_ids": ["bofa:class:wizard", "bofa:class:sorcerer", "bofa:class:druid", "bofa:class:bard"],
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:sorcerer",
+      "bofa:class:druid",
+      "bofa:class:bard"
+    ],
     "action": {
-      "type": "action", "cost": 1,
-      "target": {"kind": "area", "area": {"shape": "cube", "size": 5}},
-      "saving_throw": {"attribute": "constitution", "on_success": {"damage": "half"}, "on_failure": {"damage": "full"}},
-      "damage": [{"id": "thunder", "dice_count": 2, "dice_size": 8, "damage_type": "thunder"}]
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "area",
+        "area": {
+          "shape": "cube",
+          "size": 5
+        }
+      },
+      "saving_throw": {
+        "attribute": "constitution",
+        "on_success": {
+          "damage": "half"
+        },
+        "on_failure": {
+          "damage": "full"
+        }
+      },
+      "damage": [
+        {
+          "id": "thunder",
+          "dice_count": 2,
+          "dice_size": 8,
+          "damage_type": "thunder"
+        }
+      ]
     },
-    "components": {"verbal": true, "somatic": true}
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "short_description": {
+      "ru": "Наносит 2d8 урона звуком. При успешном спасброске — половина урона.",
+      "en": "Deals 2d8 thunder damage. Half damage on a successful save."
+    }
   }
 }

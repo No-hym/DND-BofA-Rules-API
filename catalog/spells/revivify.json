@@ -1,16 +1,39 @@
 {
   "id": "bofa:spell:revivify",
-  "version": 1,
+  "version": 3,
   "kind": "spell",
-  "name": {"ru": "Оживление", "en": "Revivify"},
-  "description": {"ru": "Вы возвращаете к жизни существо, умершее недавно.", "en": "You restore to life a creature that died recently."},
+  "name": {
+    "ru": "Оживление",
+    "en": "Revivify"
+  },
+  "description": {
+    "ru": "Вы возвращаете к жизни существо, умершее недавно.",
+    "en": "You restore to life a creature that died recently."
+  },
   "references": [],
   "data": {
     "level": 3,
     "school": "necromancy",
     "type": "healing",
-    "class_ids": ["bofa:class:cleric", "bofa:class:paladin"],
-    "action": {"type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}},
-    "components": {"verbal": true, "somatic": true}
+    "class_ids": [
+      "bofa:class:cleric",
+      "bofa:class:paladin"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "creature",
+        "range": 1.5
+      }
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "short_description": {
+      "ru": "Возвращает к жизни существо, умершее недавно.",
+      "en": "Returns a recently dead creature to life."
+    }
   }
 }

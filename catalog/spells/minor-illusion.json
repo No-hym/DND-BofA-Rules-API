@@ -1,16 +1,43 @@
 {
   "id": "bofa:spell:minor-illusion",
-  "version": 1,
+  "version": 3,
   "kind": "spell",
-  "name": {"ru": "Малая иллюзия", "en": "Minor Illusion"},
-  "description": {"ru": "Вы создаёте звук или образ предмета.", "en": "You create a sound or the image of an object."},
+  "name": {
+    "ru": "Малая иллюзия",
+    "en": "Minor Illusion"
+  },
+  "description": {
+    "ru": "Вы создаёте звук или образ предмета.",
+    "en": "You create a sound or the image of an object."
+  },
   "references": [],
   "data": {
     "level": 0,
     "school": "illusion",
     "type": "illusion",
-    "class_ids": ["bofa:class:wizard", "bofa:class:sorcerer", "bofa:class:bard"],
-    "action": {"type": "action", "cost": 1, "target": {"kind": "area", "range": 9}, "duration": {"unit": "minutes", "amount": 1}},
-    "components": {"somatic": true}
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:sorcerer",
+      "bofa:class:bard"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "area",
+        "range": 9
+      },
+      "duration": {
+        "unit": "minutes",
+        "amount": 1
+      }
+    },
+    "components": {
+      "somatic": true
+    },
+    "short_description": {
+      "ru": "Создаёт звук или образ размером до 1.5 м.",
+      "en": "Creates a sound or image up to 1.5 m."
+    }
   }
 }

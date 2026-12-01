@@ -1,18 +1,46 @@
 {
   "id": "bofa:spell:detect-magic",
-  "version": 1,
+  "version": 3,
   "kind": "spell",
-  "name": {"ru": "Обнаружение магии", "en": "Detect Magic"},
-  "description": {"ru": "Вы ощущаете присутствие магии поблизости.", "en": "You sense the presence of magic nearby."},
+  "name": {
+    "ru": "Обнаружение магии",
+    "en": "Detect Magic"
+  },
+  "description": {
+    "ru": "Вы ощущаете присутствие магии поблизости.",
+    "en": "You sense the presence of magic nearby."
+  },
   "references": [],
   "data": {
     "level": 1,
     "school": "divination",
     "type": "utility",
-    "class_ids": ["bofa:class:wizard", "bofa:class:cleric", "bofa:class:druid", "bofa:class:bard"],
-    "action": {"type": "action", "cost": 1, "target": {"kind": "self"}, "duration": {"unit": "minutes", "amount": 10}},
-    "components": {"verbal": true, "somatic": true},
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:cleric",
+      "bofa:class:druid",
+      "bofa:class:bard"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "self"
+      },
+      "duration": {
+        "unit": "minutes",
+        "amount": 10
+      }
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
     "concentration": true,
-    "ritual": true
+    "ritual": true,
+    "short_description": {
+      "ru": "Позволяет ощущать магию в радиусе 9 м.",
+      "en": "Lets you sense magic within 9 m."
+    }
   }
 }

@@ -1,17 +1,43 @@
 {
   "id": "bofa:spell:hex",
-  "version": 1,
+  "version": 3,
   "kind": "spell",
-  "name": {"ru": "Сглаз", "en": "Hex"},
-  "description": {"ru": "Вы накладываете проклятие, усиливающее ваш урон по цели.", "en": "You lay a curse that boosts your damage against a target."},
+  "name": {
+    "ru": "Сглаз",
+    "en": "Hex"
+  },
+  "description": {
+    "ru": "Вы накладываете проклятие, усиливающее ваш урон по цели.",
+    "en": "You lay a curse that boosts your damage against a target."
+  },
   "references": [],
   "data": {
     "level": 1,
     "school": "enchantment",
     "type": "debuff",
-    "class_ids": ["bofa:class:warlock"],
-    "action": {"type": "bonus_action", "cost": 1, "target": {"kind": "creature", "range": 27}, "duration": {"unit": "hours", "amount": 1}},
-    "components": {"verbal": true, "somatic": true},
-    "concentration": true
+    "class_ids": [
+      "bofa:class:warlock"
+    ],
+    "action": {
+      "type": "bonus_action",
+      "cost": 1,
+      "target": {
+        "kind": "creature",
+        "range": 27
+      },
+      "duration": {
+        "unit": "hours",
+        "amount": 1
+      }
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "concentration": true,
+    "short_description": {
+      "ru": "Проклинает цель, добавляя 1d6 урона и помеху проверкам.",
+      "en": "Curses a target, adding 1d6 damage and hindering checks."
+    }
   }
 }

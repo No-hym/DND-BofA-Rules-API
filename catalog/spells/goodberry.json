@@ -1,20 +1,44 @@
 {
   "id": "bofa:spell:goodberry",
-  "version": 1,
+  "version": 3,
   "kind": "spell",
-  "name": {"ru": "Добрая ягода", "en": "Goodberry"},
-  "description": {"ru": "Вы создаёте питательные ягоды.", "en": "You create nourishing berries."},
+  "name": {
+    "ru": "Добрая ягода",
+    "en": "Goodberry"
+  },
+  "description": {
+    "ru": "Вы создаёте питательные ягоды.",
+    "en": "You create nourishing berries."
+  },
   "references": [],
   "data": {
     "level": 1,
     "school": "transmutation",
     "type": "healing",
-    "class_ids": ["bofa:class:druid", "bofa:class:ranger"],
+    "class_ids": [
+      "bofa:class:druid",
+      "bofa:class:ranger"
+    ],
     "action": {
-      "type": "action", "cost": 1,
-      "target": {"kind": "self"},
-      "healing": [{"dice_count": 10, "dice_size": 1}]
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "self"
+      },
+      "healing": [
+        {
+          "dice_count": 10,
+          "dice_size": 1
+        }
+      ]
     },
-    "components": {"verbal": true, "somatic": true}
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "short_description": {
+      "ru": "Создаёт 10 ягод, восстанавливающих по 1 здоровью.",
+      "en": "Creates 10 berries that each restore 1 hit point."
+    }
   }
 }

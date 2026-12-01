@@ -1,22 +1,48 @@
 {
   "id": "bofa:spell:invisibility",
-  "version": 1,
+  "version": 3,
   "kind": "spell",
-  "name": {"ru": "Невидимость", "en": "Invisibility"},
-  "description": {"ru": "Существо становится невидимым до атаки или окончания заклинания.", "en": "A creature turns invisible until it attacks or the spell ends."},
+  "name": {
+    "ru": "Невидимость",
+    "en": "Invisibility"
+  },
+  "description": {
+    "ru": "Существо становится невидимым до атаки или окончания заклинания.",
+    "en": "A creature turns invisible until it attacks or the spell ends."
+  },
   "references": [],
   "data": {
     "level": 2,
     "school": "illusion",
     "type": "illusion",
-    "class_ids": ["bofa:class:wizard", "bofa:class:sorcerer", "bofa:class:bard"],
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:sorcerer",
+      "bofa:class:bard"
+    ],
     "action": {
-      "type": "action", "cost": 1,
-      "target": {"kind": "creature", "range": 1.5},
-      "condition_ids": ["invisible"],
-      "duration": {"unit": "hours", "amount": 1}
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "creature",
+        "range": 1.5
+      },
+      "condition_ids": [
+        "invisible"
+      ],
+      "duration": {
+        "unit": "hours",
+        "amount": 1
+      }
     },
-    "components": {"verbal": true, "somatic": true},
-    "concentration": true
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "concentration": true,
+    "short_description": {
+      "ru": "Накладывает состояние невидимый.",
+      "en": "Applies the invisible condition."
+    }
   }
 }

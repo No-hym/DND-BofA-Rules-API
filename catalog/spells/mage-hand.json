@@ -1,16 +1,45 @@
 {
   "id": "bofa:spell:mage-hand",
-  "version": 1,
+  "version": 3,
   "kind": "spell",
-  "name": {"ru": "Волшебная рука", "en": "Mage Hand"},
-  "description": {"ru": "Призрачная рука управляет предметами на расстоянии.", "en": "A spectral hand manipulates objects at a distance."},
+  "name": {
+    "ru": "Волшебная рука",
+    "en": "Mage Hand"
+  },
+  "description": {
+    "ru": "Призрачная рука управляет предметами на расстоянии.",
+    "en": "A spectral hand manipulates objects at a distance."
+  },
   "references": [],
   "data": {
     "level": 0,
     "school": "conjuration",
     "type": "utility",
-    "class_ids": ["bofa:class:wizard", "bofa:class:sorcerer", "bofa:class:bard", "bofa:class:artificer"],
-    "action": {"type": "action", "cost": 1, "target": {"kind": "object", "range": 9}, "duration": {"unit": "minutes", "amount": 1}},
-    "components": {"verbal": true, "somatic": true}
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:sorcerer",
+      "bofa:class:bard",
+      "bofa:class:artificer"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "object",
+        "range": 9
+      },
+      "duration": {
+        "unit": "minutes",
+        "amount": 1
+      }
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "short_description": {
+      "ru": "Создаёт призрачную руку, управляющую предметами до 5 кг.",
+      "en": "Conjures a spectral hand that manipulates objects up to 5 kg."
+    }
   }
 }

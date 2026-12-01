@@ -1,22 +1,63 @@
 {
   "id": "bofa:spell:divine-word",
-  "version": 1,
+  "version": 3,
   "kind": "spell",
-  "name": {"ru": "Божественное слово", "en": "Divine Word"},
-  "description": {"ru": "Слово божества поражает нечестивых. Требует высокой мудрости.", "en": "A word of the divine smites the wicked. Requires great wisdom."},
+  "name": {
+    "ru": "Божественное слово",
+    "en": "Divine Word"
+  },
+  "description": {
+    "ru": "Слово божества поражает нечестивых. Требует высокой мудрости.",
+    "en": "A word of the divine smites the wicked. Requires great wisdom."
+  },
   "references": [],
   "data": {
     "level": 7,
     "school": "evocation",
     "type": "damage",
-    "class_ids": ["bofa:class:cleric"],
-    "requirements": {"attributes": {"wisdom": 15}},
-    "action": {
-      "type": "action", "cost": 1,
-      "target": {"kind": "area", "area": {"shape": "sphere", "size": 9}, "range": 0},
-      "saving_throw": {"attribute": "charisma", "on_success": {"apply_effects": false}, "on_failure": {"apply_effects": true}},
-      "damage": [{"id": "radiant", "dice_count": 12, "dice_size": 6, "damage_type": "radiant"}]
+    "class_ids": [
+      "bofa:class:cleric"
+    ],
+    "requirements": {
+      "attributes": {
+        "wisdom": 15
+      }
     },
-    "components": {"verbal": true}
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "area",
+        "area": {
+          "shape": "sphere",
+          "size": 9
+        },
+        "range": 0
+      },
+      "saving_throw": {
+        "attribute": "charisma",
+        "on_success": {
+          "apply_effects": false
+        },
+        "on_failure": {
+          "apply_effects": true
+        }
+      },
+      "damage": [
+        {
+          "id": "radiant",
+          "dice_count": 12,
+          "dice_size": 6,
+          "damage_type": "radiant"
+        }
+      ]
+    },
+    "components": {
+      "verbal": true
+    },
+    "short_description": {
+      "ru": "Наносит 12d6 урона излучением.",
+      "en": "Deals 12d6 radiant damage."
+    }
   }
 }

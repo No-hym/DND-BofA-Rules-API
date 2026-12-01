@@ -1,17 +1,44 @@
 {
   "id": "bofa:spell:magic-weapon",
-  "version": 1,
+  "version": 3,
   "kind": "spell",
-  "name": {"ru": "Магическое оружие", "en": "Magic Weapon"},
-  "description": {"ru": "Вы наделяете оружие магической силой.", "en": "You imbue a weapon with magical power."},
+  "name": {
+    "ru": "Магическое оружие",
+    "en": "Magic Weapon"
+  },
+  "description": {
+    "ru": "Вы наделяете оружие магической силой.",
+    "en": "You imbue a weapon with magical power."
+  },
   "references": [],
   "data": {
     "level": 2,
     "school": "transmutation",
     "type": "buff",
-    "class_ids": ["bofa:class:wizard", "bofa:class:paladin"],
-    "action": {"type": "bonus_action", "cost": 1, "target": {"kind": "object", "range": 1.5}, "duration": {"unit": "hours", "amount": 1}},
-    "components": {"verbal": true, "somatic": true},
-    "concentration": true
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:paladin"
+    ],
+    "action": {
+      "type": "bonus_action",
+      "cost": 1,
+      "target": {
+        "kind": "object",
+        "range": 1.5
+      },
+      "duration": {
+        "unit": "hours",
+        "amount": 1
+      }
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "concentration": true,
+    "short_description": {
+      "ru": "Наделяет оружие магической силой.",
+      "en": "Imbues a weapon with magical power."
+    }
   }
 }

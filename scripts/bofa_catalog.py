@@ -640,6 +640,10 @@ def validate_semantics(ctx: Context):
         elif kind == "spell":
             ctx.member(file, data["school"], ctx.spell_schools, "spell school")
             ctx.member(file, data["type"], ctx.spell_types, "spell type")
+            sd = data.get("short_description") or {}
+            for lang in ("ru", "en"):
+                if len(sd.get(lang, "")) > 200:
+                    raise CatalogError(f"{where}: short_description.{lang} exceeds 200 chars")
             ctx.refs_many(file, data.get("class_ids"), "class")
             ctx.refs_many(file, data.get("species_ids"), "species")
             ctx.requirements(file, data.get("requirements"))

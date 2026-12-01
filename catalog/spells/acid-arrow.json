@@ -1,21 +1,48 @@
 {
   "id": "bofa:spell:acid-arrow",
-  "version": 1,
+  "version": 3,
   "kind": "spell",
-  "name": {"ru": "Кислотная стрела", "en": "Acid Arrow"},
-  "description": {"ru": "Стрела кислоты поражает цель и разбрызгивается.", "en": "An arrow of acid strikes and splashes a target."},
+  "name": {
+    "ru": "Кислотная стрела",
+    "en": "Acid Arrow"
+  },
+  "description": {
+    "ru": "Стрела кислоты поражает цель и разбрызгивается.",
+    "en": "An arrow of acid strikes and splashes a target."
+  },
   "references": [],
   "data": {
     "level": 2,
     "school": "evocation",
     "type": "damage",
-    "class_ids": ["bofa:class:wizard", "bofa:class:sorcerer"],
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:sorcerer"
+    ],
     "action": {
-      "type": "action", "cost": 1,
-      "target": {"kind": "creature", "range": 27},
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "creature",
+        "range": 27
+      },
       "attack": {},
-      "damage": [{"id": "acid", "dice_count": 4, "dice_size": 4, "damage_type": "acid"}]
+      "damage": [
+        {
+          "id": "acid",
+          "dice_count": 4,
+          "dice_size": 4,
+          "damage_type": "acid"
+        }
+      ]
     },
-    "components": {"verbal": true, "somatic": true}
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "short_description": {
+      "ru": "При попадании наносит 4d4 урона кислотой.",
+      "en": "On a hit, deals 4d4 acid damage."
+    }
   }
 }
