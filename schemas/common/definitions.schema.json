@@ -129,8 +129,8 @@
         "feat_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
         "action_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
         "resource_minimums": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/resource_cost"}},
-        "required_condition_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
-        "forbidden_condition_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}}
+        "required_condition_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "forbidden_condition_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}}
       }
     },
     "attack": {
@@ -159,7 +159,7 @@
       "properties": {
         "damage": {"enum": ["full", "half", "none"]},
         "apply_effects": {"type": "boolean"},
-        "condition_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+        "condition_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
         "effect_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}}
       }
     },
@@ -202,7 +202,7 @@
       "additionalProperties": false,
       "properties": {
         "event": {"enum": ["on_use", "on_hit", "on_critical_hit", "on_take_damage", "on_turn_start", "on_turn_end", "on_short_rest", "on_long_rest", "on_condition", "on_equip", "on_unequip", "on_apply", "on_summon", "on_death"]},
-        "condition_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+        "condition_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
         "priority": {"type": "integer"}
       }
     },
@@ -233,7 +233,7 @@
       "additionalProperties": false,
       "properties": {
         "trigger": {"$ref": "#/$defs/trigger"},
-        "condition_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+        "condition_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
         "target": {"$ref": "#/$defs/target"},
         "operations": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/operation"}},
         "duration": {"$ref": "#/$defs/duration"},
@@ -256,7 +256,7 @@
         "damage": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/damage_group"}},
         "healing": {"type": "array", "items": {"$ref": "#/$defs/healing_group"}},
         "effects": {"type": "array", "items": {"$ref": "#/$defs/effect"}},
-        "condition_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+        "condition_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
         "requirements": {"$ref": "#/$defs/requirements"},
         "triggers": {"type": "array", "items": {"$ref": "#/$defs/trigger"}},
         "resource_costs": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/resource_cost"}},

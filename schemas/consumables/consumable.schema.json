@@ -24,7 +24,7 @@
             "damage_changes": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/damage_change"}},
             "healing": {"$ref": "../common/definitions.schema.json#/$defs/healing_group"},
             "modifiers": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/modifier"}},
-            "condition_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/id"}},
+            "condition_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
             "effects": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/effect"}},
             "duration": {"$ref": "../common/definitions.schema.json#/$defs/duration"},
             "target": {"$ref": "../common/definitions.schema.json#/$defs/target"},
