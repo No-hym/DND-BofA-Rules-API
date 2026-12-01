@@ -1,0 +1,16 @@
+{
+  "id": "bofa:spell:prestidigitation",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Фокусы", "en": "Prestidigitation"},
+  "description": {"ru": "Мелкие магические фокусы и эффекты.", "en": "Minor magical tricks and effects."},
+  "references": [],
+  "data": {
+    "level": 0,
+    "school": "transmutation",
+    "type": "utility",
+    "class_ids": ["bofa:class:wizard", "bofa:class:sorcerer", "bofa:class:bard"],
+    "action": {"type": "action", "cost": 1, "target": {"kind": "area", "range": 3}, "duration": {"unit": "hours", "amount": 1}},
+    "components": {"verbal": true, "somatic": true}
+  }
+}

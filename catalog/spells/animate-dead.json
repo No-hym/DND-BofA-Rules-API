@@ -1,0 +1,16 @@
+{
+  "id": "bofa:spell:animate-dead",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Поднятие мертвецов", "en": "Animate Dead"},
+  "description": {"ru": "Вы поднимаете скелеты или зомби из костей и трупов.", "en": "You raise skeletons or zombies from bones and corpses."},
+  "references": [],
+  "data": {
+    "level": 3,
+    "school": "necromancy",
+    "type": "summoning",
+    "class_ids": ["bofa:class:wizard", "bofa:class:cleric"],
+    "action": {"type": "action", "cost": 1, "target": {"kind": "area", "range": 3}},
+    "components": {"verbal": true, "somatic": true}
+  }
+}

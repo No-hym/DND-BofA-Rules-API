@@ -1,0 +1,16 @@
+{
+  "id": "bofa:spell:minor-illusion",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Малая иллюзия", "en": "Minor Illusion"},
+  "description": {"ru": "Вы создаёте звук или образ предмета.", "en": "You create a sound or the image of an object."},
+  "references": [],
+  "data": {
+    "level": 0,
+    "school": "illusion",
+    "type": "illusion",
+    "class_ids": ["bofa:class:wizard", "bofa:class:sorcerer", "bofa:class:bard"],
+    "action": {"type": "action", "cost": 1, "target": {"kind": "area", "range": 9}, "duration": {"unit": "minutes", "amount": 1}},
+    "components": {"somatic": true}
+  }
+}

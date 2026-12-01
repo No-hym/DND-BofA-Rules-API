@@ -1,0 +1,16 @@
+{
+  "id": "bofa:spell:dimension-door",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Дверь измерений", "en": "Dimension Door"},
+  "description": {"ru": "Вы телепортируетесь в видимое место в пределах 150 метров.", "en": "You teleport to a spot you can see within 150 metres."},
+  "references": [],
+  "data": {
+    "level": 4,
+    "school": "conjuration",
+    "type": "movement",
+    "class_ids": ["bofa:class:wizard", "bofa:class:sorcerer", "bofa:class:bard"],
+    "action": {"type": "action", "cost": 1, "target": {"kind": "self"}},
+    "components": {"verbal": true}
+  }
+}
