@@ -1,0 +1,40 @@
+{
+  "id": "bofa:species:halfling",
+  "version": 1,
+  "kind": "species",
+  "name": {"ru": "Полурослик", "en": "Halfling"},
+  "description": {
+    "ru": "Малые и дружелюбные полурослики удачливы, храбры и незаметны.",
+    "en": "Small and good-natured, halflings are lucky, brave and unobtrusive."
+  },
+  "references": [],
+  "data": {
+    "size": "small",
+    "speed": 7.5,
+    "attribute_bonuses": {"dexterity": 2},
+    "features": [
+      {
+        "name": {"ru": "Удача", "en": "Lucky"},
+        "description": {
+          "ru": "Когда при броске d20 выпадает 1, вы можете один раз перебросить кубик и использовать новый результат.",
+          "en": "When you roll a 1 on a d20, you can reroll the die once and use the new result."
+        }
+      },
+      {
+        "name": {"ru": "Храбрость", "en": "Brave"},
+        "description": {
+          "ru": "Вы имеете преимущество на спасброски против испуга.",
+          "en": "You have advantage on saving throws against being frightened."
+        }
+      },
+      {
+        "name": {"ru": "Проворство полуросликов", "en": "Halfling Nimbleness"},
+        "description": {
+          "ru": "Вы можете проходить сквозь пространство существ, которые больше вас.",
+          "en": "You can move through the space of creatures larger than you."
+        }
+      }
+    ],
+    "languages": ["Common", "Halfling"]
+  }
+}

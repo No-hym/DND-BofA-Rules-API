@@ -1,0 +1,34 @@
+{
+  "id": "bofa:species:tortle",
+  "version": 1,
+  "kind": "species",
+  "name": {"ru": "Тортл", "en": "Tortle"},
+  "description": {
+    "ru": "Черепахоподобные тортлы носят прочный панцирь и живут у воды.",
+    "en": "Turtle-like tortles carry a sturdy shell and live near water."
+  },
+  "references": [],
+  "data": {
+    "size": "medium",
+    "speed": 9,
+    "attribute_bonuses": {"strength": 2, "wisdom": 1},
+    "ac": {"base": 17},
+    "features": [
+      {
+        "name": {"ru": "Панцирная защита", "en": "Shell Defense"},
+        "description": {
+          "ru": "Действием вы прячетесь в панцирь, получая +4 к КД и преимущество на спасброски Силы и Телосложения, но помеху на спасброски Ловкости; при этом ваша скорость 0, и вы не можете совершать реакции.",
+          "en": "As an action you withdraw into your shell, gaining +4 AC and advantage on Strength and Constitution saves, but disadvantage on Dexterity saves; your speed becomes 0 and you cannot take reactions."
+        }
+      },
+      {
+        "name": {"ru": "Задержка дыхания", "en": "Hold Breath"},
+        "description": {
+          "ru": "Вы можете задерживать дыхание до 1 часа.",
+          "en": "You can hold your breath for up to 1 hour."
+        }
+      }
+    ],
+    "languages": ["Common", "Aquan"]
+  }
+}

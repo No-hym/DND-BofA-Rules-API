@@ -1,0 +1,40 @@
+{
+  "id": "bofa:species:firbolg",
+  "version": 1,
+  "kind": "species",
+  "name": {"ru": "Фирболг", "en": "Firbolg"},
+  "description": {
+    "ru": "Лесные великаны-фирболги живут в гармонии с природой и владеют скромной магией.",
+    "en": "Forest giants, firbolgs live in harmony with nature and wield subtle magic."
+  },
+  "references": [],
+  "data": {
+    "size": "medium",
+    "speed": 9,
+    "attribute_bonuses": {"wisdom": 2, "strength": 1},
+    "features": [
+      {
+        "name": {"ru": "Фирболгская магия", "en": "Firbolg Magic"},
+        "description": {
+          "ru": "Вы можете применить «Обнаружение магии» и «Маскировку»; на 3-м уровне — «Невидимость» (раз в короткий отдых).",
+          "en": "You can cast Detect Magic and Disguise Self; at 3rd level Invisibility (once per short rest)."
+        }
+      },
+      {
+        "name": {"ru": "Скрытный шаг", "en": "Hidden Step"},
+        "description": {
+          "ru": "Дополнительным действием вы становитесь невидимым до начала вашего следующего хода (раз в короткий отдых).",
+          "en": "As a bonus action, you turn invisible until the start of your next turn (once per short rest)."
+        }
+      },
+      {
+        "name": {"ru": "Мощное сложение", "en": "Powerful Build"},
+        "description": {
+          "ru": "При переноске веса вы считаетесь на один размер больше.",
+          "en": "For carrying capacity, you count as one size larger."
+        }
+      }
+    ],
+    "languages": ["Common", "Elvish", "Giant"]
+  }
+}

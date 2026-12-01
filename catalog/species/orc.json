@@ -1,0 +1,34 @@
+{
+  "id": "bofa:species:orc",
+  "version": 1,
+  "kind": "species",
+  "name": {"ru": "Орк", "en": "Orc"},
+  "description": {
+    "ru": "Могучие и выносливые орки ценят силу, мужество и честь клана.",
+    "en": "Mighty and resilient, orcs prize strength, courage and clan honour."
+  },
+  "references": [],
+  "data": {
+    "size": "medium",
+    "speed": 9,
+    "attribute_bonuses": {"strength": 2, "constitution": 1},
+    "senses": [{"id": "darkvision", "range": 18}],
+    "features": [
+      {
+        "name": {"ru": "Несгибаемая выносливость", "en": "Relentless Endurance"},
+        "description": {
+          "ru": "Когда вы падаете до 0 HP, но не умираете, вы можете один раз остаться с 1 HP до следующего долгого отдыха.",
+          "en": "When reduced to 0 HP but not killed, you can once remain at 1 HP until your next long rest."
+        }
+      },
+      {
+        "name": {"ru": "Мощное сложение", "en": "Powerful Build"},
+        "description": {
+          "ru": "При переноске веса вы считаетесь на один размер больше.",
+          "en": "For carrying capacity, you count as one size larger."
+        }
+      }
+    ],
+    "languages": ["Common", "Orc"]
+  }
+}

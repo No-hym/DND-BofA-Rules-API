@@ -22,12 +22,13 @@ def _write(path: Path, value):
 
 
 class CatalogTests(unittest.TestCase):
-    def test_validate_clean_repository(self):
+    def test_validate_repository(self):
         manifest, catalog = bofa_catalog.validate()
         self.assertEqual(manifest["format_version"], 2)
         self.assertEqual(manifest["ruleset"], "bofa")
         self.assertEqual(manifest["languages"], ["ru", "en"])
-        self.assertEqual(catalog, [])
+        self.assertEqual(len(catalog), len(bofa_catalog.catalog_files()))
+        self.assertGreater(len(catalog), 0)
 
     def test_examples_match_schema(self):
         for example in sorted((ROOT / "examples").glob("*-example.json")):
@@ -41,9 +42,10 @@ class CatalogTests(unittest.TestCase):
         result = bofa_catalog.build()
         self.assertTrue(result.exists())
         release = bofa_catalog.verify_release(ROOT / "dist" / "manifest.json")
-        self.assertEqual(release["object_count"], 0)
+        _, catalog = bofa_catalog.validate()
+        self.assertEqual(release["object_count"], len(catalog))
         self.assertIn("foundation", release["packages"])
-        self.assertEqual(release["catalog_ids"], [])
+        self.assertEqual(len(release["catalog_ids"]), len(catalog))
 
     def test_unknown_rarity_rejected(self):
         path = ROOT / "catalog" / "equipment" / "bad-rarity.json"

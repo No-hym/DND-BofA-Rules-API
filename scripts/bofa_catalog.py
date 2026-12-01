@@ -517,8 +517,8 @@ def validate_catalog_structure(ctx: Context):
         check_schema(read_json(file), file)
 
 
-def validate_objects(ctx: Context):
-    for directory, file in catalog_files():
+def validate_objects(ctx: Context, files):
+    for directory, file in files:
         kind = KINDS[directory]
         value = read_json(file)
         schema_file = ROOT / "schemas" / directory / f"{kind}.schema.json"
@@ -809,9 +809,10 @@ def validate():
     manifest = validate_manifest(ctx)
     validate_ruleset(ctx)
     validate_catalog_structure(ctx)
-    validate_objects(ctx)
+    files = catalog_files()
+    validate_objects(ctx, files)
     validate_semantics(ctx)
-    return manifest, list(ctx.records.values())
+    return manifest, files
 
 
 # --------------------------------------------------------------------------- #
@@ -862,7 +863,7 @@ def verify_release(path: Path):
     total_expanded = 0
     for group, info in packages.items():
         category = group.rsplit("-", 1)[0] if group != "foundation" else "foundation"
-        if (category not in ("foundation", *KINDS.values()) or
+        if (category not in ("foundation", *KINDS) or
                 (category != "foundation" and not re.fullmatch(r"[0-9]{3}", group.rsplit("-", 1)[-1])) or
                 not isinstance(info, dict)):
             raise CatalogError(f"{path}: invalid package group {group}")
@@ -1004,7 +1005,7 @@ def build():
     for directory, kind in KINDS.items():
         selected = [file for category, file in catalog if category == directory]
         for number, chunk in enumerate(shards(selected), start=1):
-            groups[f"{kind}-{number:03d}"] = chunk
+            groups[f"{directory}-{number:03d}"] = chunk
     packages = {}
     for name, files in groups.items():
         fd, temp_name = tempfile.mkstemp(prefix="bofa-build-", suffix=".zip", dir=target)

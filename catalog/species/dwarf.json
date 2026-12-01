@@ -1,0 +1,34 @@
+{
+  "id": "bofa:species:dwarf",
+  "version": 1,
+  "kind": "species",
+  "name": {"ru": "Дворф", "en": "Dwarf"},
+  "description": {
+    "ru": "Крепкие и упорные дворфы — искусные кузнецы и воины подгорных твердынь.",
+    "en": "Sturdy and steadfast, dwarves are skilled smiths and warriors of the mountain holds."
+  },
+  "references": [],
+  "data": {
+    "size": "medium",
+    "speed": 7.5,
+    "attribute_bonuses": {"constitution": 2},
+    "senses": [{"id": "darkvision", "range": 18}],
+    "features": [
+      {
+        "name": {"ru": "Дворфийская стойкость", "en": "Dwarven Resilience"},
+        "description": {
+          "ru": "Вы имеете преимущество на спасброски против яда и сопротивление урону ядом.",
+          "en": "You have advantage on saving throws against poison and resistance to poison damage."
+        }
+      },
+      {
+        "name": {"ru": "Чутьё камня", "en": "Stonecunning"},
+        "description": {
+          "ru": "При проверках, связанных с происхождением каменной кладки, вы добавляете двойной бонус мастерства.",
+          "en": "On checks concerning the origin of stonework, you add double your proficiency bonus."
+        }
+      }
+    ],
+    "languages": ["Common", "Dwarvish"]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "bofa:species:triton",
+  "version": 1,
+  "kind": "species",
+  "name": {"ru": "Тритон", "en": "Triton"},
+  "description": {
+    "ru": "Стражи океанских глубин, тритоны — амфибийные воины и защитники морей.",
+    "en": "Guardians of the deep, tritons are amphibious warriors and protectors of the seas."
+  },
+  "references": [],
+  "data": {
+    "size": "medium",
+    "speed": 9,
+    "attribute_bonuses": {"strength": 1, "constitution": 1, "charisma": 1},
+    "senses": [{"id": "darkvision", "range": 18}],
+    "features": [
+      {
+        "name": {"ru": "Амфибия", "en": "Amphibious"},
+        "description": {
+          "ru": "Вы можете дышать воздухом и водой, и у вас есть скорость плавания 9 метров.",
+          "en": "You can breathe air and water, and you have a swimming speed of 9 metres."
+        }
+      },
+      {
+        "name": {"ru": "Врождённая магия", "en": "Innate Magic"},
+        "description": {
+          "ru": "Вы можете применить «Туманное облако», «Порыв ветра» и «Стену воды» по одному разу в долгий отдых.",
+          "en": "You can cast Fog Cloud, Gust of Wind and Wall of Water once each per long rest."
+        }
+      }
+    ],
+    "languages": ["Common", "Primordial"]
+  }
+}

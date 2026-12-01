@@ -1,0 +1,34 @@
+{
+  "id": "bofa:species:tiefling",
+  "version": 1,
+  "kind": "species",
+  "name": {"ru": "Тифлинг", "en": "Tiefling"},
+  "description": {
+    "ru": "Тифлинги несут на себе наследие нижних планов, наделяющее их огненной стойкостью и врождённой магией.",
+    "en": "Tieflings carry an infernal legacy that grants fire resistance and innate magic."
+  },
+  "references": [],
+  "data": {
+    "size": "medium",
+    "speed": 9,
+    "attribute_bonuses": {"charisma": 2, "intelligence": 1},
+    "senses": [{"id": "darkvision", "range": 18}],
+    "features": [
+      {
+        "name": {"ru": "Адская стойкость", "en": "Hellish Resistance"},
+        "description": {
+          "ru": "Вы имеете сопротивление урону огнём.",
+          "en": "You have resistance to fire damage."
+        }
+      },
+      {
+        "name": {"ru": "Врождённая магия", "en": "Infernal Legacy"},
+        "description": {
+          "ru": "Вы знаете заговор «Чудотворство». На 3-м уровне вы можете применить «Адское возмездие», на 5-м — «Тьму» (раз в долгий отдых).",
+          "en": "You know the Thaumaturgy cantrip. At 3rd level you can cast Hellish Rebuke, and at 5th level Darkness, once per long rest."
+        }
+      }
+    ],
+    "languages": ["Common", "Infernal"]
+  }
+}
