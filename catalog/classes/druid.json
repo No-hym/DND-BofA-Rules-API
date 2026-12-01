@@ -1,6 +1,6 @@
 {
   "id": "bofa:class:druid",
-  "version": 3,
+  "version": 4,
   "kind": "class",
   "name": {
     "ru": "Друид",
@@ -480,6 +480,20 @@
               "ru": "Вы восстанавливаете ячейки заклинаний после короткого отдыха.",
               "en": "You recover spell slots during a short rest."
             }
+          },
+          {
+            "name": {
+              "ru": "Расширенные заклинания",
+              "en": "Expanded Spells"
+            },
+            "description": {
+              "ru": "Дополнительные заклинания вашего архетипа.",
+              "en": "Additional spells of your archetype."
+            },
+            "spell_ids": [
+              "bofa:spell:detect-magic",
+              "bofa:spell:fog-cloud"
+            ]
           }
         ],
         "levels": [
@@ -536,6 +550,19 @@
               "ru": "Вы принимаете дикую форму дополнительным действием.",
               "en": "You assume Wild Shape as a bonus action."
             }
+          },
+          {
+            "name": {
+              "ru": "Расширенные заклинания",
+              "en": "Expanded Spells"
+            },
+            "description": {
+              "ru": "Дополнительные заклинания вашего архетипа.",
+              "en": "Additional spells of your archetype."
+            },
+            "spell_ids": [
+              "bofa:spell:faerie-fire"
+            ]
           }
         ],
         "levels": [
