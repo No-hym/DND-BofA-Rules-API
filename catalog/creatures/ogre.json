@@ -1,0 +1,24 @@
+{
+  "id": "bofa:creature:ogre",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Огр", "en": "Ogre"},
+  "description": {"ru": "Тупой великан с сокрушительной дубиной.", "en": "A dim-witted giant with a crushing club."},
+  "references": [],
+  "data": {
+    "type": "giant",
+    "size": "large",
+    "threat": 1,
+    "model": "simple",
+    "max_hp": 59,
+    "ac": {"base": 11},
+    "attributes": {"strength": 19, "dexterity": 8, "constitution": 16, "intelligence": 5, "wisdom": 7, "charisma": 7},
+    "speed": 12,
+    "senses": [{"id": "darkvision", "range": 18}],
+    "languages": ["Common", "Giant"],
+    "actions": [
+      {"name": {"ru": "Большая дубина", "en": "Greatclub"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "bash", "dice_count": 2, "dice_size": 8, "damage_type": "bludgeoning", "scaling_attribute": "strength"}]}
+    ],
+    "recommended_xp": 100
+  }
+}
