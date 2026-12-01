@@ -1,0 +1,362 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/No-hym/DND-BofA-Rules-API/schemas/common/definitions.schema.json",
+  "title": "BofA shared definitions",
+  "$defs": {
+    "localized": {
+      "type": "object",
+      "required": ["ru", "en"],
+      "additionalProperties": false,
+      "properties": {
+        "ru": {"type": "string", "minLength": 1},
+        "en": {"type": "string", "minLength": 1}
+      }
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^bofa:[a-z][a-z0-9_-]*:[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "reference": {
+      "type": "object",
+      "required": ["id"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "kind": {"type": "string"},
+        "version": {"type": "integer", "minimum": 1}
+      }
+    },
+    "price": {
+      "type": ["object", "null"],
+      "required": ["amounts"],
+      "additionalProperties": false,
+      "properties": {
+        "amounts": {
+          "type": "object",
+          "additionalProperties": {"type": "integer", "minimum": 0}
+        },
+        "alternatives": {
+          "type": "array",
+          "uniqueItems": true,
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": {"type": "integer", "minimum": 0}
+          }
+        }
+      }
+    },
+    "damage_group": {
+      "type": "object",
+      "required": ["id", "dice_count", "dice_size", "damage_type"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string", "minLength": 1},
+        "dice_count": {"type": "integer", "minimum": 0},
+        "dice_size": {"type": "integer", "minimum": 1},
+        "damage_type": {"type": "string", "minLength": 1},
+        "flat_bonus": {"type": "integer"},
+        "scaling_attribute": {"type": "string", "minLength": 1}
+      }
+    },
+    "healing_group": {
+      "type": "object",
+      "required": ["dice_count", "dice_size"],
+      "additionalProperties": false,
+      "properties": {
+        "dice_count": {"type": "integer", "minimum": 0},
+        "dice_size": {"type": "integer", "minimum": 1},
+        "flat_bonus": {"type": "integer"},
+        "scaling_attribute": {"type": "string", "minLength": 1}
+      }
+    },
+    "modifier": {
+      "type": "object",
+      "required": ["target", "amount", "stacking"],
+      "additionalProperties": false,
+      "properties": {
+        "target": {"type": "string", "minLength": 1},
+        "amount": {"type": "integer"},
+        "stacking": {"enum": ["sum", "largest", "unique"]},
+        "group": {"type": "string", "minLength": 1}
+      }
+    },
+    "proficiency": {
+      "type": "object",
+      "required": ["type"],
+      "additionalProperties": false,
+      "properties": {
+        "type": {"enum": ["skill", "weapon", "armor", "shield", "tool", "language", "saving_throw"]},
+        "id": {"type": "string", "minLength": 1},
+        "category": {"type": "string", "minLength": 1},
+        "grip": {"enum": ["one_handed", "two_handed"]},
+        "attribute": {"type": "string", "minLength": 1},
+        "name": {"type": "string", "minLength": 1},
+        "degree": {"enum": ["proficient", "expertise"]}
+      }
+    },
+    "resource_cost": {
+      "type": "object",
+      "required": ["resource_id", "amount"],
+      "additionalProperties": false,
+      "properties": {
+        "resource_id": {"$ref": "#/$defs/id"},
+        "amount": {"type": "integer", "minimum": 1}
+      }
+    },
+    "consumable_cost": {
+      "type": "object",
+      "required": ["consumable_id", "amount"],
+      "additionalProperties": false,
+      "properties": {
+        "consumable_id": {"$ref": "#/$defs/id"},
+        "amount": {"type": "integer", "minimum": 1}
+      }
+    },
+    "requirements": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "min_level": {"type": "integer", "minimum": 0},
+        "max_level": {"type": "integer", "minimum": 0},
+        "attributes": {
+          "type": "object",
+          "additionalProperties": {"type": "integer", "minimum": 1}
+        },
+        "class_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+        "species_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+        "proficiencies": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/proficiency"}},
+        "feat_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+        "action_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+        "resource_minimums": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/resource_cost"}},
+        "required_condition_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+        "forbidden_condition_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}}
+      }
+    },
+    "attack": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "attribute": {"type": "string", "minLength": 1},
+        "fixed_bonus": {"type": "integer"},
+        "critical_range": {"type": "integer", "minimum": 18, "maximum": 20}
+      }
+    },
+    "saving_throw": {
+      "type": "object",
+      "required": ["attribute"],
+      "additionalProperties": false,
+      "properties": {
+        "attribute": {"type": "string", "minLength": 1},
+        "difficulty": {"type": "integer", "minimum": 0},
+        "on_success": {"$ref": "#/$defs/outcome"},
+        "on_failure": {"$ref": "#/$defs/outcome"}
+      }
+    },
+    "outcome": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "damage": {"enum": ["full", "half", "none"]},
+        "apply_effects": {"type": "boolean"},
+        "condition_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+        "effect_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}}
+      }
+    },
+    "target": {
+      "type": "object",
+      "required": ["kind"],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"enum": ["self", "creature", "object", "area"]},
+        "range": {"type": "number", "minimum": 0},
+        "count": {"type": "integer", "minimum": 1},
+        "projectiles": {"type": "integer", "minimum": 1},
+        "area": {"$ref": "#/$defs/area"},
+        "requires_sight": {"type": "boolean"},
+        "affects_allies": {"type": "boolean"}
+      }
+    },
+    "area": {
+      "type": "object",
+      "required": ["shape", "size"],
+      "additionalProperties": false,
+      "properties": {
+        "shape": {"type": "string", "minLength": 1},
+        "size": {"type": "number", "minimum": 0}
+      }
+    },
+    "duration": {
+      "type": "object",
+      "required": ["unit"],
+      "additionalProperties": false,
+      "properties": {
+        "unit": {"enum": ["instantaneous", "rounds", "seconds", "minutes", "hours", "days", "short_rest", "long_rest", "condition", "permanent"]},
+        "amount": {"type": "integer", "minimum": 1},
+        "condition_id": {"type": "string", "minLength": 1}
+      }
+    },
+    "trigger": {
+      "type": "object",
+      "required": ["event"],
+      "additionalProperties": false,
+      "properties": {
+        "event": {"enum": ["on_use", "on_hit", "on_critical_hit", "on_take_damage", "on_turn_start", "on_turn_end", "on_short_rest", "on_long_rest", "on_condition", "on_equip", "on_unequip", "on_apply", "on_summon", "on_death"]},
+        "condition_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+        "priority": {"type": "integer"}
+      }
+    },
+    "operation": {
+      "type": "object",
+      "required": ["type"],
+      "additionalProperties": false,
+      "properties": {
+        "type": {"enum": ["damage", "heal", "temporary_hp", "modify_attribute", "modify_ac", "modify_speed", "modify_actions", "add_resource", "spend_resource", "restore_resource", "apply_condition", "remove_condition", "apply_modifier", "remove_modifier", "move_target", "summon_creature", "set_concentration", "end_concentration", "grant_action"]},
+        "target": {"$ref": "#/$defs/target"},
+        "damage": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/damage_group"}},
+        "healing": {"$ref": "#/$defs/healing_group"},
+        "temporary_hp": {"$ref": "#/$defs/healing_group"},
+        "attribute": {"type": "string", "minLength": 1},
+        "amount": {"type": "integer"},
+        "modifier": {"$ref": "#/$defs/modifier"},
+        "condition_id": {"type": "string", "minLength": 1},
+        "resource_id": {"$ref": "#/$defs/id"},
+        "creature_id": {"$ref": "#/$defs/id"},
+        "effect_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+        "action_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+        "duration": {"$ref": "#/$defs/duration"}
+      }
+    },
+    "effect": {
+      "type": "object",
+      "required": ["operations"],
+      "additionalProperties": false,
+      "properties": {
+        "trigger": {"$ref": "#/$defs/trigger"},
+        "condition_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+        "target": {"$ref": "#/$defs/target"},
+        "operations": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/operation"}},
+        "duration": {"$ref": "#/$defs/duration"},
+        "reapplication": {"enum": ["refresh", "stack", "none"]}
+      }
+    },
+    "action": {
+      "type": "object",
+      "required": ["type"],
+      "additionalProperties": false,
+      "properties": {
+        "name": {"$ref": "#/$defs/localized"},
+        "description": {"$ref": "#/$defs/localized"},
+        "type": {"type": "string", "minLength": 1},
+        "cost": {"type": "integer", "minimum": 0},
+        "grip": {"enum": ["one_handed", "two_handed", "versatile"]},
+        "target": {"$ref": "#/$defs/target"},
+        "attack": {"$ref": "#/$defs/attack"},
+        "saving_throw": {"$ref": "#/$defs/saving_throw"},
+        "damage": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/damage_group"}},
+        "healing": {"type": "array", "items": {"$ref": "#/$defs/healing_group"}},
+        "effects": {"type": "array", "items": {"$ref": "#/$defs/effect"}},
+        "condition_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+        "requirements": {"$ref": "#/$defs/requirements"},
+        "triggers": {"type": "array", "items": {"$ref": "#/$defs/trigger"}},
+        "resource_costs": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/resource_cost"}},
+        "consumable_costs": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/consumable_cost"}},
+        "critical_range": {"type": "integer", "minimum": 18, "maximum": 20},
+        "duration": {"$ref": "#/$defs/duration"}
+      }
+    },
+    "ac": {
+      "type": "object",
+      "required": ["base"],
+      "additionalProperties": false,
+      "properties": {
+        "base": {"type": "integer", "minimum": 0},
+        "scaling_attributes": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}}
+      }
+    },
+    "container": {
+      "type": "object",
+      "required": ["capacity"],
+      "additionalProperties": false,
+      "properties": {
+        "capacity": {"type": "number", "minimum": 0},
+        "magical": {"type": "boolean"},
+        "weight_reduction": {"type": "number", "minimum": 0},
+        "weight_multiplier": {"type": "number", "minimum": 0}
+      }
+    },
+    "attribute_bonus": {
+      "type": "object",
+      "additionalProperties": {"type": "integer"}
+    },
+    "choice": {
+      "type": "object",
+      "required": ["options", "count"],
+      "additionalProperties": false,
+      "properties": {
+        "options": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/localized"}},
+        "count": {"type": "integer", "minimum": 1}
+      }
+    },
+    "sense": {
+      "type": "object",
+      "required": ["id"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string", "minLength": 1},
+        "range": {"type": "number", "minimum": 0}
+      }
+    },
+    "damage_change": {
+      "type": "object",
+      "required": ["operation", "group"],
+      "additionalProperties": false,
+      "properties": {
+        "operation": {"enum": ["add", "replace"]},
+        "replaces_group_id": {"type": "string", "minLength": 1},
+        "group": {"$ref": "#/$defs/damage_group"}
+      }
+    },
+    "feature": {
+      "type": "object",
+      "required": ["name", "description"],
+      "additionalProperties": false,
+      "properties": {
+        "name": {"$ref": "#/$defs/localized"},
+        "description": {"$ref": "#/$defs/localized"},
+        "modifiers": {"type": "array", "items": {"$ref": "#/$defs/modifier"}},
+        "proficiencies": {"type": "array", "items": {"$ref": "#/$defs/proficiency"}},
+        "actions": {"type": "array", "items": {"$ref": "#/$defs/action"}},
+        "action_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+        "spell_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+        "resource_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+        "effects": {"type": "array", "items": {"$ref": "#/$defs/effect"}},
+        "choices": {"type": "array", "items": {"$ref": "#/$defs/choice"}}
+      }
+    },
+    "progression_entry": {
+      "type": "object",
+      "required": ["level"],
+      "additionalProperties": false,
+      "properties": {
+        "level": {"type": "integer", "minimum": 1},
+        "features": {"type": "array", "items": {"$ref": "#/$defs/feature"}},
+        "feature_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+        "attribute_increase": {"$ref": "#/$defs/attribute_bonus"},
+        "choices": {"type": "array", "items": {"$ref": "#/$defs/choice"}},
+        "hp_increase": {"type": "integer"},
+        "resource_gains": {"type": "array", "items": {"$ref": "#/$defs/resource_cost"}}
+      }
+    },
+    "restore": {
+      "type": "object",
+      "required": ["on", "amount"],
+      "additionalProperties": false,
+      "properties": {
+        "on": {"enum": ["short_rest", "long_rest", "turn_start", "time", "event", "ability"]},
+        "amount": {"type": ["integer", "string"]},
+        "description": {"$ref": "#/$defs/localized"}
+      }
+    }
+  }
+}

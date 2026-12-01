@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/No-hym/DND-BofA-Rules-API/schemas/equipment/equipment.schema.json",
+  "allOf": [
+    {"$ref": "../common/object.schema.json"},
+    {
+      "type": "object",
+      "required": ["kind", "data"],
+      "properties": {
+        "kind": {"const": "equipment"},
+        "data": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["category", "level", "rarity", "price", "weight"],
+          "properties": {
+            "category": {"type": "string", "minLength": 1},
+            "subcategory": {"type": "string", "minLength": 1},
+            "level": {"type": "integer", "minimum": 0},
+            "required_level": {"type": "integer", "minimum": 0},
+            "rarity": {"type": "string", "minLength": 1},
+            "price": {"$ref": "../common/definitions.schema.json#/$defs/price"},
+            "weight": {"type": "number", "minimum": 0},
+            "slots": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+            "modifiers": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/modifier"}},
+            "requirements": {"$ref": "../common/definitions.schema.json#/$defs/requirements"},
+            "effects": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/effect"}},
+            "hidden_properties": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/effect"}},
+            "unique_properties": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/localized"}},
+            "weapon_category": {"type": "string", "minLength": 1},
+            "attacks": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/action"}},
+            "ac": {"$ref": "../common/definitions.schema.json#/$defs/ac"},
+            "armor_category": {"enum": ["light", "medium", "heavy"]},
+            "container": {"$ref": "../common/definitions.schema.json#/$defs/container"},
+            "compatible_consumable_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/id"}},
+            "limited": {"type": "boolean"},
+            "focus": {"type": "boolean"}
+          }
+        }
+      }
+    }
+  ]
+}

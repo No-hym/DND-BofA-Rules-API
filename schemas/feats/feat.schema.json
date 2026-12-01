@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/No-hym/DND-BofA-Rules-API/schemas/feats/feat.schema.json",
+  "allOf": [
+    {"$ref": "../common/object.schema.json"},
+    {
+      "type": "object",
+      "required": ["kind", "data"],
+      "properties": {
+        "kind": {"const": "feat"},
+        "data": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["category"],
+          "properties": {
+            "category": {"type": "string", "minLength": 1},
+            "requirements": {"$ref": "../common/definitions.schema.json#/$defs/requirements"},
+            "repeatable": {"type": "boolean"},
+            "attribute_bonuses": {"$ref": "../common/definitions.schema.json#/$defs/attribute_bonus"},
+            "attribute_cap_override": {"type": "boolean"},
+            "modifiers": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/modifier"}},
+            "effects": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/effect"}},
+            "features": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/feature"}},
+            "spell_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/id"}},
+            "resource_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/id"}},
+            "actions": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/action"}}
+          }
+        }
+      }
+    }
+  ]
+}

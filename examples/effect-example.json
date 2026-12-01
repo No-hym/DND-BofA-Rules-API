@@ -1,0 +1,19 @@
+{
+  "id": "bofa:effect:example-burning",
+  "version": 1,
+  "kind": "effect",
+  "name": {"ru": "Горение (пример)", "en": "Burning (example)"},
+  "description": {"ru": "Тестовый образец эффекта.", "en": "Example effect."},
+  "references": [],
+  "data": {
+    "operations": [
+      {
+        "type": "damage",
+        "damage": [
+          {"id": "burn", "dice_count": 1, "dice_size": 4, "damage_type": "fire"}
+        ]
+      }
+    ],
+    "duration": {"unit": "rounds", "amount": 3}
+  }
+}

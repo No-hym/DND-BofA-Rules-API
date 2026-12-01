@@ -1,0 +1,23 @@
+{
+  "id": "bofa:spell:example-fire-bolt",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Огненный снаряд (пример)", "en": "Fire Bolt (example)"},
+  "description": {"ru": "Тестовый образец заклинания.", "en": "Example spell."},
+  "references": [],
+  "data": {
+    "level": 0,
+    "school": "evocation",
+    "type": "damage",
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {"kind": "creature", "range": 36},
+      "attack": {"attribute": "intelligence"},
+      "damage": [
+        {"id": "fire", "dice_count": 1, "dice_size": 10, "damage_type": "fire"}
+      ]
+    },
+    "components": {"verbal": true, "somatic": true}
+  }
+}
