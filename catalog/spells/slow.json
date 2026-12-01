@@ -1,0 +1,22 @@
+{
+  "id": "bofa:spell:slow",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Замедление", "en": "Slow"},
+  "description": {"ru": "Вы замедляете время для нескольких существ.", "en": "You slow time for several creatures."},
+  "references": [],
+  "data": {
+    "level": 3,
+    "school": "transmutation",
+    "type": "debuff",
+    "class_ids": ["bofa:class:wizard", "bofa:class:sorcerer"],
+    "action": {
+      "type": "action", "cost": 1,
+      "target": {"kind": "area", "area": {"shape": "cube", "size": 12}, "range": 36, "count": 6},
+      "saving_throw": {"attribute": "wisdom", "on_success": {"apply_effects": false}, "on_failure": {"apply_effects": true}},
+      "duration": {"unit": "minutes", "amount": 1}
+    },
+    "components": {"verbal": true, "somatic": true},
+    "concentration": true
+  }
+}

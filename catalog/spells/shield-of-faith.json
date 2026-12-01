@@ -1,0 +1,17 @@
+{
+  "id": "bofa:spell:shield-of-faith",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Щит веры", "en": "Shield of Faith"},
+  "description": {"ru": "Сияющее поле защищает союзника.", "en": "A shimmering field protects an ally."},
+  "references": [],
+  "data": {
+    "level": 1,
+    "school": "abjuration",
+    "type": "protection",
+    "class_ids": ["bofa:class:cleric", "bofa:class:paladin"],
+    "action": {"type": "bonus_action", "cost": 1, "target": {"kind": "creature", "range": 18}, "duration": {"unit": "minutes", "amount": 10}},
+    "components": {"verbal": true, "somatic": true},
+    "concentration": true
+  }
+}

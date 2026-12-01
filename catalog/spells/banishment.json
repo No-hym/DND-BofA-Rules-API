@@ -1,0 +1,22 @@
+{
+  "id": "bofa:spell:banishment",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Изгнание", "en": "Banishment"},
+  "description": {"ru": "Вы изгоняете существо в иной план.", "en": "You banish a creature to another plane."},
+  "references": [],
+  "data": {
+    "level": 4,
+    "school": "abjuration",
+    "type": "control",
+    "class_ids": ["bofa:class:wizard", "bofa:class:sorcerer", "bofa:class:cleric", "bofa:class:paladin"],
+    "action": {
+      "type": "action", "cost": 1,
+      "target": {"kind": "creature", "range": 18},
+      "saving_throw": {"attribute": "charisma", "on_success": {"apply_effects": false}, "on_failure": {"apply_effects": true}},
+      "duration": {"unit": "minutes", "amount": 1}
+    },
+    "components": {"verbal": true, "somatic": true},
+    "concentration": true
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "bofa:spell:suggestion",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Внушение", "en": "Suggestion"},
+  "description": {"ru": "Вы внушаете существу разумное действие.", "en": "You implant a reasonable course of action in a creature."},
+  "references": [],
+  "data": {
+    "level": 2,
+    "school": "enchantment",
+    "type": "control",
+    "class_ids": ["bofa:class:wizard", "bofa:class:bard", "bofa:class:sorcerer", "bofa:class:warlock"],
+    "action": {
+      "type": "action", "cost": 1,
+      "target": {"kind": "creature", "range": 9},
+      "saving_throw": {"attribute": "wisdom", "on_success": {"apply_effects": false}, "on_failure": {"apply_effects": true}},
+      "duration": {"unit": "hours", "amount": 8}
+    },
+    "components": {"verbal": true},
+    "concentration": true
+  }
+}
