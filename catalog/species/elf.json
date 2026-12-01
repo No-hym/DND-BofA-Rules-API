@@ -30,6 +30,11 @@
         }
       }
     ],
-    "languages": ["Common", "Elvish"]
+    "languages": ["Common", "Elvish"],
+    "subspecies": [
+      {"slug": "high-elf", "name": {"ru": "Высший эльф", "en": "High Elf"}, "description": {"ru": "Учёный и утончённый эльф.", "en": "A learned and refined elf."}, "attribute_bonuses": {"intelligence": 1}, "features": [{"name": {"ru": "Заговор", "en": "Cantrip"}, "description": {"ru": "Вы знаете один заговор волшебника.", "en": "You know one wizard cantrip."}}]},
+      {"slug": "wood-elf", "name": {"ru": "Лесной эльф", "en": "Wood Elf"}, "description": {"ru": "Быстрый эльф, живущий в лесах.", "en": "A swift elf of the woodlands."}, "attribute_bonuses": {"wisdom": 1}, "features": [{"name": {"ru": "Маскировка в дикой природе", "en": "Mask of the Wild"}, "description": {"ru": "Вы можете скрываться при лёгкой естественной заслонённости.", "en": "You can hide even when only lightly obscured by nature."}}]},
+      {"slug": "dark-elf", "name": {"ru": "Тёмный эльф", "en": "Dark Elf"}, "description": {"ru": "Подземный эльф-дроу.", "en": "A subterranean drow elf."}, "attribute_bonuses": {"charisma": 1}, "senses": [{"id": "darkvision", "range": 36}], "features": [{"name": {"ru": "Магия дроу", "en": "Drow Magic"}, "description": {"ru": "Вы знаете заговор «Пляшущие огоньки», а позже — «Тьму» и «Волшебное пламя».", "en": "You know the Dancing Lights cantrip and later Darkness and Faerie Fire."}}]}
+    ]
   }
 }

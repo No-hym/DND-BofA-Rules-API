@@ -29,6 +29,10 @@
         }
       }
     ],
-    "languages": ["Common", "Dwarvish"]
+    "languages": ["Common", "Dwarvish"],
+    "subspecies": [
+      {"slug": "hill-dwarf", "name": {"ru": "Холмовой дворф", "en": "Hill Dwarf"}, "description": {"ru": "Крепкий дворф с холмов.", "en": "A sturdy dwarf of the hills."}, "attribute_bonuses": {"wisdom": 1}, "features": [{"name": {"ru": "Дворфийская живучесть", "en": "Dwarven Toughness"}, "description": {"ru": "Ваш максимум HP увеличивается на 1 за каждый уровень.", "en": "Your HP maximum increases by 1 per level."}}]},
+      {"slug": "mountain-dwarf", "name": {"ru": "Горный дворф", "en": "Mountain Dwarf"}, "description": {"ru": "Дворф из горных твердынь.", "en": "A dwarf of the mountain holds."}, "attribute_bonuses": {"strength": 2}, "features": [{"name": {"ru": "Горная выучка", "en": "Mountain Training"}, "description": {"ru": "Вы владеете лёгкой и средней бронёй.", "en": "You have proficiency with light and medium armour."}}]}
+    ]
   }
 }
