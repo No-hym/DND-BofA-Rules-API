@@ -22,7 +22,7 @@
             "ac": {"$ref": "../common/definitions.schema.json#/$defs/ac"},
             "initiative_bonus": {"type": "integer"},
             "speed": {"type": "number", "minimum": 0},
-            "capacity_bonus": {"type": "number", "minimum": 0},
+            "capacity_bonus": {"type": "number"},
             "action_bonuses": {"$ref": "#/$defs/action_counts"},
             "unarmed_attacks": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/action"}},
             "proficiencies": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/proficiency"}},

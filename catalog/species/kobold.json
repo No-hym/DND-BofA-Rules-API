@@ -1,6 +1,6 @@
 {
   "id": "bofa:species:kobold",
-  "version": 2,
+  "version": 3,
   "kind": "species",
   "name": {
     "ru": "Кобольд",
@@ -60,6 +60,19 @@
       "Draconic"
     ],
     "hp_start": 0,
-    "hp_per_level": 0
+    "hp_per_level": 0,
+    "initiative_bonus": 0,
+    "capacity_bonus": -10,
+    "action_bonuses": {
+      "action": 0,
+      "bonus_action": 0,
+      "reaction": 0
+    },
+    "ac": {
+      "base": 11,
+      "scaling_attributes": [
+        "dexterity"
+      ]
+    }
   }
 }

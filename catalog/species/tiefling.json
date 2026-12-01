@@ -1,6 +1,6 @@
 {
   "id": "bofa:species:tiefling",
-  "version": 2,
+  "version": 3,
   "kind": "species",
   "name": {
     "ru": "Тифлинг",
@@ -144,11 +144,84 @@
           }
         ]
       },
-      {"slug": "asmodeus", "name": {"ru": "Линия Асмодея", "en": "Asmodeus Bloodline"}, "description": {"ru": "Наследие владыки Девяти Преисподних.", "en": "The legacy of the Lord of the Nine Hells."}, "features": [{"name": {"ru": "Огненная стойкость", "en": "Fire Resistance"}, "description": {"ru": "Сопротивление огню и классическая магия тифлинга.", "en": "Fire resistance and the classic tiefling magic."}}]},
-      {"slug": "mephistopheles", "name": {"ru": "Линия Мефистофеля", "en": "Mephistopheles Bloodline"}, "description": {"ru": "Наследие ледяного архидьявола.", "en": "The legacy of the icy archdevil."}, "features": [{"name": {"ru": "Холодная магия", "en": "Cold Magic"}, "description": {"ru": "Сопротивление холоду и ледяные заклинания.", "en": "Cold resistance and frost spells."}}]},
-      {"slug": "glasya", "name": {"ru": "Линия Гласии", "en": "Glasya Bloodline"}, "description": {"ru": "Наследие архидьяволицы обмана.", "en": "The legacy of the archdevil of deceit."}, "features": [{"name": {"ru": "Чары", "en": "Charm"}, "description": {"ru": "Иллюзии и заклинания обмана.", "en": "Illusions and deception spells."}}]}
+      {
+        "slug": "asmodeus",
+        "name": {
+          "ru": "Линия Асмодея",
+          "en": "Asmodeus Bloodline"
+        },
+        "description": {
+          "ru": "Наследие владыки Девяти Преисподних.",
+          "en": "The legacy of the Lord of the Nine Hells."
+        },
+        "features": [
+          {
+            "name": {
+              "ru": "Огненная стойкость",
+              "en": "Fire Resistance"
+            },
+            "description": {
+              "ru": "Сопротивление огню и классическая магия тифлинга.",
+              "en": "Fire resistance and the classic tiefling magic."
+            }
+          }
+        ]
+      },
+      {
+        "slug": "mephistopheles",
+        "name": {
+          "ru": "Линия Мефистофеля",
+          "en": "Mephistopheles Bloodline"
+        },
+        "description": {
+          "ru": "Наследие ледяного архидьявола.",
+          "en": "The legacy of the icy archdevil."
+        },
+        "features": [
+          {
+            "name": {
+              "ru": "Холодная магия",
+              "en": "Cold Magic"
+            },
+            "description": {
+              "ru": "Сопротивление холоду и ледяные заклинания.",
+              "en": "Cold resistance and frost spells."
+            }
+          }
+        ]
+      },
+      {
+        "slug": "glasya",
+        "name": {
+          "ru": "Линия Гласии",
+          "en": "Glasya Bloodline"
+        },
+        "description": {
+          "ru": "Наследие архидьяволицы обмана.",
+          "en": "The legacy of the archdevil of deceit."
+        },
+        "features": [
+          {
+            "name": {
+              "ru": "Чары",
+              "en": "Charm"
+            },
+            "description": {
+              "ru": "Иллюзии и заклинания обмана.",
+              "en": "Illusions and deception spells."
+            }
+          }
+        ]
+      }
     ],
     "hp_start": 1,
-    "hp_per_level": 0
+    "hp_per_level": 0,
+    "initiative_bonus": 0,
+    "capacity_bonus": 0,
+    "action_bonuses": {
+      "action": 0,
+      "bonus_action": 0,
+      "reaction": 0
+    }
   }
 }
