@@ -1,0 +1,21 @@
+{
+  "id": "bofa:spell:cone-of-cold",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Конус холода", "en": "Cone of Cold"},
+  "description": {"ru": "Ледяной конус замораживает существ на своём пути.", "en": "A blast of freezing air freezes creatures in its path."},
+  "references": [],
+  "data": {
+    "level": 5,
+    "school": "evocation",
+    "type": "damage",
+    "class_ids": ["bofa:class:wizard", "bofa:class:sorcerer"],
+    "action": {
+      "type": "action", "cost": 1,
+      "target": {"kind": "area", "area": {"shape": "cone", "size": 18}},
+      "saving_throw": {"attribute": "constitution", "on_success": {"damage": "half"}, "on_failure": {"damage": "full"}},
+      "damage": [{"id": "cold", "dice_count": 8, "dice_size": 8, "damage_type": "cold"}]
+    },
+    "components": {"verbal": true, "somatic": true}
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "bofa:spell:haste",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Ускорение", "en": "Haste"},
+  "description": {"ru": "Цель становится быстрее и получает дополнительное действие.", "en": "The target becomes faster and gains an extra action."},
+  "references": [],
+  "data": {
+    "level": 3,
+    "school": "transmutation",
+    "type": "buff",
+    "class_ids": ["bofa:class:wizard", "bofa:class:sorcerer"],
+    "action": {"type": "action", "cost": 1, "target": {"kind": "creature", "range": 9}, "duration": {"unit": "minutes", "amount": 1}},
+    "components": {"verbal": true, "somatic": true},
+    "concentration": true
+  }
+}

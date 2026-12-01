@@ -1,0 +1,16 @@
+{
+  "id": "bofa:spell:wish",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Желание", "en": "Wish"},
+  "description": {"ru": "Сильнейшее заклинание, способное менять реальность по воле заклинателя.", "en": "The mightiest spell, able to reshape reality to the caster's will."},
+  "references": [],
+  "data": {
+    "level": 9,
+    "school": "conjuration",
+    "type": "utility",
+    "class_ids": ["bofa:class:wizard", "bofa:class:sorcerer"],
+    "action": {"type": "action", "cost": 1, "target": {"kind": "self"}},
+    "components": {"verbal": true}
+  }
+}

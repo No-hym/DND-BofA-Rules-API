@@ -1,0 +1,20 @@
+{
+  "id": "bofa:spell:power-word-stun",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Слово силы: оглушение", "en": "Power Word Stun"},
+  "description": {"ru": "Одно слово оглушает цель.", "en": "A single word stuns a target."},
+  "references": [],
+  "data": {
+    "level": 8,
+    "school": "enchantment",
+    "type": "control",
+    "class_ids": ["bofa:class:wizard", "bofa:class:sorcerer", "bofa:class:bard"],
+    "action": {
+      "type": "action", "cost": 1,
+      "target": {"kind": "creature", "range": 18},
+      "condition_ids": ["stunned"]
+    },
+    "components": {"verbal": true}
+  }
+}

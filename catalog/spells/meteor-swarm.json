@@ -1,0 +1,24 @@
+{
+  "id": "bofa:spell:meteor-swarm",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Метеоритный дождь", "en": "Meteor Swarm"},
+  "description": {"ru": "Четыре метеора обрушиваются на землю и взрываются.", "en": "Four meteors plummet and erupt on impact."},
+  "references": [],
+  "data": {
+    "level": 9,
+    "school": "evocation",
+    "type": "damage",
+    "class_ids": ["bofa:class:wizard", "bofa:class:sorcerer"],
+    "action": {
+      "type": "action", "cost": 1,
+      "target": {"kind": "area", "area": {"shape": "sphere", "size": 12}, "range": 300},
+      "saving_throw": {"attribute": "dexterity", "on_success": {"damage": "half"}, "on_failure": {"damage": "full"}},
+      "damage": [
+        {"id": "fire", "dice_count": 20, "dice_size": 6, "damage_type": "fire"},
+        {"id": "impact", "dice_count": 20, "dice_size": 6, "damage_type": "bludgeoning"}
+      ]
+    },
+    "components": {"verbal": true, "somatic": true}
+  }
+}
