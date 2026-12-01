@@ -29,6 +29,15 @@
         }
       }
     ],
-    "languages": ["Common", "Infernal"]
+    "languages": ["Common", "Infernal"],
+    "development": [
+      {"level": 1, "features": [{"name": {"ru": "Чудотворство", "en": "Thaumaturgy"}, "description": {"ru": "Вы знаете заговор «Чудотворство».", "en": "You know the Thaumaturgy cantrip."}}]},
+      {"level": 3, "features": [{"name": {"ru": "Адское возмездие", "en": "Hellish Rebuke"}, "description": {"ru": "Вы можете применить «Адское возмездие» раз в долгий отдых.", "en": "You can cast Hellish Rebuke once per long rest."}}]},
+      {"level": 5, "features": [{"name": {"ru": "Тьма", "en": "Darkness"}, "description": {"ru": "Вы можете применить «Тьму» раз в долгий отдых.", "en": "You can cast Darkness once per long rest."}}]}
+    ],
+    "subspecies": [
+      {"slug": "levistus", "name": {"ru": "Линия Левистуса", "en": "Levistus Bloodline"}, "description": {"ru": "Наследие закованного во льду архидьявола.", "en": "The legacy of the ice-bound archdevil."}, "features": [{"name": {"ru": "Холодная стойкость", "en": "Cold Resistance"}, "description": {"ru": "Сопротивление холоду вместо огня.", "en": "Resistance to cold instead of fire."}}]},
+      {"slug": "zariel", "name": {"ru": "Линия Зариила", "en": "Zariel Bloodline"}, "description": {"ru": "Наследие воинственного архидьявола.", "en": "The legacy of the warlike archdevil."}, "features": [{"name": {"ru": "Воинская сила", "en": "Martial Power"}, "description": {"ru": "Вы получаете боевые заклинания и владение оружием.", "en": "You gain martial spells and weapon proficiency."}}]}
+    ]
   }
 }

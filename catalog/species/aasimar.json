@@ -36,6 +36,15 @@
         }
       }
     ],
-    "languages": ["Common", "Celestial"]
+    "languages": ["Common", "Celestial"],
+    "development": [
+      {"level": 1, "features": [{"name": {"ru": "Свет", "en": "Light"}, "description": {"ru": "Вы знаете заговор «Свет».", "en": "You know the Light cantrip."}}]},
+      {"level": 3, "features": [{"name": {"ru": "Небесное преображение", "en": "Celestial Revelation"}, "description": {"ru": "Вы обретаете преображающую способность вашего подвида.", "en": "You gain your subrace's revelation ability."}}]}
+    ],
+    "subspecies": [
+      {"slug": "protector", "name": {"ru": "Заступник", "en": "Protector"}, "description": {"ru": "Аасимар, несущий исцеление и свет.", "en": "An aasimar of healing and light."}, "attribute_bonuses": {"wisdom": 1}, "features": [{"name": {"ru": "Сияющие крылья", "en": "Radiant Soul"}, "description": {"ru": "На 3-м уровне вы обретаете сияющие крылья и дополнительный урон излучением.", "en": "At 3rd level you gain radiant wings and bonus radiant damage."}}]},
+      {"slug": "scourge", "name": {"ru": "Бичующий", "en": "Scourge"}, "description": {"ru": "Аасимар, испепеляющий нечестие.", "en": "An aasimar who sears wickedness."}, "attribute_bonuses": {"constitution": 1}, "features": [{"name": {"ru": "Сияющее потребление", "en": "Radiant Consumption"}, "description": {"ru": "На 3-м уровне вы испускаете обжигающий свет вокруг себя.", "en": "At 3rd level you shed searing light around you."}}]},
+      {"slug": "fallen", "name": {"ru": "Падший", "en": "Fallen"}, "description": {"ru": "Аасимар, избравший тьму.", "en": "An aasimar who turned to darkness."}, "attribute_bonuses": {"strength": 1}, "features": [{"name": {"ru": "Некротический покров", "en": "Necrotic Shroud"}, "description": {"ru": "На 3-м уровне вы окутываетесь пугающим мраком.", "en": "At 3rd level you mantle yourself in frightening gloom."}}]}
+    ]
   }
 }
