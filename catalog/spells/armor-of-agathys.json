@@ -1,0 +1,16 @@
+{
+  "id": "bofa:spell:armor-of-agathys",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Доспех Агатиса", "en": "Armor of Agathys"},
+  "description": {"ru": "Ледяной покров защищает вас и ранит атакующих.", "en": "A coat of frost protects you and harms attackers."},
+  "references": [],
+  "data": {
+    "level": 1,
+    "school": "abjuration",
+    "type": "protection",
+    "class_ids": ["bofa:class:warlock"],
+    "action": {"type": "action", "cost": 1, "target": {"kind": "self"}, "duration": {"unit": "hours", "amount": 1}},
+    "components": {"verbal": true, "somatic": true}
+  }
+}

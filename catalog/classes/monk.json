@@ -1,6 +1,6 @@
 {
   "id": "bofa:class:monk",
-  "version": 2,
+  "version": 3,
   "kind": "class",
   "name": {
     "ru": "Монах",
@@ -31,23 +31,38 @@
     "proficiencies": [
       {
         "type": "weapon",
-        "category": "blades"
+        "category": "blades",
+        "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "bludgeons"
+        "category": "blades",
+        "grip": "two_handed"
       },
       {
         "type": "weapon",
-        "category": "polearms"
+        "category": "bludgeons",
+        "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "ranged"
+        "category": "bludgeons",
+        "grip": "two_handed"
       },
       {
         "type": "weapon",
-        "category": "unarmed"
+        "category": "polearms",
+        "grip": "one_handed"
+      },
+      {
+        "type": "weapon",
+        "category": "polearms",
+        "grip": "two_handed"
+      },
+      {
+        "type": "weapon",
+        "category": "ranged",
+        "grip": "two_handed"
       }
     ],
     "saving_throws": [
@@ -615,6 +630,11 @@
       "action": 0,
       "bonus_action": 0,
       "reaction": 0
+    },
+    "base_actions": {
+      "action": 1,
+      "bonus_action": 1,
+      "reaction": 1
     }
   }
 }

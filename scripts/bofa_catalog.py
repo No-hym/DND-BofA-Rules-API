@@ -445,6 +445,8 @@ class Context:
         self.attr_map(file, node.get("attribute_increase"))
         for gain in node.get("resource_gains", []):
             self.ref(file, gain["resource_id"], "resource")
+        for innate in node.get("innate_spells", []):
+            self.ref(file, innate["spell_id"], "spell")
 
     def item_amount(self, file, node, label="item"):
         self.ref(file, node["item_id"], None)
@@ -557,6 +559,7 @@ def validate_semantics(ctx: Context):
                     raise CatalogError(f"{where}: armor requires ac")
             if "ac" in data:
                 ctx.attr_map(file, data["ac"].get("scaling_attributes"))
+            ctx.attr_map(file, data.get("attribute_bonuses"))
             ctx.refs_many(file, data.get("compatible_consumable_ids"), "consumable")
             for item in data.get("modifiers", []):
                 ctx.modifier(file, item)
@@ -638,6 +641,8 @@ def validate_semantics(ctx: Context):
             ctx.member(file, data["school"], ctx.spell_schools, "spell school")
             ctx.member(file, data["type"], ctx.spell_types, "spell type")
             ctx.refs_many(file, data.get("class_ids"), "class")
+            ctx.refs_many(file, data.get("species_ids"), "species")
+            ctx.requirements(file, data.get("requirements"))
             ctx.action(file, data["action"])
             ctx.duration(file, data.get("casting_time"))
             for cost in data.get("materials", []):

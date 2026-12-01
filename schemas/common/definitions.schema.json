@@ -345,7 +345,8 @@
         "attribute_increase": {"$ref": "#/$defs/attribute_bonus"},
         "choices": {"type": "array", "items": {"$ref": "#/$defs/choice"}},
         "hp_increase": {"type": "integer"},
-        "resource_gains": {"type": "array", "items": {"$ref": "#/$defs/resource_cost"}}
+        "resource_gains": {"type": "array", "items": {"$ref": "#/$defs/resource_cost"}},
+        "innate_spells": {"type": "array", "items": {"$ref": "#/$defs/innate_spell"}}
       }
     },
     "restore": {
@@ -356,6 +357,25 @@
         "on": {"enum": ["short_rest", "long_rest", "turn_start", "time", "event", "ability"]},
         "amount": {"type": ["integer", "string"]},
         "description": {"$ref": "#/$defs/localized"}
+      }
+    },
+    "action_counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "action": {"type": "integer"},
+        "bonus_action": {"type": "integer"},
+        "reaction": {"type": "integer"}
+      }
+    },
+    "innate_spell": {
+      "type": "object",
+      "required": ["spell_id"],
+      "additionalProperties": false,
+      "properties": {
+        "spell_id": {"$ref": "#/$defs/id"},
+        "uses": {"type": "integer", "minimum": 1},
+        "free": {"type": "boolean"}
       }
     }
   }

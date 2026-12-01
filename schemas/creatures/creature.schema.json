@@ -24,7 +24,7 @@
             "saving_throws": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/proficiency"}},
             "speed": {"type": "number", "minimum": 0},
             "initiative_bonus": {"type": "integer"},
-            "action_counts": {"$ref": "#/$defs/action_counts"},
+            "action_counts": {"$ref": "../common/definitions.schema.json#/$defs/action_counts"},
             "actions": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/action"}},
             "action_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/id"}},
             "passive_effects": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/effect"}},
@@ -47,15 +47,6 @@
     }
   ],
   "$defs": {
-    "action_counts": {
-      "type": "object",
-      "additionalProperties": false,
-      "properties": {
-        "action": {"type": "integer", "minimum": 0},
-        "bonus_action": {"type": "integer", "minimum": 0},
-        "reaction": {"type": "integer", "minimum": 0}
-      }
-    },
     "defenses": {
       "type": "object",
       "additionalProperties": false,

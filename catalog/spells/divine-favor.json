@@ -1,0 +1,17 @@
+{
+  "id": "bofa:spell:divine-favor",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Божественное благоволение", "en": "Divine Favor"},
+  "description": {"ru": "Ваше оружие начинает испускать сияние, добавляя урон.", "en": "Your weapon glows with radiance, adding damage."},
+  "references": [],
+  "data": {
+    "level": 1,
+    "school": "evocation",
+    "type": "buff",
+    "class_ids": ["bofa:class:paladin"],
+    "action": {"type": "bonus_action", "cost": 1, "target": {"kind": "self"}, "duration": {"unit": "minutes", "amount": 1}},
+    "components": {"verbal": true, "somatic": true},
+    "concentration": true
+  }
+}

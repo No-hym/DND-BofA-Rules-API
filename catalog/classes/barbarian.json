@@ -1,6 +1,6 @@
 {
   "id": "bofa:class:barbarian",
-  "version": 2,
+  "version": 3,
   "kind": "class",
   "name": {
     "ru": "Варвар",
@@ -42,31 +42,53 @@
       },
       {
         "type": "weapon",
-        "category": "blades"
+        "category": "blades",
+        "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "axes"
+        "category": "blades",
+        "grip": "two_handed"
       },
       {
         "type": "weapon",
-        "category": "bludgeons"
+        "category": "axes",
+        "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "polearms"
+        "category": "axes",
+        "grip": "two_handed"
       },
       {
         "type": "weapon",
-        "category": "ranged"
+        "category": "bludgeons",
+        "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "thrown"
+        "category": "bludgeons",
+        "grip": "two_handed"
       },
       {
         "type": "weapon",
-        "category": "unarmed"
+        "category": "polearms",
+        "grip": "one_handed"
+      },
+      {
+        "type": "weapon",
+        "category": "polearms",
+        "grip": "two_handed"
+      },
+      {
+        "type": "weapon",
+        "category": "ranged",
+        "grip": "two_handed"
+      },
+      {
+        "type": "weapon",
+        "category": "thrown",
+        "grip": "one_handed"
       }
     ],
     "saving_throws": [
@@ -604,6 +626,11 @@
       "action": 0,
       "bonus_action": 0,
       "reaction": 0
+    },
+    "base_actions": {
+      "action": 1,
+      "bonus_action": 1,
+      "reaction": 1
     }
   }
 }

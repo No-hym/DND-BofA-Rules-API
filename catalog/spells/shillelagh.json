@@ -1,0 +1,16 @@
+{
+  "id": "bofa:spell:shillelagh",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Дубьё", "en": "Shillelagh"},
+  "description": {"ru": "Вы наполняете дубину силой природы.", "en": "You imbue a club with the power of nature."},
+  "references": [],
+  "data": {
+    "level": 0,
+    "school": "transmutation",
+    "type": "buff",
+    "class_ids": ["bofa:class:druid"],
+    "action": {"type": "bonus_action", "cost": 1, "target": {"kind": "self"}, "duration": {"unit": "minutes", "amount": 1}},
+    "components": {"verbal": true, "somatic": true}
+  }
+}

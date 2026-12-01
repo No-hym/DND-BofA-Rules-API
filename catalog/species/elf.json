@@ -1,6 +1,6 @@
 {
   "id": "bofa:species:elf",
-  "version": 3,
+  "version": 4,
   "kind": "species",
   "name": {
     "ru": "Эльф",
@@ -137,6 +137,20 @@
               "ru": "Вы знаете заговор «Пляшущие огоньки», а позже — «Тьму» и «Волшебное пламя».",
               "en": "You know the Dancing Lights cantrip and later Darkness and Faerie Fire."
             }
+          }
+        ],
+        "innate_spells": [
+          {
+            "spell_id": "bofa:spell:dancing-lights",
+            "free": true
+          },
+          {
+            "spell_id": "bofa:spell:faerie-fire",
+            "uses": 1
+          },
+          {
+            "spell_id": "bofa:spell:darkness",
+            "uses": 1
           }
         ]
       }

@@ -1,6 +1,6 @@
 {
   "id": "bofa:species:tiefling",
-  "version": 3,
+  "version": 5,
   "kind": "species",
   "name": {
     "ru": "Тифлинг",
@@ -79,6 +79,12 @@
               "en": "You can cast Hellish Rebuke once per long rest."
             }
           }
+        ],
+        "innate_spells": [
+          {
+            "spell_id": "bofa:spell:hellish-rebuke",
+            "uses": 1
+          }
         ]
       },
       {
@@ -93,6 +99,12 @@
               "ru": "Вы можете применить «Тьму» раз в долгий отдых.",
               "en": "You can cast Darkness once per long rest."
             }
+          }
+        ],
+        "innate_spells": [
+          {
+            "spell_id": "bofa:spell:darkness",
+            "uses": 1
           }
         ]
       }
@@ -222,6 +234,12 @@
       "action": 0,
       "bonus_action": 0,
       "reaction": 0
-    }
+    },
+    "innate_spells": [
+      {
+        "spell_id": "bofa:spell:thaumaturgy",
+        "free": true
+      }
+    ]
   }
 }

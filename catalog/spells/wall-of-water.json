@@ -1,0 +1,17 @@
+{
+  "id": "bofa:spell:wall-of-water",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Стена воды", "en": "Wall of Water"},
+  "description": {"ru": "Вы создаёте стену из воды, преграждающую путь.", "en": "You create a wall of water that blocks the way."},
+  "references": [],
+  "data": {
+    "level": 3,
+    "school": "evocation",
+    "type": "protection",
+    "class_ids": ["bofa:class:druid", "bofa:class:sorcerer", "bofa:class:wizard"],
+    "action": {"type": "action", "cost": 1, "target": {"kind": "area", "area": {"shape": "line", "size": 9}, "range": 18}, "duration": {"unit": "minutes", "amount": 10}},
+    "components": {"verbal": true, "somatic": true},
+    "concentration": true
+  }
+}

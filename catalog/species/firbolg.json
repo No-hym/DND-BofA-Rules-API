@@ -1,6 +1,6 @@
 {
   "id": "bofa:species:firbolg",
-  "version": 3,
+  "version": 5,
   "kind": "species",
   "name": {
     "ru": "Фирболг",
@@ -94,6 +94,12 @@
               "en": "You can cast Invisibility once per short rest."
             }
           }
+        ],
+        "innate_spells": [
+          {
+            "spell_id": "bofa:spell:invisibility",
+            "uses": 1
+          }
         ]
       }
     ],
@@ -105,6 +111,16 @@
       "action": 0,
       "bonus_action": 0,
       "reaction": 0
-    }
+    },
+    "innate_spells": [
+      {
+        "spell_id": "bofa:spell:detect-magic",
+        "free": true
+      },
+      {
+        "spell_id": "bofa:spell:disguise-self",
+        "free": true
+      }
+    ]
   }
 }

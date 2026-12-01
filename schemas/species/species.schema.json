@@ -23,13 +23,13 @@
             "initiative_bonus": {"type": "integer"},
             "speed": {"type": "number", "minimum": 0},
             "capacity_bonus": {"type": "number"},
-            "action_bonuses": {"$ref": "#/$defs/action_counts"},
+            "action_bonuses": {"$ref": "../common/definitions.schema.json#/$defs/action_counts"},
             "unarmed_attacks": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/action"}},
             "proficiencies": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/proficiency"}},
             "senses": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/sense"}},
             "languages": {"type": "array", "items": {"type": "string", "minLength": 1}},
             "features": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/feature"}},
-            "innate_spells": {"type": "array", "items": {"$ref": "#/$defs/innate_spell"}},
+            "innate_spells": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/innate_spell"}},
             "resources": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/resource_cost"}},
             "development": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/progression_entry"}},
             "subspecies": {"type": "array", "items": {"$ref": "#/$defs/subspecies"}}
@@ -39,25 +39,6 @@
     }
   ],
   "$defs": {
-    "action_counts": {
-      "type": "object",
-      "additionalProperties": false,
-      "properties": {
-        "action": {"type": "integer", "minimum": 0},
-        "bonus_action": {"type": "integer", "minimum": 0},
-        "reaction": {"type": "integer", "minimum": 0}
-      }
-    },
-    "innate_spell": {
-      "type": "object",
-      "required": ["spell_id"],
-      "additionalProperties": false,
-      "properties": {
-        "spell_id": {"$ref": "../common/definitions.schema.json#/$defs/id"},
-        "uses": {"type": "integer", "minimum": 0},
-        "free": {"type": "boolean"}
-      }
-    },
     "subspecies": {
       "type": "object",
       "required": ["slug", "name", "description"],
@@ -71,7 +52,8 @@
         "features": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/feature"}},
         "proficiencies": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/proficiency"}},
         "senses": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/sense"}},
-        "languages": {"type": "array", "items": {"type": "string", "minLength": 1}}
+        "languages": {"type": "array", "items": {"type": "string", "minLength": 1}},
+        "innate_spells": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/innate_spell"}}
       }
     }
   }

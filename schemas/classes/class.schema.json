@@ -24,7 +24,8 @@
             "initiative_bonus": {"type": "integer"},
             "speed_bonus": {"type": "number", "minimum": 0},
             "capacity_bonus": {"type": "number"},
-            "action_bonuses": {"$ref": "#/$defs/action_counts"},
+            "base_actions": {"$ref": "../common/definitions.schema.json#/$defs/action_counts"},
+            "action_bonuses": {"$ref": "../common/definitions.schema.json#/$defs/action_counts"},
             "unarmed_attacks": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/action"}},
             "proficiencies": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/proficiency"}},
             "saving_throws": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/proficiency"}},
@@ -44,15 +45,6 @@
     }
   ],
   "$defs": {
-    "action_counts": {
-      "type": "object",
-      "additionalProperties": false,
-      "properties": {
-        "action": {"type": "integer", "minimum": 0},
-        "bonus_action": {"type": "integer", "minimum": 0},
-        "reaction": {"type": "integer", "minimum": 0}
-      }
-    },
     "item_amount": {
       "type": "object",
       "required": ["item_id", "amount"],

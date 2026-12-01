@@ -1,0 +1,21 @@
+{
+  "id": "bofa:spell:eldritch-blast",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Таинственный разряд", "en": "Eldritch Blast"},
+  "description": {"ru": "Разряд чистой силы бьёт в цель.", "en": "A beam of crackling force streaks at a target."},
+  "references": [],
+  "data": {
+    "level": 0,
+    "school": "evocation",
+    "type": "damage",
+    "class_ids": ["bofa:class:warlock"],
+    "action": {
+      "type": "action", "cost": 1,
+      "target": {"kind": "creature", "range": 36},
+      "attack": {},
+      "damage": [{"id": "force", "dice_count": 1, "dice_size": 10, "damage_type": "force"}]
+    },
+    "components": {"verbal": true, "somatic": true}
+  }
+}

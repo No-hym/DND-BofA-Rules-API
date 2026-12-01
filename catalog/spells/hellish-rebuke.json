@@ -1,0 +1,21 @@
+{
+  "id": "bofa:spell:hellish-rebuke",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Адское возмездие", "en": "Hellish Rebuke"},
+  "description": {"ru": "В ответ на ранение вы обрушиваете на обидчика адское пламя.", "en": "In response to a wound, you unleash hellish flame upon the attacker."},
+  "references": [],
+  "data": {
+    "level": 1,
+    "school": "evocation",
+    "type": "damage",
+    "class_ids": ["bofa:class:warlock"],
+    "action": {
+      "type": "reaction", "cost": 1,
+      "target": {"kind": "creature", "range": 18},
+      "saving_throw": {"attribute": "dexterity", "on_success": {"damage": "half"}, "on_failure": {"damage": "full"}},
+      "damage": [{"id": "fire", "dice_count": 2, "dice_size": 10, "damage_type": "fire"}]
+    },
+    "components": {"verbal": true, "somatic": true}
+  }
+}

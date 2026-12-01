@@ -1,0 +1,17 @@
+{
+  "id": "bofa:spell:hunters-mark",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Метка охотника", "en": "Hunter's Mark"},
+  "description": {"ru": "Вы отмечаете цель, нанося ей повышенный урон.", "en": "You mark a target, dealing extra damage to it."},
+  "references": [],
+  "data": {
+    "level": 1,
+    "school": "divination",
+    "type": "damage",
+    "class_ids": ["bofa:class:ranger"],
+    "action": {"type": "bonus_action", "cost": 1, "target": {"kind": "creature", "range": 27}, "duration": {"unit": "hours", "amount": 1}},
+    "components": {"verbal": true},
+    "concentration": true
+  }
+}

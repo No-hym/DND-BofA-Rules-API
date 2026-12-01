@@ -1,6 +1,6 @@
 {
   "id": "bofa:species:triton",
-  "version": 3,
+  "version": 4,
   "kind": "species",
   "name": {
     "ru": "Тритон",
@@ -65,6 +65,12 @@
               "en": "You can cast Fog Cloud."
             }
           }
+        ],
+        "innate_spells": [
+          {
+            "spell_id": "bofa:spell:fog-cloud",
+            "free": true
+          }
         ]
       },
       {
@@ -80,6 +86,12 @@
               "en": "You can cast Gust of Wind."
             }
           }
+        ],
+        "innate_spells": [
+          {
+            "spell_id": "bofa:spell:gust-of-wind",
+            "uses": 1
+          }
         ]
       },
       {
@@ -94,6 +106,12 @@
               "ru": "Вы можете применить «Стену воды».",
               "en": "You can cast Wall of Water."
             }
+          }
+        ],
+        "innate_spells": [
+          {
+            "spell_id": "bofa:spell:wall-of-water",
+            "uses": 1
           }
         ]
       }
