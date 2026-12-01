@@ -1,0 +1,20 @@
+{
+  "id": "bofa:spell:goodberry",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Добрая ягода", "en": "Goodberry"},
+  "description": {"ru": "Вы создаёте питательные ягоды.", "en": "You create nourishing berries."},
+  "references": [],
+  "data": {
+    "level": 1,
+    "school": "transmutation",
+    "type": "healing",
+    "class_ids": ["bofa:class:druid", "bofa:class:ranger"],
+    "action": {
+      "type": "action", "cost": 1,
+      "target": {"kind": "self"},
+      "healing": [{"dice_count": 10, "dice_size": 1}]
+    },
+    "components": {"verbal": true, "somatic": true}
+  }
+}

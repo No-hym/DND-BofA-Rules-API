@@ -1,0 +1,21 @@
+{
+  "id": "bofa:spell:thunderclap",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Раскат грома", "en": "Thunderclap"},
+  "description": {"ru": "Звуковой удар поражает существ рядом.", "en": "A burst of thunder strikes creatures nearby."},
+  "references": [],
+  "data": {
+    "level": 0,
+    "school": "evocation",
+    "type": "damage",
+    "class_ids": ["bofa:class:wizard", "bofa:class:sorcerer", "bofa:class:druid", "bofa:class:bard"],
+    "action": {
+      "type": "action", "cost": 1,
+      "target": {"kind": "area", "area": {"shape": "cube", "size": 1.5}},
+      "saving_throw": {"attribute": "constitution", "on_success": {"damage": "none"}, "on_failure": {"damage": "full"}},
+      "damage": [{"id": "thunder", "dice_count": 1, "dice_size": 6, "damage_type": "thunder"}]
+    },
+    "components": {"somatic": true}
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "bofa:spell:protection-from-evil",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Защита от зла", "en": "Protection from Evil and Good"},
+  "description": {"ru": "Вы защищаете существо от нечестивых сущностей.", "en": "You protect a creature from unholy entities."},
+  "references": [],
+  "data": {
+    "level": 1,
+    "school": "abjuration",
+    "type": "protection",
+    "class_ids": ["bofa:class:cleric", "bofa:class:paladin", "bofa:class:warlock", "bofa:class:wizard"],
+    "action": {"type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "duration": {"unit": "minutes", "amount": 10}},
+    "components": {"verbal": true, "somatic": true},
+    "concentration": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "bofa:spell:charm-person",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Очарование личности", "en": "Charm Person"},
+  "description": {"ru": "Вы очаровываете гуманоида.", "en": "You charm a humanoid."},
+  "references": [],
+  "data": {
+    "level": 1,
+    "school": "enchantment",
+    "type": "control",
+    "class_ids": ["bofa:class:wizard", "bofa:class:sorcerer", "bofa:class:bard", "bofa:class:warlock"],
+    "action": {
+      "type": "action", "cost": 1,
+      "target": {"kind": "creature", "range": 9},
+      "saving_throw": {"attribute": "wisdom", "on_success": {"apply_effects": false}, "on_failure": {"condition_ids": ["charmed"], "apply_effects": true}},
+      "duration": {"unit": "hours", "amount": 1}
+    },
+    "components": {"verbal": true, "somatic": true}
+  }
+}

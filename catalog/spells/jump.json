@@ -1,0 +1,16 @@
+{
+  "id": "bofa:spell:jump",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Прыжок", "en": "Jump"},
+  "description": {"ru": "Вы увеличиваете дальность прыжков.", "en": "You increase your jumping distance."},
+  "references": [],
+  "data": {
+    "level": 1,
+    "school": "transmutation",
+    "type": "movement",
+    "class_ids": ["bofa:class:wizard", "bofa:class:sorcerer", "bofa:class:ranger"],
+    "action": {"type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "duration": {"unit": "minutes", "amount": 1}},
+    "components": {"verbal": true, "somatic": true}
+  }
+}

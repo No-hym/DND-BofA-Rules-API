@@ -1,0 +1,22 @@
+{
+  "id": "bofa:spell:entangle",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Опутывание", "en": "Entangle"},
+  "description": {"ru": "Растения опутывают существ в области.", "en": "Plants entangle creatures in an area."},
+  "references": [],
+  "data": {
+    "level": 1,
+    "school": "conjuration",
+    "type": "control",
+    "class_ids": ["bofa:class:druid", "bofa:class:ranger"],
+    "action": {
+      "type": "action", "cost": 1,
+      "target": {"kind": "area", "area": {"shape": "cube", "size": 6}, "range": 27},
+      "saving_throw": {"attribute": "strength", "on_success": {"apply_effects": false}, "on_failure": {"condition_ids": ["restrained"], "apply_effects": true}},
+      "duration": {"unit": "minutes", "amount": 1}
+    },
+    "components": {"verbal": true, "somatic": true},
+    "concentration": true
+  }
+}
