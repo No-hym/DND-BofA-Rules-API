@@ -1,0 +1,14 @@
+{
+  "id": "bofa:effect:deafened",
+  "version": 1,
+  "kind": "effect",
+  "name": {"ru": "Глухота", "en": "Deafened"},
+  "description": {"ru": "Накладывает состояние «Оглохший».", "en": "Applies the Deafened condition."},
+  "references": [],
+  "data": {
+    "operations": [
+      {"type": "apply_condition", "condition_id": "deafened"}
+    ],
+    "duration": {"unit": "rounds", "amount": 3}
+  }
+}

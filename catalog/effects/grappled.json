@@ -1,0 +1,14 @@
+{
+  "id": "bofa:effect:grappled",
+  "version": 1,
+  "kind": "effect",
+  "name": {"ru": "Захват", "en": "Grappled"},
+  "description": {"ru": "Накладывает состояние «Схваченный».", "en": "Applies the Grappled condition."},
+  "references": [],
+  "data": {
+    "operations": [
+      {"type": "apply_condition", "condition_id": "grappled"}
+    ],
+    "duration": {"unit": "rounds", "amount": 3}
+  }
+}

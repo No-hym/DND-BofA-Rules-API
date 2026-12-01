@@ -1,0 +1,21 @@
+{
+  "id": "bofa:consumable:potion-of-giant-strength",
+  "version": 1,
+  "kind": "consumable",
+  "name": {"ru": "Зелье силы великана", "en": "Potion of Giant Strength"},
+  "description": {"ru": "Зелье, временно дающее силу великана.", "en": "A potion that temporarily grants a giant's strength."},
+  "references": [],
+  "data": {
+    "group": "general",
+    "subcategory": "potion",
+    "level": 2,
+    "rarity": "rare",
+    "price": {"amounts": {"gold": 1500}},
+    "weight": 0.5,
+    "target": {"kind": "creature"},
+    "use": {"type": "action", "cost": 1},
+    "unique_properties": [
+      {"ru": "Ваша Сила становится 21 на 1 час.", "en": "Your Strength becomes 21 for 1 hour."}
+    ]
+  }
+}

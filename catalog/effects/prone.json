@@ -1,0 +1,14 @@
+{
+  "id": "bofa:effect:prone",
+  "version": 1,
+  "kind": "effect",
+  "name": {"ru": "Сбивание с ног", "en": "Prone"},
+  "description": {"ru": "Накладывает состояние «Сбитый с ног».", "en": "Applies the Prone condition."},
+  "references": [],
+  "data": {
+    "operations": [
+      {"type": "apply_condition", "condition_id": "prone"}
+    ],
+    "duration": {"unit": "rounds", "amount": 1}
+  }
+}

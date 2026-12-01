@@ -1,0 +1,14 @@
+{
+  "id": "bofa:enchantment:corrosive",
+  "version": 1,
+  "kind": "enchantment",
+  "name": {"ru": "Разъедающее зачарование", "en": "Corrosive"},
+  "description": {"ru": "Оружие добавляет урон кислотой.", "en": "The weapon adds acid damage."},
+  "references": [],
+  "data": {
+    "effects": [
+      {"operations": [{"type": "damage", "damage": [{"id": "acid", "dice_count": 1, "dice_size": 6, "damage_type": "acid"}]}]}
+    ],
+    "permanent": true
+  }
+}
