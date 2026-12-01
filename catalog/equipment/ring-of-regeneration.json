@@ -1,0 +1,21 @@
+{
+  "id": "bofa:equipment:ring-of-regeneration",
+  "version": 1,
+  "kind": "equipment",
+  "name": {"ru": "Кольцо регенерации", "en": "Ring of Regeneration"},
+  "description": {"ru": "Кольцо, непрерывно восстанавливающее здоровье.", "en": "A ring that continuously restores health."},
+  "references": [],
+  "data": {
+    "category": "jewelry",
+    "subcategory": "relic",
+    "level": 5,
+    "rarity": "legendary",
+    "limited": true,
+    "price": null,
+    "weight": 0.01,
+    "slots": ["jewelry"],
+    "effects": [
+      {"operations": [{"type": "heal", "healing": {"dice_count": 1, "dice_size": 6}}]}
+    ]
+  }
+}

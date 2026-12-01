@@ -1,0 +1,16 @@
+{
+  "id": "bofa:spell:time-stop",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Остановка времени", "en": "Time Stop"},
+  "description": {"ru": "Время останавливается для всех, кроме вас.", "en": "Time stops for everyone but you."},
+  "references": [],
+  "data": {
+    "level": 9,
+    "school": "transmutation",
+    "type": "utility",
+    "class_ids": ["bofa:class:wizard", "bofa:class:sorcerer"],
+    "action": {"type": "action", "cost": 1, "target": {"kind": "self"}},
+    "components": {"verbal": true}
+  }
+}

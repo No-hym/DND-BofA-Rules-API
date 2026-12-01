@@ -1,0 +1,16 @@
+{
+  "id": "bofa:spell:foresight",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Предвидение", "en": "Foresight"},
+  "description": {"ru": "Вы видите ближайшее будущее и действуете безошибочно.", "en": "You see the near future and act with certainty."},
+  "references": [],
+  "data": {
+    "level": 9,
+    "school": "divination",
+    "type": "buff",
+    "class_ids": ["bofa:class:wizard", "bofa:class:druid", "bofa:class:bard"],
+    "action": {"type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "duration": {"unit": "hours", "amount": 8}},
+    "components": {"verbal": true, "somatic": true}
+  }
+}

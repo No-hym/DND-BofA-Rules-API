@@ -1,0 +1,16 @@
+{
+  "id": "bofa:spell:resurrection",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Воскрешение", "en": "Resurrection"},
+  "description": {"ru": "Вы возвращаете к жизни умершее существо.", "en": "You restore a dead creature to life."},
+  "references": [],
+  "data": {
+    "level": 7,
+    "school": "necromancy",
+    "type": "healing",
+    "class_ids": ["bofa:class:cleric", "bofa:class:bard"],
+    "action": {"type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}},
+    "components": {"verbal": true, "somatic": true}
+  }
+}

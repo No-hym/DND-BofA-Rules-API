@@ -1,0 +1,16 @@
+{
+  "id": "bofa:spell:lesser-restoration",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Малое восстановление", "en": "Lesser Restoration"},
+  "description": {"ru": "Вы снимаете болезнь или состояние с существа.", "en": "You end a disease or condition on a creature."},
+  "references": [],
+  "data": {
+    "level": 2,
+    "school": "abjuration",
+    "type": "healing",
+    "class_ids": ["bofa:class:cleric", "bofa:class:druid", "bofa:class:paladin", "bofa:class:bard", "bofa:class:ranger"],
+    "action": {"type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}},
+    "components": {"verbal": true, "somatic": true}
+  }
+}
