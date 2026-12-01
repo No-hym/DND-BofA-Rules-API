@@ -1,0 +1,21 @@
+{
+  "id": "bofa:equipment:spear",
+  "version": 1,
+  "kind": "equipment",
+  "name": {"ru": "Копьё", "en": "Spear"},
+  "description": {"ru": "Универсальное древковое оружие, пригодное и для метания.", "en": "A versatile polearm, also suitable for throwing."},
+  "references": [],
+  "data": {
+    "category": "weapon",
+    "level": 0,
+    "rarity": "common",
+    "price": {"amounts": {"gold": 1}},
+    "weight": 1.5,
+    "slots": ["main_hand"],
+    "weapon_category": "polearms",
+    "attacks": [
+      {"type": "action", "cost": 1, "grip": "one_handed", "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "pierce", "dice_count": 1, "dice_size": 6, "damage_type": "piercing", "scaling_attribute": "strength"}]},
+      {"type": "action", "cost": 1, "grip": "one_handed", "target": {"kind": "creature", "range": 18}, "attack": {"attribute": "strength"}, "damage": [{"id": "pierce", "dice_count": 1, "dice_size": 6, "damage_type": "piercing", "scaling_attribute": "strength"}]}
+    ]
+  }
+}
