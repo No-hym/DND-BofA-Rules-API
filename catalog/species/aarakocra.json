@@ -1,8 +1,11 @@
 {
   "id": "bofa:species:aarakocra",
-  "version": 1,
+  "version": 2,
   "kind": "species",
-  "name": {"ru": "Ааракокра", "en": "Aarakocra"},
+  "name": {
+    "ru": "Ааракокра",
+    "en": "Aarakocra"
+  },
   "description": {
     "ru": "Птицеподобные ааракокра — повелители неба с острыми когтями.",
     "en": "Bird-like aarakocra are masters of the sky with sharp talons."
@@ -11,23 +14,37 @@
   "data": {
     "size": "medium",
     "speed": 7.5,
-    "attribute_bonuses": {"dexterity": 2, "wisdom": 1},
+    "attribute_bonuses": {
+      "dexterity": 2,
+      "wisdom": 1
+    },
     "features": [
       {
-        "name": {"ru": "Полёт", "en": "Flight"},
+        "name": {
+          "ru": "Полёт",
+          "en": "Flight"
+        },
         "description": {
           "ru": "У вас есть скорость полёта 15 метров; вы не можете летать в средней или тяжёлой броне.",
           "en": "You have a 15-metre flying speed; you cannot fly in medium or heavy armour."
         }
       },
       {
-        "name": {"ru": "Когти", "en": "Talons"},
+        "name": {
+          "ru": "Когти",
+          "en": "Talons"
+        },
         "description": {
           "ru": "Ваши когти — природное оружие: атака без оружия наносит рубящий урон 1d4 + Сила.",
           "en": "Your talons are natural weapons: an unarmed strike deals 1d4 + Strength slashing damage."
         }
       }
     ],
-    "languages": ["Common", "Auran"]
+    "languages": [
+      "Common",
+      "Auran"
+    ],
+    "hp_start": 1,
+    "hp_per_level": 0
   }
 }

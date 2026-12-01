@@ -1,8 +1,11 @@
 {
   "id": "bofa:species:kobold",
-  "version": 1,
+  "version": 2,
   "kind": "species",
-  "name": {"ru": "Кобольд", "en": "Kobold"},
+  "name": {
+    "ru": "Кобольд",
+    "en": "Kobold"
+  },
   "description": {
     "ru": "Мелкие и хитрые кобольды выживают стаей, пользуясь числом и ловушками.",
     "en": "Small and cunning, kobolds survive by pack, numbers and traps."
@@ -11,31 +14,52 @@
   "data": {
     "size": "small",
     "speed": 9,
-    "attribute_bonuses": {"dexterity": 2},
-    "senses": [{"id": "darkvision", "range": 18}],
+    "attribute_bonuses": {
+      "dexterity": 2
+    },
+    "senses": [
+      {
+        "id": "darkvision",
+        "range": 18
+      }
+    ],
     "features": [
       {
-        "name": {"ru": "Стайная тактика", "en": "Pack Tactics"},
+        "name": {
+          "ru": "Стайная тактика",
+          "en": "Pack Tactics"
+        },
         "description": {
           "ru": "Вы имеете преимущество на атаки, если союзник находится рядом с целью.",
           "en": "You have advantage on attacks when an ally is within 1 metre of the target."
         }
       },
       {
-        "name": {"ru": "Мольба и стенания", "en": "Grovel, Cower, and Beg"},
+        "name": {
+          "ru": "Мольба и стенания",
+          "en": "Grovel, Cower, and Beg"
+        },
         "description": {
           "ru": "Действием вы отвлекаете врагов, давая союзникам преимущество против них до конца вашего следующего хода (раз в короткий отдых).",
           "en": "As an action you distract enemies, granting allies advantage against them until the end of your next turn (once per short rest)."
         }
       },
       {
-        "name": {"ru": "Чувствительность к свету", "en": "Sunlight Sensitivity"},
+        "name": {
+          "ru": "Чувствительность к свету",
+          "en": "Sunlight Sensitivity"
+        },
         "description": {
           "ru": "На прямом солнечном свете вы имеете помеху на атаки и проверки восприятия, зависящие от зрения.",
           "en": "In direct sunlight you have disadvantage on attacks and on sight-based perception checks."
         }
       }
     ],
-    "languages": ["Common", "Draconic"]
+    "languages": [
+      "Common",
+      "Draconic"
+    ],
+    "hp_start": 0,
+    "hp_per_level": 0
   }
 }

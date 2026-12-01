@@ -1,8 +1,11 @@
 {
   "id": "bofa:species:half-orc",
-  "version": 1,
+  "version": 2,
   "kind": "species",
-  "name": {"ru": "Полуорк", "en": "Half-Orc"},
+  "name": {
+    "ru": "Полуорк",
+    "en": "Half-Orc"
+  },
   "description": {
     "ru": "Полуорки сочетают человеческую решимость с яростью орков, сражаясь до последнего.",
     "en": "Half-orcs combine human resolve with orc ferocity, fighting to the last."
@@ -11,24 +14,43 @@
   "data": {
     "size": "medium",
     "speed": 9,
-    "attribute_bonuses": {"strength": 2, "constitution": 1},
-    "senses": [{"id": "darkvision", "range": 18}],
+    "attribute_bonuses": {
+      "strength": 2,
+      "constitution": 1
+    },
+    "senses": [
+      {
+        "id": "darkvision",
+        "range": 18
+      }
+    ],
     "features": [
       {
-        "name": {"ru": "Несгибаемая выносливость", "en": "Relentless Endurance"},
+        "name": {
+          "ru": "Несгибаемая выносливость",
+          "en": "Relentless Endurance"
+        },
         "description": {
           "ru": "Когда вы падаете до 0 HP, но не умираете, вы можете один раз остаться с 1 HP до следующего долгого отдыха.",
           "en": "When reduced to 0 HP but not killed, you can once remain at 1 HP until your next long rest."
         }
       },
       {
-        "name": {"ru": "Жестокие атаки", "en": "Savage Attacks"},
+        "name": {
+          "ru": "Жестокие атаки",
+          "en": "Savage Attacks"
+        },
         "description": {
           "ru": "При критическом попадании оружием вы добавляете ещё один кубик урона оружия.",
           "en": "On a critical hit with a weapon, you roll one additional weapon damage die."
         }
       }
     ],
-    "languages": ["Common", "Orc"]
+    "languages": [
+      "Common",
+      "Orc"
+    ],
+    "hp_start": 2,
+    "hp_per_level": 1
   }
 }

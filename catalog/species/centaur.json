@@ -1,8 +1,11 @@
 {
   "id": "bofa:species:centaur",
-  "version": 1,
+  "version": 2,
   "kind": "species",
-  "name": {"ru": "Кентавр", "en": "Centaur"},
+  "name": {
+    "ru": "Кентавр",
+    "en": "Centaur"
+  },
   "description": {
     "ru": "Стремительные кентавры совмещают торс человека с телом лошади.",
     "en": "Swift centaurs combine a human torso with the body of a horse."
@@ -11,30 +14,47 @@
   "data": {
     "size": "medium",
     "speed": 12,
-    "attribute_bonuses": {"strength": 2, "wisdom": 1},
+    "attribute_bonuses": {
+      "strength": 2,
+      "wisdom": 1
+    },
     "features": [
       {
-        "name": {"ru": "Натиск", "en": "Charge"},
+        "name": {
+          "ru": "Натиск",
+          "en": "Charge"
+        },
         "description": {
           "ru": "Если вы переместились не менее 9 метров по прямой к цели и попали копытами, урон увеличивается на 2d6.",
           "en": "If you move at least 9 metres straight toward a target and hit with your hooves, the damage increases by 2d6."
         }
       },
       {
-        "name": {"ru": "Копыта", "en": "Hooves"},
+        "name": {
+          "ru": "Копыта",
+          "en": "Hooves"
+        },
         "description": {
           "ru": "Ваши копыта — природное оружие: атака без оружия наносит дробящий урон 1d6 + Сила.",
           "en": "Your hooves are natural weapons: an unarmed strike deals 1d6 + Strength bludgeoning damage."
         }
       },
       {
-        "name": {"ru": "Лошадиное сложение", "en": "Equine Build"},
+        "name": {
+          "ru": "Лошадиное сложение",
+          "en": "Equine Build"
+        },
         "description": {
           "ru": "При переноске веса вы считаетесь на один размер больше; лазание стоит вам в четыре раза больше перемещения.",
           "en": "For carrying capacity, you count as one size larger; climbing costs you four times as much movement."
         }
       }
     ],
-    "languages": ["Common", "Sylvan"]
+    "languages": [
+      "Common",
+      "Sylvan"
+    ],
+    "hp_start": 1,
+    "hp_per_level": 0
   }
 }

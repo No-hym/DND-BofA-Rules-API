@@ -1,8 +1,11 @@
 {
   "id": "bofa:species:elf",
-  "version": 1,
+  "version": 2,
   "kind": "species",
-  "name": {"ru": "Эльф", "en": "Elf"},
+  "name": {
+    "ru": "Эльф",
+    "en": "Elf"
+  },
   "description": {
     "ru": "Изящные и долгоживущие эльфы тонко чувствуют магию и искусны в стрельбе.",
     "en": "Graceful and long-lived, elves are attuned to magic and skilled with the bow."
@@ -11,30 +14,134 @@
   "data": {
     "size": "medium",
     "speed": 9,
-    "attribute_bonuses": {"dexterity": 2},
-    "senses": [{"id": "darkvision", "range": 18}],
-    "proficiencies": [{"type": "skill", "id": "perception"}],
+    "attribute_bonuses": {
+      "dexterity": 2
+    },
+    "senses": [
+      {
+        "id": "darkvision",
+        "range": 18
+      }
+    ],
+    "proficiencies": [
+      {
+        "type": "skill",
+        "id": "perception"
+      }
+    ],
     "features": [
       {
-        "name": {"ru": "Наследие фей", "en": "Fey Ancestry"},
+        "name": {
+          "ru": "Наследие фей",
+          "en": "Fey Ancestry"
+        },
         "description": {
           "ru": "Вы имеете преимущество на спасброски против очарования, и магия не может усыпить вас.",
           "en": "You have advantage on saving throws against being charmed, and magic cannot put you to sleep."
         }
       },
       {
-        "name": {"ru": "Транс", "en": "Trance"},
+        "name": {
+          "ru": "Транс",
+          "en": "Trance"
+        },
         "description": {
           "ru": "Вместо сна вы медитируете четыре часа и получаете полноценный отдых.",
           "en": "Instead of sleeping, you meditate for four hours and gain the benefits of a full rest."
         }
       }
     ],
-    "languages": ["Common", "Elvish"],
+    "languages": [
+      "Common",
+      "Elvish"
+    ],
     "subspecies": [
-      {"slug": "high-elf", "name": {"ru": "Высший эльф", "en": "High Elf"}, "description": {"ru": "Учёный и утончённый эльф.", "en": "A learned and refined elf."}, "attribute_bonuses": {"intelligence": 1}, "features": [{"name": {"ru": "Заговор", "en": "Cantrip"}, "description": {"ru": "Вы знаете один заговор волшебника.", "en": "You know one wizard cantrip."}}]},
-      {"slug": "wood-elf", "name": {"ru": "Лесной эльф", "en": "Wood Elf"}, "description": {"ru": "Быстрый эльф, живущий в лесах.", "en": "A swift elf of the woodlands."}, "attribute_bonuses": {"wisdom": 1}, "features": [{"name": {"ru": "Маскировка в дикой природе", "en": "Mask of the Wild"}, "description": {"ru": "Вы можете скрываться при лёгкой естественной заслонённости.", "en": "You can hide even when only lightly obscured by nature."}}]},
-      {"slug": "dark-elf", "name": {"ru": "Тёмный эльф", "en": "Dark Elf"}, "description": {"ru": "Подземный эльф-дроу.", "en": "A subterranean drow elf."}, "attribute_bonuses": {"charisma": 1}, "senses": [{"id": "darkvision", "range": 36}], "features": [{"name": {"ru": "Магия дроу", "en": "Drow Magic"}, "description": {"ru": "Вы знаете заговор «Пляшущие огоньки», а позже — «Тьму» и «Волшебное пламя».", "en": "You know the Dancing Lights cantrip and later Darkness and Faerie Fire."}}]}
-    ]
+      {
+        "slug": "high-elf",
+        "name": {
+          "ru": "Высший эльф",
+          "en": "High Elf"
+        },
+        "description": {
+          "ru": "Учёный и утончённый эльф.",
+          "en": "A learned and refined elf."
+        },
+        "attribute_bonuses": {
+          "intelligence": 1
+        },
+        "features": [
+          {
+            "name": {
+              "ru": "Заговор",
+              "en": "Cantrip"
+            },
+            "description": {
+              "ru": "Вы знаете один заговор волшебника.",
+              "en": "You know one wizard cantrip."
+            }
+          }
+        ]
+      },
+      {
+        "slug": "wood-elf",
+        "name": {
+          "ru": "Лесной эльф",
+          "en": "Wood Elf"
+        },
+        "description": {
+          "ru": "Быстрый эльф, живущий в лесах.",
+          "en": "A swift elf of the woodlands."
+        },
+        "attribute_bonuses": {
+          "wisdom": 1
+        },
+        "features": [
+          {
+            "name": {
+              "ru": "Маскировка в дикой природе",
+              "en": "Mask of the Wild"
+            },
+            "description": {
+              "ru": "Вы можете скрываться при лёгкой естественной заслонённости.",
+              "en": "You can hide even when only lightly obscured by nature."
+            }
+          }
+        ]
+      },
+      {
+        "slug": "dark-elf",
+        "name": {
+          "ru": "Тёмный эльф",
+          "en": "Dark Elf"
+        },
+        "description": {
+          "ru": "Подземный эльф-дроу.",
+          "en": "A subterranean drow elf."
+        },
+        "attribute_bonuses": {
+          "charisma": 1
+        },
+        "senses": [
+          {
+            "id": "darkvision",
+            "range": 36
+          }
+        ],
+        "features": [
+          {
+            "name": {
+              "ru": "Магия дроу",
+              "en": "Drow Magic"
+            },
+            "description": {
+              "ru": "Вы знаете заговор «Пляшущие огоньки», а позже — «Тьму» и «Волшебное пламя».",
+              "en": "You know the Dancing Lights cantrip and later Darkness and Faerie Fire."
+            }
+          }
+        ]
+      }
+    ],
+    "hp_start": 1,
+    "hp_per_level": 0
   }
 }

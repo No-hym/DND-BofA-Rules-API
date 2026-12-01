@@ -1,8 +1,11 @@
 {
   "id": "bofa:species:goblin",
-  "version": 1,
+  "version": 2,
   "kind": "species",
-  "name": {"ru": "Гоблин", "en": "Goblin"},
+  "name": {
+    "ru": "Гоблин",
+    "en": "Goblin"
+  },
   "description": {
     "ru": "Юркие и злобные гоблины выживают хитростью и быстротой.",
     "en": "Nimble and cunning, goblins survive by wit and speed."
@@ -11,24 +14,43 @@
   "data": {
     "size": "small",
     "speed": 9,
-    "attribute_bonuses": {"dexterity": 2, "constitution": 1},
-    "senses": [{"id": "darkvision", "range": 18}],
+    "attribute_bonuses": {
+      "dexterity": 2,
+      "constitution": 1
+    },
+    "senses": [
+      {
+        "id": "darkvision",
+        "range": 18
+      }
+    ],
     "features": [
       {
-        "name": {"ru": "Проворный побег", "en": "Nimble Escape"},
+        "name": {
+          "ru": "Проворный побег",
+          "en": "Nimble Escape"
+        },
         "description": {
           "ru": "Вы можете дополнительным действием выполнить Отход или Скрытность.",
           "en": "You can take the Disengage or Hide action as a bonus action."
         }
       },
       {
-        "name": {"ru": "Ярость малых", "en": "Fury of the Small"},
+        "name": {
+          "ru": "Ярость малых",
+          "en": "Fury of the Small"
+        },
         "description": {
           "ru": "При попадании по существу, которое больше вас, вы можете добавить к урону ваш уровень (раз в короткий отдых).",
           "en": "When you hit a creature larger than you, you can add your level to the damage (once per short rest)."
         }
       }
     ],
-    "languages": ["Common", "Goblin"]
+    "languages": [
+      "Common",
+      "Goblin"
+    ],
+    "hp_start": 0,
+    "hp_per_level": 0
   }
 }

@@ -1,8 +1,11 @@
 {
   "id": "bofa:species:kenku",
-  "version": 1,
+  "version": 2,
   "kind": "species",
-  "name": {"ru": "Кенку", "en": "Kenku"},
+  "name": {
+    "ru": "Кенку",
+    "en": "Kenku"
+  },
   "description": {
     "ru": "Вороноподобные кенку — прирождённые подражатели и умелые ремесленники.",
     "en": "Raven-like kenku are born mimics and skilled craftsfolk."
@@ -11,23 +14,37 @@
   "data": {
     "size": "medium",
     "speed": 9,
-    "attribute_bonuses": {"dexterity": 2, "wisdom": 1},
+    "attribute_bonuses": {
+      "dexterity": 2,
+      "wisdom": 1
+    },
     "features": [
       {
-        "name": {"ru": "Подражание", "en": "Mimicry"},
+        "name": {
+          "ru": "Подражание",
+          "en": "Mimicry"
+        },
         "description": {
           "ru": "Вы можете безупречно воспроизводить услышанные звуки и голоса.",
           "en": "You can perfectly reproduce sounds and voices you have heard."
         }
       },
       {
-        "name": {"ru": "Искусная подделка", "en": "Expert Forgery"},
+        "name": {
+          "ru": "Искусная подделка",
+          "en": "Expert Forgery"
+        },
         "description": {
           "ru": "Вы можете копировать почерк и документы других; вы имеете преимущество на проверки создания подделок.",
           "en": "You can duplicate another's handwriting and documents; you have advantage on checks to produce forgeries."
         }
       }
     ],
-    "languages": ["Common", "Auran"]
+    "languages": [
+      "Common",
+      "Auran"
+    ],
+    "hp_start": 1,
+    "hp_per_level": 0
   }
 }

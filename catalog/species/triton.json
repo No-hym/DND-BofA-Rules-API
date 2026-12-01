@@ -1,8 +1,11 @@
 {
   "id": "bofa:species:triton",
-  "version": 1,
+  "version": 2,
   "kind": "species",
-  "name": {"ru": "Тритон", "en": "Triton"},
+  "name": {
+    "ru": "Тритон",
+    "en": "Triton"
+  },
   "description": {
     "ru": "Стражи океанских глубин, тритоны — амфибийные воины и защитники морей.",
     "en": "Guardians of the deep, tritons are amphibious warriors and protectors of the seas."
@@ -11,29 +14,91 @@
   "data": {
     "size": "medium",
     "speed": 9,
-    "attribute_bonuses": {"strength": 1, "constitution": 1, "charisma": 1},
-    "senses": [{"id": "darkvision", "range": 18}],
+    "attribute_bonuses": {
+      "strength": 1,
+      "constitution": 1,
+      "charisma": 1
+    },
+    "senses": [
+      {
+        "id": "darkvision",
+        "range": 18
+      }
+    ],
     "features": [
       {
-        "name": {"ru": "Амфибия", "en": "Amphibious"},
+        "name": {
+          "ru": "Амфибия",
+          "en": "Amphibious"
+        },
         "description": {
           "ru": "Вы можете дышать воздухом и водой, и у вас есть скорость плавания 9 метров.",
           "en": "You can breathe air and water, and you have a swimming speed of 9 metres."
         }
       },
       {
-        "name": {"ru": "Врождённая магия", "en": "Innate Magic"},
+        "name": {
+          "ru": "Врождённая магия",
+          "en": "Innate Magic"
+        },
         "description": {
           "ru": "Вы можете применить «Туманное облако», «Порыв ветра» и «Стену воды» по одному разу в долгий отдых.",
           "en": "You can cast Fog Cloud, Gust of Wind and Wall of Water once each per long rest."
         }
       }
     ],
-    "languages": ["Common", "Primordial"],
+    "languages": [
+      "Common",
+      "Primordial"
+    ],
     "development": [
-      {"level": 1, "features": [{"name": {"ru": "Туманное облако", "en": "Fog Cloud"}, "description": {"ru": "Вы можете применить «Туманное облако».", "en": "You can cast Fog Cloud."}}]},
-      {"level": 3, "features": [{"name": {"ru": "Порыв ветра", "en": "Gust of Wind"}, "description": {"ru": "Вы можете применить «Порыв ветра».", "en": "You can cast Gust of Wind."}}]},
-      {"level": 5, "features": [{"name": {"ru": "Стена воды", "en": "Wall of Water"}, "description": {"ru": "Вы можете применить «Стену воды».", "en": "You can cast Wall of Water."}}]}
-    ]
+      {
+        "level": 1,
+        "features": [
+          {
+            "name": {
+              "ru": "Туманное облако",
+              "en": "Fog Cloud"
+            },
+            "description": {
+              "ru": "Вы можете применить «Туманное облако».",
+              "en": "You can cast Fog Cloud."
+            }
+          }
+        ]
+      },
+      {
+        "level": 3,
+        "features": [
+          {
+            "name": {
+              "ru": "Порыв ветра",
+              "en": "Gust of Wind"
+            },
+            "description": {
+              "ru": "Вы можете применить «Порыв ветра».",
+              "en": "You can cast Gust of Wind."
+            }
+          }
+        ]
+      },
+      {
+        "level": 5,
+        "features": [
+          {
+            "name": {
+              "ru": "Стена воды",
+              "en": "Wall of Water"
+            },
+            "description": {
+              "ru": "Вы можете применить «Стену воды».",
+              "en": "You can cast Wall of Water."
+            }
+          }
+        ]
+      }
+    ],
+    "hp_start": 1,
+    "hp_per_level": 0
   }
 }
