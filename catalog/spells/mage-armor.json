@@ -1,0 +1,16 @@
+{
+  "id": "bofa:spell:mage-armor",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Магический доспех", "en": "Mage Armor"},
+  "description": {"ru": "Невидимая защита обволакивает ваше тело.", "en": "An invisible ward wraps your body."},
+  "references": [],
+  "data": {
+    "level": 1,
+    "school": "abjuration",
+    "type": "protection",
+    "class_ids": ["bofa:class:wizard", "bofa:class:sorcerer"],
+    "action": {"type": "action", "cost": 1, "target": {"kind": "self"}, "duration": {"unit": "hours", "amount": 8}},
+    "components": {"verbal": true, "somatic": true}
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "bofa:spell:ray-of-frost",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Луч холода", "en": "Ray of Frost"},
+  "description": {"ru": "Ледяной луч замедляет и ранит цель.", "en": "A frigid beam that harms and slows a target."},
+  "references": [],
+  "data": {
+    "level": 0,
+    "school": "evocation",
+    "type": "damage",
+    "class_ids": ["bofa:class:wizard", "bofa:class:sorcerer"],
+    "action": {
+      "type": "action", "cost": 1,
+      "target": {"kind": "creature", "range": 18},
+      "attack": {},
+      "damage": [{"id": "cold", "dice_count": 1, "dice_size": 8, "damage_type": "cold"}]
+    },
+    "components": {"verbal": true, "somatic": true}
+  }
+}

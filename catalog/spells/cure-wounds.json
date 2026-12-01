@@ -1,0 +1,20 @@
+{
+  "id": "bofa:spell:cure-wounds",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Лечение ран", "en": "Cure Wounds"},
+  "description": {"ru": "Вы касаетесь существа и восстанавливаете ему здоровье.", "en": "You touch a creature and restore its hit points."},
+  "references": [],
+  "data": {
+    "level": 1,
+    "school": "evocation",
+    "type": "healing",
+    "class_ids": ["bofa:class:cleric", "bofa:class:druid", "bofa:class:bard", "bofa:class:paladin"],
+    "action": {
+      "type": "action", "cost": 1,
+      "target": {"kind": "creature", "range": 1.5},
+      "healing": [{"dice_count": 1, "dice_size": 8}]
+    },
+    "components": {"verbal": true, "somatic": true}
+  }
+}

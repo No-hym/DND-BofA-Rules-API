@@ -1,0 +1,16 @@
+{
+  "id": "bofa:spell:shield",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Щит", "en": "Shield"},
+  "description": {"ru": "Магический барьер отражает атаку.", "en": "A magical barrier deflects an attack."},
+  "references": [],
+  "data": {
+    "level": 1,
+    "school": "abjuration",
+    "type": "protection",
+    "class_ids": ["bofa:class:wizard", "bofa:class:sorcerer"],
+    "action": {"type": "reaction", "cost": 1, "target": {"kind": "self"}, "duration": {"unit": "rounds", "amount": 1}},
+    "components": {"verbal": true, "somatic": true}
+  }
+}
