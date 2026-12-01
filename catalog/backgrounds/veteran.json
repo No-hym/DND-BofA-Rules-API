@@ -1,0 +1,21 @@
+{
+  "id": "bofa:background:veteran",
+  "version": 1,
+  "kind": "background",
+  "name": {"ru": "Ветеран", "en": "Veteran"},
+  "description": {"ru": "Вы пережили войну и вышли из неё закалённым и осторожным.", "en": "You survived a war and came out hardened and wary."},
+  "references": [],
+  "data": {
+    "group": "military",
+    "attribute_bonuses": {"constitution": 1},
+    "proficiencies": [
+      {"type": "skill", "id": "athletics"},
+      {"type": "skill", "id": "survival"}
+    ],
+    "starting_currency": {"amounts": {"gold": 10}},
+    "features": [
+      {"name": {"ru": "Закалённый в боях", "en": "Battle-Hardened"},
+       "description": {"ru": "Вы сохраняете хладнокровие в бою и умеете распознавать тактику противника.", "en": "You keep your nerve in battle and can read an enemy's tactics."}}
+    ]
+  }
+}

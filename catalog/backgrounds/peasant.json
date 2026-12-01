@@ -1,0 +1,21 @@
+{
+  "id": "bofa:background:peasant",
+  "version": 1,
+  "kind": "background",
+  "name": {"ru": "Крестьянин", "en": "Peasant"},
+  "description": {"ru": "Вы трудились на земле, знакомая с тяжёлой работой и сменой сезонов.", "en": "You worked the land, familiar with hard labour and the turning seasons."},
+  "references": [],
+  "data": {
+    "group": "commoner",
+    "attribute_bonuses": {"constitution": 1},
+    "proficiencies": [
+      {"type": "skill", "id": "animal_handling"},
+      {"type": "skill", "id": "survival"}
+    ],
+    "starting_currency": {"amounts": {"gold": 5}},
+    "features": [
+      {"name": {"ru": "Крестьянская закалка", "en": "Farm Labour"},
+       "description": {"ru": "Вы выносливы к тяжёлой работе и знаете сельский быт.", "en": "You are hardened to hard labour and know rural life."}}
+    ]
+  }
+}

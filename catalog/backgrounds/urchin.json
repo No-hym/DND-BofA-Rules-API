@@ -1,0 +1,21 @@
+{
+  "id": "bofa:background:urchin",
+  "version": 1,
+  "kind": "background",
+  "name": {"ru": "Беспризорник", "en": "Urchin"},
+  "description": {"ru": "Вы выросли на улицах, зная городские закоулки и голод.", "en": "You grew up on the streets, knowing the city's back alleys and hunger."},
+  "references": [],
+  "data": {
+    "group": "commoner",
+    "attribute_bonuses": {"dexterity": 1},
+    "proficiencies": [
+      {"type": "skill", "id": "sleight_of_hand"},
+      {"type": "skill", "id": "stealth"}
+    ],
+    "starting_currency": {"amounts": {"gold": 10}},
+    "features": [
+      {"name": {"ru": "Городские тайны", "en": "City Secrets"},
+       "description": {"ru": "Вы знаете короткие пути и проходы через город, которые другие не видят.", "en": "You know shortcuts and passages through the city that others miss."}}
+    ]
+  }
+}

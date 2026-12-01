@@ -1,0 +1,21 @@
+{
+  "id": "bofa:background:healer",
+  "version": 1,
+  "kind": "background",
+  "name": {"ru": "Лекарь", "en": "Healer"},
+  "description": {"ru": "Вы врачевали раны и болезни, облегчая чужие страдания.", "en": "You treated wounds and sickness, easing the suffering of others."},
+  "references": [],
+  "data": {
+    "group": "craft",
+    "attribute_bonuses": {"wisdom": 1},
+    "proficiencies": [
+      {"type": "skill", "id": "medicine"},
+      {"type": "skill", "id": "insight"}
+    ],
+    "starting_currency": {"amounts": {"gold": 15}},
+    "features": [
+      {"name": {"ru": "Врачебная практика", "en": "Medical Practice"},
+       "description": {"ru": "Вы распознаёте болезни и яды и умеете оказывать первую помощь.", "en": "You recognise diseases and poisons and can provide first aid."}}
+    ]
+  }
+}

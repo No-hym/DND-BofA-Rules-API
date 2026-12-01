@@ -1,0 +1,21 @@
+{
+  "id": "bofa:background:pilgrim",
+  "version": 1,
+  "kind": "background",
+  "name": {"ru": "Паломник", "en": "Pilgrim"},
+  "description": {"ru": "Вы ходили к святым местам, полагаясь на милосердие путников.", "en": "You journeyed to holy sites, relying on the mercy of fellow travellers."},
+  "references": [],
+  "data": {
+    "group": "religious",
+    "attribute_bonuses": {"wisdom": 1},
+    "proficiencies": [
+      {"type": "skill", "id": "religion"},
+      {"type": "skill", "id": "survival"}
+    ],
+    "starting_currency": {"amounts": {"gold": 5}},
+    "features": [
+      {"name": {"ru": "Благословенный странник", "en": "Blessed Traveller"},
+       "description": {"ru": "Храмы и верующие охотно дают вам кров и пищу в дороге.", "en": "Temples and the faithful gladly give you food and shelter on the road."}}
+    ]
+  }
+}

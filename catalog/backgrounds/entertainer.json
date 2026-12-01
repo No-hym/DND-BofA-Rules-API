@@ -1,0 +1,22 @@
+{
+  "id": "bofa:background:entertainer",
+  "version": 1,
+  "kind": "background",
+  "name": {"ru": "Артист", "en": "Entertainer"},
+  "description": {"ru": "Вы живёте выступлениями, увлекая публику музыкой, танцем и словом.", "en": "You live by performing, captivating audiences with music, dance and word."},
+  "references": [],
+  "data": {
+    "group": "social",
+    "attribute_bonuses": {"charisma": 1},
+    "proficiencies": [
+      {"type": "skill", "id": "acrobatics"},
+      {"type": "skill", "id": "performance"},
+      {"type": "tool", "category": "musical"}
+    ],
+    "starting_currency": {"amounts": {"gold": 15}},
+    "features": [
+      {"name": {"ru": "По многочисленным просьбам", "en": "By Popular Demand"},
+       "description": {"ru": "Выступления дают вам бесплатное жильё и еду в знакомых заведениях.", "en": "Performances earn you free lodging and meals at familiar venues."}}
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "bofa:background:smuggler",
+  "version": 1,
+  "kind": "background",
+  "name": {"ru": "Контрабандист", "en": "Smuggler"},
+  "description": {"ru": "Вы перевозили запретные грузы тайными путями мимо стражников и таможен.", "en": "You moved forbidden goods along secret routes past guards and customs."},
+  "references": [],
+  "data": {
+    "group": "criminal",
+    "attribute_bonuses": {"dexterity": 1},
+    "proficiencies": [
+      {"type": "skill", "id": "deception"},
+      {"type": "skill", "id": "stealth"}
+    ],
+    "starting_currency": {"amounts": {"gold": 15}},
+    "features": [
+      {"name": {"ru": "Тайные маршруты", "en": "Hidden Routes"},
+       "description": {"ru": "Вы знаете тайные тропы, лазейки и места, где не задают вопросов.", "en": "You know secret paths, loopholes and places where no questions are asked."}}
+    ]
+  }
+}

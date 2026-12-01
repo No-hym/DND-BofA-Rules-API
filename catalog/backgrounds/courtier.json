@@ -1,0 +1,21 @@
+{
+  "id": "bofa:background:courtier",
+  "version": 1,
+  "kind": "background",
+  "name": {"ru": "Придворный", "en": "Courtier"},
+  "description": {"ru": "Вы вращались при дворе, среди интриг, этикета и борьбы за влияние.", "en": "You moved in court, amid intrigue, etiquette and the struggle for influence."},
+  "references": [],
+  "data": {
+    "group": "social",
+    "attribute_bonuses": {"charisma": 1},
+    "proficiencies": [
+      {"type": "skill", "id": "insight"},
+      {"type": "skill", "id": "persuasion"}
+    ],
+    "starting_currency": {"amounts": {"gold": 20}},
+    "features": [
+      {"name": {"ru": "Придворный этикет", "en": "Court Etiquette"},
+       "description": {"ru": "Вы знаете правила двора и умеете читать расстановку сил.", "en": "You know court protocol and can read the balance of power."}}
+    ]
+  }
+}

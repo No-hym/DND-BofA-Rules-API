@@ -1,0 +1,21 @@
+{
+  "id": "bofa:background:hunter",
+  "version": 1,
+  "kind": "background",
+  "name": {"ru": "Охотник", "en": "Hunter"},
+  "description": {"ru": "Вы добывали дичь в лесах, читая следы и звериные повадки.", "en": "You hunted game in the wilds, reading tracks and animal habits."},
+  "references": [],
+  "data": {
+    "group": "traveler",
+    "attribute_bonuses": {"wisdom": 1},
+    "proficiencies": [
+      {"type": "skill", "id": "survival"},
+      {"type": "skill", "id": "perception"}
+    ],
+    "starting_currency": {"amounts": {"gold": 10}},
+    "features": [
+      {"name": {"ru": "Проводник по дикой природе", "en": "Wilderness Guide"},
+       "description": {"ru": "Вы умеете выслеживать добычу и находить путь в глуши.", "en": "You can track prey and find your way through the wilderness."}}
+    ]
+  }
+}

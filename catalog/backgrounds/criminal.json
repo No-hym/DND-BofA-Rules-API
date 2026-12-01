@@ -1,0 +1,21 @@
+{
+  "id": "bofa:background:criminal",
+  "version": 1,
+  "kind": "background",
+  "name": {"ru": "Преступник", "en": "Criminal"},
+  "description": {"ru": "Вы жили по ту сторону закона и имеете связи в преступном мире.", "en": "You lived on the wrong side of the law and have contacts in the underworld."},
+  "references": [],
+  "data": {
+    "group": "criminal",
+    "attribute_bonuses": {"dexterity": 1},
+    "proficiencies": [
+      {"type": "skill", "id": "deception"},
+      {"type": "skill", "id": "stealth"}
+    ],
+    "starting_currency": {"amounts": {"gold": 15}},
+    "features": [
+      {"name": {"ru": "Преступный контакт", "en": "Criminal Contact"},
+       "description": {"ru": "У вас есть надёжный связной в преступной сети, передающий вести и задания.", "en": "You have a reliable contact in a criminal network who relays news and jobs."}}
+    ]
+  }
+}
