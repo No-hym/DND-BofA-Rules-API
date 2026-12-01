@@ -1,0 +1,25 @@
+{
+  "id": "bofa:creature:hobgoblin",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Хобгоблин", "en": "Hobgoblin"},
+  "description": {"ru": "Дисциплинированный воин-гуманоид.", "en": "A disciplined martial humanoid."},
+  "references": [],
+  "data": {
+    "type": "humanoid",
+    "size": "medium",
+    "threat": 0,
+    "model": "simple",
+    "max_hp": 11,
+    "ac": {"base": 18},
+    "attributes": {"strength": 13, "dexterity": 12, "constitution": 12, "intelligence": 10, "wisdom": 10, "charisma": 9},
+    "speed": 9,
+    "senses": [{"id": "darkvision", "range": 18}],
+    "languages": ["Common", "Goblin"],
+    "actions": [
+      {"name": {"ru": "Длинный меч", "en": "Longsword"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "slash", "dice_count": 1, "dice_size": 8, "damage_type": "slashing", "scaling_attribute": "strength"}]},
+      {"name": {"ru": "Длинный лук", "en": "Longbow"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 45}, "attack": {"attribute": "dexterity"}, "damage": [{"id": "pierce", "dice_count": 1, "dice_size": 8, "damage_type": "piercing", "scaling_attribute": "dexterity"}]}
+    ],
+    "recommended_xp": 50
+  }
+}
