@@ -1,9 +1,15 @@
 {
   "id": "bofa:creature:orc",
-  "version": 1,
+  "version": 2,
   "kind": "creature",
-  "name": {"ru": "Орк", "en": "Orc"},
-  "description": {"ru": "Свирепый воин, атакующий с грубой силой.", "en": "A ferocious warrior that attacks with brute force."},
+  "name": {
+    "ru": "Орк",
+    "en": "Orc"
+  },
+  "description": {
+    "ru": "Свирепый воин, атакующий с грубой силой.",
+    "en": "A ferocious warrior that attacks with brute force."
+  },
   "references": [],
   "data": {
     "type": "humanoid",
@@ -11,15 +17,79 @@
     "threat": 0,
     "model": "simple",
     "max_hp": 15,
-    "ac": {"base": 13},
-    "attributes": {"strength": 16, "dexterity": 12, "constitution": 16, "intelligence": 7, "wisdom": 11, "charisma": 10},
+    "ac": {
+      "base": 13
+    },
+    "attributes": {
+      "strength": 16,
+      "dexterity": 12,
+      "constitution": 16,
+      "intelligence": 7,
+      "wisdom": 11,
+      "charisma": 10
+    },
     "speed": 9,
-    "senses": [{"id": "darkvision", "range": 18}],
-    "languages": ["Common", "Orc"],
-    "actions": [
-      {"name": {"ru": "Двуручный топор", "en": "Greataxe"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "slash", "dice_count": 1, "dice_size": 12, "damage_type": "slashing", "scaling_attribute": "strength"}]},
-      {"name": {"ru": "Метательное копьё", "en": "Javelin"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 9}, "attack": {"attribute": "strength"}, "damage": [{"id": "pierce", "dice_count": 1, "dice_size": 6, "damage_type": "piercing", "scaling_attribute": "strength"}]}
+    "senses": [
+      {
+        "id": "darkvision",
+        "range": 18
+      }
     ],
-    "recommended_xp": 50
+    "languages": [
+      "Common",
+      "Orc"
+    ],
+    "actions": [
+      {
+        "name": {
+          "ru": "Двуручный топор",
+          "en": "Greataxe"
+        },
+        "type": "action",
+        "cost": 1,
+        "target": {
+          "kind": "creature",
+          "range": 1.5
+        },
+        "attack": {
+          "attribute": "strength"
+        },
+        "damage": [
+          {
+            "id": "slash",
+            "dice_count": 1,
+            "dice_size": 12,
+            "damage_type": "slashing",
+            "scaling_attribute": "strength"
+          }
+        ]
+      },
+      {
+        "name": {
+          "ru": "Метательное копьё",
+          "en": "Javelin"
+        },
+        "type": "action",
+        "cost": 1,
+        "target": {
+          "kind": "creature",
+          "range": 9
+        },
+        "attack": {
+          "attribute": "strength"
+        },
+        "damage": [
+          {
+            "id": "pierce",
+            "dice_count": 1,
+            "dice_size": 6,
+            "damage_type": "piercing",
+            "scaling_attribute": "strength"
+          }
+        ]
+      }
+    ],
+    "recommended_xp": 50,
+    "initiative_bonus": 0
   }
 }

@@ -1,9 +1,15 @@
 {
   "id": "bofa:creature:fire-elemental",
-  "version": 1,
+  "version": 2,
   "kind": "creature",
-  "name": {"ru": "Элементаль огня", "en": "Fire Elemental"},
-  "description": {"ru": "Живой вихрь пламени.", "en": "A living whirlwind of flame."},
+  "name": {
+    "ru": "Элементаль огня",
+    "en": "Fire Elemental"
+  },
+  "description": {
+    "ru": "Живой вихрь пламени.",
+    "en": "A living whirlwind of flame."
+  },
   "references": [],
   "data": {
     "type": "elemental",
@@ -11,14 +17,57 @@
     "threat": 3,
     "model": "simple",
     "max_hp": 102,
-    "ac": {"base": 13},
-    "attributes": {"strength": 10, "dexterity": 17, "constitution": 16, "intelligence": 6, "wisdom": 10, "charisma": 7},
+    "ac": {
+      "base": 13
+    },
+    "attributes": {
+      "strength": 10,
+      "dexterity": 17,
+      "constitution": 16,
+      "intelligence": 6,
+      "wisdom": 10,
+      "charisma": 7
+    },
     "speed": 15,
-    "immunities": {"damage_types": ["fire", "poison"], "conditions": ["poisoned"]},
-    "languages": ["Primordial"],
-    "actions": [
-      {"name": {"ru": "Огненное касание", "en": "Fire Touch"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "dexterity"}, "damage": [{"id": "fire", "dice_count": 2, "dice_size": 6, "damage_type": "fire", "scaling_attribute": "dexterity"}]}
+    "immunities": {
+      "damage_types": [
+        "fire",
+        "poison"
+      ],
+      "conditions": [
+        "poisoned"
+      ]
+    },
+    "languages": [
+      "Primordial"
     ],
-    "recommended_xp": 200
+    "actions": [
+      {
+        "name": {
+          "ru": "Огненное касание",
+          "en": "Fire Touch"
+        },
+        "type": "action",
+        "cost": 1,
+        "target": {
+          "kind": "creature",
+          "range": 1.5
+        },
+        "attack": {
+          "attribute": "dexterity"
+        },
+        "damage": [
+          {
+            "id": "fire",
+            "dice_count": 2,
+            "dice_size": 6,
+            "damage_type": "fire",
+            "scaling_attribute": "dexterity"
+          }
+        ]
+      }
+    ],
+    "recommended_xp": 200,
+    "initiative_bonus": 1
   }
 }

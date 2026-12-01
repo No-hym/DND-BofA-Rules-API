@@ -1,9 +1,15 @@
 {
   "id": "bofa:creature:satyr",
-  "version": 1,
+  "version": 2,
   "kind": "creature",
-  "name": {"ru": "Сатир", "en": "Satyr"},
-  "description": {"ru": "Весёлый фей с козлиными ногами и рогами.", "en": "A merry fey with goat legs and horns."},
+  "name": {
+    "ru": "Сатир",
+    "en": "Satyr"
+  },
+  "description": {
+    "ru": "Весёлый фей с козлиными ногами и рогами.",
+    "en": "A merry fey with goat legs and horns."
+  },
   "references": [],
   "data": {
     "type": "fey",
@@ -11,13 +17,49 @@
     "threat": 0,
     "model": "simple",
     "max_hp": 31,
-    "ac": {"base": 14},
-    "attributes": {"strength": 12, "dexterity": 16, "constitution": 11, "intelligence": 12, "wisdom": 10, "charisma": 14},
+    "ac": {
+      "base": 14
+    },
+    "attributes": {
+      "strength": 12,
+      "dexterity": 16,
+      "constitution": 11,
+      "intelligence": 12,
+      "wisdom": 10,
+      "charisma": 14
+    },
     "speed": 12,
-    "languages": ["Sylvan", "Common"],
-    "actions": [
-      {"name": {"ru": "Таран", "en": "Ram"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "dexterity"}, "damage": [{"id": "bash", "dice_count": 2, "dice_size": 6, "damage_type": "bludgeoning", "scaling_attribute": "dexterity"}]}
+    "languages": [
+      "Sylvan",
+      "Common"
     ],
-    "recommended_xp": 50
+    "actions": [
+      {
+        "name": {
+          "ru": "Таран",
+          "en": "Ram"
+        },
+        "type": "action",
+        "cost": 1,
+        "target": {
+          "kind": "creature",
+          "range": 1.5
+        },
+        "attack": {
+          "attribute": "dexterity"
+        },
+        "damage": [
+          {
+            "id": "bash",
+            "dice_count": 2,
+            "dice_size": 6,
+            "damage_type": "bludgeoning",
+            "scaling_attribute": "dexterity"
+          }
+        ]
+      }
+    ],
+    "recommended_xp": 50,
+    "initiative_bonus": 1
   }
 }

@@ -23,6 +23,7 @@
             "skills": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/proficiency"}},
             "saving_throws": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/proficiency"}},
             "speed": {"type": "number", "minimum": 0},
+            "initiative_bonus": {"type": "integer"},
             "action_counts": {"$ref": "#/$defs/action_counts"},
             "actions": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/action"}},
             "action_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/id"}},

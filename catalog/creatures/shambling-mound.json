@@ -1,9 +1,15 @@
 {
   "id": "bofa:creature:shambling-mound",
-  "version": 1,
+  "version": 2,
   "kind": "creature",
-  "name": {"ru": "Бредущая насыпь", "en": "Shambling Mound"},
-  "description": {"ru": "Груда ожившей растительности, питающаяся молнией.", "en": "A heap of animated vegetation that feeds on lightning."},
+  "name": {
+    "ru": "Бредущая насыпь",
+    "en": "Shambling Mound"
+  },
+  "description": {
+    "ru": "Груда ожившей растительности, питающаяся молнией.",
+    "en": "A heap of animated vegetation that feeds on lightning."
+  },
   "references": [],
   "data": {
     "type": "plant",
@@ -11,15 +17,58 @@
     "threat": 3,
     "model": "simple",
     "max_hp": 136,
-    "ac": {"base": 15},
-    "attributes": {"strength": 18, "dexterity": 8, "constitution": 16, "intelligence": 5, "wisdom": 10, "charisma": 5},
+    "ac": {
+      "base": 15
+    },
+    "attributes": {
+      "strength": 18,
+      "dexterity": 8,
+      "constitution": 16,
+      "intelligence": 5,
+      "wisdom": 10,
+      "charisma": 5
+    },
     "speed": 6,
-    "resistances": {"damage_types": ["fire", "cold"]},
-    "immunities": {"conditions": ["blinded", "deafened"]},
+    "resistances": {
+      "damage_types": [
+        "fire",
+        "cold"
+      ]
+    },
+    "immunities": {
+      "conditions": [
+        "blinded",
+        "deafened"
+      ]
+    },
     "languages": [],
     "actions": [
-      {"name": {"ru": "Удар", "en": "Slam"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "bash", "dice_count": 2, "dice_size": 8, "damage_type": "bludgeoning", "scaling_attribute": "strength"}]}
+      {
+        "name": {
+          "ru": "Удар",
+          "en": "Slam"
+        },
+        "type": "action",
+        "cost": 1,
+        "target": {
+          "kind": "creature",
+          "range": 1.5
+        },
+        "attack": {
+          "attribute": "strength"
+        },
+        "damage": [
+          {
+            "id": "bash",
+            "dice_count": 2,
+            "dice_size": 8,
+            "damage_type": "bludgeoning",
+            "scaling_attribute": "strength"
+          }
+        ]
+      }
     ],
-    "recommended_xp": 200
+    "recommended_xp": 200,
+    "initiative_bonus": -1
   }
 }

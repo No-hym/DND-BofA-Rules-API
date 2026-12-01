@@ -1,9 +1,15 @@
 {
   "id": "bofa:creature:water-elemental",
-  "version": 1,
+  "version": 2,
   "kind": "creature",
-  "name": {"ru": "Элементаль воды", "en": "Water Elemental"},
-  "description": {"ru": "Живая волна, сокрушающая врагов.", "en": "A living wave that crushes foes."},
+  "name": {
+    "ru": "Элементаль воды",
+    "en": "Water Elemental"
+  },
+  "description": {
+    "ru": "Живая волна, сокрушающая врагов.",
+    "en": "A living wave that crushes foes."
+  },
   "references": [],
   "data": {
     "type": "elemental",
@@ -11,14 +17,56 @@
     "threat": 3,
     "model": "simple",
     "max_hp": 114,
-    "ac": {"base": 14},
-    "attributes": {"strength": 18, "dexterity": 14, "constitution": 18, "intelligence": 5, "wisdom": 10, "charisma": 8},
+    "ac": {
+      "base": 14
+    },
+    "attributes": {
+      "strength": 18,
+      "dexterity": 14,
+      "constitution": 18,
+      "intelligence": 5,
+      "wisdom": 10,
+      "charisma": 8
+    },
     "speed": 9,
-    "resistances": {"damage_types": ["fire", "bludgeoning", "piercing", "slashing"]},
-    "languages": ["Primordial"],
-    "actions": [
-      {"name": {"ru": "Удар волны", "en": "Slam"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "bash", "dice_count": 2, "dice_size": 8, "damage_type": "bludgeoning", "scaling_attribute": "strength"}]}
+    "resistances": {
+      "damage_types": [
+        "fire",
+        "bludgeoning",
+        "piercing",
+        "slashing"
+      ]
+    },
+    "languages": [
+      "Primordial"
     ],
-    "recommended_xp": 200
+    "actions": [
+      {
+        "name": {
+          "ru": "Удар волны",
+          "en": "Slam"
+        },
+        "type": "action",
+        "cost": 1,
+        "target": {
+          "kind": "creature",
+          "range": 1.5
+        },
+        "attack": {
+          "attribute": "strength"
+        },
+        "damage": [
+          {
+            "id": "bash",
+            "dice_count": 2,
+            "dice_size": 8,
+            "damage_type": "bludgeoning",
+            "scaling_attribute": "strength"
+          }
+        ]
+      }
+    ],
+    "recommended_xp": 200,
+    "initiative_bonus": 0
   }
 }

@@ -1,9 +1,15 @@
 {
   "id": "bofa:creature:deva",
-  "version": 1,
+  "version": 2,
   "kind": "creature",
-  "name": {"ru": "Дэва", "en": "Deva"},
-  "description": {"ru": "Небесный посланник, несущий свет и возмездие.", "en": "A celestial messenger of light and retribution."},
+  "name": {
+    "ru": "Дэва",
+    "en": "Deva"
+  },
+  "description": {
+    "ru": "Небесный посланник, несущий свет и возмездие.",
+    "en": "A celestial messenger of light and retribution."
+  },
   "references": [],
   "data": {
     "type": "celestial",
@@ -11,19 +17,75 @@
     "threat": 6,
     "model": "simple",
     "max_hp": 136,
-    "ac": {"base": 17},
-    "attributes": {"strength": 18, "dexterity": 18, "constitution": 18, "intelligence": 17, "wisdom": 20, "charisma": 20},
+    "ac": {
+      "base": 17
+    },
+    "attributes": {
+      "strength": 18,
+      "dexterity": 18,
+      "constitution": 18,
+      "intelligence": 17,
+      "wisdom": 20,
+      "charisma": 20
+    },
     "speed": 9,
-    "senses": [{"id": "darkvision", "range": 36}],
-    "resistances": {"damage_types": ["radiant", "bludgeoning", "piercing", "slashing"]},
-    "immunities": {"conditions": ["charmed", "frightened"]},
-    "languages": ["Celestial", "Common"],
-    "actions": [
-      {"name": {"ru": "Булава", "en": "Mace"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [
-        {"id": "bash", "dice_count": 1, "dice_size": 6, "damage_type": "bludgeoning", "scaling_attribute": "strength"},
-        {"id": "radiant", "dice_count": 4, "dice_size": 8, "damage_type": "radiant"}
-      ]}
+    "senses": [
+      {
+        "id": "darkvision",
+        "range": 36
+      }
     ],
-    "recommended_xp": 350
+    "resistances": {
+      "damage_types": [
+        "radiant",
+        "bludgeoning",
+        "piercing",
+        "slashing"
+      ]
+    },
+    "immunities": {
+      "conditions": [
+        "charmed",
+        "frightened"
+      ]
+    },
+    "languages": [
+      "Celestial",
+      "Common"
+    ],
+    "actions": [
+      {
+        "name": {
+          "ru": "Булава",
+          "en": "Mace"
+        },
+        "type": "action",
+        "cost": 1,
+        "target": {
+          "kind": "creature",
+          "range": 1.5
+        },
+        "attack": {
+          "attribute": "strength"
+        },
+        "damage": [
+          {
+            "id": "bash",
+            "dice_count": 1,
+            "dice_size": 6,
+            "damage_type": "bludgeoning",
+            "scaling_attribute": "strength"
+          },
+          {
+            "id": "radiant",
+            "dice_count": 4,
+            "dice_size": 8,
+            "damage_type": "radiant"
+          }
+        ]
+      }
+    ],
+    "recommended_xp": 350,
+    "initiative_bonus": 1
   }
 }

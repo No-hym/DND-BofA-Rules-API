@@ -1,9 +1,15 @@
 {
   "id": "bofa:creature:hill-giant",
-  "version": 1,
+  "version": 2,
   "kind": "creature",
-  "name": {"ru": "Холмовой великан", "en": "Hill Giant"},
-  "description": {"ru": "Тупой и прожорливый великан.", "en": "A dim and gluttonous giant."},
+  "name": {
+    "ru": "Холмовой великан",
+    "en": "Hill Giant"
+  },
+  "description": {
+    "ru": "Тупой и прожорливый великан.",
+    "en": "A dim and gluttonous giant."
+  },
   "references": [],
   "data": {
     "type": "giant",
@@ -11,14 +17,72 @@
     "threat": 3,
     "model": "simple",
     "max_hp": 105,
-    "ac": {"base": 13},
-    "attributes": {"strength": 21, "dexterity": 8, "constitution": 19, "intelligence": 5, "wisdom": 9, "charisma": 6},
+    "ac": {
+      "base": 13
+    },
+    "attributes": {
+      "strength": 21,
+      "dexterity": 8,
+      "constitution": 19,
+      "intelligence": 5,
+      "wisdom": 9,
+      "charisma": 6
+    },
     "speed": 12,
-    "languages": ["Giant"],
-    "actions": [
-      {"name": {"ru": "Большая дубина", "en": "Greatclub"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 3}, "attack": {"attribute": "strength"}, "damage": [{"id": "bash", "dice_count": 3, "dice_size": 8, "damage_type": "bludgeoning", "scaling_attribute": "strength"}]},
-      {"name": {"ru": "Метание камня", "en": "Rock Throw"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 18}, "attack": {"attribute": "strength"}, "damage": [{"id": "bash", "dice_count": 3, "dice_size": 10, "damage_type": "bludgeoning", "scaling_attribute": "strength"}]}
+    "languages": [
+      "Giant"
     ],
-    "recommended_xp": 200
+    "actions": [
+      {
+        "name": {
+          "ru": "Большая дубина",
+          "en": "Greatclub"
+        },
+        "type": "action",
+        "cost": 1,
+        "target": {
+          "kind": "creature",
+          "range": 3
+        },
+        "attack": {
+          "attribute": "strength"
+        },
+        "damage": [
+          {
+            "id": "bash",
+            "dice_count": 3,
+            "dice_size": 8,
+            "damage_type": "bludgeoning",
+            "scaling_attribute": "strength"
+          }
+        ]
+      },
+      {
+        "name": {
+          "ru": "Метание камня",
+          "en": "Rock Throw"
+        },
+        "type": "action",
+        "cost": 1,
+        "target": {
+          "kind": "creature",
+          "range": 18
+        },
+        "attack": {
+          "attribute": "strength"
+        },
+        "damage": [
+          {
+            "id": "bash",
+            "dice_count": 3,
+            "dice_size": 10,
+            "damage_type": "bludgeoning",
+            "scaling_attribute": "strength"
+          }
+        ]
+      }
+    ],
+    "recommended_xp": 200,
+    "initiative_bonus": -1
   }
 }

@@ -1,9 +1,15 @@
 {
   "id": "bofa:creature:owlbear",
-  "version": 1,
+  "version": 2,
   "kind": "creature",
-  "name": {"ru": "Медвесыч", "en": "Owlbear"},
-  "description": {"ru": "Свирепая помесь совы и медведя.", "en": "A ferocious hybrid of owl and bear."},
+  "name": {
+    "ru": "Медвесыч",
+    "en": "Owlbear"
+  },
+  "description": {
+    "ru": "Свирепая помесь совы и медведя.",
+    "en": "A ferocious hybrid of owl and bear."
+  },
   "references": [],
   "data": {
     "type": "monstrosity",
@@ -11,15 +17,76 @@
     "threat": 1,
     "model": "simple",
     "max_hp": 59,
-    "ac": {"base": 13},
-    "attributes": {"strength": 20, "dexterity": 12, "constitution": 17, "intelligence": 3, "wisdom": 12, "charisma": 7},
+    "ac": {
+      "base": 13
+    },
+    "attributes": {
+      "strength": 20,
+      "dexterity": 12,
+      "constitution": 17,
+      "intelligence": 3,
+      "wisdom": 12,
+      "charisma": 7
+    },
     "speed": 12,
-    "senses": [{"id": "darkvision", "range": 18}],
+    "senses": [
+      {
+        "id": "darkvision",
+        "range": 18
+      }
+    ],
     "languages": [],
     "actions": [
-      {"name": {"ru": "Клюв", "en": "Beak"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "pierce", "dice_count": 1, "dice_size": 10, "damage_type": "piercing", "scaling_attribute": "strength"}]},
-      {"name": {"ru": "Когти", "en": "Claws"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "slash", "dice_count": 2, "dice_size": 8, "damage_type": "slashing", "scaling_attribute": "strength"}]}
+      {
+        "name": {
+          "ru": "Клюв",
+          "en": "Beak"
+        },
+        "type": "action",
+        "cost": 1,
+        "target": {
+          "kind": "creature",
+          "range": 1.5
+        },
+        "attack": {
+          "attribute": "strength"
+        },
+        "damage": [
+          {
+            "id": "pierce",
+            "dice_count": 1,
+            "dice_size": 10,
+            "damage_type": "piercing",
+            "scaling_attribute": "strength"
+          }
+        ]
+      },
+      {
+        "name": {
+          "ru": "Когти",
+          "en": "Claws"
+        },
+        "type": "action",
+        "cost": 1,
+        "target": {
+          "kind": "creature",
+          "range": 1.5
+        },
+        "attack": {
+          "attribute": "strength"
+        },
+        "damage": [
+          {
+            "id": "slash",
+            "dice_count": 2,
+            "dice_size": 8,
+            "damage_type": "slashing",
+            "scaling_attribute": "strength"
+          }
+        ]
+      }
     ],
-    "recommended_xp": 100
+    "recommended_xp": 100,
+    "initiative_bonus": 0
   }
 }
