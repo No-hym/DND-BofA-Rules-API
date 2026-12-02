@@ -1,0 +1,54 @@
+{
+  "id": "bofa:spell:draconic-breath",
+  "version": 3,
+  "kind": "spell",
+  "name": {
+    "ru": "Дыхание дракона",
+    "en": "Draconic Breath"
+  },
+  "description": {
+    "ru": "Вы извергаете дыхание своего драконьего предка. Доступно только драконорождённым.",
+    "en": "You exhale your draconic ancestor's breath. Available only to dragonborn."
+  },
+  "references": [],
+  "data": {
+    "level": 1,
+    "school": "evocation",
+    "type": "damage",
+    "species_ids": [
+      "bofa:species:dragonborn"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "area",
+        "area": {
+          "shape": "cone",
+          "size": 5
+        }
+      },
+      "saving_throw": {
+        "attribute": "dexterity",
+        "on_success": {
+          "damage": "half"
+        },
+        "on_failure": {
+          "damage": "full"
+        }
+      },
+      "damage": [
+        {
+          "id": "breath",
+          "dice_count": 2,
+          "dice_size": 6,
+          "damage_type": "fire"
+        }
+      ]
+    },
+    "short_description": {
+      "ru": "Наносит 2d6 урона огнём. При успешном спасброске — половина урона.",
+      "en": "Deals 2d6 fire damage. Half damage on a successful save."
+    }
+  }
+}

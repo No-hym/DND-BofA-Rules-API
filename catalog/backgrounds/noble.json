@@ -1,0 +1,22 @@
+{
+  "id": "bofa:background:noble",
+  "version": 1,
+  "kind": "background",
+  "name": {"ru": "Благородный", "en": "Noble"},
+  "description": {"ru": "Вы принадлежите к знати и с детства знаете цену титулам и привилегиям.", "en": "You belong to the nobility and know the weight of titles and privilege."},
+  "references": [],
+  "data": {
+    "group": "social",
+    "attribute_bonuses": {"charisma": 1},
+    "proficiencies": [
+      {"type": "skill", "id": "history"},
+      {"type": "skill", "id": "persuasion"}
+    ],
+    "languages": ["Elvish"],
+    "starting_currency": {"amounts": {"gold": 25}},
+    "features": [
+      {"name": {"ru": "Положение привилегий", "en": "Position of Privilege"},
+       "description": {"ru": "Высшее общество относится к вам с почтением, открывая двери и аудиенции.", "en": "High society treats you with deference, opening doors and audiences."}}
+    ]
+  }
+}

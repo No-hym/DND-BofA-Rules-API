@@ -1,0 +1,17 @@
+{
+  "id": "bofa:equipment:cloak-of-protection",
+  "version": 1,
+  "kind": "equipment",
+  "name": {"ru": "Плащ защиты", "en": "Cloak of Protection"},
+  "description": {"ru": "Плащ, дающий +1 к классу доспеха и спасброскам.", "en": "A cloak granting +1 to Armor Class and saving throws."},
+  "references": [],
+  "data": {
+    "category": "cloak",
+    "level": 1,
+    "rarity": "uncommon",
+    "price": {"amounts": {"gold": 500}},
+    "weight": 1.0,
+    "slots": ["back"],
+    "modifiers": [{"target": "ac", "amount": 1, "stacking": "sum"}]
+  }
+}

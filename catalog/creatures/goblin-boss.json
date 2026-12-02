@@ -1,0 +1,131 @@
+{
+  "id": "bofa:creature:goblin-boss",
+  "version": 2,
+  "kind": "creature",
+  "name": {
+    "ru": "Гоблин-вождь",
+    "en": "Goblin Boss"
+  },
+  "description": {
+    "ru": "Хитрый вождь стаи, свирепеющий в бою.",
+    "en": "A cunning pack leader who grows fierce in battle."
+  },
+  "references": [],
+  "data": {
+    "type": "humanoid",
+    "size": "small",
+    "threat": 1,
+    "model": "simple",
+    "max_hp": 27,
+    "ac": {
+      "base": 17
+    },
+    "attributes": {
+      "strength": 10,
+      "dexterity": 14,
+      "constitution": 12,
+      "intelligence": 10,
+      "wisdom": 10,
+      "charisma": 10
+    },
+    "speed": 9,
+    "senses": [
+      {
+        "id": "darkvision",
+        "range": 18
+      }
+    ],
+    "languages": [
+      "Common",
+      "Goblin"
+    ],
+    "boss": true,
+    "actions": [
+      {
+        "name": {
+          "ru": "Скимитар",
+          "en": "Scimitar"
+        },
+        "type": "action",
+        "cost": 1,
+        "target": {
+          "kind": "creature",
+          "range": 1.5
+        },
+        "attack": {
+          "attribute": "dexterity"
+        },
+        "damage": [
+          {
+            "id": "slash",
+            "dice_count": 1,
+            "dice_size": 6,
+            "damage_type": "slashing",
+            "scaling_attribute": "dexterity"
+          }
+        ]
+      },
+      {
+        "name": {
+          "ru": "Короткий лук",
+          "en": "Shortbow"
+        },
+        "type": "action",
+        "cost": 1,
+        "target": {
+          "kind": "creature",
+          "range": 24
+        },
+        "attack": {
+          "attribute": "dexterity"
+        },
+        "damage": [
+          {
+            "id": "pierce",
+            "dice_count": 1,
+            "dice_size": 6,
+            "damage_type": "piercing",
+            "scaling_attribute": "dexterity"
+          }
+        ]
+      }
+    ],
+    "recommended_xp": 100,
+    "phases": [
+      {
+        "name": {
+          "ru": "Ярость вождя",
+          "en": "Leader's Fury"
+        },
+        "condition": "HP drops below half of its maximum",
+        "actions": [
+          {
+            "name": {
+              "ru": "Второй удар",
+              "en": "Second Strike"
+            },
+            "type": "action",
+            "cost": 0,
+            "target": {
+              "kind": "creature",
+              "range": 1.5
+            },
+            "attack": {
+              "attribute": "dexterity"
+            },
+            "damage": [
+              {
+                "id": "slash",
+                "dice_count": 1,
+                "dice_size": 6,
+                "damage_type": "slashing",
+                "scaling_attribute": "dexterity"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "initiative_bonus": 1
+  }
+}

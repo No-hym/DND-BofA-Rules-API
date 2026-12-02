@@ -1,0 +1,45 @@
+{
+  "id": "bofa:spell:light",
+  "version": 3,
+  "kind": "spell",
+  "name": {
+    "ru": "Свет",
+    "en": "Light"
+  },
+  "description": {
+    "ru": "Предмет начинает испускать яркий свет.",
+    "en": "An object sheds bright light."
+  },
+  "references": [],
+  "data": {
+    "level": 0,
+    "school": "evocation",
+    "type": "utility",
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:cleric",
+      "bofa:class:bard",
+      "bofa:class:sorcerer"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "object",
+        "range": 6
+      },
+      "duration": {
+        "unit": "hours",
+        "amount": 1
+      }
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "short_description": {
+      "ru": "Освещает предмет или область в радиусе 12 м на 1 час.",
+      "en": "Illuminates an object or area within 12 m for 1 hour."
+    }
+  }
+}

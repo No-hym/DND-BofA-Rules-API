@@ -1,0 +1,22 @@
+{
+  "id": "bofa:background:alchemist",
+  "version": 1,
+  "kind": "background",
+  "name": {"ru": "Алхимик", "en": "Alchemist"},
+  "description": {"ru": "Вы изучали превращение веществ и приготовление снадобий.", "en": "You studied the transformation of matter and the brewing of remedies."},
+  "references": [],
+  "data": {
+    "group": "academic",
+    "attribute_bonuses": {"intelligence": 1},
+    "proficiencies": [
+      {"type": "skill", "id": "arcana"},
+      {"type": "skill", "id": "nature"},
+      {"type": "tool", "category": "artisan"}
+    ],
+    "starting_currency": {"amounts": {"gold": 10}},
+    "features": [
+      {"name": {"ru": "Алхимические познания", "en": "Alchemical Lore"},
+       "description": {"ru": "Вы разбираетесь в реагентах, ядах и противоядиях.", "en": "You know reagents, poisons and antidotes."}}
+    ]
+  }
+}

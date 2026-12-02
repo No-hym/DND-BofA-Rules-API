@@ -1,0 +1,66 @@
+{
+  "id": "bofa:spell:ice-storm",
+  "version": 3,
+  "kind": "spell",
+  "name": {
+    "ru": "Ледяная буря",
+    "en": "Ice Storm"
+  },
+  "description": {
+    "ru": "Град и лёд обрушиваются на область.",
+    "en": "Hail and ice batter an area."
+  },
+  "references": [],
+  "data": {
+    "level": 4,
+    "school": "evocation",
+    "type": "damage",
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:druid"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "area",
+        "area": {
+          "shape": "cylinder",
+          "size": 6
+        },
+        "range": 90
+      },
+      "saving_throw": {
+        "attribute": "dexterity",
+        "on_success": {
+          "damage": "half"
+        },
+        "on_failure": {
+          "damage": "full"
+        }
+      },
+      "damage": [
+        {
+          "id": "bash",
+          "dice_count": 2,
+          "dice_size": 8,
+          "damage_type": "bludgeoning"
+        },
+        {
+          "id": "cold",
+          "dice_count": 4,
+          "dice_size": 6,
+          "damage_type": "cold"
+        }
+      ]
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "short_description": {
+      "ru": "Наносит 2d8 урона дробящим + 4d6 урона холодом. При успешном спасброске — половина урона.",
+      "en": "Deals 2d8 bludgeoning damage + 4d6 cold damage. Half damage on a successful save."
+    }
+  }
+}

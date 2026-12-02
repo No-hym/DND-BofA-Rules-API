@@ -1,0 +1,18 @@
+{
+  "id": "bofa:consumable:drow-poison",
+  "version": 1,
+  "kind": "consumable",
+  "name": {"ru": "Яд дроу", "en": "Drow Poison"},
+  "description": {"ru": "Яд, погружающий цель в сон.", "en": "A poison that lulls the target into slumber."},
+  "references": [],
+  "data": {
+    "group": "weapon",
+    "subcategory": "poison",
+    "level": 1,
+    "rarity": "rare",
+    "price": {"amounts": {"gold": 2000}},
+    "weight": 0.1,
+    "condition_ids": ["unconscious"],
+    "duration": {"unit": "hours", "amount": 1}
+  }
+}

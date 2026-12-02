@@ -1,0 +1,60 @@
+{
+  "id": "bofa:spell:web",
+  "version": 3,
+  "kind": "spell",
+  "name": {
+    "ru": "Паутина",
+    "en": "Web"
+  },
+  "description": {
+    "ru": "Липкая паутина опутывает область.",
+    "en": "Sticky webbing restrains an area."
+  },
+  "references": [],
+  "data": {
+    "level": 2,
+    "school": "conjuration",
+    "type": "control",
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:sorcerer"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "area",
+        "area": {
+          "shape": "cube",
+          "size": 6
+        },
+        "range": 18
+      },
+      "saving_throw": {
+        "attribute": "dexterity",
+        "on_success": {
+          "apply_effects": false
+        },
+        "on_failure": {
+          "condition_ids": [
+            "restrained"
+          ],
+          "apply_effects": true
+        }
+      },
+      "duration": {
+        "unit": "hours",
+        "amount": 1
+      }
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "concentration": true,
+    "short_description": {
+      "ru": "Покрывает область липкой паутиной; при провале — опутывание.",
+      "en": "Covers an area in sticky webbing; on a failed save, restrains."
+    }
+  }
+}

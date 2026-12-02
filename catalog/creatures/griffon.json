@@ -1,0 +1,25 @@
+{
+  "id": "bofa:creature:griffon",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Грифон", "en": "Griffon"},
+  "description": {"ru": "Полуорёл-полулев, хищник небес.", "en": "Half-eagle, half-lion, a predator of the skies."},
+  "references": [],
+  "data": {
+    "type": "monstrosity",
+    "size": "large",
+    "threat": 2,
+    "model": "simple",
+    "max_hp": 59,
+    "ac": {"base": 12},
+    "attributes": {"strength": 18, "dexterity": 15, "constitution": 16, "intelligence": 2, "wisdom": 13, "charisma": 8},
+    "speed": 9,
+    "senses": [{"id": "darkvision", "range": 18}],
+    "languages": [],
+    "actions": [
+      {"name": {"ru": "Клюв", "en": "Beak"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "pierce", "dice_count": 1, "dice_size": 8, "damage_type": "piercing", "scaling_attribute": "strength"}]},
+      {"name": {"ru": "Когти", "en": "Claws"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "slash", "dice_count": 2, "dice_size": 6, "damage_type": "slashing", "scaling_attribute": "strength"}]}
+    ],
+    "recommended_xp": 150
+  }
+}

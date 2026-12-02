@@ -1,0 +1,43 @@
+{
+  "id": "bofa:spell:see-invisibility",
+  "version": 3,
+  "kind": "spell",
+  "name": {
+    "ru": "Видеть невидимое",
+    "en": "See Invisibility"
+  },
+  "description": {
+    "ru": "Вы видите невидимых существ и предметы.",
+    "en": "You see invisible creatures and objects."
+  },
+  "references": [],
+  "data": {
+    "level": 2,
+    "school": "divination",
+    "type": "utility",
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:sorcerer",
+      "bofa:class:bard"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "self"
+      },
+      "duration": {
+        "unit": "hours",
+        "amount": 1
+      }
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "short_description": {
+      "ru": "Позволяет видеть невидимых существ и предметы.",
+      "en": "Lets you see invisible creatures and objects."
+    }
+  }
+}

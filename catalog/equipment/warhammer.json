@@ -1,0 +1,21 @@
+{
+  "id": "bofa:equipment:warhammer",
+  "version": 1,
+  "kind": "equipment",
+  "name": {"ru": "Боевой молот", "en": "Warhammer"},
+  "description": {"ru": "Универсальный молот, дробящий доспехи и кости.", "en": "A versatile hammer that crushes armour and bone."},
+  "references": [],
+  "data": {
+    "category": "weapon",
+    "level": 0,
+    "rarity": "common",
+    "price": {"amounts": {"gold": 15}},
+    "weight": 1.0,
+    "slots": ["main_hand"],
+    "weapon_category": "bludgeons",
+    "attacks": [
+      {"type": "action", "cost": 1, "grip": "one_handed", "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "bash", "dice_count": 1, "dice_size": 8, "damage_type": "bludgeoning", "scaling_attribute": "strength"}]},
+      {"type": "action", "cost": 1, "grip": "two_handed", "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "bash", "dice_count": 1, "dice_size": 10, "damage_type": "bludgeoning", "scaling_attribute": "strength"}]}
+    ]
+  }
+}

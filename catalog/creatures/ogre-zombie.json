@@ -1,0 +1,25 @@
+{
+  "id": "bofa:creature:ogre-zombie",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Огр-зомби", "en": "Ogre Zombie"},
+  "description": {"ru": "Поднятый нежитью труп огра.", "en": "The reanimated corpse of an ogre."},
+  "references": [],
+  "data": {
+    "type": "undead",
+    "size": "large",
+    "threat": 2,
+    "model": "simple",
+    "max_hp": 85,
+    "ac": {"base": 8},
+    "attributes": {"strength": 19, "dexterity": 6, "constitution": 18, "intelligence": 3, "wisdom": 6, "charisma": 5},
+    "speed": 9,
+    "senses": [{"id": "darkvision", "range": 18}],
+    "immunities": {"damage_types": ["poison"], "conditions": ["poisoned"]},
+    "languages": [],
+    "actions": [
+      {"name": {"ru": "Удар", "en": "Slam"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "bash", "dice_count": 2, "dice_size": 8, "damage_type": "bludgeoning", "scaling_attribute": "strength"}]}
+    ],
+    "recommended_xp": 150
+  }
+}

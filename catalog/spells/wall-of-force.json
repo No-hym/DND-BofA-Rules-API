@@ -1,0 +1,47 @@
+{
+  "id": "bofa:spell:wall-of-force",
+  "version": 3,
+  "kind": "spell",
+  "name": {
+    "ru": "Стена силы",
+    "en": "Wall of Force"
+  },
+  "description": {
+    "ru": "Невидимая стена из чистой силы преграждает путь.",
+    "en": "An invisible wall of pure force blocks the way."
+  },
+  "references": [],
+  "data": {
+    "level": 5,
+    "school": "evocation",
+    "type": "protection",
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:sorcerer"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "area",
+        "area": {
+          "shape": "line",
+          "size": 30
+        }
+      },
+      "duration": {
+        "unit": "minutes",
+        "amount": 10
+      }
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "concentration": true,
+    "short_description": {
+      "ru": "Создаёт невидимую непроницаемую стену.",
+      "en": "Creates an invisible, impassable wall."
+    }
+  }
+}

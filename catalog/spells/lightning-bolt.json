@@ -1,0 +1,59 @@
+{
+  "id": "bofa:spell:lightning-bolt",
+  "version": 3,
+  "kind": "spell",
+  "name": {
+    "ru": "Молния",
+    "en": "Lightning Bolt"
+  },
+  "description": {
+    "ru": "Разряд молнии бьёт по линии, поражая всё на пути.",
+    "en": "A stroke of lightning shoots along a line, striking all in its path."
+  },
+  "references": [],
+  "data": {
+    "level": 3,
+    "school": "evocation",
+    "type": "damage",
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:sorcerer"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "area",
+        "area": {
+          "shape": "line",
+          "size": 30
+        }
+      },
+      "saving_throw": {
+        "attribute": "dexterity",
+        "on_success": {
+          "damage": "half"
+        },
+        "on_failure": {
+          "damage": "full"
+        }
+      },
+      "damage": [
+        {
+          "id": "lightning",
+          "dice_count": 8,
+          "dice_size": 6,
+          "damage_type": "lightning"
+        }
+      ]
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "short_description": {
+      "ru": "Наносит 8d6 урона молнией. При успешном спасброске — половина урона.",
+      "en": "Deals 8d6 lightning damage. Half damage on a successful save."
+    }
+  }
+}

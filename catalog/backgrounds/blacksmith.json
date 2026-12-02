@@ -1,0 +1,22 @@
+{
+  "id": "bofa:background:blacksmith",
+  "version": 1,
+  "kind": "background",
+  "name": {"ru": "Кузнец", "en": "Blacksmith"},
+  "description": {"ru": "Вы ковали металл у наковальни и знаете оружие и броню изнутри.", "en": "You worked metal at the anvil and know arms and armour inside out."},
+  "references": [],
+  "data": {
+    "group": "craft",
+    "attribute_bonuses": {"strength": 1},
+    "proficiencies": [
+      {"type": "skill", "id": "athletics"},
+      {"type": "skill", "id": "investigation"},
+      {"type": "tool", "category": "artisan"}
+    ],
+    "starting_currency": {"amounts": {"gold": 15}},
+    "features": [
+      {"name": {"ru": "Кузнечная выучка", "en": "Forge Training"},
+       "description": {"ru": "Вы можете чинить и оценивать металлические предметы, оружие и доспехи.", "en": "You can repair and appraise metal items, weapons and armour."}}
+    ]
+  }
+}

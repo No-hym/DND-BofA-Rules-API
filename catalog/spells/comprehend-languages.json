@@ -1,0 +1,43 @@
+{
+  "id": "bofa:spell:comprehend-languages",
+  "version": 3,
+  "kind": "spell",
+  "name": {
+    "ru": "Понимание языков",
+    "en": "Comprehend Languages"
+  },
+  "description": {
+    "ru": "Вы понимаете все языки на время действия.",
+    "en": "You understand all languages for the duration."
+  },
+  "references": [],
+  "data": {
+    "level": 1,
+    "school": "divination",
+    "type": "utility",
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:sorcerer",
+      "bofa:class:bard"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "self"
+      },
+      "duration": {
+        "unit": "hours",
+        "amount": 1
+      }
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "short_description": {
+      "ru": "Позволяет понимать все языки на 1 час.",
+      "en": "Lets you understand all languages for 1 hour."
+    }
+  }
+}

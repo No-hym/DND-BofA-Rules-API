@@ -1,0 +1,60 @@
+{
+  "id": "bofa:spell:thunderclap",
+  "version": 3,
+  "kind": "spell",
+  "name": {
+    "ru": "Раскат грома",
+    "en": "Thunderclap"
+  },
+  "description": {
+    "ru": "Звуковой удар поражает существ рядом.",
+    "en": "A burst of thunder strikes creatures nearby."
+  },
+  "references": [],
+  "data": {
+    "level": 0,
+    "school": "evocation",
+    "type": "damage",
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:sorcerer",
+      "bofa:class:druid",
+      "bofa:class:bard"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "area",
+        "area": {
+          "shape": "cube",
+          "size": 1.5
+        }
+      },
+      "saving_throw": {
+        "attribute": "constitution",
+        "on_success": {
+          "damage": "none"
+        },
+        "on_failure": {
+          "damage": "full"
+        }
+      },
+      "damage": [
+        {
+          "id": "thunder",
+          "dice_count": 1,
+          "dice_size": 6,
+          "damage_type": "thunder"
+        }
+      ]
+    },
+    "components": {
+      "somatic": true
+    },
+    "short_description": {
+      "ru": "Наносит 1d6 урона звуком. При успешном спасброске урона нет. Урон увеличивается на 1d6 урона звуком на 5, 11 и 17 уровнях.",
+      "en": "Deals 1d6 thunder damage. No damage on a successful save. Damage increases by 1d6 thunder damage at 5th, 11th, and 17th level."
+    }
+  }
+}

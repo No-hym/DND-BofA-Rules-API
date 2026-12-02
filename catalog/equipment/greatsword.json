@@ -1,0 +1,20 @@
+{
+  "id": "bofa:equipment:greatsword",
+  "version": 1,
+  "kind": "equipment",
+  "name": {"ru": "Двуручный меч", "en": "Greatsword"},
+  "description": {"ru": "Тяжёлый двуручный клинок, наносящий сокрушительные раны.", "en": "A heavy two-handed blade that deals crushing wounds."},
+  "references": [],
+  "data": {
+    "category": "weapon",
+    "level": 0,
+    "rarity": "common",
+    "price": {"amounts": {"gold": 50}},
+    "weight": 2.7,
+    "slots": ["main_hand", "off_hand"],
+    "weapon_category": "blades",
+    "attacks": [
+      {"type": "action", "cost": 1, "grip": "two_handed", "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "slash", "dice_count": 2, "dice_size": 6, "damage_type": "slashing", "scaling_attribute": "strength"}]}
+    ]
+  }
+}

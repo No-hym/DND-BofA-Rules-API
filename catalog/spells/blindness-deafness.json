@@ -1,0 +1,56 @@
+{
+  "id": "bofa:spell:blindness-deafness",
+  "version": 3,
+  "kind": "spell",
+  "name": {
+    "ru": "Слепота и глухота",
+    "en": "Blindness/Deafness"
+  },
+  "description": {
+    "ru": "Вы ослепляете или оглушаете существо.",
+    "en": "You blind or deafen a creature."
+  },
+  "references": [],
+  "data": {
+    "level": 2,
+    "school": "necromancy",
+    "type": "debuff",
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:sorcerer",
+      "bofa:class:bard",
+      "bofa:class:cleric"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "creature",
+        "range": 9
+      },
+      "saving_throw": {
+        "attribute": "constitution",
+        "on_success": {
+          "apply_effects": false
+        },
+        "on_failure": {
+          "condition_ids": [
+            "blinded"
+          ],
+          "apply_effects": true
+        }
+      },
+      "duration": {
+        "unit": "minutes",
+        "amount": 1
+      }
+    },
+    "components": {
+      "verbal": true
+    },
+    "short_description": {
+      "ru": "При провале накладывает состояние ослеплён.",
+      "en": "On a failed save, applies the blinded condition."
+    }
+  }
+}

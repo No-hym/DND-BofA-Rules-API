@@ -1,0 +1,18 @@
+{
+  "id": "bofa:equipment:ring-of-protection",
+  "version": 1,
+  "kind": "equipment",
+  "name": {"ru": "Кольцо защиты", "en": "Ring of Protection"},
+  "description": {"ru": "Кольцо, дающее +1 к классу доспеха.", "en": "A ring granting +1 to Armor Class."},
+  "references": [],
+  "data": {
+    "category": "jewelry",
+    "subcategory": "accessory",
+    "level": 1,
+    "rarity": "uncommon",
+    "price": {"amounts": {"gold": 500}},
+    "weight": 0.01,
+    "slots": ["jewelry"],
+    "modifiers": [{"target": "ac", "amount": 1, "stacking": "sum"}]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "bofa:consumable:antitoxin",
+  "version": 1,
+  "kind": "consumable",
+  "name": {"ru": "Противоядие (антитоксин)", "en": "Antitoxin"},
+  "description": {"ru": "Снадобье, дающее защиту от ядов.", "en": "A draught that wards against poison."},
+  "references": [],
+  "data": {
+    "group": "general",
+    "subcategory": "medicine",
+    "level": 0,
+    "rarity": "common",
+    "price": {"amounts": {"gold": 50}},
+    "weight": 0.1,
+    "target": {"kind": "creature"},
+    "use": {"type": "action", "cost": 1},
+    "unique_properties": [
+      {"ru": "Даёт преимущество на спасброски против яда на 1 час.", "en": "Grants advantage on saves against poison for 1 hour."}
+    ]
+  }
+}

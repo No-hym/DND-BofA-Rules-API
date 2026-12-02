@@ -1,0 +1,22 @@
+name: Validate BofA data
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-validation.txt
+      - run: python scripts/check_jsonschema.py
+      - run: python scripts/bofa_catalog.py validate
+      - run: python -m unittest discover -s tests
+      - run: python scripts/bofa_catalog.py build
+      - run: python scripts/check_jsonschema.py
+      - run: python scripts/bofa_catalog.py verify-release

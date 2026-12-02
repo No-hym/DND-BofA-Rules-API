@@ -1,0 +1,12 @@
+{
+  "id": "bofa:resource:bardic-inspiration",
+  "version": 1,
+  "kind": "resource",
+  "name": {"ru": "Вдохновение барда", "en": "Bardic Inspiration"},
+  "description": {"ru": "Запас вдохновения, передаваемого союзникам.", "en": "A pool of inspiration granted to allies."},
+  "references": [],
+  "data": {
+    "max_formula": "Equal to Charisma modifier (minimum 1).",
+    "restore": [{"on": "long_rest", "amount": "max"}]
+  }
+}

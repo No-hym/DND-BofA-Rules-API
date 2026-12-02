@@ -1,0 +1,14 @@
+{
+  "id": "bofa:effect:regeneration",
+  "version": 1,
+  "kind": "effect",
+  "name": {"ru": "Регенерация", "en": "Regeneration"},
+  "description": {"ru": "Восстанавливает здоровье в начале каждого хода.", "en": "Restores hit points at the start of each turn."},
+  "references": [],
+  "data": {
+    "operations": [
+      {"type": "heal", "healing": {"dice_count": 1, "dice_size": 4}}
+    ],
+    "duration": {"unit": "rounds", "amount": 5}
+  }
+}

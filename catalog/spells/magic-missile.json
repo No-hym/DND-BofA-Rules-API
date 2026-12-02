@@ -1,0 +1,63 @@
+{
+  "id": "bofa:spell:magic-missile",
+  "version": 3,
+  "kind": "spell",
+  "name": {
+    "ru": "Волшебная стрела",
+    "en": "Magic Missile"
+  },
+  "description": {
+    "ru": "Три стрелы силы без промаха бьют по цели.",
+    "en": "Three darts of force unerringly strike the target."
+  },
+  "references": [],
+  "data": {
+    "level": 1,
+    "school": "evocation",
+    "type": "damage",
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:sorcerer"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "creature",
+        "range": 36,
+        "projectiles": 3
+      },
+      "damage": [
+        {
+          "id": "force",
+          "dice_count": 3,
+          "dice_size": 4,
+          "flat_bonus": 3,
+          "damage_type": "force"
+        }
+      ]
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "upcast": [
+      {
+        "slot_level": 2,
+        "damage": [
+          {
+            "id": "force",
+            "dice_count": 4,
+            "dice_size": 4,
+            "flat_bonus": 4,
+            "damage_type": "force"
+          }
+        ]
+      }
+    ],
+    "short_description": {
+      "ru": "Три стрелы силы без промаха (1d4+1 каждая). Усиление: +1 стрела за уровень ячейки выше 1-го.",
+      "en": "Three unerring force darts (1d4+1 each). At Higher Levels: +1 dart per slot level above 1st."
+    }
+  }
+}

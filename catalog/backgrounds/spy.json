@@ -1,0 +1,21 @@
+{
+  "id": "bofa:background:spy",
+  "version": 1,
+  "kind": "background",
+  "name": {"ru": "Шпион", "en": "Spy"},
+  "description": {"ru": "Вы собирали секреты под прикрытием, доверяя лишь немногим.", "en": "You gathered secrets under cover, trusting only a few."},
+  "references": [],
+  "data": {
+    "group": "criminal",
+    "attribute_bonuses": {"intelligence": 1},
+    "proficiencies": [
+      {"type": "skill", "id": "deception"},
+      {"type": "skill", "id": "investigation"}
+    ],
+    "starting_currency": {"amounts": {"gold": 15}},
+    "features": [
+      {"name": {"ru": "Легенда прикрытия", "en": "Cover Identity"},
+       "description": {"ru": "Вы умеете вживаться в роль и поддерживать легенду прикрытия.", "en": "You can inhabit a role and maintain a cover identity."}}
+    ]
+  }
+}

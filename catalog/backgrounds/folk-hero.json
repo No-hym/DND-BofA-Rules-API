@@ -1,0 +1,21 @@
+{
+  "id": "bofa:background:folk-hero",
+  "version": 1,
+  "kind": "background",
+  "name": {"ru": "Народный герой", "en": "Folk Hero"},
+  "description": {"ru": "Вы совершили подвиг ради простых людей и стали их героем.", "en": "You performed a great deed for common folk and became their hero."},
+  "references": [],
+  "data": {
+    "group": "social",
+    "attribute_bonuses": {"constitution": 1},
+    "proficiencies": [
+      {"type": "skill", "id": "animal_handling"},
+      {"type": "skill", "id": "survival"}
+    ],
+    "starting_currency": {"amounts": {"gold": 10}},
+    "features": [
+      {"name": {"ru": "Народное гостеприимство", "en": "Rustic Hospitality"},
+       "description": {"ru": "Простые люди дают вам кров, еду и укрытие, даже рискуя собой.", "en": "Common folk give you shelter, food and cover, even at their own risk."}}
+    ]
+  }
+}

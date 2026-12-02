@@ -1,0 +1,21 @@
+{
+  "id": "bofa:background:soldier",
+  "version": 1,
+  "kind": "background",
+  "name": {"ru": "Солдат", "en": "Soldier"},
+  "description": {"ru": "Вы прошли службу в армии и знакомы с военной жизнью и иерархией.", "en": "You served in an army and know military life and hierarchy."},
+  "references": [],
+  "data": {
+    "group": "military",
+    "attribute_bonuses": {"strength": 1},
+    "proficiencies": [
+      {"type": "skill", "id": "athletics"},
+      {"type": "skill", "id": "intimidation"}
+    ],
+    "starting_currency": {"amounts": {"gold": 10}},
+    "features": [
+      {"name": {"ru": "Воинское звание", "en": "Military Rank"},
+       "description": {"ru": "Вы имеете звание и можете обращаться к сослуживцам за помощью и укрытием.", "en": "You hold a rank and can call on fellow soldiers for aid and shelter."}}
+    ]
+  }
+}

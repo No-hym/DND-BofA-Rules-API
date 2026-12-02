@@ -1,0 +1,24 @@
+{
+  "id": "bofa:creature:roper",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Ропер", "en": "Roper"},
+  "description": {"ru": "Скальное чудовище со щупальцами.", "en": "A rocky monster with grasping tendrils."},
+  "references": [],
+  "data": {
+    "type": "monstrosity",
+    "size": "large",
+    "threat": 3,
+    "model": "simple",
+    "max_hp": 93,
+    "ac": {"base": 20},
+    "attributes": {"strength": 18, "dexterity": 8, "constitution": 17, "intelligence": 7, "wisdom": 16, "charisma": 6},
+    "speed": 3,
+    "senses": [{"id": "darkvision", "range": 18}],
+    "languages": [],
+    "actions": [
+      {"name": {"ru": "Укус", "en": "Bite"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "pierce", "dice_count": 4, "dice_size": 8, "damage_type": "piercing", "scaling_attribute": "strength"}]}
+    ],
+    "recommended_xp": 200
+  }
+}

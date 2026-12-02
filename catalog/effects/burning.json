@@ -1,0 +1,14 @@
+{
+  "id": "bofa:effect:burning",
+  "version": 1,
+  "kind": "effect",
+  "name": {"ru": "Горение", "en": "Burning"},
+  "description": {"ru": "Периодический огненный урон от возгорания.", "en": "Recurring fire damage from being alight."},
+  "references": [],
+  "data": {
+    "operations": [
+      {"type": "damage", "damage": [{"id": "burn", "dice_count": 1, "dice_size": 4, "damage_type": "fire"}]}
+    ],
+    "duration": {"unit": "rounds", "amount": 3}
+  }
+}

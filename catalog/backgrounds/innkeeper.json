@@ -1,0 +1,21 @@
+{
+  "id": "bofa:background:innkeeper",
+  "version": 1,
+  "kind": "background",
+  "name": {"ru": "Трактирщик", "en": "Innkeeper"},
+  "description": {"ru": "Вы держали трактир, слушая сотни историй и знаете всех завсегдатаев.", "en": "You ran an inn, heard hundreds of stories and know the regulars."},
+  "references": [],
+  "data": {
+    "group": "commoner",
+    "attribute_bonuses": {"charisma": 1},
+    "proficiencies": [
+      {"type": "skill", "id": "insight"},
+      {"type": "skill", "id": "persuasion"}
+    ],
+    "starting_currency": {"amounts": {"gold": 10}},
+    "features": [
+      {"name": {"ru": "Связи трактирщика", "en": "Innkeeper's Connections"},
+       "description": {"ru": "Через ваш трактир проходят новости, слухи и нужные люди.", "en": "News, rumours and useful people pass through your inn."}}
+    ]
+  }
+}

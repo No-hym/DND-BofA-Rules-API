@@ -1,0 +1,37 @@
+{
+  "id": "bofa:spell:thaumaturgy",
+  "version": 3,
+  "kind": "spell",
+  "name": {
+    "ru": "Чудотворство",
+    "en": "Thaumaturgy"
+  },
+  "description": {
+    "ru": "Мелкие сверхъестественные эффекты воли.",
+    "en": "Minor supernatural manifestations of will."
+  },
+  "references": [],
+  "data": {
+    "level": 0,
+    "school": "transmutation",
+    "type": "utility",
+    "class_ids": [
+      "bofa:class:cleric"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "duration": {
+        "unit": "minutes",
+        "amount": 1
+      }
+    },
+    "components": {
+      "verbal": true
+    },
+    "short_description": {
+      "ru": "Создаёт мелкие сверхъестественные эффекты.",
+      "en": "Creates minor supernatural effects."
+    }
+  }
+}

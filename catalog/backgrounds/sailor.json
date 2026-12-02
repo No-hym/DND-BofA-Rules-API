@@ -1,0 +1,22 @@
+{
+  "id": "bofa:background:sailor",
+  "version": 1,
+  "kind": "background",
+  "name": {"ru": "Моряк", "en": "Sailor"},
+  "description": {"ru": "Вы провели годы в море, зная корабли, порты и шторма.", "en": "You spent years at sea, knowing ships, ports and storms."},
+  "references": [],
+  "data": {
+    "group": "traveler",
+    "attribute_bonuses": {"dexterity": 1},
+    "proficiencies": [
+      {"type": "skill", "id": "athletics"},
+      {"type": "skill", "id": "perception"},
+      {"type": "tool", "category": "transport"}
+    ],
+    "starting_currency": {"amounts": {"gold": 10}},
+    "features": [
+      {"name": {"ru": "Проход на корабле", "en": "Ship's Passage"},
+       "description": {"ru": "Вы можете получить место на корабле для себя и спутников в обмен на работу.", "en": "You can secure passage on a ship for yourself and companions in exchange for work."}}
+    ]
+  }
+}

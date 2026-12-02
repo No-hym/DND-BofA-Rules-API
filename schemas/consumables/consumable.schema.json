@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/No-hym/DND-BofA-Rules-API/schemas/consumables/consumable.schema.json",
+  "allOf": [
+    {"$ref": "../common/object.schema.json"},
+    {
+      "type": "object",
+      "required": ["kind", "data"],
+      "properties": {
+        "kind": {"const": "consumable"},
+        "data": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["group", "level", "rarity", "price", "weight"],
+          "properties": {
+            "group": {"enum": ["weapon", "magic", "general"]},
+            "subcategory": {"type": "string", "minLength": 1},
+            "level": {"type": "integer", "minimum": 0},
+            "required_level": {"type": "integer", "minimum": 0},
+            "rarity": {"type": "string", "minLength": 1},
+            "price": {"$ref": "../common/definitions.schema.json#/$defs/price"},
+            "weight": {"type": "number", "minimum": 0},
+            "compatible_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/id"}},
+            "damage_changes": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/damage_change"}},
+            "healing": {"$ref": "../common/definitions.schema.json#/$defs/healing_group"},
+            "modifiers": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/modifier"}},
+            "condition_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+            "effects": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/effect"}},
+            "duration": {"$ref": "../common/definitions.schema.json#/$defs/duration"},
+            "target": {"$ref": "../common/definitions.schema.json#/$defs/target"},
+            "use": {"$ref": "../common/definitions.schema.json#/$defs/action"},
+            "requirements": {"$ref": "../common/definitions.schema.json#/$defs/requirements"},
+            "unique_properties": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/localized"}}
+          }
+        }
+      }
+    }
+  ]
+}

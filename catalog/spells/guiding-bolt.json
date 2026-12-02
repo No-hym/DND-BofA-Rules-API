@@ -1,0 +1,47 @@
+{
+  "id": "bofa:spell:guiding-bolt",
+  "version": 3,
+  "kind": "spell",
+  "name": {
+    "ru": "Направляющий снаряд",
+    "en": "Guiding Bolt"
+  },
+  "description": {
+    "ru": "Снаряд сияния бьёт в цель, освещая её для союзников.",
+    "en": "A bolt of radiance strikes a target, illuminating it for allies."
+  },
+  "references": [],
+  "data": {
+    "level": 1,
+    "school": "evocation",
+    "type": "damage",
+    "class_ids": [
+      "bofa:class:cleric"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "creature",
+        "range": 36
+      },
+      "attack": {},
+      "damage": [
+        {
+          "id": "radiant",
+          "dice_count": 4,
+          "dice_size": 6,
+          "damage_type": "radiant"
+        }
+      ]
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "short_description": {
+      "ru": "При попадании наносит 4d6 урона излучением; следующая атака по цели имеет преимущество.",
+      "en": "On a hit, deals 4d6 radiant damage; the next attack against the target has advantage."
+    }
+  }
+}

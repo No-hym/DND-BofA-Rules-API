@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/No-hym/DND-BofA-Rules-API/schemas/enchantments/enchantment.schema.json",
+  "allOf": [
+    {"$ref": "../common/object.schema.json"},
+    {
+      "type": "object",
+      "required": ["kind", "data"],
+      "properties": {
+        "kind": {"const": "enchantment"},
+        "data": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "requirements": {"$ref": "../common/definitions.schema.json#/$defs/requirements"},
+            "modifiers": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/modifier"}},
+            "effects": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/effect"}},
+            "duration": {"$ref": "../common/definitions.schema.json#/$defs/duration"},
+            "permanent": {"type": "boolean"},
+            "repeatable": {"type": "boolean"},
+            "curse": {"type": "boolean"}
+          }
+        }
+      }
+    }
+  ]
+}

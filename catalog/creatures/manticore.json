@@ -1,0 +1,25 @@
+{
+  "id": "bofa:creature:manticore",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Мантикора", "en": "Manticore"},
+  "description": {"ru": "Крылатый хищник с хвостом, стреляющим шипами.", "en": "A winged predator whose tail hurls spikes."},
+  "references": [],
+  "data": {
+    "type": "monstrosity",
+    "size": "large",
+    "threat": 2,
+    "model": "simple",
+    "max_hp": 68,
+    "ac": {"base": 14},
+    "attributes": {"strength": 17, "dexterity": 16, "constitution": 17, "intelligence": 7, "wisdom": 12, "charisma": 8},
+    "speed": 9,
+    "senses": [{"id": "darkvision", "range": 18}],
+    "languages": [],
+    "actions": [
+      {"name": {"ru": "Укус", "en": "Bite"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "pierce", "dice_count": 1, "dice_size": 8, "damage_type": "piercing", "scaling_attribute": "strength"}]},
+      {"name": {"ru": "Шипы хвоста", "en": "Tail Spike"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 30}, "attack": {"attribute": "dexterity"}, "damage": [{"id": "pierce", "dice_count": 1, "dice_size": 8, "damage_type": "piercing", "scaling_attribute": "dexterity"}]}
+    ],
+    "recommended_xp": 150
+  }
+}

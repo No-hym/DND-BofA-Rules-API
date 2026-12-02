@@ -1,0 +1,27 @@
+{
+  "id": "bofa:spell:example-fire-bolt",
+  "version": 1,
+  "kind": "spell",
+  "name": {"ru": "Огненный снаряд (пример)", "en": "Fire Bolt (example)"},
+  "description": {"ru": "Тестовый образец заклинания.", "en": "Example spell."},
+  "references": [],
+  "data": {
+    "level": 0,
+    "school": "evocation",
+    "type": "damage",
+    "short_description": {
+      "ru": "При попадании наносит 1d10 урона огнём. Урон увеличивается на 1d10 на 5, 11 и 17 уровнях.",
+      "en": "On a hit, deals 1d10 fire damage. Damage increases by 1d10 at 5th, 11th, and 17th level."
+    },
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {"kind": "creature", "range": 36},
+      "attack": {"attribute": "intelligence"},
+      "damage": [
+        {"id": "fire", "dice_count": 1, "dice_size": 10, "damage_type": "fire"}
+      ]
+    },
+    "components": {"verbal": true, "somatic": true}
+  }
+}

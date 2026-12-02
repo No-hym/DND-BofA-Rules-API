@@ -1,0 +1,51 @@
+{
+  "id": "bofa:spell:spiritual-weapon",
+  "version": 3,
+  "kind": "spell",
+  "name": {
+    "ru": "Духовное оружие",
+    "en": "Spiritual Weapon"
+  },
+  "description": {
+    "ru": "Вы создаёте парящее оружие из сияющей силы.",
+    "en": "You create a floating weapon of radiant force."
+  },
+  "references": [],
+  "data": {
+    "level": 2,
+    "school": "evocation",
+    "type": "damage",
+    "class_ids": [
+      "bofa:class:cleric"
+    ],
+    "action": {
+      "type": "bonus_action",
+      "cost": 1,
+      "target": {
+        "kind": "creature",
+        "range": 18
+      },
+      "attack": {},
+      "damage": [
+        {
+          "id": "force",
+          "dice_count": 1,
+          "dice_size": 8,
+          "damage_type": "force"
+        }
+      ],
+      "duration": {
+        "unit": "minutes",
+        "amount": 1
+      }
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "short_description": {
+      "ru": "Создаёт парящее оружие, атакующее как бонус-действие.",
+      "en": "Creates a floating weapon that attacks as a bonus action."
+    }
+  }
+}

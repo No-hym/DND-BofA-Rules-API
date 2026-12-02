@@ -1,0 +1,342 @@
+{
+  "id": "bofa:species:dragonborn",
+  "version": 3,
+  "kind": "species",
+  "name": {
+    "ru": "Драконорождённый",
+    "en": "Dragonborn"
+  },
+  "description": {
+    "ru": "Гордые потомки драконов, драконорождённые несут дыхание своего предка.",
+    "en": "Proud descendants of dragons, dragonborn carry the breath of their ancestor."
+  },
+  "references": [],
+  "data": {
+    "size": "medium",
+    "speed": 9,
+    "attribute_bonuses": {
+      "strength": 2,
+      "charisma": 1
+    },
+    "features": [
+      {
+        "name": {
+          "ru": "Драконье наследие",
+          "en": "Draconic Ancestry"
+        },
+        "description": {
+          "ru": "Выберите драконий род, определяющий ваш тип урона: вы получаете сопротивление этому типу урона.",
+          "en": "Choose a draconic ancestry that defines your damage type: you gain resistance to that damage type."
+        }
+      },
+      {
+        "name": {
+          "ru": "Дыхательное оружие",
+          "en": "Breath Weapon"
+        },
+        "description": {
+          "ru": "Основным действием вы извергаете дыхание вашего рода (15-метровый конус или 9-метровая линия). Цели бросают спасбросок Ловкости или Телосложения; урон растёт с уровнем.",
+          "en": "As an action, you exhale your ancestry's breath (a 15-metre cone or 9-metre line). Targets make a Dexterity or Constitution saving throw; damage scales with level."
+        }
+      }
+    ],
+    "languages": [
+      "Common",
+      "Draconic"
+    ],
+    "subspecies": [
+      {
+        "slug": "black",
+        "name": {
+          "ru": "Чёрный",
+          "en": "Black"
+        },
+        "description": {
+          "ru": "Кислотное дыхание.",
+          "en": "Acid breath."
+        },
+        "features": [
+          {
+            "name": {
+              "ru": "Кислота",
+              "en": "Acid"
+            },
+            "description": {
+              "ru": "Сопротивление кислоте; дыхание наносит урон кислотой.",
+              "en": "Resistance to acid; your breath deals acid damage."
+            }
+          }
+        ]
+      },
+      {
+        "slug": "blue",
+        "name": {
+          "ru": "Синий",
+          "en": "Blue"
+        },
+        "description": {
+          "ru": "Электрическое дыхание.",
+          "en": "Lightning breath."
+        },
+        "features": [
+          {
+            "name": {
+              "ru": "Электричество",
+              "en": "Lightning"
+            },
+            "description": {
+              "ru": "Сопротивление электричеству; дыхание наносит урон электричеством.",
+              "en": "Resistance to lightning; your breath deals lightning damage."
+            }
+          }
+        ]
+      },
+      {
+        "slug": "brass",
+        "name": {
+          "ru": "Латунный",
+          "en": "Brass"
+        },
+        "description": {
+          "ru": "Огненное дыхание.",
+          "en": "Fire breath."
+        },
+        "features": [
+          {
+            "name": {
+              "ru": "Огонь",
+              "en": "Fire"
+            },
+            "description": {
+              "ru": "Сопротивление огню; дыхание наносит урон огнём.",
+              "en": "Resistance to fire; your breath deals fire damage."
+            }
+          }
+        ]
+      },
+      {
+        "slug": "bronze",
+        "name": {
+          "ru": "Бронзовый",
+          "en": "Bronze"
+        },
+        "description": {
+          "ru": "Электрическое дыхание.",
+          "en": "Lightning breath."
+        },
+        "features": [
+          {
+            "name": {
+              "ru": "Электричество",
+              "en": "Lightning"
+            },
+            "description": {
+              "ru": "Сопротивление электричеству; дыхание наносит урон электричеством.",
+              "en": "Resistance to lightning; your breath deals lightning damage."
+            }
+          }
+        ]
+      },
+      {
+        "slug": "copper",
+        "name": {
+          "ru": "Медный",
+          "en": "Copper"
+        },
+        "description": {
+          "ru": "Кислотное дыхание.",
+          "en": "Acid breath."
+        },
+        "features": [
+          {
+            "name": {
+              "ru": "Кислота",
+              "en": "Acid"
+            },
+            "description": {
+              "ru": "Сопротивление кислоте; дыхание наносит урон кислотой.",
+              "en": "Resistance to acid; your breath deals acid damage."
+            }
+          }
+        ]
+      },
+      {
+        "slug": "gold",
+        "name": {
+          "ru": "Золотой",
+          "en": "Gold"
+        },
+        "description": {
+          "ru": "Огненное дыхание.",
+          "en": "Fire breath."
+        },
+        "features": [
+          {
+            "name": {
+              "ru": "Огонь",
+              "en": "Fire"
+            },
+            "description": {
+              "ru": "Сопротивление огню; дыхание наносит урон огнём.",
+              "en": "Resistance to fire; your breath deals fire damage."
+            }
+          }
+        ]
+      },
+      {
+        "slug": "green",
+        "name": {
+          "ru": "Зелёный",
+          "en": "Green"
+        },
+        "description": {
+          "ru": "Ядовитое дыхание.",
+          "en": "Poison breath."
+        },
+        "features": [
+          {
+            "name": {
+              "ru": "Яд",
+              "en": "Poison"
+            },
+            "description": {
+              "ru": "Сопротивление яду; дыхание наносит урон ядом.",
+              "en": "Resistance to poison; your breath deals poison damage."
+            }
+          }
+        ]
+      },
+      {
+        "slug": "red",
+        "name": {
+          "ru": "Красный",
+          "en": "Red"
+        },
+        "description": {
+          "ru": "Огненное дыхание.",
+          "en": "Fire breath."
+        },
+        "features": [
+          {
+            "name": {
+              "ru": "Огонь",
+              "en": "Fire"
+            },
+            "description": {
+              "ru": "Сопротивление огню; дыхание наносит урон огнём.",
+              "en": "Resistance to fire; your breath deals fire damage."
+            }
+          }
+        ]
+      },
+      {
+        "slug": "silver",
+        "name": {
+          "ru": "Серебряный",
+          "en": "Silver"
+        },
+        "description": {
+          "ru": "Холодное дыхание.",
+          "en": "Cold breath."
+        },
+        "features": [
+          {
+            "name": {
+              "ru": "Холод",
+              "en": "Cold"
+            },
+            "description": {
+              "ru": "Сопротивление холоду; дыхание наносит урон холодом.",
+              "en": "Resistance to cold; your breath deals cold damage."
+            }
+          }
+        ]
+      },
+      {
+        "slug": "white",
+        "name": {
+          "ru": "Белый",
+          "en": "White"
+        },
+        "description": {
+          "ru": "Холодное дыхание.",
+          "en": "Cold breath."
+        },
+        "features": [
+          {
+            "name": {
+              "ru": "Холод",
+              "en": "Cold"
+            },
+            "description": {
+              "ru": "Сопротивление холоду; дыхание наносит урон холодом.",
+              "en": "Resistance to cold; your breath deals cold damage."
+            }
+          }
+        ]
+      }
+    ],
+    "development": [
+      {
+        "level": 6,
+        "features": [
+          {
+            "name": {
+              "ru": "Дыхание (3d6)",
+              "en": "Breath (3d6)"
+            },
+            "description": {
+              "ru": "Урон вашего дыхания возрастает.",
+              "en": "Your breath damage increases."
+            }
+          }
+        ]
+      },
+      {
+        "level": 11,
+        "features": [
+          {
+            "name": {
+              "ru": "Дыхание (4d6)",
+              "en": "Breath (4d6)"
+            },
+            "description": {
+              "ru": "Урон вашего дыхания возрастает.",
+              "en": "Your breath damage increases."
+            }
+          }
+        ]
+      },
+      {
+        "level": 16,
+        "features": [
+          {
+            "name": {
+              "ru": "Дыхание (5d6)",
+              "en": "Breath (5d6)"
+            },
+            "description": {
+              "ru": "Урон вашего дыхания возрастает.",
+              "en": "Your breath damage increases."
+            }
+          }
+        ]
+      }
+    ],
+    "hp_start": 2,
+    "hp_per_level": 1,
+    "initiative_bonus": 0,
+    "capacity_bonus": 15,
+    "action_bonuses": {
+      "action": 0,
+      "bonus_action": 0,
+      "reaction": 0
+    },
+    "ac": {
+      "base": 13,
+      "scaling_attributes": [
+        "dexterity"
+      ]
+    }
+  }
+}

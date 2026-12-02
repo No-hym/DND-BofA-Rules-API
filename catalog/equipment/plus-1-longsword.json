@@ -1,0 +1,25 @@
+{
+  "id": "bofa:equipment:plus-1-longsword",
+  "version": 1,
+  "kind": "equipment",
+  "name": {"ru": "Длинный меч +1", "en": "+1 Longsword"},
+  "description": {"ru": "Зачарованный длинный меч с бонусом к атаке и урону.", "en": "An enchanted longsword with a bonus to attack and damage."},
+  "references": [],
+  "data": {
+    "category": "weapon",
+    "level": 1,
+    "rarity": "uncommon",
+    "price": {"amounts": {"gold": 500}},
+    "weight": 1.5,
+    "slots": ["main_hand"],
+    "weapon_category": "blades",
+    "modifiers": [
+      {"target": "attack", "amount": 1, "stacking": "sum"},
+      {"target": "damage", "amount": 1, "stacking": "sum"}
+    ],
+    "attacks": [
+      {"type": "action", "cost": 1, "grip": "one_handed", "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "slash", "dice_count": 1, "dice_size": 8, "damage_type": "slashing", "scaling_attribute": "strength"}]},
+      {"type": "action", "cost": 1, "grip": "two_handed", "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "slash", "dice_count": 1, "dice_size": 10, "damage_type": "slashing", "scaling_attribute": "strength"}]}
+    ]
+  }
+}

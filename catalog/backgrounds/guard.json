@@ -1,0 +1,21 @@
+{
+  "id": "bofa:background:guard",
+  "version": 1,
+  "kind": "background",
+  "name": {"ru": "Стражник", "en": "Guard"},
+  "description": {"ru": "Вы охраняли ворота, караваны или важных персон.", "en": "You guarded gates, caravans or important people."},
+  "references": [],
+  "data": {
+    "group": "military",
+    "attribute_bonuses": {"wisdom": 1},
+    "proficiencies": [
+      {"type": "skill", "id": "athletics"},
+      {"type": "skill", "id": "perception"}
+    ],
+    "starting_currency": {"amounts": {"gold": 10}},
+    "features": [
+      {"name": {"ru": "Бдительность", "en": "Vigilance"},
+       "description": {"ru": "Вы привыкли стоять в дозоре и замечать подозрительное раньше других.", "en": "You are used to standing watch and spotting trouble before others."}}
+    ]
+  }
+}

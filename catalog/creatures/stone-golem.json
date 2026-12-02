@@ -1,0 +1,81 @@
+{
+  "id": "bofa:creature:stone-golem",
+  "version": 2,
+  "kind": "creature",
+  "name": {
+    "ru": "Каменный голем",
+    "en": "Stone Golem"
+  },
+  "description": {
+    "ru": "Оживлённая каменная статуя, сокрушающая врагов.",
+    "en": "An animated stone statue that crushes foes."
+  },
+  "references": [],
+  "data": {
+    "type": "construct",
+    "size": "large",
+    "threat": 5,
+    "model": "simple",
+    "max_hp": 178,
+    "ac": {
+      "base": 17
+    },
+    "attributes": {
+      "strength": 22,
+      "dexterity": 9,
+      "constitution": 20,
+      "intelligence": 3,
+      "wisdom": 11,
+      "charisma": 1
+    },
+    "speed": 9,
+    "senses": [
+      {
+        "id": "darkvision",
+        "range": 36
+      }
+    ],
+    "immunities": {
+      "damage_types": [
+        "poison",
+        "psychic"
+      ],
+      "conditions": [
+        "charmed",
+        "poisoned",
+        "frightened",
+        "paralyzed",
+        "petrified"
+      ]
+    },
+    "languages": [],
+    "actions": [
+      {
+        "name": {
+          "ru": "Удар",
+          "en": "Slam"
+        },
+        "type": "action",
+        "cost": 1,
+        "target": {
+          "kind": "creature",
+          "range": 1.5
+        },
+        "attack": {
+          "attribute": "strength"
+        },
+        "damage": [
+          {
+            "id": "bash",
+            "dice_count": 3,
+            "dice_size": 8,
+            "damage_type": "bludgeoning",
+            "scaling_attribute": "strength"
+          }
+        ]
+      }
+    ],
+    "recommended_xp": 300,
+    "initiative_bonus": -2
+  }
+}

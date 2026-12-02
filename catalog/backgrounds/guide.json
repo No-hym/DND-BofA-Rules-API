@@ -1,0 +1,21 @@
+{
+  "id": "bofa:background:guide",
+  "version": 1,
+  "kind": "background",
+  "name": {"ru": "Проводник", "en": "Guide"},
+  "description": {"ru": "Вы водили путников через опасные земли и знали дороги как свои пять пальцев.", "en": "You led travellers through dangerous lands and knew the roads like the back of your hand."},
+  "references": [],
+  "data": {
+    "group": "traveler",
+    "attribute_bonuses": {"wisdom": 1},
+    "proficiencies": [
+      {"type": "skill", "id": "survival"},
+      {"type": "skill", "id": "insight"}
+    ],
+    "starting_currency": {"amounts": {"gold": 10}},
+    "features": [
+      {"name": {"ru": "Местные знания", "en": "Local Knowledge"},
+       "description": {"ru": "Вы знаете безопасные маршруты, броды и укрытия в знакомых землях.", "en": "You know safe routes, fords and shelters in familiar lands."}}
+    ]
+  }
+}

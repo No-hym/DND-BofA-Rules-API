@@ -1,0 +1,49 @@
+{
+  "id": "bofa:spell:darkness",
+  "version": 3,
+  "kind": "spell",
+  "name": {
+    "ru": "Тьма",
+    "en": "Darkness"
+  },
+  "description": {
+    "ru": "Область наполняется магической тьмой.",
+    "en": "An area fills with magical darkness."
+  },
+  "references": [],
+  "data": {
+    "level": 2,
+    "school": "evocation",
+    "type": "control",
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:sorcerer",
+      "bofa:class:warlock"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "area",
+        "area": {
+          "shape": "sphere",
+          "size": 5
+        },
+        "range": 18
+      },
+      "duration": {
+        "unit": "minutes",
+        "amount": 10
+      }
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "concentration": true,
+    "short_description": {
+      "ru": "Создаёт сферу тьмы, скрывающую область.",
+      "en": "Creates a sphere of darkness concealing an area."
+    }
+  }
+}

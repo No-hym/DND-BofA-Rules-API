@@ -1,0 +1,44 @@
+{
+  "id": "bofa:spell:fly",
+  "version": 3,
+  "kind": "spell",
+  "name": {
+    "ru": "Полёт",
+    "en": "Fly"
+  },
+  "description": {
+    "ru": "Существо получает скорость полёта.",
+    "en": "A creature gains a flying speed."
+  },
+  "references": [],
+  "data": {
+    "level": 3,
+    "school": "transmutation",
+    "type": "movement",
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:sorcerer"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "creature",
+        "range": 1.5
+      },
+      "duration": {
+        "unit": "minutes",
+        "amount": 10
+      }
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "concentration": true,
+    "short_description": {
+      "ru": "Даёт существу скорость полёта 18 м на время действия.",
+      "en": "Grants a creature a flying speed of 18 m for the duration."
+    }
+  }
+}

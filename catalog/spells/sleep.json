@@ -1,0 +1,51 @@
+{
+  "id": "bofa:spell:sleep",
+  "version": 3,
+  "kind": "spell",
+  "name": {
+    "ru": "Сон",
+    "en": "Sleep"
+  },
+  "description": {
+    "ru": "Существа в области погружаются в магический сон.",
+    "en": "Creatures in an area fall into a magical slumber."
+  },
+  "references": [],
+  "data": {
+    "level": 1,
+    "school": "enchantment",
+    "type": "control",
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:sorcerer",
+      "bofa:class:bard"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "area",
+        "area": {
+          "shape": "sphere",
+          "size": 6
+        },
+        "range": 27
+      },
+      "condition_ids": [
+        "unconscious"
+      ],
+      "duration": {
+        "unit": "minutes",
+        "amount": 1
+      }
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "short_description": {
+      "ru": "Погружает в сон существ с суммарным запасом здоровья, пока кубики не исчерпаны.",
+      "en": "Puts creatures to sleep until the rolled total is exhausted."
+    }
+  }
+}

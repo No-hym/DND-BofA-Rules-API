@@ -1,0 +1,45 @@
+{
+  "id": "bofa:spell:healing-word",
+  "version": 3,
+  "kind": "spell",
+  "name": {
+    "ru": "Слово исцеления",
+    "en": "Healing Word"
+  },
+  "description": {
+    "ru": "Слово восстанавливает здоровье существу на расстоянии.",
+    "en": "A word restores hit points to a creature at range."
+  },
+  "references": [],
+  "data": {
+    "level": 1,
+    "school": "evocation",
+    "type": "healing",
+    "class_ids": [
+      "bofa:class:cleric",
+      "bofa:class:bard",
+      "bofa:class:druid"
+    ],
+    "action": {
+      "type": "bonus_action",
+      "cost": 1,
+      "target": {
+        "kind": "creature",
+        "range": 18
+      },
+      "healing": [
+        {
+          "dice_count": 1,
+          "dice_size": 4
+        }
+      ]
+    },
+    "components": {
+      "verbal": true
+    },
+    "short_description": {
+      "ru": "Восстанавливает 1d4 + модификатор характеристики здоровья.",
+      "en": "Restores 1d4 + ability modifier hit points."
+    }
+  }
+}

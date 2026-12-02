@@ -1,0 +1,45 @@
+{
+  "id": "bofa:spell:true-strike",
+  "version": 3,
+  "kind": "spell",
+  "name": {
+    "ru": "Верный удар",
+    "en": "True Strike"
+  },
+  "description": {
+    "ru": "Вы получаете предвидение следующей атаки.",
+    "en": "You gain insight into your next attack."
+  },
+  "references": [],
+  "data": {
+    "level": 0,
+    "school": "divination",
+    "type": "utility",
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:sorcerer",
+      "bofa:class:bard",
+      "bofa:class:warlock"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "creature",
+        "range": 9
+      },
+      "duration": {
+        "unit": "rounds",
+        "amount": 1
+      }
+    },
+    "components": {
+      "somatic": true
+    },
+    "concentration": true,
+    "short_description": {
+      "ru": "Даёт предвидение, усиливающее следующую атаку.",
+      "en": "Grants insight that empowers your next attack."
+    }
+  }
+}
