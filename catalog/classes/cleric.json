@@ -41,33 +41,23 @@
       },
       {
         "type": "weapon",
-        "category": "blades",
+        "category": "simple_melee",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "blades",
+        "category": "simple_melee",
         "grip": "two_handed"
       },
       {
         "type": "weapon",
-        "category": "bludgeons",
+        "category": "simple_ranged",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "bludgeons",
+        "category": "simple_ranged",
         "grip": "two_handed"
-      },
-      {
-        "type": "weapon",
-        "category": "ranged",
-        "grip": "two_handed"
-      },
-      {
-        "type": "weapon",
-        "category": "thrown",
-        "grip": "one_handed"
       }
     ],
     "saving_throws": [
@@ -89,360 +79,6 @@
         "gold": 25
       }
     },
-    "features": [
-      {
-        "name": {
-          "ru": "Владение навыками",
-          "en": "Skill Proficiencies"
-        },
-        "description": {
-          "ru": "Выберите два навыка из: История, Проницательность, Медицина, Убеждение, Религия.",
-          "en": "Choose two skills from History, Insight, Medicine, Persuasion, Religion."
-        }
-      }
-    ],
-    "levels": [
-      {
-        "level": 1,
-        "features": [
-          {
-            "name": {
-              "ru": "Использование заклинаний",
-              "en": "Spellcasting"
-            },
-            "description": {
-              "ru": "Вы получаете божественные заклинания и ячейки на основе Мудрости; вы готовите заклинания из всего списка жреца.",
-              "en": "You gain divine spells and slots based on Wisdom; you prepare spells from the whole cleric list."
-            }
-          },
-          {
-            "name": {
-              "ru": "Божественный домен",
-              "en": "Divine Domain"
-            },
-            "description": {
-              "ru": "Выберите подкласс (домен).",
-              "en": "Choose a subclass (domain)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 2,
-        "features": [
-          {
-            "name": {
-              "ru": "Направление божественности",
-              "en": "Channel Divinity"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашего домена направлять божественную силу.",
-              "en": "You gain your domain's ability to channel divine power."
-            }
-          }
-        ]
-      },
-      {
-        "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 2-го уровня.",
-              "en": "You gain access to 2nd-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 4,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 5,
-        "features": [
-          {
-            "name": {
-              "ru": "Уничтожение нежити",
-              "en": "Destroy Undead"
-            },
-            "description": {
-              "ru": "Направление божественности уничтожает слабую нежить.",
-              "en": "Your Channel Divinity destroys weaker undead."
-            }
-          },
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 3-го уровня.",
-              "en": "You gain access to 3rd-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 6,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность домена",
-              "en": "Domain Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашего домена.",
-              "en": "You gain a feature of your domain."
-            }
-          }
-        ]
-      },
-      {
-        "level": 7,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 4-го уровня.",
-              "en": "You gain access to 4th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 8,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          },
-          {
-            "name": {
-              "ru": "Божественная мощь",
-              "en": "Divine Strikes"
-            },
-            "description": {
-              "ru": "Ваши удары оружием наносят дополнительный урон.",
-              "en": "Your weapon attacks deal extra damage."
-            }
-          }
-        ]
-      },
-      {
-        "level": 9,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 5-го уровня.",
-              "en": "You gain access to 5th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 10,
-        "features": [
-          {
-            "name": {
-              "ru": "Божественное вмешательство",
-              "en": "Divine Intervention"
-            },
-            "description": {
-              "ru": "Вы можете воззвать к божеству о помощи (вероятность растёт с уровнем).",
-              "en": "You can call on your deity for aid (the chance rises with level)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 11,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 6-го уровня.",
-              "en": "You gain access to 6th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 12,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 13,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 7-го уровня.",
-              "en": "You gain access to 7th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 14,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность домена",
-              "en": "Domain Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашего домена.",
-              "en": "You gain a feature of your domain."
-            }
-          }
-        ]
-      },
-      {
-        "level": 15,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 8-го уровня.",
-              "en": "You gain access to 8th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 16,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 17,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность домена",
-              "en": "Domain Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашего домена.",
-              "en": "You gain a feature of your domain."
-            }
-          },
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 9-го уровня.",
-              "en": "You gain access to 9th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 18,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность домена",
-              "en": "Domain Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашего домена.",
-              "en": "You gain a feature of your domain."
-            }
-          }
-        ]
-      },
-      {
-        "level": 19,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 20,
-        "features": [
-          {
-            "name": {
-              "ru": "Совершенное божественное вмешательство",
-              "en": "Improved Divine Intervention"
-            },
-            "description": {
-              "ru": "Ваше божественное вмешательство срабатывает автоматически.",
-              "en": "Your Divine Intervention succeeds automatically."
-            }
-          }
-        ]
-      }
-    ],
     "subclasses": [
       {
         "slug": "life-domain",
@@ -455,64 +91,23 @@
           "en": "A domain of healing and preserving life."
         },
         "level": 1,
-        "features": [
-          {
-            "name": {
-              "ru": "Мастер исцеления",
-              "en": "Disciple of Life"
-            },
-            "description": {
-              "ru": "Ваши заклинания лечения восстанавливают больше здоровья.",
-              "en": "Your healing spells restore more hit points."
-            }
-          },
-          {
-            "name": {
-              "ru": "Доменные заклинания",
-              "en": "Domain Spells"
-            },
-            "description": {
-              "ru": "Заклинания вашего божественного домена, доступные дополнительно.",
-              "en": "Spells of your divine domain, available additionally."
-            },
-            "spell_ids": [
-              "bofa:spell:bless",
-              "bofa:spell:cure-wounds",
-              "bofa:spell:healing-word"
-            ]
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 6,
-            "features": [
-              {
-                "name": {
-                  "ru": "Благословенный целитель",
-                  "en": "Blessed Healer"
-                },
-                "description": {
-                  "ru": "Леча других, вы лечите и себя.",
-                  "en": "When you heal others, you also heal yourself."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:cleric-life-domain-level-6-1"
             ]
           },
           {
             "level": 8,
-            "features": [
-              {
-                "name": {
-                  "ru": "Божественный удар",
-                  "en": "Divine Strike"
-                },
-                "description": {
-                  "ru": "Ваши удары оружием наносят дополнительный урон излучением.",
-                  "en": "Your weapon attacks deal bonus radiant damage."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:cleric-life-domain-level-8-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:cleric-life-domain-base-1",
+          "bofa:class_action:cleric-life-domain-base-2"
         ]
       },
       {
@@ -526,64 +121,23 @@
           "en": "A domain of martial valour."
         },
         "level": 1,
-        "features": [
-          {
-            "name": {
-              "ru": "Жрец войны",
-              "en": "War Priest"
-            },
-            "description": {
-              "ru": "Вы можете совершать дополнительную атаку оружием дополнительным действием.",
-              "en": "You can make an extra weapon attack as a bonus action."
-            }
-          },
-          {
-            "name": {
-              "ru": "Доменные заклинания",
-              "en": "Domain Spells"
-            },
-            "description": {
-              "ru": "Заклинания вашего божественного домена, доступные дополнительно.",
-              "en": "Spells of your divine domain, available additionally."
-            },
-            "spell_ids": [
-              "bofa:spell:divine-favor",
-              "bofa:spell:shield",
-              "bofa:spell:guiding-bolt"
-            ]
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 6,
-            "features": [
-              {
-                "name": {
-                  "ru": "Благословение бога войны",
-                  "en": "War God's Blessing"
-                },
-                "description": {
-                  "ru": "Вы помогаете атаке союзника реакцией.",
-                  "en": "You bolster an ally's attack as a reaction."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:cleric-war-domain-level-6-1"
             ]
           },
           {
             "level": 8,
-            "features": [
-              {
-                "name": {
-                  "ru": "Божественный удар",
-                  "en": "Divine Strike"
-                },
-                "description": {
-                  "ru": "Ваши удары оружием наносят дополнительный урон.",
-                  "en": "Your weapon attacks deal bonus damage."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:cleric-war-domain-level-8-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:cleric-war-domain-base-1",
+          "bofa:class_action:cleric-war-domain-base-2"
         ]
       },
       {
@@ -597,64 +151,23 @@
           "en": "A domain of radiance and fire."
         },
         "level": 1,
-        "features": [
-          {
-            "name": {
-              "ru": "Защитная вспышка",
-              "en": "Warding Flare"
-            },
-            "description": {
-              "ru": "Вы ослепляете атакующего вспышкой света.",
-              "en": "You dazzle an attacker with a flash of light."
-            }
-          },
-          {
-            "name": {
-              "ru": "Доменные заклинания",
-              "en": "Domain Spells"
-            },
-            "description": {
-              "ru": "Заклинания вашего божественного домена, доступные дополнительно.",
-              "en": "Spells of your divine domain, available additionally."
-            },
-            "spell_ids": [
-              "bofa:spell:burning-hands",
-              "bofa:spell:faerie-fire",
-              "bofa:spell:light"
-            ]
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 6,
-            "features": [
-              {
-                "name": {
-                  "ru": "Улучшенная вспышка",
-                  "en": "Improved Flare"
-                },
-                "description": {
-                  "ru": "Ваша вспышка защищает союзников.",
-                  "en": "Your flare protects allies too."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:cleric-light-domain-level-6-1"
             ]
           },
           {
             "level": 8,
-            "features": [
-              {
-                "name": {
-                  "ru": "Мощное колдовство",
-                  "en": "Potent Spellcasting"
-                },
-                "description": {
-                  "ru": "Вы добавляете Мудрость к урону заговоров.",
-                  "en": "You add your Wisdom to cantrip damage."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:cleric-light-domain-level-8-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:cleric-light-domain-base-1",
+          "bofa:class_action:cleric-light-domain-base-2"
         ]
       }
     ],
@@ -669,6 +182,135 @@
       "action": 1,
       "bonus_action": 1,
       "reaction": 1
-    }
+    },
+    "progression": [
+      {
+        "level": 1,
+        "feature_ids": [
+          "bofa:class_action:cleric-level-1-1",
+          "bofa:class_action:cleric-level-1-2"
+        ]
+      },
+      {
+        "level": 2,
+        "feature_ids": [
+          "bofa:class_action:cleric-level-2-1"
+        ]
+      },
+      {
+        "level": 3,
+        "feature_ids": [
+          "bofa:class_action:cleric-level-3-1"
+        ]
+      },
+      {
+        "level": 4,
+        "feature_ids": [
+          "bofa:class_action:cleric-level-4-1"
+        ]
+      },
+      {
+        "level": 5,
+        "feature_ids": [
+          "bofa:class_action:cleric-level-5-1",
+          "bofa:class_action:cleric-level-5-2"
+        ]
+      },
+      {
+        "level": 6,
+        "feature_ids": [
+          "bofa:class_action:cleric-level-6-1"
+        ]
+      },
+      {
+        "level": 7,
+        "feature_ids": [
+          "bofa:class_action:cleric-level-7-1"
+        ]
+      },
+      {
+        "level": 8,
+        "feature_ids": [
+          "bofa:class_action:cleric-level-8-1",
+          "bofa:class_action:cleric-level-8-2"
+        ]
+      },
+      {
+        "level": 9,
+        "feature_ids": [
+          "bofa:class_action:cleric-level-9-1"
+        ]
+      },
+      {
+        "level": 10,
+        "feature_ids": [
+          "bofa:class_action:cleric-level-10-1"
+        ]
+      },
+      {
+        "level": 11,
+        "feature_ids": [
+          "bofa:class_action:cleric-level-11-1"
+        ]
+      },
+      {
+        "level": 12,
+        "feature_ids": [
+          "bofa:class_action:cleric-level-12-1"
+        ]
+      },
+      {
+        "level": 13,
+        "feature_ids": [
+          "bofa:class_action:cleric-level-13-1"
+        ]
+      },
+      {
+        "level": 14,
+        "feature_ids": [
+          "bofa:class_action:cleric-level-14-1"
+        ]
+      },
+      {
+        "level": 15,
+        "feature_ids": [
+          "bofa:class_action:cleric-level-15-1"
+        ]
+      },
+      {
+        "level": 16,
+        "feature_ids": [
+          "bofa:class_action:cleric-level-16-1"
+        ]
+      },
+      {
+        "level": 17,
+        "feature_ids": [
+          "bofa:class_action:cleric-level-17-1",
+          "bofa:class_action:cleric-level-17-2"
+        ]
+      },
+      {
+        "level": 18,
+        "feature_ids": [
+          "bofa:class_action:cleric-level-18-1"
+        ]
+      },
+      {
+        "level": 19,
+        "feature_ids": [
+          "bofa:class_action:cleric-level-19-1"
+        ]
+      },
+      {
+        "level": 20,
+        "feature_ids": [
+          "bofa:class_action:cleric-level-20-1"
+        ]
+      }
+    ],
+    "feature_ids": [
+      "bofa:class_action:cleric-base-1"
+    ]
   }
 }

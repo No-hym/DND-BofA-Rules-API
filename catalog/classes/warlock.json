@@ -34,33 +34,23 @@
       },
       {
         "type": "weapon",
-        "category": "blades",
+        "category": "simple_melee",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "blades",
+        "category": "simple_melee",
         "grip": "two_handed"
       },
       {
         "type": "weapon",
-        "category": "bludgeons",
+        "category": "simple_ranged",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "bludgeons",
+        "category": "simple_ranged",
         "grip": "two_handed"
-      },
-      {
-        "type": "weapon",
-        "category": "ranged",
-        "grip": "two_handed"
-      },
-      {
-        "type": "weapon",
-        "category": "thrown",
-        "grip": "one_handed"
       }
     ],
     "saving_throws": [
@@ -82,330 +72,6 @@
         "gold": 25
       }
     },
-    "features": [
-      {
-        "name": {
-          "ru": "Владение навыками",
-          "en": "Skill Proficiencies"
-        },
-        "description": {
-          "ru": "Выберите два навыка из: Магия, Обман, История, Запугивание, Расследование, Природа, Религия.",
-          "en": "Choose two skills from Arcana, Deception, History, Intimidation, Investigation, Nature, Religion."
-        }
-      }
-    ],
-    "levels": [
-      {
-        "level": 1,
-        "features": [
-          {
-            "name": {
-              "ru": "Потусторонний покровитель",
-              "en": "Otherworldly Patron"
-            },
-            "description": {
-              "ru": "Выберите подкласс (покровителя), дающего вам магию.",
-              "en": "Choose a subclass (patron) that grants your magic."
-            }
-          },
-          {
-            "name": {
-              "ru": "Магия договора",
-              "en": "Pact Magic"
-            },
-            "description": {
-              "ru": "Вы получаете небольшое число ячеек заклинаний, которые восстанавливаются после короткого отдыха.",
-              "en": "You gain a small number of spell slots that recover on a short rest."
-            }
-          }
-        ]
-      },
-      {
-        "level": 2,
-        "features": [
-          {
-            "name": {
-              "ru": "Таинственные воззвания",
-              "en": "Eldritch Invocations"
-            },
-            "description": {
-              "ru": "Выберите два воззвания — постоянные магические дары покровителя.",
-              "en": "Choose two invocations — permanent magical gifts from your patron."
-            }
-          }
-        ]
-      },
-      {
-        "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Дар договора",
-              "en": "Pact Boon"
-            },
-            "description": {
-              "ru": "Выберите дар договора (цепь, клинок или книгу).",
-              "en": "Choose a pact boon (chain, blade or tome)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 4,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 5,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые ячейки",
-              "en": "Higher Slots"
-            },
-            "description": {
-              "ru": "Ваши ячейки становятся ячейками 3-го уровня.",
-              "en": "Your pact slots become 3rd-level slots."
-            }
-          }
-        ]
-      },
-      {
-        "level": 6,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность покровителя",
-              "en": "Patron Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашего покровителя.",
-              "en": "You gain a feature of your patron."
-            }
-          }
-        ]
-      },
-      {
-        "level": 7,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые ячейки",
-              "en": "Higher Slots"
-            },
-            "description": {
-              "ru": "Ваши ячейки становятся ячейками 4-го уровня.",
-              "en": "Your pact slots become 4th-level slots."
-            }
-          }
-        ]
-      },
-      {
-        "level": 8,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 9,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые ячейки",
-              "en": "Higher Slots"
-            },
-            "description": {
-              "ru": "Ваши ячейки становятся ячейками 5-го уровня.",
-              "en": "Your pact slots become 5th-level slots."
-            }
-          }
-        ]
-      },
-      {
-        "level": 10,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность покровителя",
-              "en": "Patron Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашего покровителя.",
-              "en": "You gain a feature of your patron."
-            }
-          }
-        ]
-      },
-      {
-        "level": 11,
-        "features": [
-          {
-            "name": {
-              "ru": "Таинственный арканум (6)",
-              "en": "Mystic Arcanum (6th)"
-            },
-            "description": {
-              "ru": "Вы получаете одно заклинание 6-го уровня, применяемое раз в долгий отдых.",
-              "en": "You gain one 6th-level spell cast once per long rest."
-            }
-          }
-        ]
-      },
-      {
-        "level": 12,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 13,
-        "features": [
-          {
-            "name": {
-              "ru": "Таинственный арканум (7)",
-              "en": "Mystic Arcanum (7th)"
-            },
-            "description": {
-              "ru": "Вы получаете одно заклинание 7-го уровня, применяемое раз в долгий отдых.",
-              "en": "You gain one 7th-level spell cast once per long rest."
-            }
-          }
-        ]
-      },
-      {
-        "level": 14,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность покровителя",
-              "en": "Patron Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашего покровителя.",
-              "en": "You gain a feature of your patron."
-            }
-          }
-        ]
-      },
-      {
-        "level": 15,
-        "features": [
-          {
-            "name": {
-              "ru": "Таинственный арканум (8)",
-              "en": "Mystic Arcanum (8th)"
-            },
-            "description": {
-              "ru": "Вы получаете одно заклинание 8-го уровня, применяемое раз в долгий отдых.",
-              "en": "You gain one 8th-level spell cast once per long rest."
-            }
-          }
-        ]
-      },
-      {
-        "level": 16,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 17,
-        "features": [
-          {
-            "name": {
-              "ru": "Таинственный арканум (9)",
-              "en": "Mystic Arcanum (9th)"
-            },
-            "description": {
-              "ru": "Вы получаете одно заклинание 9-го уровня, применяемое раз в долгий отдых.",
-              "en": "You gain one 9th-level spell cast once per long rest."
-            }
-          }
-        ]
-      },
-      {
-        "level": 18,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность покровителя",
-              "en": "Patron Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашего покровителя.",
-              "en": "You gain a feature of your patron."
-            }
-          }
-        ]
-      },
-      {
-        "level": 19,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 20,
-        "features": [
-          {
-            "name": {
-              "ru": "Мастер тайн",
-              "en": "Eldritch Master"
-            },
-            "description": {
-              "ru": "Действием вы восстанавливаете все свои ячейки договора (раз в долгий отдых).",
-              "en": "As an action you regain all your pact slots (once per long rest)."
-            }
-          }
-        ]
-      }
-    ],
     "subclasses": [
       {
         "slug": "fiend",
@@ -418,63 +84,23 @@
           "en": "A pact with a demon or devil."
         },
         "level": 1,
-        "features": [
-          {
-            "name": {
-              "ru": "Благословение тьмы",
-              "en": "Dark One's Blessing"
-            },
-            "description": {
-              "ru": "Убивая врага, вы получаете временные HP.",
-              "en": "When you slay a foe, you gain temporary hit points."
-            }
-          },
-          {
-            "name": {
-              "ru": "Расширенные заклинания",
-              "en": "Expanded Spells"
-            },
-            "description": {
-              "ru": "Дополнительные заклинания вашего архетипа.",
-              "en": "Additional spells of your archetype."
-            },
-            "spell_ids": [
-              "bofa:spell:burning-hands",
-              "bofa:spell:fireball"
-            ]
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 6,
-            "features": [
-              {
-                "name": {
-                  "ru": "Удача тьмы",
-                  "en": "Dark One's Own Luck"
-                },
-                "description": {
-                  "ru": "Вы можете перебросить проверку или спасбросок.",
-                  "en": "You can reroll a check or saving throw."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:warlock-fiend-level-6-1"
             ]
           },
           {
             "level": 10,
-            "features": [
-              {
-                "name": {
-                  "ru": "Дьявольская стойкость",
-                  "en": "Fiendish Resilience"
-                },
-                "description": {
-                  "ru": "Вы выбираете сопротивление одному типу урона.",
-                  "en": "You choose resistance to one damage type."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:warlock-fiend-level-10-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:warlock-fiend-base-1",
+          "bofa:class_action:warlock-fiend-base-2"
         ]
       },
       {
@@ -488,62 +114,23 @@
           "en": "A pact with an unfathomable entity."
         },
         "level": 1,
-        "features": [
-          {
-            "name": {
-              "ru": "Пробуждённый разум",
-              "en": "Awakened Mind"
-            },
-            "description": {
-              "ru": "Вы можете общаться телепатически.",
-              "en": "You can communicate telepathically."
-            }
-          },
-          {
-            "name": {
-              "ru": "Расширенные заклинания",
-              "en": "Expanded Spells"
-            },
-            "description": {
-              "ru": "Дополнительные заклинания вашего архетипа.",
-              "en": "Additional spells of your archetype."
-            },
-            "spell_ids": [
-              "bofa:spell:detect-magic"
-            ]
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 6,
-            "features": [
-              {
-                "name": {
-                  "ru": "Энтропийный барьер",
-                  "en": "Entropic Ward"
-                },
-                "description": {
-                  "ru": "Вы накладываете помеху на атаку врага.",
-                  "en": "You impose disadvantage on an enemy's attack."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:warlock-great-old-one-level-6-1"
             ]
           },
           {
             "level": 10,
-            "features": [
-              {
-                "name": {
-                  "ru": "Щит разума",
-                  "en": "Thought Shield"
-                },
-                "description": {
-                  "ru": "Вы защищены от чтения мыслей и псионического урона.",
-                  "en": "You resist mind reading and psychic damage."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:warlock-great-old-one-level-10-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:warlock-great-old-one-base-1",
+          "bofa:class_action:warlock-great-old-one-base-2"
         ]
       },
       {
@@ -557,63 +144,23 @@
           "en": "A pact with a sentient weapon."
         },
         "level": 1,
-        "features": [
-          {
-            "name": {
-              "ru": "Проклятие клинка",
-              "en": "Hexblade's Curse"
-            },
-            "description": {
-              "ru": "Вы проклинаете врага, усиливая урон по нему.",
-              "en": "You curse a foe, boosting damage against them."
-            }
-          },
-          {
-            "name": {
-              "ru": "Расширенные заклинания",
-              "en": "Expanded Spells"
-            },
-            "description": {
-              "ru": "Дополнительные заклинания вашего архетипа.",
-              "en": "Additional spells of your archetype."
-            },
-            "spell_ids": [
-              "bofa:spell:shield",
-              "bofa:spell:magic-weapon"
-            ]
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 6,
-            "features": [
-              {
-                "name": {
-                  "ru": "Тень-прислужник",
-                  "en": "Accursed Specter"
-                },
-                "description": {
-                  "ru": "Вы поднимаете дух убитого врага.",
-                  "en": "You raise the spirit of a slain foe."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:warlock-hexblade-level-6-1"
             ]
           },
           {
             "level": 10,
-            "features": [
-              {
-                "name": {
-                  "ru": "Доспех теней",
-                  "en": "Armor of Hexes"
-                },
-                "description": {
-                  "ru": "Вы отражаете атаки проклятой цели.",
-                  "en": "You deflect attacks from your cursed target."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:warlock-hexblade-level-10-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:warlock-hexblade-base-1",
+          "bofa:class_action:warlock-hexblade-base-2"
         ]
       }
     ],
@@ -628,6 +175,132 @@
       "action": 1,
       "bonus_action": 1,
       "reaction": 1
-    }
+    },
+    "progression": [
+      {
+        "level": 1,
+        "feature_ids": [
+          "bofa:class_action:warlock-level-1-1",
+          "bofa:class_action:warlock-level-1-2"
+        ]
+      },
+      {
+        "level": 2,
+        "feature_ids": [
+          "bofa:class_action:warlock-level-2-1"
+        ]
+      },
+      {
+        "level": 3,
+        "feature_ids": [
+          "bofa:class_action:warlock-level-3-1"
+        ]
+      },
+      {
+        "level": 4,
+        "feature_ids": [
+          "bofa:class_action:warlock-level-4-1"
+        ]
+      },
+      {
+        "level": 5,
+        "feature_ids": [
+          "bofa:class_action:warlock-level-5-1"
+        ]
+      },
+      {
+        "level": 6,
+        "feature_ids": [
+          "bofa:class_action:warlock-level-6-1"
+        ]
+      },
+      {
+        "level": 7,
+        "feature_ids": [
+          "bofa:class_action:warlock-level-7-1"
+        ]
+      },
+      {
+        "level": 8,
+        "feature_ids": [
+          "bofa:class_action:warlock-level-8-1"
+        ]
+      },
+      {
+        "level": 9,
+        "feature_ids": [
+          "bofa:class_action:warlock-level-9-1"
+        ]
+      },
+      {
+        "level": 10,
+        "feature_ids": [
+          "bofa:class_action:warlock-level-10-1"
+        ]
+      },
+      {
+        "level": 11,
+        "feature_ids": [
+          "bofa:class_action:warlock-level-11-1"
+        ]
+      },
+      {
+        "level": 12,
+        "feature_ids": [
+          "bofa:class_action:warlock-level-12-1"
+        ]
+      },
+      {
+        "level": 13,
+        "feature_ids": [
+          "bofa:class_action:warlock-level-13-1"
+        ]
+      },
+      {
+        "level": 14,
+        "feature_ids": [
+          "bofa:class_action:warlock-level-14-1"
+        ]
+      },
+      {
+        "level": 15,
+        "feature_ids": [
+          "bofa:class_action:warlock-level-15-1"
+        ]
+      },
+      {
+        "level": 16,
+        "feature_ids": [
+          "bofa:class_action:warlock-level-16-1"
+        ]
+      },
+      {
+        "level": 17,
+        "feature_ids": [
+          "bofa:class_action:warlock-level-17-1"
+        ]
+      },
+      {
+        "level": 18,
+        "feature_ids": [
+          "bofa:class_action:warlock-level-18-1"
+        ]
+      },
+      {
+        "level": 19,
+        "feature_ids": [
+          "bofa:class_action:warlock-level-19-1"
+        ]
+      },
+      {
+        "level": 20,
+        "feature_ids": [
+          "bofa:class_action:warlock-level-20-1"
+        ]
+      }
+    ],
+    "feature_ids": [
+      "bofa:class_action:warlock-base-1"
+    ]
   }
 }

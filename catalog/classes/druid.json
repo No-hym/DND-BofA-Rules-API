@@ -41,38 +41,23 @@
       },
       {
         "type": "weapon",
-        "category": "blades",
+        "category": "simple_melee",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "blades",
+        "category": "simple_melee",
         "grip": "two_handed"
       },
       {
         "type": "weapon",
-        "category": "bludgeons",
+        "category": "simple_ranged",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "bludgeons",
+        "category": "simple_ranged",
         "grip": "two_handed"
-      },
-      {
-        "type": "weapon",
-        "category": "polearms",
-        "grip": "one_handed"
-      },
-      {
-        "type": "weapon",
-        "category": "polearms",
-        "grip": "two_handed"
-      },
-      {
-        "type": "weapon",
-        "category": "thrown",
-        "grip": "one_handed"
       }
     ],
     "saving_throws": [
@@ -94,370 +79,6 @@
         "gold": 25
       }
     },
-    "features": [
-      {
-        "name": {
-          "ru": "Владение навыками",
-          "en": "Skill Proficiencies"
-        },
-        "description": {
-          "ru": "Выберите два навыка из: Магия, Уход за животными, Проницательность, Медицина, Природа, Восприятие, Религия, Выживание.",
-          "en": "Choose two skills from Arcana, Animal Handling, Insight, Medicine, Nature, Perception, Religion, Survival."
-        }
-      }
-    ],
-    "levels": [
-      {
-        "level": 1,
-        "features": [
-          {
-            "name": {
-              "ru": "Использование заклинаний",
-              "en": "Spellcasting"
-            },
-            "description": {
-              "ru": "Вы получаете заклинания друида и ячейки на основе Мудрости.",
-              "en": "You gain druid spells and slots based on Wisdom."
-            }
-          },
-          {
-            "name": {
-              "ru": "Язык друидов",
-              "en": "Druidic"
-            },
-            "description": {
-              "ru": "Вы знаете тайный язык друидов.",
-              "en": "You know the secret language of druids."
-            }
-          }
-        ]
-      },
-      {
-        "level": 2,
-        "features": [
-          {
-            "name": {
-              "ru": "Дикая форма",
-              "en": "Wild Shape"
-            },
-            "description": {
-              "ru": "Вы можете принимать облик зверя (дважды в короткий отдых).",
-              "en": "You can assume the shape of a beast (twice per short rest)."
-            }
-          },
-          {
-            "name": {
-              "ru": "Круг друидов",
-              "en": "Druid Circle"
-            },
-            "description": {
-              "ru": "Выберите подкласс (круг).",
-              "en": "Choose a subclass (circle)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 2-го уровня.",
-              "en": "You gain access to 2nd-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 4,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          },
-          {
-            "name": {
-              "ru": "Дикая форма (плавание)",
-              "en": "Wild Shape (Swim)"
-            },
-            "description": {
-              "ru": "Вы можете принимать облик существ с плавательной скоростью.",
-              "en": "You can take the form of creatures with a swimming speed."
-            }
-          }
-        ]
-      },
-      {
-        "level": 5,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 3-го уровня.",
-              "en": "You gain access to 3rd-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 6,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность круга",
-              "en": "Circle Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашего круга.",
-              "en": "You gain a feature of your circle."
-            }
-          }
-        ]
-      },
-      {
-        "level": 7,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 4-го уровня.",
-              "en": "You gain access to 4th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 8,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          },
-          {
-            "name": {
-              "ru": "Дикая форма (полёт)",
-              "en": "Wild Shape (Fly)"
-            },
-            "description": {
-              "ru": "Вы можете принимать облик существ с полётной скоростью.",
-              "en": "You can take the form of creatures with a flying speed."
-            }
-          }
-        ]
-      },
-      {
-        "level": 9,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 5-го уровня.",
-              "en": "You gain access to 5th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 10,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность круга",
-              "en": "Circle Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашего круга.",
-              "en": "You gain a feature of your circle."
-            }
-          }
-        ]
-      },
-      {
-        "level": 11,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 6-го уровня.",
-              "en": "You gain access to 6th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 12,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 13,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 7-го уровня.",
-              "en": "You gain access to 7th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 14,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность круга",
-              "en": "Circle Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашего круга.",
-              "en": "You gain a feature of your circle."
-            }
-          }
-        ]
-      },
-      {
-        "level": 15,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 8-го уровня.",
-              "en": "You gain access to 8th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 16,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 17,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 9-го уровня.",
-              "en": "You gain access to 9th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 18,
-        "features": [
-          {
-            "name": {
-              "ru": "Безвременное тело",
-              "en": "Timeless Body"
-            },
-            "description": {
-              "ru": "Вы стареете в 10 раз медленнее.",
-              "en": "You age ten times more slowly."
-            }
-          },
-          {
-            "name": {
-              "ru": "Заклинания зверей",
-              "en": "Beast Spells"
-            },
-            "description": {
-              "ru": "Вы можете применять заклинания, находясь в дикой форме.",
-              "en": "You can cast spells while in Wild Shape."
-            }
-          }
-        ]
-      },
-      {
-        "level": 19,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 20,
-        "features": [
-          {
-            "name": {
-              "ru": "Верховный друид",
-              "en": "Archdruid"
-            },
-            "description": {
-              "ru": "Вы можете использовать дикую форму неограниченно и игнорируете вербальные/соматические/материальные компоненты без стоимости.",
-              "en": "You can use Wild Shape unlimited times and ignore non-costly verbal, somatic and material components."
-            }
-          }
-        ]
-      }
-    ],
     "subclasses": [
       {
         "slug": "circle-of-land",
@@ -470,63 +91,23 @@
           "en": "A circle of nature wardens and land magic."
         },
         "level": 2,
-        "features": [
-          {
-            "name": {
-              "ru": "Естественное восстановление",
-              "en": "Natural Recovery"
-            },
-            "description": {
-              "ru": "Вы восстанавливаете ячейки заклинаний после короткого отдыха.",
-              "en": "You recover spell slots during a short rest."
-            }
-          },
-          {
-            "name": {
-              "ru": "Расширенные заклинания",
-              "en": "Expanded Spells"
-            },
-            "description": {
-              "ru": "Дополнительные заклинания вашего архетипа.",
-              "en": "Additional spells of your archetype."
-            },
-            "spell_ids": [
-              "bofa:spell:detect-magic",
-              "bofa:spell:fog-cloud"
-            ]
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 6,
-            "features": [
-              {
-                "name": {
-                  "ru": "Шаг по земле",
-                  "en": "Land's Stride"
-                },
-                "description": {
-                  "ru": "Вы не замедлены нетрудной местностью.",
-                  "en": "You are not slowed by nonmagical difficult terrain."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:druid-circle-of-land-level-6-1"
             ]
           },
           {
             "level": 10,
-            "features": [
-              {
-                "name": {
-                  "ru": "Защита природы",
-                  "en": "Nature's Ward"
-                },
-                "description": {
-                  "ru": "Вы защищены от очарования и испуга фей и элементалей.",
-                  "en": "You are warded against fey and elemental charm and fright."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:druid-circle-of-land-level-10-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:druid-circle-of-land-base-1",
+          "bofa:class_action:druid-circle-of-land-base-2"
         ]
       },
       {
@@ -540,62 +121,23 @@
           "en": "A circle of Wild Shape masters."
         },
         "level": 2,
-        "features": [
-          {
-            "name": {
-              "ru": "Боевая дикая форма",
-              "en": "Combat Wild Shape"
-            },
-            "description": {
-              "ru": "Вы принимаете дикую форму дополнительным действием.",
-              "en": "You assume Wild Shape as a bonus action."
-            }
-          },
-          {
-            "name": {
-              "ru": "Расширенные заклинания",
-              "en": "Expanded Spells"
-            },
-            "description": {
-              "ru": "Дополнительные заклинания вашего архетипа.",
-              "en": "Additional spells of your archetype."
-            },
-            "spell_ids": [
-              "bofa:spell:faerie-fire"
-            ]
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 6,
-            "features": [
-              {
-                "name": {
-                  "ru": "Изначальный удар",
-                  "en": "Primal Strike"
-                },
-                "description": {
-                  "ru": "Ваши атаки в дикой форме считаются магическими.",
-                  "en": "Your Wild Shape attacks count as magical."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:druid-circle-of-moon-level-6-1"
             ]
           },
           {
             "level": 10,
-            "features": [
-              {
-                "name": {
-                  "ru": "Элементальная дикая форма",
-                  "en": "Elemental Wild Shape"
-                },
-                "description": {
-                  "ru": "Вы можете принимать облик элементалей.",
-                  "en": "You can take the form of elementals."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:druid-circle-of-moon-level-10-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:druid-circle-of-moon-base-1",
+          "bofa:class_action:druid-circle-of-moon-base-2"
         ]
       },
       {
@@ -609,49 +151,22 @@
           "en": "A circle of life, death and decay."
         },
         "level": 2,
-        "features": [
-          {
-            "name": {
-              "ru": "Гало спор",
-              "en": "Halo of Spores"
-            },
-            "description": {
-              "ru": "Вы окружаете себя спорами, наносящими урон.",
-              "en": "You surround yourself with damaging spores."
-            }
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 6,
-            "features": [
-              {
-                "name": {
-                  "ru": "Симбиотическая сущность",
-                  "en": "Symbiotic Entity"
-                },
-                "description": {
-                  "ru": "Вы получаете бонусы от спор.",
-                  "en": "You gain benefits from your spores."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:druid-circle-of-spores-level-6-1"
             ]
           },
           {
             "level": 10,
-            "features": [
-              {
-                "name": {
-                  "ru": "Распространяющиеся споры",
-                  "en": "Spreading Spores"
-                },
-                "description": {
-                  "ru": "Ваши споры рассеиваются по области.",
-                  "en": "Your spores spread over an area."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:druid-circle-of-spores-level-10-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:druid-circle-of-spores-base-1"
         ]
       }
     ],
@@ -666,6 +181,136 @@
       "action": 1,
       "bonus_action": 1,
       "reaction": 1
-    }
+    },
+    "progression": [
+      {
+        "level": 1,
+        "feature_ids": [
+          "bofa:class_action:druid-level-1-1",
+          "bofa:class_action:druid-level-1-2"
+        ]
+      },
+      {
+        "level": 2,
+        "feature_ids": [
+          "bofa:class_action:druid-level-2-1",
+          "bofa:class_action:druid-level-2-2"
+        ]
+      },
+      {
+        "level": 3,
+        "feature_ids": [
+          "bofa:class_action:druid-level-3-1"
+        ]
+      },
+      {
+        "level": 4,
+        "feature_ids": [
+          "bofa:class_action:druid-level-4-1",
+          "bofa:class_action:druid-level-4-2"
+        ]
+      },
+      {
+        "level": 5,
+        "feature_ids": [
+          "bofa:class_action:druid-level-5-1"
+        ]
+      },
+      {
+        "level": 6,
+        "feature_ids": [
+          "bofa:class_action:druid-level-6-1"
+        ]
+      },
+      {
+        "level": 7,
+        "feature_ids": [
+          "bofa:class_action:druid-level-7-1"
+        ]
+      },
+      {
+        "level": 8,
+        "feature_ids": [
+          "bofa:class_action:druid-level-8-1",
+          "bofa:class_action:druid-level-8-2"
+        ]
+      },
+      {
+        "level": 9,
+        "feature_ids": [
+          "bofa:class_action:druid-level-9-1"
+        ]
+      },
+      {
+        "level": 10,
+        "feature_ids": [
+          "bofa:class_action:druid-level-10-1"
+        ]
+      },
+      {
+        "level": 11,
+        "feature_ids": [
+          "bofa:class_action:druid-level-11-1"
+        ]
+      },
+      {
+        "level": 12,
+        "feature_ids": [
+          "bofa:class_action:druid-level-12-1"
+        ]
+      },
+      {
+        "level": 13,
+        "feature_ids": [
+          "bofa:class_action:druid-level-13-1"
+        ]
+      },
+      {
+        "level": 14,
+        "feature_ids": [
+          "bofa:class_action:druid-level-14-1"
+        ]
+      },
+      {
+        "level": 15,
+        "feature_ids": [
+          "bofa:class_action:druid-level-15-1"
+        ]
+      },
+      {
+        "level": 16,
+        "feature_ids": [
+          "bofa:class_action:druid-level-16-1"
+        ]
+      },
+      {
+        "level": 17,
+        "feature_ids": [
+          "bofa:class_action:druid-level-17-1"
+        ]
+      },
+      {
+        "level": 18,
+        "feature_ids": [
+          "bofa:class_action:druid-level-18-1",
+          "bofa:class_action:druid-level-18-2"
+        ]
+      },
+      {
+        "level": 19,
+        "feature_ids": [
+          "bofa:class_action:druid-level-19-1"
+        ]
+      },
+      {
+        "level": 20,
+        "feature_ids": [
+          "bofa:class_action:druid-level-20-1"
+        ]
+      }
+    ],
+    "feature_ids": [
+      "bofa:class_action:druid-base-1"
+    ]
   }
 }

@@ -1,0 +1,54 @@
+{
+  "id": "bofa:weapon:mace",
+  "version": 1,
+  "kind": "weapon",
+  "name": {
+    "ru": "Булава",
+    "en": "Mace"
+  },
+  "description": {
+    "ru": "Простое ударное оружие с тяжёлой головкой.",
+    "en": "A simple bludgeon with a heavy head."
+  },
+  "references": [],
+  "data": {
+    "category": "simple_melee",
+    "family": "bludgeons",
+    "properties": [],
+    "mastery": "sap",
+    "level": 0,
+    "rarity": "common",
+    "price": {
+      "amounts": {
+        "gold": 5
+      }
+    },
+    "weight": 1.8,
+    "slots": [
+      "main_hand"
+    ],
+    "attacks": [
+      {
+        "type": "action",
+        "cost": 1,
+        "grip": "one_handed",
+        "target": {
+          "kind": "creature",
+          "range": 1.5
+        },
+        "attack": {
+          "attribute": "strength"
+        },
+        "damage": [
+          {
+            "id": "bash",
+            "dice_count": 1,
+            "dice_size": 6,
+            "damage_type": "bludgeoning",
+            "scaling_attribute": "strength"
+          }
+        ]
+      }
+    ]
+  }
+}

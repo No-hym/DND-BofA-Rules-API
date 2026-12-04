@@ -24,28 +24,6 @@
         "range": 18
       }
     ],
-    "features": [
-      {
-        "name": {
-          "ru": "Кошачья прыть",
-          "en": "Feline Agility"
-        },
-        "description": {
-          "ru": "В свой ход вы можете удвоить скорость до конца хода; способность восстанавливается, только если вы не перемещаетесь в течение хода.",
-          "en": "On your turn, you can double your speed until the end of the turn; this recharges only if you spend a turn not moving."
-        }
-      },
-      {
-        "name": {
-          "ru": "Кошачьи когти",
-          "en": "Cat's Claws"
-        },
-        "description": {
-          "ru": "Ваши когти — природное оружие: атака без оружия наносит рубящий урон 1d4 + Сила. Вы имеете скорость лазания 6 метров.",
-          "en": "Your claws are natural weapons: an unarmed strike deals 1d4 + Strength slashing damage. You have a 6-metre climbing speed."
-        }
-      }
-    ],
     "languages": [
       "Common"
     ],
@@ -57,6 +35,10 @@
       "action": 0,
       "bonus_action": 0,
       "reaction": 0
-    }
+    },
+    "feature_ids": [
+      "bofa:species_action:tabaxi-base-1",
+      "bofa:species_action:tabaxi-base-2"
+    ]
   }
 }

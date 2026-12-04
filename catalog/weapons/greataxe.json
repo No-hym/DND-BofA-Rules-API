@@ -1,0 +1,58 @@
+{
+  "id": "bofa:weapon:greataxe",
+  "version": 1,
+  "kind": "weapon",
+  "name": {
+    "ru": "Секира",
+    "en": "Greataxe"
+  },
+  "description": {
+    "ru": "Тяжёлая двуручная секира.",
+    "en": "A heavy two-handed axe."
+  },
+  "references": [],
+  "data": {
+    "category": "martial_melee",
+    "family": "axes",
+    "properties": [
+      "heavy",
+      "two_handed"
+    ],
+    "mastery": "cleave",
+    "level": 0,
+    "rarity": "common",
+    "price": {
+      "amounts": {
+        "gold": 30
+      }
+    },
+    "weight": 3.2,
+    "slots": [
+      "main_hand",
+      "off_hand"
+    ],
+    "attacks": [
+      {
+        "type": "action",
+        "cost": 1,
+        "grip": "two_handed",
+        "target": {
+          "kind": "creature",
+          "range": 1.5
+        },
+        "attack": {
+          "attribute": "strength"
+        },
+        "damage": [
+          {
+            "id": "slash",
+            "dice_count": 1,
+            "dice_size": 12,
+            "damage_type": "slashing",
+            "scaling_attribute": "strength"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -25,96 +25,9 @@
         "range": 18
       }
     ],
-    "features": [
-      {
-        "name": {
-          "ru": "Амфибия",
-          "en": "Amphibious"
-        },
-        "description": {
-          "ru": "Вы можете дышать воздухом и водой, и у вас есть скорость плавания 9 метров.",
-          "en": "You can breathe air and water, and you have a swimming speed of 9 metres."
-        }
-      },
-      {
-        "name": {
-          "ru": "Врождённая магия",
-          "en": "Innate Magic"
-        },
-        "description": {
-          "ru": "Вы можете применить «Туманное облако», «Порыв ветра» и «Стену воды» по одному разу в долгий отдых.",
-          "en": "You can cast Fog Cloud, Gust of Wind and Wall of Water once each per long rest."
-        }
-      }
-    ],
     "languages": [
       "Common",
       "Primordial"
-    ],
-    "development": [
-      {
-        "level": 1,
-        "features": [
-          {
-            "name": {
-              "ru": "Туманное облако",
-              "en": "Fog Cloud"
-            },
-            "description": {
-              "ru": "Вы можете применить «Туманное облако».",
-              "en": "You can cast Fog Cloud."
-            }
-          }
-        ],
-        "innate_spells": [
-          {
-            "spell_id": "bofa:spell:fog-cloud",
-            "free": true
-          }
-        ]
-      },
-      {
-        "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Порыв ветра",
-              "en": "Gust of Wind"
-            },
-            "description": {
-              "ru": "Вы можете применить «Порыв ветра».",
-              "en": "You can cast Gust of Wind."
-            }
-          }
-        ],
-        "innate_spells": [
-          {
-            "spell_id": "bofa:spell:gust-of-wind",
-            "uses": 1
-          }
-        ]
-      },
-      {
-        "level": 5,
-        "features": [
-          {
-            "name": {
-              "ru": "Стена воды",
-              "en": "Wall of Water"
-            },
-            "description": {
-              "ru": "Вы можете применить «Стену воды».",
-              "en": "You can cast Wall of Water."
-            }
-          }
-        ],
-        "innate_spells": [
-          {
-            "spell_id": "bofa:spell:wall-of-water",
-            "uses": 1
-          }
-        ]
-      }
     ],
     "hp_start": 1,
     "hp_per_level": 0,
@@ -130,6 +43,48 @@
       "scaling_attributes": [
         "dexterity"
       ]
-    }
+    },
+    "progression": [
+      {
+        "level": 1,
+        "innate_spells": [
+          {
+            "spell_id": "bofa:spell:fog-cloud",
+            "free": true
+          }
+        ],
+        "feature_ids": [
+          "bofa:species_action:triton-development-level-1-1"
+        ]
+      },
+      {
+        "level": 3,
+        "innate_spells": [
+          {
+            "spell_id": "bofa:spell:gust-of-wind",
+            "uses": 1
+          }
+        ],
+        "feature_ids": [
+          "bofa:species_action:triton-development-level-3-1"
+        ]
+      },
+      {
+        "level": 5,
+        "innate_spells": [
+          {
+            "spell_id": "bofa:spell:wall-of-water",
+            "uses": 1
+          }
+        ],
+        "feature_ids": [
+          "bofa:species_action:triton-development-level-5-1"
+        ]
+      }
+    ],
+    "feature_ids": [
+      "bofa:species_action:triton-base-1",
+      "bofa:species_action:triton-base-2"
+    ]
   }
 }

@@ -41,33 +41,23 @@
       },
       {
         "type": "weapon",
-        "category": "blades",
+        "category": "simple_melee",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "blades",
+        "category": "simple_melee",
         "grip": "two_handed"
       },
       {
         "type": "weapon",
-        "category": "bludgeons",
+        "category": "simple_ranged",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "bludgeons",
+        "category": "simple_ranged",
         "grip": "two_handed"
-      },
-      {
-        "type": "weapon",
-        "category": "ranged",
-        "grip": "two_handed"
-      },
-      {
-        "type": "weapon",
-        "category": "thrown",
-        "grip": "one_handed"
       },
       {
         "type": "tool",
@@ -92,340 +82,6 @@
         "gold": 25
       }
     },
-    "features": [
-      {
-        "name": {
-          "ru": "Владение навыками",
-          "en": "Skill Proficiencies"
-        },
-        "description": {
-          "ru": "Выберите два навыка из: Магия, История, Расследование, Медицина, Природа, Восприятие, Ловкость рук.",
-          "en": "Choose two skills from Arcana, History, Investigation, Medicine, Nature, Perception, Sleight of Hand."
-        }
-      }
-    ],
-    "levels": [
-      {
-        "level": 1,
-        "features": [
-          {
-            "name": {
-              "ru": "Волшебный ремесленный навык",
-              "en": "Magical Tinkering"
-            },
-            "description": {
-              "ru": "Вы вкладываете в предметы простые магические свойства.",
-              "en": "You imbue items with simple magical properties."
-            }
-          },
-          {
-            "name": {
-              "ru": "Использование заклинаний",
-              "en": "Spellcasting"
-            },
-            "description": {
-              "ru": "Вы получаете заклинания изобретателя и ячейки, основанные на Интеллекте; вы используете инструменты как фокус.",
-              "en": "You gain artificer spells and slots based on Intelligence; you use tools as a focus."
-            }
-          }
-        ]
-      },
-      {
-        "level": 2,
-        "features": [
-          {
-            "name": {
-              "ru": "Насыщение предметов",
-              "en": "Infuse Item"
-            },
-            "description": {
-              "ru": "Вы можете насыщать обычные предметы выбранными магическими свойствами.",
-              "en": "You can infuse mundane items with selected magical properties."
-            }
-          }
-        ]
-      },
-      {
-        "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Специализация",
-              "en": "Specialization"
-            },
-            "description": {
-              "ru": "Выберите подкласс (специализацию).",
-              "en": "Choose a subclass (specialization)."
-            }
-          },
-          {
-            "name": {
-              "ru": "Инструментальная экспертиза",
-              "en": "Tool Expertise"
-            },
-            "description": {
-              "ru": "Вы добавляете двойной бонус мастерства к проверкам с инструментами, которыми владеете.",
-              "en": "You add double your proficiency bonus to checks with tools you are proficient with."
-            }
-          }
-        ]
-      },
-      {
-        "level": 4,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 5,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность специализации",
-              "en": "Specialization Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашей специализации.",
-              "en": "You gain a feature of your specialization."
-            }
-          }
-        ]
-      },
-      {
-        "level": 6,
-        "features": [
-          {
-            "name": {
-              "ru": "Инструментальная экспертиза (2)",
-              "en": "Tool Expertise (2)"
-            },
-            "description": {
-              "ru": "Вы получаете дополнительную экспертизу инструментов.",
-              "en": "You gain additional tool expertise."
-            }
-          }
-        ]
-      },
-      {
-        "level": 7,
-        "features": [
-          {
-            "name": {
-              "ru": "Вспышка гения",
-              "en": "Flash of Genius"
-            },
-            "description": {
-              "ru": "Реакцией вы добавляете свой модификатор Интеллекта к проверке или спасброску существа.",
-              "en": "As a reaction you add your Intelligence modifier to a creature's check or saving throw."
-            }
-          }
-        ]
-      },
-      {
-        "level": 8,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 9,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность специализации",
-              "en": "Specialization Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашей специализации.",
-              "en": "You gain a feature of your specialization."
-            }
-          }
-        ]
-      },
-      {
-        "level": 10,
-        "features": [
-          {
-            "name": {
-              "ru": "Волшебное снаряжение",
-              "en": "Magic Item Adept"
-            },
-            "description": {
-              "ru": "Вы можете использовать до четырёх насыщенных предметов и создаёте магические предметы быстрее.",
-              "en": "You can use up to four infused items and craft magic items faster."
-            }
-          }
-        ]
-      },
-      {
-        "level": 11,
-        "features": [
-          {
-            "name": {
-              "ru": "Хранилище заклинаний",
-              "en": "Spell-Storing Item"
-            },
-            "description": {
-              "ru": "Вы вкладываете заклинание в предмет, который можно использовать как предмет.",
-              "en": "You store a spell in an item that can be used like an item."
-            }
-          }
-        ]
-      },
-      {
-        "level": 12,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 13,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность специализации",
-              "en": "Specialization Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашей специализации.",
-              "en": "You gain a feature of your specialization."
-            }
-          }
-        ]
-      },
-      {
-        "level": 14,
-        "features": [
-          {
-            "name": {
-              "ru": "Магические предметы",
-              "en": "Magic Item Savant"
-            },
-            "description": {
-              "ru": "Вы можете использовать до пяти насыщенных предметов и игнорируете требования классов к магическим предметам.",
-              "en": "You can use up to five infused items and ignore class requirements for magic items."
-            }
-          }
-        ]
-      },
-      {
-        "level": 15,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность специализации",
-              "en": "Specialization Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашей специализации.",
-              "en": "You gain a feature of your specialization."
-            }
-          }
-        ]
-      },
-      {
-        "level": 16,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 17,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность специализации",
-              "en": "Specialization Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашей специализации.",
-              "en": "You gain a feature of your specialization."
-            }
-          }
-        ]
-      },
-      {
-        "level": 18,
-        "features": [
-          {
-            "name": {
-              "ru": "Мастер магических предметов",
-              "en": "Magic Item Master"
-            },
-            "description": {
-              "ru": "Вы можете использовать до шести насыщенных предметов одновременно.",
-              "en": "You can attune to and use up to six infused items at once."
-            }
-          }
-        ]
-      },
-      {
-        "level": 19,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 20,
-        "features": [
-          {
-            "name": {
-              "ru": "Душа ремесленника",
-              "en": "Soul of Artifice"
-            },
-            "description": {
-              "ru": "Вы получаете +1 к спасброскам за каждый насыщенный предмет и можете использовать насыщение, чтобы не упасть до 0 HP.",
-              "en": "You gain +1 to saving throws per attuned infused item and can use an infusion to avoid dropping to 0 HP."
-            }
-          }
-        ]
-      }
-    ],
     "subclasses": [
       {
         "slug": "alchemist",
@@ -438,49 +94,22 @@
           "en": "A specialist in remedies and elixirs."
         },
         "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Экспериментальные эликсиры",
-              "en": "Experimental Elixir"
-            },
-            "description": {
-              "ru": "Вы создаёте эликсиры со случайными или выбранными эффектами.",
-              "en": "You brew elixirs with random or chosen effects."
-            }
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 5,
-            "features": [
-              {
-                "name": {
-                  "ru": "Алхимический знаток",
-                  "en": "Alchemical Savant"
-                },
-                "description": {
-                  "ru": "Вы добавляете Интеллект к урону/лечению заклинаний.",
-                  "en": "You add your Intelligence to spell damage or healing."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:artificer-alchemist-level-5-1"
             ]
           },
           {
             "level": 9,
-            "features": [
-              {
-                "name": {
-                  "ru": "Восстанавливающие реагенты",
-                  "en": "Restorative Reagents"
-                },
-                "description": {
-                  "ru": "Ваши эликсиры могут снимать состояния.",
-                  "en": "Your elixirs can remove conditions."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:artificer-alchemist-level-9-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:artificer-alchemist-base-1"
         ]
       },
       {
@@ -494,49 +123,22 @@
           "en": "An inventor who fights with a steel defender."
         },
         "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Стальной защитник",
-              "en": "Steel Defender"
-            },
-            "description": {
-              "ru": "Вы создаёте механического союзника.",
-              "en": "You build a mechanical companion."
-            }
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 5,
-            "features": [
-              {
-                "name": {
-                  "ru": "Дополнительная атака",
-                  "en": "Extra Attack"
-                },
-                "description": {
-                  "ru": "Вы совершаете две атаки при действии Атака.",
-                  "en": "You make two attacks when you take the Attack action."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:artificer-battle-smith-level-5-1"
             ]
           },
           {
             "level": 9,
-            "features": [
-              {
-                "name": {
-                  "ru": "Тайный разряд",
-                  "en": "Arcane Jolt"
-                },
-                "description": {
-                  "ru": "Ваши атаки могут нести разряд силы.",
-                  "en": "Your attacks can carry a jolt of force."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:artificer-battle-smith-level-9-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:artificer-battle-smith-base-1"
         ]
       },
       {
@@ -550,49 +152,22 @@
           "en": "An inventor of turrets and blasts."
         },
         "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Магическая пушка",
-              "en": "Eldritch Cannon"
-            },
-            "description": {
-              "ru": "Вы создаёте магическую пушку для боя.",
-              "en": "You create a magical cannon for battle."
-            }
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 5,
-            "features": [
-              {
-                "name": {
-                  "ru": "Арканный огонь",
-                  "en": "Arcane Firearm"
-                },
-                "description": {
-                  "ru": "Вы усиливаете заклинания через жезл.",
-                  "en": "You empower spells through a wand."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:artificer-artillerist-level-5-1"
             ]
           },
           {
             "level": 9,
-            "features": [
-              {
-                "name": {
-                  "ru": "Взрывная пушка",
-                  "en": "Explosive Cannon"
-                },
-                "description": {
-                  "ru": "Ваша пушка взрывается при уничтожении.",
-                  "en": "Your cannon explodes when destroyed."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:artificer-artillerist-level-9-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:artificer-artillerist-base-1"
         ]
       }
     ],
@@ -607,6 +182,133 @@
       "action": 1,
       "bonus_action": 1,
       "reaction": 1
-    }
+    },
+    "progression": [
+      {
+        "level": 1,
+        "feature_ids": [
+          "bofa:class_action:artificer-level-1-1",
+          "bofa:class_action:artificer-level-1-2"
+        ]
+      },
+      {
+        "level": 2,
+        "feature_ids": [
+          "bofa:class_action:artificer-level-2-1"
+        ]
+      },
+      {
+        "level": 3,
+        "feature_ids": [
+          "bofa:class_action:artificer-level-3-1",
+          "bofa:class_action:artificer-level-3-2"
+        ]
+      },
+      {
+        "level": 4,
+        "feature_ids": [
+          "bofa:class_action:artificer-level-4-1"
+        ]
+      },
+      {
+        "level": 5,
+        "feature_ids": [
+          "bofa:class_action:artificer-level-5-1"
+        ]
+      },
+      {
+        "level": 6,
+        "feature_ids": [
+          "bofa:class_action:artificer-level-6-1"
+        ]
+      },
+      {
+        "level": 7,
+        "feature_ids": [
+          "bofa:class_action:artificer-level-7-1"
+        ]
+      },
+      {
+        "level": 8,
+        "feature_ids": [
+          "bofa:class_action:artificer-level-8-1"
+        ]
+      },
+      {
+        "level": 9,
+        "feature_ids": [
+          "bofa:class_action:artificer-level-9-1"
+        ]
+      },
+      {
+        "level": 10,
+        "feature_ids": [
+          "bofa:class_action:artificer-level-10-1"
+        ]
+      },
+      {
+        "level": 11,
+        "feature_ids": [
+          "bofa:class_action:artificer-level-11-1"
+        ]
+      },
+      {
+        "level": 12,
+        "feature_ids": [
+          "bofa:class_action:artificer-level-12-1"
+        ]
+      },
+      {
+        "level": 13,
+        "feature_ids": [
+          "bofa:class_action:artificer-level-13-1"
+        ]
+      },
+      {
+        "level": 14,
+        "feature_ids": [
+          "bofa:class_action:artificer-level-14-1"
+        ]
+      },
+      {
+        "level": 15,
+        "feature_ids": [
+          "bofa:class_action:artificer-level-15-1"
+        ]
+      },
+      {
+        "level": 16,
+        "feature_ids": [
+          "bofa:class_action:artificer-level-16-1"
+        ]
+      },
+      {
+        "level": 17,
+        "feature_ids": [
+          "bofa:class_action:artificer-level-17-1"
+        ]
+      },
+      {
+        "level": 18,
+        "feature_ids": [
+          "bofa:class_action:artificer-level-18-1"
+        ]
+      },
+      {
+        "level": 19,
+        "feature_ids": [
+          "bofa:class_action:artificer-level-19-1"
+        ]
+      },
+      {
+        "level": 20,
+        "feature_ids": [
+          "bofa:class_action:artificer-level-20-1"
+        ]
+      }
+    ],
+    "feature_ids": [
+      "bofa:class_action:artificer-base-1"
+    ]
   }
 }

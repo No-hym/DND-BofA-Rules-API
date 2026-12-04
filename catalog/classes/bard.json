@@ -34,33 +34,23 @@
       },
       {
         "type": "weapon",
-        "category": "blades",
+        "category": "simple_melee",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "blades",
+        "category": "simple_melee",
         "grip": "two_handed"
       },
       {
         "type": "weapon",
-        "category": "bludgeons",
+        "category": "simple_ranged",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "bludgeons",
+        "category": "simple_ranged",
         "grip": "two_handed"
-      },
-      {
-        "type": "weapon",
-        "category": "ranged",
-        "grip": "two_handed"
-      },
-      {
-        "type": "weapon",
-        "category": "thrown",
-        "grip": "one_handed"
       },
       {
         "type": "tool",
@@ -86,380 +76,6 @@
         "gold": 25
       }
     },
-    "features": [
-      {
-        "name": {
-          "ru": "Владение навыками",
-          "en": "Skill Proficiencies"
-        },
-        "description": {
-          "ru": "Выберите три навыка из любых.",
-          "en": "Choose any three skills."
-        }
-      }
-    ],
-    "levels": [
-      {
-        "level": 1,
-        "features": [
-          {
-            "name": {
-              "ru": "Использование заклинаний",
-              "en": "Spellcasting"
-            },
-            "description": {
-              "ru": "Вы получаете заклинания барда и ячейки на основе Харизмы.",
-              "en": "You gain bard spells and slots based on Charisma."
-            }
-          },
-          {
-            "name": {
-              "ru": "Бардовское вдохновение",
-              "en": "Bardic Inspiration"
-            },
-            "description": {
-              "ru": "Дополнительным действием вы даёте союзнику кость вдохновения (1d6), добавляемую к проверке, атаке или спасброску.",
-              "en": "As a bonus action you grant an ally a 1d6 inspiration die to add to a check, attack or save."
-            }
-          }
-        ]
-      },
-      {
-        "level": 2,
-        "features": [
-          {
-            "name": {
-              "ru": "Мастер на все руки",
-              "en": "Jack of All Trades"
-            },
-            "description": {
-              "ru": "Вы добавляете половину бонуса мастерства к проверкам без владения.",
-              "en": "You add half your proficiency bonus to checks you are not proficient with."
-            }
-          },
-          {
-            "name": {
-              "ru": "Песнь отдыха",
-              "en": "Song of Rest"
-            },
-            "description": {
-              "ru": "Во время короткого отдыха ваша музыка восстанавливает союзникам дополнительное здоровье.",
-              "en": "During a short rest, your music restores extra hit points to allies."
-            }
-          }
-        ]
-      },
-      {
-        "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Коллегия бардов",
-              "en": "Bard College"
-            },
-            "description": {
-              "ru": "Выберите подкласс (коллегию).",
-              "en": "Choose a subclass (college)."
-            }
-          },
-          {
-            "name": {
-              "ru": "Экспертиза",
-              "en": "Expertise"
-            },
-            "description": {
-              "ru": "Выберите два владения навыками; для них бонус мастерства удваивается.",
-              "en": "Choose two skill proficiencies; your proficiency bonus is doubled for them."
-            }
-          }
-        ]
-      },
-      {
-        "level": 4,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 5,
-        "features": [
-          {
-            "name": {
-              "ru": "Источник вдохновения",
-              "en": "Font of Inspiration"
-            },
-            "description": {
-              "ru": "Ваши вдохновения восстанавливаются после короткого отдыха, и их кость становится 1d8.",
-              "en": "Your inspiration recovers on a short rest and its die becomes a d8."
-            }
-          }
-        ]
-      },
-      {
-        "level": 6,
-        "features": [
-          {
-            "name": {
-              "ru": "Контрчары",
-              "en": "Countercharm"
-            },
-            "description": {
-              "ru": "Выступлением вы даёте союзникам преимущество против очарования и испуга.",
-              "en": "With a performance you grant allies advantage against charm and fright."
-            }
-          },
-          {
-            "name": {
-              "ru": "Особенность коллегии",
-              "en": "College Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашей коллегии.",
-              "en": "You gain a feature of your college."
-            }
-          }
-        ]
-      },
-      {
-        "level": 7,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 4-го уровня.",
-              "en": "You gain access to 4th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 8,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 9,
-        "features": [
-          {
-            "name": {
-              "ru": "Песнь отдыха (d8)",
-              "en": "Song of Rest (d8)"
-            },
-            "description": {
-              "ru": "Ваша песнь отдыха восстанавливает больше здоровья.",
-              "en": "Your Song of Rest restores more hit points."
-            }
-          }
-        ]
-      },
-      {
-        "level": 10,
-        "features": [
-          {
-            "name": {
-              "ru": "Магические секреты",
-              "en": "Magical Secrets"
-            },
-            "description": {
-              "ru": "Вы выбираете два заклинания из любых списков.",
-              "en": "You choose two spells from any class lists."
-            }
-          },
-          {
-            "name": {
-              "ru": "Экспертиза (2)",
-              "en": "Expertise (2)"
-            },
-            "description": {
-              "ru": "Выберите ещё два владения для удвоенного бонуса мастерства.",
-              "en": "Choose two more proficiencies for double proficiency bonus."
-            }
-          }
-        ]
-      },
-      {
-        "level": 11,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 6-го уровня.",
-              "en": "You gain access to 6th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 12,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 13,
-        "features": [
-          {
-            "name": {
-              "ru": "Песнь отдыха (d10)",
-              "en": "Song of Rest (d10)"
-            },
-            "description": {
-              "ru": "Ваша песнь отдыха восстанавливает больше здоровья.",
-              "en": "Your Song of Rest restores more hit points."
-            }
-          }
-        ]
-      },
-      {
-        "level": 14,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность коллегии",
-              "en": "College Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашей коллегии.",
-              "en": "You gain a feature of your college."
-            }
-          },
-          {
-            "name": {
-              "ru": "Магические секреты (2)",
-              "en": "Magical Secrets (2)"
-            },
-            "description": {
-              "ru": "Вы выбираете ещё два заклинания из любых списков.",
-              "en": "You choose two more spells from any class lists."
-            }
-          }
-        ]
-      },
-      {
-        "level": 15,
-        "features": [
-          {
-            "name": {
-              "ru": "Вдохновение d12",
-              "en": "Inspiration d12"
-            },
-            "description": {
-              "ru": "Кость вашего вдохновения становится 1d12.",
-              "en": "Your inspiration die becomes a d12."
-            }
-          }
-        ]
-      },
-      {
-        "level": 16,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 17,
-        "features": [
-          {
-            "name": {
-              "ru": "Песнь отдыха (d12)",
-              "en": "Song of Rest (d12)"
-            },
-            "description": {
-              "ru": "Ваша песнь отдыха восстанавливает больше здоровья.",
-              "en": "Your Song of Rest restores more hit points."
-            }
-          }
-        ]
-      },
-      {
-        "level": 18,
-        "features": [
-          {
-            "name": {
-              "ru": "Магические секреты (3)",
-              "en": "Magical Secrets (3)"
-            },
-            "description": {
-              "ru": "Вы выбираете ещё два заклинания из любых списков.",
-              "en": "You choose two more spells from any class lists."
-            }
-          }
-        ]
-      },
-      {
-        "level": 19,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 20,
-        "features": [
-          {
-            "name": {
-              "ru": "Высшее вдохновение",
-              "en": "Superior Inspiration"
-            },
-            "description": {
-              "ru": "В начале боя, если у вас нет вдохновений, вы получаете одно.",
-              "en": "At the start of combat, if you have no inspiration, you regain one."
-            }
-          }
-        ]
-      }
-    ],
     "subclasses": [
       {
         "slug": "college-of-lore",
@@ -472,49 +88,22 @@
           "en": "A college of scholarly bards."
         },
         "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Дополнительные умения",
-              "en": "Bonus Proficiencies"
-            },
-            "description": {
-              "ru": "Вы получаете дополнительные владения навыками.",
-              "en": "You gain additional skill proficiencies."
-            }
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 6,
-            "features": [
-              {
-                "name": {
-                  "ru": "Дополнительные магические секреты",
-                  "en": "Additional Magical Secrets"
-                },
-                "description": {
-                  "ru": "Вы выбираете заклинания из любых списков.",
-                  "en": "You choose spells from any class list."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:bard-college-of-lore-level-6-1"
             ]
           },
           {
             "level": 14,
-            "features": [
-              {
-                "name": {
-                  "ru": "Непревзойдённое мастерство",
-                  "en": "Peerless Skill"
-                },
-                "description": {
-                  "ru": "Вы добавляете кость вдохновения к своей проверке.",
-                  "en": "You add an inspiration die to your own check."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:bard-college-of-lore-level-14-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:bard-college-of-lore-base-1"
         ]
       },
       {
@@ -528,49 +117,22 @@
           "en": "A college of martial bards."
         },
         "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Боевое вдохновение",
-              "en": "Combat Inspiration"
-            },
-            "description": {
-              "ru": "Ваше вдохновение можно использовать для урона или КД.",
-              "en": "Your inspiration can be used for damage or AC."
-            }
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 6,
-            "features": [
-              {
-                "name": {
-                  "ru": "Дополнительная атака",
-                  "en": "Extra Attack"
-                },
-                "description": {
-                  "ru": "Вы совершаете две атаки при действии Атака.",
-                  "en": "You make two attacks when you take the Attack action."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:bard-college-of-valor-level-6-1"
             ]
           },
           {
             "level": 14,
-            "features": [
-              {
-                "name": {
-                  "ru": "Боевая магия",
-                  "en": "Battle Magic"
-                },
-                "description": {
-                  "ru": "Применив заклинание барда, вы можете атаковать оружием дополнительным действием.",
-                  "en": "After casting a bard spell you can attack with a weapon as a bonus action."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:bard-college-of-valor-level-14-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:bard-college-of-valor-base-1"
         ]
       },
       {
@@ -584,49 +146,22 @@
           "en": "A college of duellist bards."
         },
         "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Боевой стиль",
-              "en": "Fighting Style"
-            },
-            "description": {
-              "ru": "Вы получаете боевой стиль и приёмы клинка.",
-              "en": "You gain a fighting style and blade flourishes."
-            }
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 6,
-            "features": [
-              {
-                "name": {
-                  "ru": "Дополнительная атака",
-                  "en": "Extra Attack"
-                },
-                "description": {
-                  "ru": "Вы совершаете две атаки при действии Атака.",
-                  "en": "You make two attacks when you take the Attack action."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:bard-college-of-swords-level-6-1"
             ]
           },
           {
             "level": 14,
-            "features": [
-              {
-                "name": {
-                  "ru": "Мастерство клинка",
-                  "en": "Master's Flourish"
-                },
-                "description": {
-                  "ru": "Ваши приёмы клинка не расходуют вдохновение.",
-                  "en": "Your blade flourishes no longer spend inspiration."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:bard-college-of-swords-level-14-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:bard-college-of-swords-base-1"
         ]
       }
     ],
@@ -641,6 +176,137 @@
       "action": 1,
       "bonus_action": 1,
       "reaction": 1
-    }
+    },
+    "progression": [
+      {
+        "level": 1,
+        "feature_ids": [
+          "bofa:class_action:bard-level-1-1",
+          "bofa:class_action:bard-level-1-2"
+        ]
+      },
+      {
+        "level": 2,
+        "feature_ids": [
+          "bofa:class_action:bard-level-2-1",
+          "bofa:class_action:bard-level-2-2"
+        ]
+      },
+      {
+        "level": 3,
+        "feature_ids": [
+          "bofa:class_action:bard-level-3-1",
+          "bofa:class_action:bard-level-3-2"
+        ]
+      },
+      {
+        "level": 4,
+        "feature_ids": [
+          "bofa:class_action:bard-level-4-1"
+        ]
+      },
+      {
+        "level": 5,
+        "feature_ids": [
+          "bofa:class_action:bard-level-5-1"
+        ]
+      },
+      {
+        "level": 6,
+        "feature_ids": [
+          "bofa:class_action:bard-level-6-1",
+          "bofa:class_action:bard-level-6-2"
+        ]
+      },
+      {
+        "level": 7,
+        "feature_ids": [
+          "bofa:class_action:bard-level-7-1"
+        ]
+      },
+      {
+        "level": 8,
+        "feature_ids": [
+          "bofa:class_action:bard-level-8-1"
+        ]
+      },
+      {
+        "level": 9,
+        "feature_ids": [
+          "bofa:class_action:bard-level-9-1"
+        ]
+      },
+      {
+        "level": 10,
+        "feature_ids": [
+          "bofa:class_action:bard-level-10-1",
+          "bofa:class_action:bard-level-10-2"
+        ]
+      },
+      {
+        "level": 11,
+        "feature_ids": [
+          "bofa:class_action:bard-level-11-1"
+        ]
+      },
+      {
+        "level": 12,
+        "feature_ids": [
+          "bofa:class_action:bard-level-12-1"
+        ]
+      },
+      {
+        "level": 13,
+        "feature_ids": [
+          "bofa:class_action:bard-level-13-1"
+        ]
+      },
+      {
+        "level": 14,
+        "feature_ids": [
+          "bofa:class_action:bard-level-14-1",
+          "bofa:class_action:bard-level-14-2"
+        ]
+      },
+      {
+        "level": 15,
+        "feature_ids": [
+          "bofa:class_action:bard-level-15-1"
+        ]
+      },
+      {
+        "level": 16,
+        "feature_ids": [
+          "bofa:class_action:bard-level-16-1"
+        ]
+      },
+      {
+        "level": 17,
+        "feature_ids": [
+          "bofa:class_action:bard-level-17-1"
+        ]
+      },
+      {
+        "level": 18,
+        "feature_ids": [
+          "bofa:class_action:bard-level-18-1"
+        ]
+      },
+      {
+        "level": 19,
+        "feature_ids": [
+          "bofa:class_action:bard-level-19-1"
+        ]
+      },
+      {
+        "level": 20,
+        "feature_ids": [
+          "bofa:class_action:bard-level-20-1"
+        ]
+      }
+    ],
+    "feature_ids": [
+      "bofa:class_action:bard-base-1"
+    ]
   }
 }

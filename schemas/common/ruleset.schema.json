@@ -16,11 +16,13 @@
         "properties": {
           "id": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"},
           "name": {"$ref": "definitions.schema.json#/$defs/localized"},
+          "description": {"$ref": "definitions.schema.json#/$defs/localized"},
           "attribute": {"type": "string", "minLength": 1},
           "copper_value": {"type": ["integer", "null"]},
           "convertible": {"type": "boolean"},
           "limited": {"type": "boolean"},
-          "capacity": {"type": "integer", "minimum": 1}
+          "capacity": {"type": "integer", "minimum": 1},
+          "kinds": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}}
         }
       }
     }

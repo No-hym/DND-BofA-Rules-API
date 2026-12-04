@@ -30,33 +30,23 @@
     "proficiencies": [
       {
         "type": "weapon",
-        "category": "blades",
+        "category": "simple_melee",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "blades",
+        "category": "simple_melee",
         "grip": "two_handed"
       },
       {
         "type": "weapon",
-        "category": "bludgeons",
+        "category": "simple_ranged",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "bludgeons",
+        "category": "simple_ranged",
         "grip": "two_handed"
-      },
-      {
-        "type": "weapon",
-        "category": "ranged",
-        "grip": "two_handed"
-      },
-      {
-        "type": "weapon",
-        "category": "thrown",
-        "grip": "one_handed"
       }
     ],
     "saving_throws": [
@@ -78,340 +68,6 @@
         "gold": 25
       }
     },
-    "features": [
-      {
-        "name": {
-          "ru": "Владение навыками",
-          "en": "Skill Proficiencies"
-        },
-        "description": {
-          "ru": "Выберите два навыка из: Магия, Обман, Проницательность, Запугивание, Убеждение, Религия.",
-          "en": "Choose two skills from Arcana, Deception, Insight, Intimidation, Persuasion, Religion."
-        }
-      }
-    ],
-    "levels": [
-      {
-        "level": 1,
-        "features": [
-          {
-            "name": {
-              "ru": "Использование заклинаний",
-              "en": "Spellcasting"
-            },
-            "description": {
-              "ru": "Вы получаете заклинания чародея и ячейки на основе Харизмы; вы знаете ограниченный набор заклинаний.",
-              "en": "You gain sorcerer spells and slots based on Charisma; you know a limited set of spells."
-            }
-          },
-          {
-            "name": {
-              "ru": "Чародейский источник",
-              "en": "Sorcerous Origin"
-            },
-            "description": {
-              "ru": "Выберите подкласс (источник магии).",
-              "en": "Choose a subclass (origin)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 2,
-        "features": [
-          {
-            "name": {
-              "ru": "Источник магии",
-              "en": "Font of Magic"
-            },
-            "description": {
-              "ru": "Вы получаете очки чародейства, которые можно превращать в ячейки и обратно.",
-              "en": "You gain sorcery points that can be converted into spell slots and back."
-            }
-          }
-        ]
-      },
-      {
-        "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Метамагия",
-              "en": "Metamagic"
-            },
-            "description": {
-              "ru": "Выберите два приёма метамагии, изменяющих ваши заклинания за очки чародейства.",
-              "en": "Choose two metamagic options that alter your spells for sorcery points."
-            }
-          }
-        ]
-      },
-      {
-        "level": 4,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 5,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 3-го уровня.",
-              "en": "You gain access to 3rd-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 6,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность источника",
-              "en": "Origin Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашего источника.",
-              "en": "You gain a feature of your origin."
-            }
-          }
-        ]
-      },
-      {
-        "level": 7,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 4-го уровня.",
-              "en": "You gain access to 4th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 8,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 9,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 5-го уровня.",
-              "en": "You gain access to 5th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 10,
-        "features": [
-          {
-            "name": {
-              "ru": "Метамагия (2)",
-              "en": "Metamagic (2)"
-            },
-            "description": {
-              "ru": "Вы выбираете ещё один приём метамагии.",
-              "en": "You learn another metamagic option."
-            }
-          }
-        ]
-      },
-      {
-        "level": 11,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 6-го уровня.",
-              "en": "You gain access to 6th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 12,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 13,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 7-го уровня.",
-              "en": "You gain access to 7th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 14,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность источника",
-              "en": "Origin Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашего источника.",
-              "en": "You gain a feature of your origin."
-            }
-          }
-        ]
-      },
-      {
-        "level": 15,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 8-го уровня.",
-              "en": "You gain access to 8th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 16,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 17,
-        "features": [
-          {
-            "name": {
-              "ru": "Метамагия (3)",
-              "en": "Metamagic (3)"
-            },
-            "description": {
-              "ru": "Вы выбираете ещё один приём метамагии.",
-              "en": "You learn another metamagic option."
-            }
-          },
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 9-го уровня.",
-              "en": "You gain access to 9th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 18,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность источника",
-              "en": "Origin Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашего источника.",
-              "en": "You gain a feature of your origin."
-            }
-          }
-        ]
-      },
-      {
-        "level": 19,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 20,
-        "features": [
-          {
-            "name": {
-              "ru": "Чародейское восстановление",
-              "en": "Sorcerous Restoration"
-            },
-            "description": {
-              "ru": "После короткого отдыха вы восстанавливаете 4 очка чародейства.",
-              "en": "On a short rest you regain 4 sorcery points."
-            }
-          }
-        ]
-      }
-    ],
     "subclasses": [
       {
         "slug": "draconic-bloodline",
@@ -424,62 +80,23 @@
           "en": "Magic flows from a draconic ancestor."
         },
         "level": 1,
-        "features": [
-          {
-            "name": {
-              "ru": "Драконья стойкость",
-              "en": "Draconic Resilience"
-            },
-            "description": {
-              "ru": "Ваш базовый КД и здоровье растут от драконьей крови.",
-              "en": "Your base AC and hit points increase from draconic blood."
-            }
-          },
-          {
-            "name": {
-              "ru": "Расширенные заклинания",
-              "en": "Expanded Spells"
-            },
-            "description": {
-              "ru": "Дополнительные заклинания вашего архетипа.",
-              "en": "Additional spells of your archetype."
-            },
-            "spell_ids": [
-              "bofa:spell:chromatic-orb"
-            ]
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 6,
-            "features": [
-              {
-                "name": {
-                  "ru": "Стихийное родство",
-                  "en": "Elemental Affinity"
-                },
-                "description": {
-                  "ru": "Вы усиливаете заклинания своего типа урона.",
-                  "en": "You empower spells of your damage type."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:sorcerer-draconic-bloodline-level-6-1"
             ]
           },
           {
             "level": 14,
-            "features": [
-              {
-                "name": {
-                  "ru": "Драконьи крылья",
-                  "en": "Dragon Wings"
-                },
-                "description": {
-                  "ru": "Вы обретаете крылья и скорость полёта.",
-                  "en": "You grow wings and gain a flying speed."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:sorcerer-draconic-bloodline-level-14-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:sorcerer-draconic-bloodline-base-1",
+          "bofa:class_action:sorcerer-draconic-bloodline-base-2"
         ]
       },
       {
@@ -493,62 +110,23 @@
           "en": "An unpredictable source of chaotic magic."
         },
         "level": 1,
-        "features": [
-          {
-            "name": {
-              "ru": "Всплеск дикой магии",
-              "en": "Wild Magic Surge"
-            },
-            "description": {
-              "ru": "Ваши заклинания могут вызывать случайные магические эффекты.",
-              "en": "Your spells can trigger random magical effects."
-            }
-          },
-          {
-            "name": {
-              "ru": "Расширенные заклинания",
-              "en": "Expanded Spells"
-            },
-            "description": {
-              "ru": "Дополнительные заклинания вашего архетипа.",
-              "en": "Additional spells of your archetype."
-            },
-            "spell_ids": [
-              "bofa:spell:prestidigitation"
-            ]
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 6,
-            "features": [
-              {
-                "name": {
-                  "ru": "Сгибание удачи",
-                  "en": "Bend Luck"
-                },
-                "description": {
-                  "ru": "Вы тратите очки чародейства, чтобы менять броски.",
-                  "en": "You spend sorcery points to alter rolls."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:sorcerer-wild-magic-level-6-1"
             ]
           },
           {
             "level": 14,
-            "features": [
-              {
-                "name": {
-                  "ru": "Управляемый хаос",
-                  "en": "Controlled Chaos"
-                },
-                "description": {
-                  "ru": "Вы бросаете дважды на всплеск дикой магии и выбираете результат.",
-                  "en": "You roll twice on Wild Magic Surge and choose the result."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:sorcerer-wild-magic-level-14-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:sorcerer-wild-magic-base-1",
+          "bofa:class_action:sorcerer-wild-magic-base-2"
         ]
       },
       {
@@ -562,63 +140,23 @@
           "en": "Magic of storms and winds."
         },
         "level": 1,
-        "features": [
-          {
-            "name": {
-              "ru": "Голос бури",
-              "en": "Tempestuous Magic"
-            },
-            "description": {
-              "ru": "После заклинания вы можете летать на 3 метра.",
-              "en": "After a spell you can fly 3 metres."
-            }
-          },
-          {
-            "name": {
-              "ru": "Расширенные заклинания",
-              "en": "Expanded Spells"
-            },
-            "description": {
-              "ru": "Дополнительные заклинания вашего архетипа.",
-              "en": "Additional spells of your archetype."
-            },
-            "spell_ids": [
-              "bofa:spell:lightning-bolt",
-              "bofa:spell:gust-of-wind"
-            ]
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 6,
-            "features": [
-              {
-                "name": {
-                  "ru": "Сердце бури",
-                  "en": "Heart of the Storm"
-                },
-                "description": {
-                  "ru": "Вы наносите урон стихией вокруг себя.",
-                  "en": "You deal elemental damage around you."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:sorcerer-storm-sorcery-level-6-1"
             ]
           },
           {
             "level": 14,
-            "features": [
-              {
-                "name": {
-                  "ru": "Ярость шторма",
-                  "en": "Storm's Fury"
-                },
-                "description": {
-                  "ru": "Враги, попавшие по вам, отбрасываются.",
-                  "en": "Enemies who hit you are knocked back."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:sorcerer-storm-sorcery-level-14-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:sorcerer-storm-sorcery-base-1",
+          "bofa:class_action:sorcerer-storm-sorcery-base-2"
         ]
       }
     ],
@@ -633,6 +171,133 @@
       "action": 1,
       "bonus_action": 1,
       "reaction": 1
-    }
+    },
+    "progression": [
+      {
+        "level": 1,
+        "feature_ids": [
+          "bofa:class_action:sorcerer-level-1-1",
+          "bofa:class_action:sorcerer-level-1-2"
+        ]
+      },
+      {
+        "level": 2,
+        "feature_ids": [
+          "bofa:class_action:sorcerer-level-2-1"
+        ]
+      },
+      {
+        "level": 3,
+        "feature_ids": [
+          "bofa:class_action:sorcerer-level-3-1"
+        ]
+      },
+      {
+        "level": 4,
+        "feature_ids": [
+          "bofa:class_action:sorcerer-level-4-1"
+        ]
+      },
+      {
+        "level": 5,
+        "feature_ids": [
+          "bofa:class_action:sorcerer-level-5-1"
+        ]
+      },
+      {
+        "level": 6,
+        "feature_ids": [
+          "bofa:class_action:sorcerer-level-6-1"
+        ]
+      },
+      {
+        "level": 7,
+        "feature_ids": [
+          "bofa:class_action:sorcerer-level-7-1"
+        ]
+      },
+      {
+        "level": 8,
+        "feature_ids": [
+          "bofa:class_action:sorcerer-level-8-1"
+        ]
+      },
+      {
+        "level": 9,
+        "feature_ids": [
+          "bofa:class_action:sorcerer-level-9-1"
+        ]
+      },
+      {
+        "level": 10,
+        "feature_ids": [
+          "bofa:class_action:sorcerer-level-10-1"
+        ]
+      },
+      {
+        "level": 11,
+        "feature_ids": [
+          "bofa:class_action:sorcerer-level-11-1"
+        ]
+      },
+      {
+        "level": 12,
+        "feature_ids": [
+          "bofa:class_action:sorcerer-level-12-1"
+        ]
+      },
+      {
+        "level": 13,
+        "feature_ids": [
+          "bofa:class_action:sorcerer-level-13-1"
+        ]
+      },
+      {
+        "level": 14,
+        "feature_ids": [
+          "bofa:class_action:sorcerer-level-14-1"
+        ]
+      },
+      {
+        "level": 15,
+        "feature_ids": [
+          "bofa:class_action:sorcerer-level-15-1"
+        ]
+      },
+      {
+        "level": 16,
+        "feature_ids": [
+          "bofa:class_action:sorcerer-level-16-1"
+        ]
+      },
+      {
+        "level": 17,
+        "feature_ids": [
+          "bofa:class_action:sorcerer-level-17-1",
+          "bofa:class_action:sorcerer-level-17-2"
+        ]
+      },
+      {
+        "level": 18,
+        "feature_ids": [
+          "bofa:class_action:sorcerer-level-18-1"
+        ]
+      },
+      {
+        "level": 19,
+        "feature_ids": [
+          "bofa:class_action:sorcerer-level-19-1"
+        ]
+      },
+      {
+        "level": 20,
+        "feature_ids": [
+          "bofa:class_action:sorcerer-level-20-1"
+        ]
+      }
+    ],
+    "feature_ids": [
+      "bofa:class_action:sorcerer-base-1"
+    ]
   }
 }

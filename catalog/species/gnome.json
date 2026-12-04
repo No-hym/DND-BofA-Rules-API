@@ -23,18 +23,6 @@
         "range": 18
       }
     ],
-    "features": [
-      {
-        "name": {
-          "ru": "Гномья хитрость",
-          "en": "Gnome Cunning"
-        },
-        "description": {
-          "ru": "Вы имеете преимущество на спасброски Интеллекта, Мудрости и Харизмы против магии.",
-          "en": "You have advantage on Intelligence, Wisdom and Charisma saving throws against magic."
-        }
-      }
-    ],
     "languages": [
       "Common",
       "Gnomish"
@@ -53,17 +41,8 @@
         "attribute_bonuses": {
           "constitution": 1
         },
-        "features": [
-          {
-            "name": {
-              "ru": "Познания ремесленника",
-              "en": "Artificer's Lore"
-            },
-            "description": {
-              "ru": "Вы добавляете двойной бонус мастерства к проверкам Истории, связанным с магическими и механическими предметами.",
-              "en": "You add double your proficiency bonus to History checks about magical and mechanical items."
-            }
-          }
+        "feature_ids": [
+          "bofa:species_action:gnome-subspecies-rock-gnome-base-1"
         ]
       },
       {
@@ -79,23 +58,14 @@
         "attribute_bonuses": {
           "dexterity": 1
         },
-        "features": [
-          {
-            "name": {
-              "ru": "Природный иллюзионист",
-              "en": "Natural Illusionist"
-            },
-            "description": {
-              "ru": "Вы знаете заговор «Малая иллюзия».",
-              "en": "You know the Minor Illusion cantrip."
-            }
-          }
-        ],
         "innate_spells": [
           {
             "spell_id": "bofa:spell:minor-illusion",
             "free": true
           }
+        ],
+        "feature_ids": [
+          "bofa:species_action:gnome-subspecies-forest-gnome-base-1"
         ]
       }
     ],
@@ -107,6 +77,9 @@
       "action": 0,
       "bonus_action": 0,
       "reaction": 0
-    }
+    },
+    "feature_ids": [
+      "bofa:species_action:gnome-base-1"
+    ]
   }
 }

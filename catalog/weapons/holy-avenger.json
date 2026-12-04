@@ -1,0 +1,65 @@
+{
+  "id": "bofa:weapon:holy-avenger",
+  "version": 1,
+  "kind": "weapon",
+  "name": {
+    "ru": "Святой мститель",
+    "en": "Holy Avenger"
+  },
+  "description": {
+    "ru": "Легендарный меч паладина, излучающий свет.",
+    "en": "A legendary paladin's sword that radiates light."
+  },
+  "references": [],
+  "data": {
+    "category": "martial_melee",
+    "family": "blades",
+    "properties": [
+      "versatile"
+    ],
+    "mastery": "sap",
+    "level": 5,
+    "rarity": "legendary",
+    "limited": true,
+    "price": null,
+    "weight": 1.5,
+    "slots": [
+      "main_hand"
+    ],
+    "attacks": [
+      {
+        "type": "action",
+        "cost": 1,
+        "grip": "one_handed",
+        "target": {
+          "kind": "creature",
+          "range": 1.5
+        },
+        "attack": {
+          "attribute": "strength"
+        },
+        "damage": [
+          {
+            "id": "slash",
+            "dice_count": 1,
+            "dice_size": 8,
+            "damage_type": "slashing",
+            "scaling_attribute": "strength"
+          },
+          {
+            "id": "radiant",
+            "dice_count": 2,
+            "dice_size": 10,
+            "damage_type": "radiant"
+          }
+        ]
+      }
+    ],
+    "unique_properties": [
+      {
+        "ru": "В руках паладина создаёт ауру, защищающую от зла.",
+        "en": "In a paladin's hands it creates an aura against evil."
+      }
+    ]
+  }
+}

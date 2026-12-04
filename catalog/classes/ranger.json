@@ -41,53 +41,43 @@
       },
       {
         "type": "weapon",
-        "category": "blades",
+        "category": "simple_melee",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "blades",
+        "category": "simple_melee",
         "grip": "two_handed"
       },
       {
         "type": "weapon",
-        "category": "axes",
+        "category": "simple_ranged",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "axes",
+        "category": "simple_ranged",
         "grip": "two_handed"
       },
       {
         "type": "weapon",
-        "category": "bludgeons",
+        "category": "martial_melee",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "bludgeons",
+        "category": "martial_melee",
         "grip": "two_handed"
       },
       {
         "type": "weapon",
-        "category": "polearms",
+        "category": "martial_ranged",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "polearms",
+        "category": "martial_ranged",
         "grip": "two_handed"
-      },
-      {
-        "type": "weapon",
-        "category": "ranged",
-        "grip": "two_handed"
-      },
-      {
-        "type": "weapon",
-        "category": "thrown",
-        "grip": "one_handed"
       }
     ],
     "saving_throws": [
@@ -108,360 +98,6 @@
         "gold": 25
       }
     },
-    "features": [
-      {
-        "name": {
-          "ru": "Владение навыками",
-          "en": "Skill Proficiencies"
-        },
-        "description": {
-          "ru": "Выберите три навыка из: Уход за животными, Атлетика, Проницательность, Расследование, Природа, Восприятие, Скрытность, Выживание.",
-          "en": "Choose three skills from Animal Handling, Athletics, Insight, Investigation, Nature, Perception, Stealth, Survival."
-        }
-      }
-    ],
-    "levels": [
-      {
-        "level": 1,
-        "features": [
-          {
-            "name": {
-              "ru": "Избранный враг",
-              "en": "Favored Enemy"
-            },
-            "description": {
-              "ru": "Выберите тип существ как избранного врага; вы получаете преимущество на выслеживание и знание о нём.",
-              "en": "Choose a creature type as your favored enemy; you gain advantage on tracking and knowledge of it."
-            }
-          },
-          {
-            "name": {
-              "ru": "Природный исследователь",
-              "en": "Natural Explorer"
-            },
-            "description": {
-              "ru": "Вы получаете преимущества при ориентировании, поиске пищи и выслеживании на знакомой местности.",
-              "en": "You gain benefits to navigation, foraging and tracking in favoured terrain."
-            }
-          }
-        ]
-      },
-      {
-        "level": 2,
-        "features": [
-          {
-            "name": {
-              "ru": "Боевой стиль",
-              "en": "Fighting Style"
-            },
-            "description": {
-              "ru": "Выберите один боевой стиль.",
-              "en": "Choose one fighting style."
-            }
-          },
-          {
-            "name": {
-              "ru": "Использование заклинаний",
-              "en": "Spellcasting"
-            },
-            "description": {
-              "ru": "Вы получаете заклинания следопыта и ячейки, основанные на Мудрости.",
-              "en": "You gain ranger spells and spell slots based on Wisdom."
-            }
-          }
-        ]
-      },
-      {
-        "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Архетип следопыта",
-              "en": "Ranger Archetype"
-            },
-            "description": {
-              "ru": "Выберите подкласс (архетип).",
-              "en": "Choose a subclass (archetype)."
-            }
-          },
-          {
-            "name": {
-              "ru": "Изначальное осознание",
-              "en": "Primeval Awareness"
-            },
-            "description": {
-              "ru": "Вы тратите ячейку, чтобы ощутить присутствие определённых типов существ рядом.",
-              "en": "You spend a spell slot to sense the presence of certain creature types nearby."
-            }
-          }
-        ]
-      },
-      {
-        "level": 4,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 5,
-        "features": [
-          {
-            "name": {
-              "ru": "Дополнительная атака",
-              "en": "Extra Attack"
-            },
-            "description": {
-              "ru": "Вы совершаете две атаки вместо одной при действии Атака.",
-              "en": "You make two attacks instead of one when you take the Attack action."
-            }
-          }
-        ]
-      },
-      {
-        "level": 6,
-        "features": [
-          {
-            "name": {
-              "ru": "Улучшения избранного врага и исследователя",
-              "en": "Favored Enemy and Explorer Improvements"
-            },
-            "description": {
-              "ru": "Вы улучшаете свои способности избранного врага и природного исследователя.",
-              "en": "You improve your favored enemy and natural explorer abilities."
-            }
-          }
-        ]
-      },
-      {
-        "level": 7,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность архетипа",
-              "en": "Archetype Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашего архетипа.",
-              "en": "You gain a feature of your archetype."
-            }
-          }
-        ]
-      },
-      {
-        "level": 8,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          },
-          {
-            "name": {
-              "ru": "Шаг по земле",
-              "en": "Land's Stride"
-            },
-            "description": {
-              "ru": "Вы не замедлены нетрудной местностью и можете проходить сквозь нетрудные растения.",
-              "en": "You are not slowed by nonmagical difficult terrain and can pass through nonmagical plants."
-            }
-          }
-        ]
-      },
-      {
-        "level": 9,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 3-го уровня.",
-              "en": "You gain access to 3rd-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 10,
-        "features": [
-          {
-            "name": {
-              "ru": "Скрытность на виду",
-              "en": "Hide in Plain Sight"
-            },
-            "description": {
-              "ru": "Вы можете маскироваться, получая бонус к Скрытности при неподвижности.",
-              "en": "You can camouflage yourself, gaining a bonus to Stealth while motionless."
-            }
-          }
-        ]
-      },
-      {
-        "level": 11,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность архетипа",
-              "en": "Archetype Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашего архетипа.",
-              "en": "You gain a feature of your archetype."
-            }
-          }
-        ]
-      },
-      {
-        "level": 12,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 13,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 4-го уровня.",
-              "en": "You gain access to 4th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 14,
-        "features": [
-          {
-            "name": {
-              "ru": "Исчезновение",
-              "en": "Vanish"
-            },
-            "description": {
-              "ru": "Вы можете совершать действие Скрытность дополнительным действием.",
-              "en": "You can take the Hide action as a bonus action."
-            }
-          }
-        ]
-      },
-      {
-        "level": 15,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность архетипа",
-              "en": "Archetype Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашего архетипа.",
-              "en": "You gain a feature of your archetype."
-            }
-          }
-        ]
-      },
-      {
-        "level": 16,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 17,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 5-го уровня.",
-              "en": "You gain access to 5th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 18,
-        "features": [
-          {
-            "name": {
-              "ru": "Дикие чувства",
-              "en": "Feral Senses"
-            },
-            "description": {
-              "ru": "Вы имеете преимущество против невидимых существ рядом и не получаете помеху от невидимости атакующего.",
-              "en": "You have advantage against invisible creatures nearby and gain no disadvantage from an attacker's invisibility."
-            }
-          }
-        ]
-      },
-      {
-        "level": 19,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 20,
-        "features": [
-          {
-            "name": {
-              "ru": "Убийца врагов",
-              "en": "Foe Slayer"
-            },
-            "description": {
-              "ru": "Раз в ход вы добавляете модификатор Мудрости к атаке или урону против избранного врага.",
-              "en": "Once per turn you add your Wisdom modifier to an attack or damage roll against a favored enemy."
-            }
-          }
-        ]
-      }
-    ],
     "subclasses": [
       {
         "slug": "hunter",
@@ -474,49 +110,22 @@
           "en": "A master of eliminating specific threats."
         },
         "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Добыча охотника",
-              "en": "Hunter's Prey"
-            },
-            "description": {
-              "ru": "Вы получаете боевую технику против добычи.",
-              "en": "You gain a combat technique against your prey."
-            }
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 7,
-            "features": [
-              {
-                "name": {
-                  "ru": "Защитная тактика",
-                  "en": "Defensive Tactics"
-                },
-                "description": {
-                  "ru": "Вы выбираете защитный приём против угроз.",
-                  "en": "You choose a defensive technique against threats."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:ranger-hunter-level-7-1"
             ]
           },
           {
             "level": 11,
-            "features": [
-              {
-                "name": {
-                  "ru": "Мультиатака",
-                  "en": "Multiattack"
-                },
-                "description": {
-                  "ru": "Вы совершаете несколько атак или атаку по области.",
-                  "en": "You make several attacks or an area attack."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:ranger-hunter-level-11-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:ranger-hunter-base-1"
         ]
       },
       {
@@ -530,49 +139,22 @@
           "en": "A ranger with a beast companion."
         },
         "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Спутник-зверь",
-              "en": "Beast Companion"
-            },
-            "description": {
-              "ru": "Вы получаете верного зверя-компаньона.",
-              "en": "You gain a loyal beast companion."
-            }
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 7,
-            "features": [
-              {
-                "name": {
-                  "ru": "Исключительная выучка",
-                  "en": "Exceptional Training"
-                },
-                "description": {
-                  "ru": "Ваш спутник действует по вашей команде дополнительным действием.",
-                  "en": "Your companion acts on your bonus action command."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:ranger-beast-master-level-7-1"
             ]
           },
           {
             "level": 11,
-            "features": [
-              {
-                "name": {
-                  "ru": "Звериная ярость",
-                  "en": "Bestial Fury"
-                },
-                "description": {
-                  "ru": "Ваш спутник совершает две атаки.",
-                  "en": "Your companion makes two attacks."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:ranger-beast-master-level-11-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:ranger-beast-master-base-1"
         ]
       },
       {
@@ -586,49 +168,22 @@
           "en": "A hunter who lurks in darkness."
         },
         "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Тьма охотника",
-              "en": "Dread Ambusher"
-            },
-            "description": {
-              "ru": "В первом ходу боя вы получаете бонус к инициативе и дополнительную атаку.",
-              "en": "On your first turn of combat you gain an initiative bonus and an extra attack."
-            }
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 7,
-            "features": [
-              {
-                "name": {
-                  "ru": "Железный разум",
-                  "en": "Iron Mind"
-                },
-                "description": {
-                  "ru": "Вы получаете владение спасбросками Мудрости.",
-                  "en": "You gain proficiency in Wisdom saving throws."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:ranger-gloom-stalker-level-7-1"
             ]
           },
           {
             "level": 11,
-            "features": [
-              {
-                "name": {
-                  "ru": "Мгновенный удар",
-                  "en": "Stalker's Flurry"
-                },
-                "description": {
-                  "ru": "При промахе вы можете повторить атаку.",
-                  "en": "On a miss you can make another attack."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:ranger-gloom-stalker-level-11-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:ranger-gloom-stalker-base-1"
         ]
       }
     ],
@@ -643,6 +198,135 @@
       "action": 1,
       "bonus_action": 1,
       "reaction": 1
-    }
+    },
+    "progression": [
+      {
+        "level": 1,
+        "feature_ids": [
+          "bofa:class_action:ranger-level-1-1",
+          "bofa:class_action:ranger-level-1-2"
+        ]
+      },
+      {
+        "level": 2,
+        "feature_ids": [
+          "bofa:class_action:ranger-level-2-1",
+          "bofa:class_action:ranger-level-2-2"
+        ]
+      },
+      {
+        "level": 3,
+        "feature_ids": [
+          "bofa:class_action:ranger-level-3-1",
+          "bofa:class_action:ranger-level-3-2"
+        ]
+      },
+      {
+        "level": 4,
+        "feature_ids": [
+          "bofa:class_action:ranger-level-4-1"
+        ]
+      },
+      {
+        "level": 5,
+        "feature_ids": [
+          "bofa:class_action:ranger-level-5-1"
+        ]
+      },
+      {
+        "level": 6,
+        "feature_ids": [
+          "bofa:class_action:ranger-level-6-1"
+        ]
+      },
+      {
+        "level": 7,
+        "feature_ids": [
+          "bofa:class_action:ranger-level-7-1"
+        ]
+      },
+      {
+        "level": 8,
+        "feature_ids": [
+          "bofa:class_action:ranger-level-8-1",
+          "bofa:class_action:ranger-level-8-2"
+        ]
+      },
+      {
+        "level": 9,
+        "feature_ids": [
+          "bofa:class_action:ranger-level-9-1"
+        ]
+      },
+      {
+        "level": 10,
+        "feature_ids": [
+          "bofa:class_action:ranger-level-10-1"
+        ]
+      },
+      {
+        "level": 11,
+        "feature_ids": [
+          "bofa:class_action:ranger-level-11-1"
+        ]
+      },
+      {
+        "level": 12,
+        "feature_ids": [
+          "bofa:class_action:ranger-level-12-1"
+        ]
+      },
+      {
+        "level": 13,
+        "feature_ids": [
+          "bofa:class_action:ranger-level-13-1"
+        ]
+      },
+      {
+        "level": 14,
+        "feature_ids": [
+          "bofa:class_action:ranger-level-14-1"
+        ]
+      },
+      {
+        "level": 15,
+        "feature_ids": [
+          "bofa:class_action:ranger-level-15-1"
+        ]
+      },
+      {
+        "level": 16,
+        "feature_ids": [
+          "bofa:class_action:ranger-level-16-1"
+        ]
+      },
+      {
+        "level": 17,
+        "feature_ids": [
+          "bofa:class_action:ranger-level-17-1"
+        ]
+      },
+      {
+        "level": 18,
+        "feature_ids": [
+          "bofa:class_action:ranger-level-18-1"
+        ]
+      },
+      {
+        "level": 19,
+        "feature_ids": [
+          "bofa:class_action:ranger-level-19-1"
+        ]
+      },
+      {
+        "level": 20,
+        "feature_ids": [
+          "bofa:class_action:ranger-level-20-1"
+        ]
+      }
+    ],
+    "feature_ids": [
+      "bofa:class_action:ranger-base-1"
+    ]
   }
 }

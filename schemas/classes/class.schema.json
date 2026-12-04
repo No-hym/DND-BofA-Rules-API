@@ -11,7 +11,7 @@
         "data": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["category", "levels"],
+          "required": ["category", "progression"],
           "properties": {
             "category": {"type": "string", "minLength": 1},
             "recommended_attributes": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
@@ -30,6 +30,7 @@
             "proficiencies": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/proficiency"}},
             "saving_throws": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/proficiency"}},
             "features": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/feature"}},
+            "feature_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/id"}},
             "starting_equipment": {"type": "array", "items": {"$ref": "#/$defs/item_amount"}},
             "starting_currency": {"$ref": "../common/definitions.schema.json#/$defs/price"},
             "multiclass_requirements": {"$ref": "../common/definitions.schema.json#/$defs/requirements"},
@@ -37,7 +38,7 @@
             "spellcasting": {"$ref": "#/$defs/spellcasting"},
             "resources": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/resource_cost"}},
             "concentration_limit": {"type": "integer", "minimum": 0},
-            "levels": {"type": "array", "minItems": 1, "items": {"$ref": "../common/definitions.schema.json#/$defs/progression_entry"}},
+            "progression": {"type": "array", "minItems": 1, "items": {"$ref": "../common/definitions.schema.json#/$defs/progression_entry"}},
             "subclasses": {"type": "array", "items": {"$ref": "#/$defs/subclass"}}
           }
         }
@@ -64,7 +65,7 @@
     },
     "subclass": {
       "type": "object",
-      "required": ["slug", "name", "description"],
+      "required": ["slug", "name", "description", "progression"],
       "additionalProperties": false,
       "properties": {
         "slug": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
@@ -73,7 +74,8 @@
         "level": {"type": "integer", "minimum": 1},
         "required": {"type": "boolean"},
         "features": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/feature"}},
-        "levels": {"type": "array", "minItems": 1, "items": {"$ref": "../common/definitions.schema.json#/$defs/progression_entry"}}
+        "feature_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/id"}},
+        "progression": {"type": "array", "minItems": 1, "items": {"$ref": "../common/definitions.schema.json#/$defs/progression_entry"}}
       }
     }
   }

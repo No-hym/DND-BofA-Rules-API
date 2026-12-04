@@ -18,38 +18,6 @@
       "strength": 2,
       "constitution": 1
     },
-    "features": [
-      {
-        "name": {
-          "ru": "Рога",
-          "en": "Horns"
-        },
-        "description": {
-          "ru": "Ваши рога — природное оружие: атака без оружия наносит колющий урон 1d6 + Сила.",
-          "en": "Your horns are natural weapons: an unarmed strike deals 1d6 + Strength piercing damage."
-        }
-      },
-      {
-        "name": {
-          "ru": "Рывок с рогами",
-          "en": "Goring Rush"
-        },
-        "description": {
-          "ru": "Если вы переместились не менее 6 метров по прямой к цели и попали рогами, урон увеличивается на 1d6.",
-          "en": "If you move at least 6 metres straight toward a target and hit with your horns, the damage increases by 1d6."
-        }
-      },
-      {
-        "name": {
-          "ru": "Таранные рога",
-          "en": "Hammering Horns"
-        },
-        "description": {
-          "ru": "Если вы совершаете атаку рогами как часть основного действия, вы можете дополнительным действием толкнуть цель на 3 метра.",
-          "en": "When you make a horn attack as part of your action, you can use a bonus action to push the target 3 metres."
-        }
-      }
-    ],
     "languages": [
       "Common"
     ],
@@ -61,6 +29,11 @@
       "action": 0,
       "bonus_action": 0,
       "reaction": 0
-    }
+    },
+    "feature_ids": [
+      "bofa:species_action:minotaur-base-1",
+      "bofa:species_action:minotaur-base-2",
+      "bofa:species_action:minotaur-base-3"
+    ]
   }
 }

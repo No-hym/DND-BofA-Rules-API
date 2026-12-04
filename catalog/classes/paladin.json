@@ -45,53 +45,43 @@
       },
       {
         "type": "weapon",
-        "category": "blades",
+        "category": "simple_melee",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "blades",
+        "category": "simple_melee",
         "grip": "two_handed"
       },
       {
         "type": "weapon",
-        "category": "axes",
+        "category": "simple_ranged",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "axes",
+        "category": "simple_ranged",
         "grip": "two_handed"
       },
       {
         "type": "weapon",
-        "category": "bludgeons",
+        "category": "martial_melee",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "bludgeons",
+        "category": "martial_melee",
         "grip": "two_handed"
       },
       {
         "type": "weapon",
-        "category": "polearms",
+        "category": "martial_ranged",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "polearms",
+        "category": "martial_ranged",
         "grip": "two_handed"
-      },
-      {
-        "type": "weapon",
-        "category": "ranged",
-        "grip": "two_handed"
-      },
-      {
-        "type": "weapon",
-        "category": "thrown",
-        "grip": "one_handed"
       }
     ],
     "saving_throws": [
@@ -112,360 +102,6 @@
         "gold": 25
       }
     },
-    "features": [
-      {
-        "name": {
-          "ru": "Владение навыками",
-          "en": "Skill Proficiencies"
-        },
-        "description": {
-          "ru": "Выберите два навыка из: Атлетика, Проницательность, Запугивание, Медицина, Убеждение, Религия.",
-          "en": "Choose two skills from Athletics, Insight, Intimidation, Medicine, Persuasion, Religion."
-        }
-      }
-    ],
-    "levels": [
-      {
-        "level": 1,
-        "features": [
-          {
-            "name": {
-              "ru": "Божественное чутьё",
-              "en": "Divine Sense"
-            },
-            "description": {
-              "ru": "Действием вы ощущаете присутствие нежити, исчадий и небожителей рядом с собой.",
-              "en": "As an action you sense the presence of undead, fiends and celestials near you."
-            }
-          },
-          {
-            "name": {
-              "ru": "Возложение рук",
-              "en": "Lay on Hands"
-            },
-            "description": {
-              "ru": "Вы имеете запас целительного касания, равный 5 × ваш уровень паладина; вы можете лечить или снимать болезнь/яд.",
-              "en": "You have a pool of healing equal to 5 × your paladin level; you can heal or cure disease/poison."
-            }
-          }
-        ]
-      },
-      {
-        "level": 2,
-        "features": [
-          {
-            "name": {
-              "ru": "Боевой стиль",
-              "en": "Fighting Style"
-            },
-            "description": {
-              "ru": "Выберите один боевой стиль.",
-              "en": "Choose one fighting style."
-            }
-          },
-          {
-            "name": {
-              "ru": "Использование заклинаний",
-              "en": "Spellcasting"
-            },
-            "description": {
-              "ru": "Вы получаете божественные заклинания и ячейки, основанные на Харизме.",
-              "en": "You gain divine spells and spell slots based on Charisma."
-            }
-          },
-          {
-            "name": {
-              "ru": "Божественная кара",
-              "en": "Divine Smite"
-            },
-            "description": {
-              "ru": "При попадании оружием вы можете потратить ячейку, чтобы нанести дополнительный урон излучением.",
-              "en": "On a weapon hit you can spend a spell slot to deal extra radiant damage."
-            }
-          }
-        ]
-      },
-      {
-        "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Божественное здоровье",
-              "en": "Divine Health"
-            },
-            "description": {
-              "ru": "Вы имеете иммунитет к болезням.",
-              "en": "You are immune to disease."
-            }
-          },
-          {
-            "name": {
-              "ru": "Священная клятва",
-              "en": "Sacred Oath"
-            },
-            "description": {
-              "ru": "Выберите подкласс (клятву).",
-              "en": "Choose a subclass (oath)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 4,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 5,
-        "features": [
-          {
-            "name": {
-              "ru": "Дополнительная атака",
-              "en": "Extra Attack"
-            },
-            "description": {
-              "ru": "Вы совершаете две атаки вместо одной при действии Атака.",
-              "en": "You make two attacks instead of one when you take the Attack action."
-            }
-          }
-        ]
-      },
-      {
-        "level": 6,
-        "features": [
-          {
-            "name": {
-              "ru": "Аура защиты",
-              "en": "Aura of Protection"
-            },
-            "description": {
-              "ru": "Вы и союзники в радиусе 3 метров получаете бонус к спасброскам, равный вашему модификатору Харизмы.",
-              "en": "You and allies within 3 metres gain a bonus to saving throws equal to your Charisma modifier."
-            }
-          }
-        ]
-      },
-      {
-        "level": 7,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность клятвы",
-              "en": "Oath Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашей клятвы.",
-              "en": "You gain a feature of your oath."
-            }
-          }
-        ]
-      },
-      {
-        "level": 8,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 9,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 3-го уровня.",
-              "en": "You gain access to 3rd-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 10,
-        "features": [
-          {
-            "name": {
-              "ru": "Аура отваги",
-              "en": "Aura of Courage"
-            },
-            "description": {
-              "ru": "Вы и союзники в радиусе 3 метров не можете быть испуганы.",
-              "en": "You and allies within 3 metres cannot be frightened."
-            }
-          }
-        ]
-      },
-      {
-        "level": 11,
-        "features": [
-          {
-            "name": {
-              "ru": "Улучшенная божественная кара",
-              "en": "Improved Divine Smite"
-            },
-            "description": {
-              "ru": "Ваши удары оружием наносят дополнительный 1d8 урона излучением.",
-              "en": "Your weapon attacks deal an extra 1d8 radiant damage."
-            }
-          }
-        ]
-      },
-      {
-        "level": 12,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 13,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 4-го уровня.",
-              "en": "You gain access to 4th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 14,
-        "features": [
-          {
-            "name": {
-              "ru": "Очищающее касание",
-              "en": "Cleansing Touch"
-            },
-            "description": {
-              "ru": "Действием вы прекращаете на себе или на существе одно заклинание.",
-              "en": "As an action you end one spell on yourself or a touched creature."
-            }
-          }
-        ]
-      },
-      {
-        "level": 15,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность клятвы",
-              "en": "Oath Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашей клятвы.",
-              "en": "You gain a feature of your oath."
-            }
-          }
-        ]
-      },
-      {
-        "level": 16,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 17,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 5-го уровня.",
-              "en": "You gain access to 5th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 18,
-        "features": [
-          {
-            "name": {
-              "ru": "Улучшенные ауры",
-              "en": "Aura Improvements"
-            },
-            "description": {
-              "ru": "Радиус ваших аур увеличивается до 9 метров.",
-              "en": "The range of your auras increases to 9 metres."
-            }
-          }
-        ]
-      },
-      {
-        "level": 19,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 20,
-        "features": [
-          {
-            "name": {
-              "ru": "Вершина клятвы",
-              "en": "Oath Capstone"
-            },
-            "description": {
-              "ru": "Вы получаете вершинную способность вашей клятвы.",
-              "en": "You gain the capstone ability of your oath."
-            }
-          }
-        ]
-      }
-    ],
     "subclasses": [
       {
         "slug": "devotion",
@@ -478,63 +114,23 @@
           "en": "An oath of honour and protection."
         },
         "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Священное оружие",
-              "en": "Sacred Weapon"
-            },
-            "description": {
-              "ru": "Направляя божественность, вы наделяете оружие сиянием.",
-              "en": "You channel divinity to imbue your weapon with radiance."
-            }
-          },
-          {
-            "name": {
-              "ru": "Расширенные заклинания",
-              "en": "Expanded Spells"
-            },
-            "description": {
-              "ru": "Дополнительные заклинания вашего архетипа.",
-              "en": "Additional spells of your archetype."
-            },
-            "spell_ids": [
-              "bofa:spell:shield-of-faith",
-              "bofa:spell:divine-favor"
-            ]
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 7,
-            "features": [
-              {
-                "name": {
-                  "ru": "Аура преданности",
-                  "en": "Aura of Devotion"
-                },
-                "description": {
-                  "ru": "Вы и союзники рядом не можете быть очарованы.",
-                  "en": "You and nearby allies cannot be charmed."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:paladin-devotion-level-7-1"
             ]
           },
           {
             "level": 15,
-            "features": [
-              {
-                "name": {
-                  "ru": "Чистота духа",
-                  "en": "Purity of Spirit"
-                },
-                "description": {
-                  "ru": "Вы всегда находитесь под защитой от злых сущностей.",
-                  "en": "You are always protected from evil entities."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:paladin-devotion-level-15-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:paladin-devotion-base-1",
+          "bofa:class_action:paladin-devotion-base-2"
         ]
       },
       {
@@ -548,63 +144,23 @@
           "en": "An oath of relentless retribution."
         },
         "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Обет вражды",
-              "en": "Vow of Enmity"
-            },
-            "description": {
-              "ru": "Вы клянётесь уничтожить врага и получаете преимущество против него.",
-              "en": "You vow to destroy an enemy and gain advantage against it."
-            }
-          },
-          {
-            "name": {
-              "ru": "Расширенные заклинания",
-              "en": "Expanded Spells"
-            },
-            "description": {
-              "ru": "Дополнительные заклинания вашего архетипа.",
-              "en": "Additional spells of your archetype."
-            },
-            "spell_ids": [
-              "bofa:spell:hunters-mark",
-              "bofa:spell:bane"
-            ]
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 7,
-            "features": [
-              {
-                "name": {
-                  "ru": "Неумолимый мститель",
-                  "en": "Relentless Avenger"
-                },
-                "description": {
-                  "ru": "После провоцированной атаки вы преследуете врага.",
-                  "en": "After an opportunity attack you pursue the enemy."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:paladin-vengeance-level-7-1"
             ]
           },
           {
             "level": 15,
-            "features": [
-              {
-                "name": {
-                  "ru": "Душа мести",
-                  "en": "Soul of Vengeance"
-                },
-                "description": {
-                  "ru": "Вы можете атаковать объект своего обета.",
-                  "en": "You can attack the target of your vow."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:paladin-vengeance-level-15-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:paladin-vengeance-base-1",
+          "bofa:class_action:paladin-vengeance-base-2"
         ]
       },
       {
@@ -618,63 +174,23 @@
           "en": "An oath to protect nature and light."
         },
         "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Канал божественности",
-              "en": "Channel Divinity"
-            },
-            "description": {
-              "ru": "Вы получаете способности канала древних.",
-              "en": "You gain the Ancients channel options."
-            }
-          },
-          {
-            "name": {
-              "ru": "Расширенные заклинания",
-              "en": "Expanded Spells"
-            },
-            "description": {
-              "ru": "Дополнительные заклинания вашего архетипа.",
-              "en": "Additional spells of your archetype."
-            },
-            "spell_ids": [
-              "bofa:spell:faerie-fire",
-              "bofa:spell:shield-of-faith"
-            ]
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 7,
-            "features": [
-              {
-                "name": {
-                  "ru": "Аура древних",
-                  "en": "Aura of the Ancients"
-                },
-                "description": {
-                  "ru": "Вы и союзники получаете сопротивление урону заклинаний.",
-                  "en": "You and allies resist spell damage."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:paladin-ancients-level-7-1"
             ]
           },
           {
             "level": 15,
-            "features": [
-              {
-                "name": {
-                  "ru": "Неумирающий страж",
-                  "en": "Undying Sentinel"
-                },
-                "description": {
-                  "ru": "Вы можете не упасть до 0 HP раз в долгий отдых.",
-                  "en": "Once per long rest you can avoid dropping to 0 HP."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:paladin-ancients-level-15-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:paladin-ancients-base-1",
+          "bofa:class_action:paladin-ancients-base-2"
         ]
       }
     ],
@@ -689,6 +205,135 @@
       "action": 1,
       "bonus_action": 1,
       "reaction": 1
-    }
+    },
+    "progression": [
+      {
+        "level": 1,
+        "feature_ids": [
+          "bofa:class_action:paladin-level-1-1",
+          "bofa:class_action:paladin-level-1-2"
+        ]
+      },
+      {
+        "level": 2,
+        "feature_ids": [
+          "bofa:class_action:paladin-level-2-1",
+          "bofa:class_action:paladin-level-2-2",
+          "bofa:class_action:paladin-level-2-3"
+        ]
+      },
+      {
+        "level": 3,
+        "feature_ids": [
+          "bofa:class_action:paladin-level-3-1",
+          "bofa:class_action:paladin-level-3-2"
+        ]
+      },
+      {
+        "level": 4,
+        "feature_ids": [
+          "bofa:class_action:paladin-level-4-1"
+        ]
+      },
+      {
+        "level": 5,
+        "feature_ids": [
+          "bofa:class_action:paladin-level-5-1"
+        ]
+      },
+      {
+        "level": 6,
+        "feature_ids": [
+          "bofa:class_action:paladin-level-6-1"
+        ]
+      },
+      {
+        "level": 7,
+        "feature_ids": [
+          "bofa:class_action:paladin-level-7-1"
+        ]
+      },
+      {
+        "level": 8,
+        "feature_ids": [
+          "bofa:class_action:paladin-level-8-1"
+        ]
+      },
+      {
+        "level": 9,
+        "feature_ids": [
+          "bofa:class_action:paladin-level-9-1"
+        ]
+      },
+      {
+        "level": 10,
+        "feature_ids": [
+          "bofa:class_action:paladin-level-10-1"
+        ]
+      },
+      {
+        "level": 11,
+        "feature_ids": [
+          "bofa:class_action:paladin-level-11-1"
+        ]
+      },
+      {
+        "level": 12,
+        "feature_ids": [
+          "bofa:class_action:paladin-level-12-1"
+        ]
+      },
+      {
+        "level": 13,
+        "feature_ids": [
+          "bofa:class_action:paladin-level-13-1"
+        ]
+      },
+      {
+        "level": 14,
+        "feature_ids": [
+          "bofa:class_action:paladin-level-14-1"
+        ]
+      },
+      {
+        "level": 15,
+        "feature_ids": [
+          "bofa:class_action:paladin-level-15-1"
+        ]
+      },
+      {
+        "level": 16,
+        "feature_ids": [
+          "bofa:class_action:paladin-level-16-1"
+        ]
+      },
+      {
+        "level": 17,
+        "feature_ids": [
+          "bofa:class_action:paladin-level-17-1"
+        ]
+      },
+      {
+        "level": 18,
+        "feature_ids": [
+          "bofa:class_action:paladin-level-18-1"
+        ]
+      },
+      {
+        "level": 19,
+        "feature_ids": [
+          "bofa:class_action:paladin-level-19-1"
+        ]
+      },
+      {
+        "level": 20,
+        "feature_ids": [
+          "bofa:class_action:paladin-level-20-1"
+        ]
+      }
+    ],
+    "feature_ids": [
+      "bofa:class_action:paladin-base-1"
+    ]
   }
 }

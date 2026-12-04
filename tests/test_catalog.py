@@ -21,10 +21,20 @@ def _write(path: Path, value):
     path.write_text(json.dumps(value, ensure_ascii=False), encoding="utf-8")
 
 
+def _gear(identifier: str, **data):
+    return {
+        "id": f"bofa:gear:{identifier}", "version": 1, "kind": "gear",
+        "name": {"ru": "x", "en": "x"}, "description": {"ru": "x", "en": "x"},
+        "references": [],
+        "data": {"category": "other", "level": 0, "rarity": "common", "price": None,
+                 "weight": 0, **data},
+    }
+
+
 class CatalogTests(unittest.TestCase):
     def test_validate_repository(self):
         manifest, catalog = bofa_catalog.validate()
-        self.assertEqual(manifest["format_version"], 2)
+        self.assertEqual(manifest["format_version"], 4)
         self.assertEqual(manifest["ruleset"], "bofa")
         self.assertEqual(manifest["languages"], ["ru", "en"])
         self.assertEqual(len(catalog), len(bofa_catalog.catalog_files()))
@@ -48,12 +58,23 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(len(release["catalog_ids"]), len(catalog))
 
     def test_unknown_rarity_rejected(self):
-        path = ROOT / "catalog" / "equipment" / "bad-rarity.json"
+        path = ROOT / "catalog" / "gear" / "bad-rarity.json"
+        _write(path, _gear("bad-rarity", rarity="unique"))
+        try:
+            with self.assertRaises(bofa_catalog.CatalogError):
+                bofa_catalog.validate()
+        finally:
+            path.unlink()
+
+    def test_unknown_weapon_category_rejected(self):
+        path = ROOT / "catalog" / "weapons" / "bad-category.json"
         _write(path, {
-            "id": "bofa:equipment:bad-rarity", "version": 1, "kind": "equipment",
+            "id": "bofa:weapon:bad-category", "version": 1, "kind": "weapon",
             "name": {"ru": "x", "en": "x"}, "description": {"ru": "x", "en": "x"},
             "references": [],
-            "data": {"category": "item", "level": 0, "rarity": "unique", "price": None, "weight": 0},
+            "data": {"category": "exotic", "kind": "blades", "level": 0,
+                     "rarity": "common", "price": None, "weight": 1,
+                     "attacks": [{"type": "action", "cost": 1}]},
         })
         try:
             with self.assertRaises(bofa_catalog.CatalogError):
@@ -62,14 +83,9 @@ class CatalogTests(unittest.TestCase):
             path.unlink()
 
     def test_duplicate_id_rejected(self):
-        paths = [ROOT / "catalog" / "equipment" / f"dup-{i}.json" for i in ("a", "b")]
+        paths = [ROOT / "catalog" / "gear" / f"dup-{i}.json" for i in ("a", "b")]
         for path in paths:
-            _write(path, {
-                "id": "bofa:equipment:dup", "version": 1, "kind": "equipment",
-                "name": {"ru": "x", "en": "x"}, "description": {"ru": "x", "en": "x"},
-                "references": [],
-                "data": {"category": "item", "level": 0, "rarity": "common", "price": None, "weight": 0},
-            })
+            _write(path, _gear("dup"))
         try:
             with self.assertRaises(bofa_catalog.CatalogError):
                 bofa_catalog.validate()
@@ -78,16 +94,95 @@ class CatalogTests(unittest.TestCase):
                 path.unlink()
 
     def test_missing_reference_rejected(self):
-        path = ROOT / "catalog" / "equipment" / "missing-ref.json"
+        path = ROOT / "catalog" / "gear" / "missing-ref.json"
+        _write(path, _gear("missing-ref",
+                           compatible_consumable_ids=["bofa:consumable:nonexistent"]))
+        try:
+            with self.assertRaises(bofa_catalog.CatalogError):
+                bofa_catalog.validate()
+        finally:
+            path.unlink()
+
+    def test_ammunition_without_ammunition_id_rejected(self):
+        path = ROOT / "catalog" / "weapons" / "bad-ammunition.json"
         _write(path, {
-            "id": "bofa:equipment:missing-ref", "version": 1, "kind": "equipment",
+            "id": "bofa:weapon:bad-ammunition", "version": 1, "kind": "weapon",
+            "name": {"ru": "x", "en": "x"}, "description": {"ru": "x", "en": "x"},
+            "references": [],
+            "data": {"category": "simple_ranged", "family": "ranged",
+                     "properties": ["ammunition", "range"], "mastery": "slow",
+                     "range": {"normal": 24, "long": 96},
+                     "level": 0, "rarity": "common", "price": None, "weight": 1,
+                     "attacks": [{"type": "action", "cost": 1}]},
+        })
+        try:
+            with self.assertRaises(bofa_catalog.CatalogError):
+                bofa_catalog.validate()
+        finally:
+            path.unlink()
+
+    def test_unknown_mastery_rejected(self):
+        path = ROOT / "catalog" / "weapons" / "bad-mastery.json"
+        _write(path, {
+            "id": "bofa:weapon:bad-mastery", "version": 1, "kind": "weapon",
+            "name": {"ru": "x", "en": "x"}, "description": {"ru": "x", "en": "x"},
+            "references": [],
+            "data": {"category": "simple_melee", "family": "blades",
+                     "properties": [], "mastery": "dance",
+                     "level": 0, "rarity": "common", "price": None, "weight": 1,
+                     "attacks": [{"type": "action", "cost": 1}]},
+        })
+        try:
+            with self.assertRaises(bofa_catalog.CatalogError):
+                bofa_catalog.validate()
+        finally:
+            path.unlink()
+
+    def test_class_action_with_unknown_owner_rejected(self):
+        path = ROOT / "catalog" / "class_actions" / "bad-owner.json"
+        _write(path, {
+            "id": "bofa:class_action:bad-owner", "version": 1, "kind": "class_action",
+            "name": {"ru": "x", "en": "x"}, "description": {"ru": "x", "en": "x"},
+            "references": [],
+            "data": {"class_id": "bofa:class:nonexistent", "level": 1},
+        })
+        try:
+            with self.assertRaises(bofa_catalog.CatalogError):
+                bofa_catalog.validate()
+        finally:
+            path.unlink()
+
+    def test_spell_without_availability_rejected(self):
+        path = ROOT / "catalog" / "spells" / "bad-availability.json"
+        _write(path, {
+            "id": "bofa:spell:bad-availability", "version": 1, "kind": "spell",
+            "name": {"ru": "x", "en": "x"}, "description": {"ru": "x", "en": "x"},
+            "references": [],
+            "data": {"level": 0, "school": "evocation", "type": "damage",
+                     "short_description": {"ru": "x", "en": "x"},
+                     "action": {"type": "action", "cost": 1}},
+        })
+        try:
+            with self.assertRaises(bofa_catalog.CatalogError):
+                bofa_catalog.validate()
+        finally:
+            path.unlink()
+
+    def test_subclass_progression_before_unlock_rejected(self):
+        path = ROOT / "catalog" / "classes" / "bad-subclass.json"
+        _write(path, {
+            "id": "bofa:class:bad-subclass", "version": 1, "kind": "class",
             "name": {"ru": "x", "en": "x"}, "description": {"ru": "x", "en": "x"},
             "references": [],
             "data": {
-                "category": "weapon", "level": 0, "rarity": "common", "price": None, "weight": 1,
-                "weapon_category": "blades",
-                "attacks": [{"type": "action", "cost": 1}],
-                "compatible_consumable_ids": ["bofa:consumable:nonexistent"],
+                "category": "martial",
+                "progression": [{"level": level} for level in range(1, 21)],
+                "subclasses": [{
+                    "slug": "early", "name": {"ru": "x", "en": "x"},
+                    "description": {"ru": "x", "en": "x"},
+                    "level": 3,
+                    "progression": [{"level": 2}],
+                }],
             },
         })
         try:

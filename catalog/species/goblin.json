@@ -24,28 +24,6 @@
         "range": 18
       }
     ],
-    "features": [
-      {
-        "name": {
-          "ru": "Проворный побег",
-          "en": "Nimble Escape"
-        },
-        "description": {
-          "ru": "Вы можете дополнительным действием выполнить Отход или Скрытность.",
-          "en": "You can take the Disengage or Hide action as a bonus action."
-        }
-      },
-      {
-        "name": {
-          "ru": "Ярость малых",
-          "en": "Fury of the Small"
-        },
-        "description": {
-          "ru": "При попадании по существу, которое больше вас, вы можете добавить к урону ваш уровень (раз в короткий отдых).",
-          "en": "When you hit a creature larger than you, you can add your level to the damage (once per short rest)."
-        }
-      }
-    ],
     "languages": [
       "Common",
       "Goblin"
@@ -58,6 +36,10 @@
       "action": 0,
       "bonus_action": 0,
       "reaction": 0
-    }
+    },
+    "feature_ids": [
+      "bofa:species_action:goblin-base-1",
+      "bofa:species_action:goblin-base-2"
+    ]
   }
 }

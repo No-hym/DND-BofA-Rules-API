@@ -24,73 +24,9 @@
         "range": 18
       }
     ],
-    "features": [
-      {
-        "name": {
-          "ru": "Небесная стойкость",
-          "en": "Celestial Resistance"
-        },
-        "description": {
-          "ru": "Вы имеете сопротивление некротическому урону и урону излучением.",
-          "en": "You have resistance to necrotic and radiant damage."
-        }
-      },
-      {
-        "name": {
-          "ru": "Целительные руки",
-          "en": "Healing Hands"
-        },
-        "description": {
-          "ru": "Действием вы касаетесь существа и восстанавливаете ему здоровье; использование восстанавливается после долгого отдыха.",
-          "en": "As an action, you touch a creature and restore hit points to it; this recharges after a long rest."
-        }
-      },
-      {
-        "name": {
-          "ru": "Носитель света",
-          "en": "Light Bearer"
-        },
-        "description": {
-          "ru": "Вы знаете заговор «Свет».",
-          "en": "You know the Light cantrip."
-        }
-      }
-    ],
     "languages": [
       "Common",
       "Celestial"
-    ],
-    "development": [
-      {
-        "level": 1,
-        "features": [
-          {
-            "name": {
-              "ru": "Свет",
-              "en": "Light"
-            },
-            "description": {
-              "ru": "Вы знаете заговор «Свет».",
-              "en": "You know the Light cantrip."
-            }
-          }
-        ]
-      },
-      {
-        "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Небесное преображение",
-              "en": "Celestial Revelation"
-            },
-            "description": {
-              "ru": "Вы обретаете преображающую способность вашего подвида.",
-              "en": "You gain your subrace's revelation ability."
-            }
-          }
-        ]
-      }
     ],
     "subspecies": [
       {
@@ -106,17 +42,8 @@
         "attribute_bonuses": {
           "wisdom": 1
         },
-        "features": [
-          {
-            "name": {
-              "ru": "Сияющие крылья",
-              "en": "Radiant Soul"
-            },
-            "description": {
-              "ru": "На 3-м уровне вы обретаете сияющие крылья и дополнительный урон излучением.",
-              "en": "At 3rd level you gain radiant wings and bonus radiant damage."
-            }
-          }
+        "feature_ids": [
+          "bofa:species_action:aasimar-subspecies-protector-base-1"
         ]
       },
       {
@@ -132,17 +59,8 @@
         "attribute_bonuses": {
           "constitution": 1
         },
-        "features": [
-          {
-            "name": {
-              "ru": "Сияющее потребление",
-              "en": "Radiant Consumption"
-            },
-            "description": {
-              "ru": "На 3-м уровне вы испускаете обжигающий свет вокруг себя.",
-              "en": "At 3rd level you shed searing light around you."
-            }
-          }
+        "feature_ids": [
+          "bofa:species_action:aasimar-subspecies-scourge-base-1"
         ]
       },
       {
@@ -158,17 +76,8 @@
         "attribute_bonuses": {
           "strength": 1
         },
-        "features": [
-          {
-            "name": {
-              "ru": "Некротический покров",
-              "en": "Necrotic Shroud"
-            },
-            "description": {
-              "ru": "На 3-м уровне вы окутываетесь пугающим мраком.",
-              "en": "At 3rd level you mantle yourself in frightening gloom."
-            }
-          }
+        "feature_ids": [
+          "bofa:species_action:aasimar-subspecies-fallen-base-1"
         ]
       }
     ],
@@ -186,6 +95,25 @@
         "spell_id": "bofa:spell:light",
         "free": true
       }
+    ],
+    "progression": [
+      {
+        "level": 1,
+        "feature_ids": [
+          "bofa:species_action:aasimar-development-level-1-1"
+        ]
+      },
+      {
+        "level": 3,
+        "feature_ids": [
+          "bofa:species_action:aasimar-development-level-3-1"
+        ]
+      }
+    ],
+    "feature_ids": [
+      "bofa:species_action:aasimar-base-1",
+      "bofa:species_action:aasimar-base-2",
+      "bofa:species_action:aasimar-base-3"
     ]
   }
 }

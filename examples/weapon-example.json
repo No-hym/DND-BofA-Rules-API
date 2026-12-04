@@ -1,0 +1,32 @@
+{
+  "id": "bofa:weapon:example-longsword",
+  "version": 1,
+  "kind": "weapon",
+  "name": {"ru": "Длинный меч (пример)", "en": "Longsword (example)"},
+  "description": {"ru": "Тестовый образец оружия.", "en": "Example weapon."},
+  "references": [],
+  "data": {
+    "category": "martial_melee",
+    "family": "blades",
+    "properties": ["versatile"],
+    "mastery": "sap",
+    "level": 0,
+    "rarity": "common",
+    "price": {"amounts": {"gold": 15}},
+    "weight": 1.5,
+    "slots": ["main_hand"],
+    "attacks": [
+      {
+        "name": {"ru": "Удар длинным мечом", "en": "Longsword Strike"},
+        "type": "action",
+        "cost": 1,
+        "grip": "one_handed",
+        "target": {"kind": "creature", "range": 1.5},
+        "attack": {"attribute": "strength"},
+        "damage": [
+          {"id": "base", "dice_count": 1, "dice_size": 8, "damage_type": "slashing", "scaling_attribute": "strength"}
+        ]
+      }
+    ]
+  }
+}

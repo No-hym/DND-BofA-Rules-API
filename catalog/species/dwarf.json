@@ -23,28 +23,6 @@
         "range": 18
       }
     ],
-    "features": [
-      {
-        "name": {
-          "ru": "Дворфийская стойкость",
-          "en": "Dwarven Resilience"
-        },
-        "description": {
-          "ru": "Вы имеете преимущество на спасброски против яда и сопротивление урону ядом.",
-          "en": "You have advantage on saving throws against poison and resistance to poison damage."
-        }
-      },
-      {
-        "name": {
-          "ru": "Чутьё камня",
-          "en": "Stonecunning"
-        },
-        "description": {
-          "ru": "При проверках, связанных с происхождением каменной кладки, вы добавляете двойной бонус мастерства.",
-          "en": "On checks concerning the origin of stonework, you add double your proficiency bonus."
-        }
-      }
-    ],
     "languages": [
       "Common",
       "Dwarvish"
@@ -63,17 +41,8 @@
         "attribute_bonuses": {
           "wisdom": 1
         },
-        "features": [
-          {
-            "name": {
-              "ru": "Дворфийская живучесть",
-              "en": "Dwarven Toughness"
-            },
-            "description": {
-              "ru": "Ваш максимум HP увеличивается на 1 за каждый уровень.",
-              "en": "Your HP maximum increases by 1 per level."
-            }
-          }
+        "feature_ids": [
+          "bofa:species_action:dwarf-subspecies-hill-dwarf-base-1"
         ]
       },
       {
@@ -89,17 +58,8 @@
         "attribute_bonuses": {
           "strength": 2
         },
-        "features": [
-          {
-            "name": {
-              "ru": "Горная выучка",
-              "en": "Mountain Training"
-            },
-            "description": {
-              "ru": "Вы владеете лёгкой и средней бронёй.",
-              "en": "You have proficiency with light and medium armour."
-            }
-          }
+        "feature_ids": [
+          "bofa:species_action:dwarf-subspecies-mountain-dwarf-base-1"
         ]
       }
     ],
@@ -111,6 +71,10 @@
       "action": 0,
       "bonus_action": 0,
       "reaction": 0
-    }
+    },
+    "feature_ids": [
+      "bofa:species_action:dwarf-base-1",
+      "bofa:species_action:dwarf-base-2"
+    ]
   }
 }

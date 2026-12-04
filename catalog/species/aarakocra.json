@@ -18,28 +18,6 @@
       "dexterity": 2,
       "wisdom": 1
     },
-    "features": [
-      {
-        "name": {
-          "ru": "Полёт",
-          "en": "Flight"
-        },
-        "description": {
-          "ru": "У вас есть скорость полёта 15 метров; вы не можете летать в средней или тяжёлой броне.",
-          "en": "You have a 15-metre flying speed; you cannot fly in medium or heavy armour."
-        }
-      },
-      {
-        "name": {
-          "ru": "Когти",
-          "en": "Talons"
-        },
-        "description": {
-          "ru": "Ваши когти — природное оружие: атака без оружия наносит рубящий урон 1d4 + Сила.",
-          "en": "Your talons are natural weapons: an unarmed strike deals 1d4 + Strength slashing damage."
-        }
-      }
-    ],
     "languages": [
       "Common",
       "Auran"
@@ -52,6 +30,10 @@
       "action": 0,
       "bonus_action": 0,
       "reaction": 0
-    }
+    },
+    "feature_ids": [
+      "bofa:species_action:aarakocra-base-1",
+      "bofa:species_action:aarakocra-base-2"
+    ]
   }
 }

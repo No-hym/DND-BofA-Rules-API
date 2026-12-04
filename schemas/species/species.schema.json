@@ -29,9 +29,10 @@
             "senses": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/sense"}},
             "languages": {"type": "array", "items": {"type": "string", "minLength": 1}},
             "features": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/feature"}},
+            "feature_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/id"}},
             "innate_spells": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/innate_spell"}},
             "resources": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/resource_cost"}},
-            "development": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/progression_entry"}},
+            "progression": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/progression_entry"}},
             "subspecies": {"type": "array", "items": {"$ref": "#/$defs/subspecies"}}
           }
         }
@@ -50,10 +51,12 @@
         "parent_id": {"type": "string", "minLength": 1},
         "attribute_bonuses": {"$ref": "../common/definitions.schema.json#/$defs/attribute_bonus"},
         "features": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/feature"}},
+        "feature_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/id"}},
         "proficiencies": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/proficiency"}},
         "senses": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/sense"}},
         "languages": {"type": "array", "items": {"type": "string", "minLength": 1}},
-        "innate_spells": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/innate_spell"}}
+        "innate_spells": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/innate_spell"}},
+        "progression": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/progression_entry"}}
       }
     }
   }

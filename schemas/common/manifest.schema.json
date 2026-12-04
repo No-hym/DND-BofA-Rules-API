@@ -6,7 +6,7 @@
   "additionalProperties": false,
   "required": ["format_version", "ruleset", "version", "languages", "status", "description"],
   "properties": {
-    "format_version": {"const": 2},
+    "format_version": {"const": 4},
     "ruleset": {"const": "bofa"},
     "version": {"type": "string", "pattern": "^(?:0|[1-9][0-9]*)\\.(?:0|[1-9][0-9]*)\\.(?:0|[1-9][0-9]*)$"},
     "languages": {"type": "array", "minItems": 2, "items": {"enum": ["ru", "en"]}},

@@ -45,62 +45,42 @@
       },
       {
         "type": "weapon",
-        "category": "blades",
+        "category": "simple_melee",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "blades",
+        "category": "simple_melee",
         "grip": "two_handed"
       },
       {
         "type": "weapon",
-        "category": "axes",
+        "category": "simple_ranged",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "axes",
+        "category": "simple_ranged",
         "grip": "two_handed"
       },
       {
         "type": "weapon",
-        "category": "bludgeons",
+        "category": "martial_melee",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "bludgeons",
+        "category": "martial_melee",
         "grip": "two_handed"
       },
       {
         "type": "weapon",
-        "category": "polearms",
+        "category": "martial_ranged",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "polearms",
-        "grip": "two_handed"
-      },
-      {
-        "type": "weapon",
-        "category": "ranged",
-        "grip": "two_handed"
-      },
-      {
-        "type": "weapon",
-        "category": "thrown",
-        "grip": "one_handed"
-      },
-      {
-        "type": "weapon",
-        "category": "magical",
-        "grip": "one_handed"
-      },
-      {
-        "type": "weapon",
-        "category": "magical",
+        "category": "martial_ranged",
         "grip": "two_handed"
       }
     ],
@@ -119,340 +99,6 @@
         "gold": 50
       }
     },
-    "features": [
-      {
-        "name": {
-          "ru": "Боевой стиль",
-          "en": "Fighting Style"
-        },
-        "description": {
-          "ru": "Выберите один боевой стиль; он даёт постоянный боевой бонус.",
-          "en": "Choose one fighting style; it grants a permanent combat bonus."
-        }
-      },
-      {
-        "name": {
-          "ru": "Владение навыками",
-          "en": "Skill Proficiencies"
-        },
-        "description": {
-          "ru": "Выберите два навыка из: Акробатика, Уход за животными, Атлетика, История, Проницательность, Запугивание, Восприятие, Выживание.",
-          "en": "Choose two skills from Acrobatics, Animal Handling, Athletics, History, Insight, Intimidation, Perception, Survival."
-        }
-      }
-    ],
-    "levels": [
-      {
-        "level": 1,
-        "features": [
-          {
-            "name": {
-              "ru": "Второе дыхание",
-              "en": "Second Wind"
-            },
-            "description": {
-              "ru": "Дополнительным действием вы восстанавливаете здоровье 1d10 + ваш уровень воина (раз в короткий отдых).",
-              "en": "As a bonus action you regain 1d10 + your fighter level hit points (once per short rest)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 2,
-        "features": [
-          {
-            "name": {
-              "ru": "Всплеск действий",
-              "en": "Action Surge"
-            },
-            "description": {
-              "ru": "В свой ход вы получаете одно дополнительное основное действие (раз в короткий отдых).",
-              "en": "On your turn you gain one extra action (once per short rest)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Воинский архетип",
-              "en": "Martial Archetype"
-            },
-            "description": {
-              "ru": "Выберите подкласс (воинский архетип), определяющий ваши дальнейшие способности.",
-              "en": "Choose a subclass (martial archetype) that defines your further abilities."
-            }
-          }
-        ]
-      },
-      {
-        "level": 4,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "Вы получаете +2 к одной характеристике или +1 к двум (или черту).",
-              "en": "You gain +2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 5,
-        "features": [
-          {
-            "name": {
-              "ru": "Дополнительная атака",
-              "en": "Extra Attack"
-            },
-            "description": {
-              "ru": "Вы совершаете две атаки вместо одной при действии Атака.",
-              "en": "You make two attacks instead of one when you take the Attack action."
-            }
-          }
-        ]
-      },
-      {
-        "level": 6,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 7,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность архетипа",
-              "en": "Archetype Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашего воинского архетипа.",
-              "en": "You gain a feature of your martial archetype."
-            }
-          }
-        ]
-      },
-      {
-        "level": 8,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 9,
-        "features": [
-          {
-            "name": {
-              "ru": "Несгибаемость",
-              "en": "Indomitable"
-            },
-            "description": {
-              "ru": "Вы можете перебросить проваленный спасбросок (раз в долгий отдых).",
-              "en": "You can reroll a failed saving throw (once per long rest)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 10,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность архетипа",
-              "en": "Archetype Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашего воинского архетипа.",
-              "en": "You gain a feature of your martial archetype."
-            }
-          }
-        ]
-      },
-      {
-        "level": 11,
-        "features": [
-          {
-            "name": {
-              "ru": "Дополнительная атака (2)",
-              "en": "Extra Attack (2)"
-            },
-            "description": {
-              "ru": "Вы совершаете три атаки вместо одной при действии Атака.",
-              "en": "You make three attacks instead of one when you take the Attack action."
-            }
-          }
-        ]
-      },
-      {
-        "level": 12,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 13,
-        "features": [
-          {
-            "name": {
-              "ru": "Несгибаемость (2)",
-              "en": "Indomitable (2)"
-            },
-            "description": {
-              "ru": "Вы можете перебросить проваленный спасбросок (два раза в долгий отдых).",
-              "en": "You can reroll a failed saving throw (twice per long rest)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 14,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 15,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность архетипа",
-              "en": "Archetype Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашего воинского архетипа.",
-              "en": "You gain a feature of your martial archetype."
-            }
-          }
-        ]
-      },
-      {
-        "level": 16,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 17,
-        "features": [
-          {
-            "name": {
-              "ru": "Всплеск действий (2)",
-              "en": "Action Surge (2)"
-            },
-            "description": {
-              "ru": "Вы получаете дополнительное основное действие два раза в короткий отдых.",
-              "en": "You gain an extra action twice per short rest."
-            }
-          },
-          {
-            "name": {
-              "ru": "Несгибаемость (3)",
-              "en": "Indomitable (3)"
-            },
-            "description": {
-              "ru": "Вы можете перебросить проваленный спасбросок (три раза в долгий отдых).",
-              "en": "You can reroll a failed saving throw (three times per long rest)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 18,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность архетипа",
-              "en": "Archetype Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашего воинского архетипа.",
-              "en": "You gain a feature of your martial archetype."
-            }
-          }
-        ]
-      },
-      {
-        "level": 19,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 20,
-        "features": [
-          {
-            "name": {
-              "ru": "Дополнительная атака (3)",
-              "en": "Extra Attack (3)"
-            },
-            "description": {
-              "ru": "Вы совершаете четыре атаки вместо одной при действии Атака.",
-              "en": "You make four attacks instead of one when you take the Attack action."
-            }
-          }
-        ]
-      }
-    ],
     "subclasses": [
       {
         "slug": "champion",
@@ -465,49 +111,22 @@
           "en": "A peerless athlete and fighter."
         },
         "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Улучшенный критический удар",
-              "en": "Improved Critical"
-            },
-            "description": {
-              "ru": "Ваши атаки наносят критический удар на 19 и 20.",
-              "en": "Your attacks score a critical hit on 19 and 20."
-            }
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 6,
-            "features": [
-              {
-                "name": {
-                  "ru": "Непревзойдённый атлет",
-                  "en": "Remarkable Athlete"
-                },
-                "description": {
-                  "ru": "Вы добавляете половину бонуса мастерства к проверкам Силы, Ловкости и Телосложения без владения.",
-                  "en": "Add half your proficiency bonus to non-proficient Strength, Dexterity and Constitution checks."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:fighter-champion-level-6-1"
             ]
           },
           {
             "level": 14,
-            "features": [
-              {
-                "name": {
-                  "ru": "Выживший",
-                  "en": "Survivor"
-                },
-                "description": {
-                  "ru": "При HP ниже половины вы восстанавливаете здоровье в начале своего хода.",
-                  "en": "While below half HP, you regain hit points at the start of your turn."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:fighter-champion-level-14-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:fighter-champion-base-1"
         ]
       },
       {
@@ -521,49 +140,22 @@
           "en": "A tactician who uses combat manoeuvres."
         },
         "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Боевые манёвры",
-              "en": "Combat Superiority"
-            },
-            "description": {
-              "ru": "Вы получаете кости превосходства для выполнения манёвров.",
-              "en": "You gain superiority dice to perform manoeuvres."
-            }
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 6,
-            "features": [
-              {
-                "name": {
-                  "ru": "Изучение врага",
-                  "en": "Know Your Enemy"
-                },
-                "description": {
-                  "ru": "Вы оцениваете характеристики противника вне боя.",
-                  "en": "You size up a foe's capabilities outside combat."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:fighter-battle-master-level-6-1"
             ]
           },
           {
             "level": 14,
-            "features": [
-              {
-                "name": {
-                  "ru": "Стойкость",
-                  "en": "Relentless"
-                },
-                "description": {
-                  "ru": "В начале боя вы восстанавливаете кость превосходства, если их не осталось.",
-                  "en": "At the start of combat you regain a superiority die if you have none."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:fighter-battle-master-level-14-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:fighter-battle-master-base-1"
         ]
       },
       {
@@ -577,49 +169,22 @@
           "en": "A fighter who blends blade and spells."
         },
         "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Использование заклинаний",
-              "en": "Spellcasting"
-            },
-            "description": {
-              "ru": "Вы получаете заклинания волшебника.",
-              "en": "You gain wizard spells."
-            }
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 7,
-            "features": [
-              {
-                "name": {
-                  "ru": "Боевая магия",
-                  "en": "War Magic"
-                },
-                "description": {
-                  "ru": "Применив заговор, вы можете атаковать оружием дополнительным действием.",
-                  "en": "After a cantrip you can attack with a weapon as a bonus action."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:fighter-eldritch-knight-level-7-1"
             ]
           },
           {
             "level": 10,
-            "features": [
-              {
-                "name": {
-                  "ru": "Тайный удар",
-                  "en": "Eldritch Strike"
-                },
-                "description": {
-                  "ru": "Попадание оружием даёт цели помеху на спасбросок от вашего заклинания.",
-                  "en": "A weapon hit imposes disadvantage on the target's save against your next spell."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:fighter-eldritch-knight-level-10-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:fighter-eldritch-knight-base-1"
         ]
       }
     ],
@@ -634,6 +199,133 @@
       "action": 1,
       "bonus_action": 1,
       "reaction": 1
-    }
+    },
+    "progression": [
+      {
+        "level": 1,
+        "feature_ids": [
+          "bofa:class_action:fighter-level-1-1"
+        ]
+      },
+      {
+        "level": 2,
+        "feature_ids": [
+          "bofa:class_action:fighter-level-2-1"
+        ]
+      },
+      {
+        "level": 3,
+        "feature_ids": [
+          "bofa:class_action:fighter-level-3-1"
+        ]
+      },
+      {
+        "level": 4,
+        "feature_ids": [
+          "bofa:class_action:fighter-level-4-1"
+        ]
+      },
+      {
+        "level": 5,
+        "feature_ids": [
+          "bofa:class_action:fighter-level-5-1"
+        ]
+      },
+      {
+        "level": 6,
+        "feature_ids": [
+          "bofa:class_action:fighter-level-6-1"
+        ]
+      },
+      {
+        "level": 7,
+        "feature_ids": [
+          "bofa:class_action:fighter-level-7-1"
+        ]
+      },
+      {
+        "level": 8,
+        "feature_ids": [
+          "bofa:class_action:fighter-level-8-1"
+        ]
+      },
+      {
+        "level": 9,
+        "feature_ids": [
+          "bofa:class_action:fighter-level-9-1"
+        ]
+      },
+      {
+        "level": 10,
+        "feature_ids": [
+          "bofa:class_action:fighter-level-10-1"
+        ]
+      },
+      {
+        "level": 11,
+        "feature_ids": [
+          "bofa:class_action:fighter-level-11-1"
+        ]
+      },
+      {
+        "level": 12,
+        "feature_ids": [
+          "bofa:class_action:fighter-level-12-1"
+        ]
+      },
+      {
+        "level": 13,
+        "feature_ids": [
+          "bofa:class_action:fighter-level-13-1"
+        ]
+      },
+      {
+        "level": 14,
+        "feature_ids": [
+          "bofa:class_action:fighter-level-14-1"
+        ]
+      },
+      {
+        "level": 15,
+        "feature_ids": [
+          "bofa:class_action:fighter-level-15-1"
+        ]
+      },
+      {
+        "level": 16,
+        "feature_ids": [
+          "bofa:class_action:fighter-level-16-1"
+        ]
+      },
+      {
+        "level": 17,
+        "feature_ids": [
+          "bofa:class_action:fighter-level-17-1",
+          "bofa:class_action:fighter-level-17-2"
+        ]
+      },
+      {
+        "level": 18,
+        "feature_ids": [
+          "bofa:class_action:fighter-level-18-1"
+        ]
+      },
+      {
+        "level": 19,
+        "feature_ids": [
+          "bofa:class_action:fighter-level-19-1"
+        ]
+      },
+      {
+        "level": 20,
+        "feature_ids": [
+          "bofa:class_action:fighter-level-20-1"
+        ]
+      }
+    ],
+    "feature_ids": [
+      "bofa:class_action:fighter-base-1",
+      "bofa:class_action:fighter-base-2"
+    ]
   }
 }

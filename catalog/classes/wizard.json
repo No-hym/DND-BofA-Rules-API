@@ -30,33 +30,23 @@
     "proficiencies": [
       {
         "type": "weapon",
-        "category": "blades",
+        "category": "simple_melee",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "blades",
+        "category": "simple_melee",
         "grip": "two_handed"
       },
       {
         "type": "weapon",
-        "category": "bludgeons",
+        "category": "simple_ranged",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "bludgeons",
+        "category": "simple_ranged",
         "grip": "two_handed"
-      },
-      {
-        "type": "weapon",
-        "category": "ranged",
-        "grip": "two_handed"
-      },
-      {
-        "type": "weapon",
-        "category": "thrown",
-        "grip": "one_handed"
       }
     ],
     "saving_throws": [
@@ -78,330 +68,6 @@
         "gold": 25
       }
     },
-    "features": [
-      {
-        "name": {
-          "ru": "Владение навыками",
-          "en": "Skill Proficiencies"
-        },
-        "description": {
-          "ru": "Выберите два навыка из: Магия, История, Проницательность, Расследование, Медицина, Религия.",
-          "en": "Choose two skills from Arcana, History, Insight, Investigation, Medicine, Religion."
-        }
-      }
-    ],
-    "levels": [
-      {
-        "level": 1,
-        "features": [
-          {
-            "name": {
-              "ru": "Использование заклинаний",
-              "en": "Spellcasting"
-            },
-            "description": {
-              "ru": "Вы получаете заклинания волшебника и ячейки на основе Интеллекта; вы готовите заклинания из своей книги заклинаний.",
-              "en": "You gain wizard spells and slots based on Intelligence; you prepare spells from your spellbook."
-            }
-          },
-          {
-            "name": {
-              "ru": "Тайное восстановление",
-              "en": "Arcane Recovery"
-            },
-            "description": {
-              "ru": "После короткого отдыха вы восстанавливаете ячейки, суммарный уровень которых равен половине вашего уровня волшебника.",
-              "en": "On a short rest you recover spell slots whose combined level equals half your wizard level."
-            }
-          }
-        ]
-      },
-      {
-        "level": 2,
-        "features": [
-          {
-            "name": {
-              "ru": "Магическая традиция",
-              "en": "Arcane Tradition"
-            },
-            "description": {
-              "ru": "Выберите подкласс (традицию).",
-              "en": "Choose a subclass (tradition)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 2-го уровня.",
-              "en": "You gain access to 2nd-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 4,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 5,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 3-го уровня.",
-              "en": "You gain access to 3rd-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 6,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность традиции",
-              "en": "Tradition Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашей традиции.",
-              "en": "You gain a feature of your tradition."
-            }
-          }
-        ]
-      },
-      {
-        "level": 7,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 4-го уровня.",
-              "en": "You gain access to 4th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 8,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 9,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 5-го уровня.",
-              "en": "You gain access to 5th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 10,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность традиции",
-              "en": "Tradition Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашей традиции.",
-              "en": "You gain a feature of your tradition."
-            }
-          }
-        ]
-      },
-      {
-        "level": 11,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 6-го уровня.",
-              "en": "You gain access to 6th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 12,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 13,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 7-го уровня.",
-              "en": "You gain access to 7th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 14,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность традиции",
-              "en": "Tradition Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашей традиции.",
-              "en": "You gain a feature of your tradition."
-            }
-          }
-        ]
-      },
-      {
-        "level": 15,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 8-го уровня.",
-              "en": "You gain access to 8th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 16,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 17,
-        "features": [
-          {
-            "name": {
-              "ru": "Новые заклинания",
-              "en": "New Spells"
-            },
-            "description": {
-              "ru": "Вы получаете доступ к заклинаниям 9-го уровня.",
-              "en": "You gain access to 9th-level spells."
-            }
-          }
-        ]
-      },
-      {
-        "level": 18,
-        "features": [
-          {
-            "name": {
-              "ru": "Мастерство заклинаний",
-              "en": "Spell Mastery"
-            },
-            "description": {
-              "ru": "Вы выбираете заклинание 1-го и 2-го уровня и можете применять их без ячеек.",
-              "en": "You choose a 1st- and 2nd-level spell and can cast them without spell slots."
-            }
-          }
-        ]
-      },
-      {
-        "level": 19,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 20,
-        "features": [
-          {
-            "name": {
-              "ru": "Фирменные заклинания",
-              "en": "Signature Spells"
-            },
-            "description": {
-              "ru": "Вы выбираете два заклинания 3-го уровня и можете применять их один раз без ячейки в короткий отдых.",
-              "en": "You choose two 3rd-level spells and can cast them once each without a slot per short rest."
-            }
-          }
-        ]
-      }
-    ],
     "subclasses": [
       {
         "slug": "evocation",
@@ -414,64 +80,23 @@
           "en": "Mastery of destructive magic."
         },
         "level": 2,
-        "features": [
-          {
-            "name": {
-              "ru": "Скульптор заклинаний",
-              "en": "Sculpt Spells"
-            },
-            "description": {
-              "ru": "Вы можете исключать союзников из своих областей.",
-              "en": "You can exclude allies from your areas of effect."
-            }
-          },
-          {
-            "name": {
-              "ru": "Расширенные заклинания",
-              "en": "Expanded Spells"
-            },
-            "description": {
-              "ru": "Дополнительные заклинания вашего архетипа.",
-              "en": "Additional spells of your archetype."
-            },
-            "spell_ids": [
-              "bofa:spell:fireball",
-              "bofa:spell:lightning-bolt",
-              "bofa:spell:burning-hands"
-            ]
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 6,
-            "features": [
-              {
-                "name": {
-                  "ru": "Мощный заговор",
-                  "en": "Potent Cantrip"
-                },
-                "description": {
-                  "ru": "Ваши заговоры наносят половину урона даже при успехе спасброска.",
-                  "en": "Your cantrips deal half damage even on a successful save."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:wizard-evocation-level-6-1"
             ]
           },
           {
             "level": 10,
-            "features": [
-              {
-                "name": {
-                  "ru": "Усиленное воплощение",
-                  "en": "Empowered Evocation"
-                },
-                "description": {
-                  "ru": "Вы добавляете Интеллект к урону заклинаний воплощения.",
-                  "en": "You add your Intelligence to evocation spell damage."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:wizard-evocation-level-10-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:wizard-evocation-base-1",
+          "bofa:class_action:wizard-evocation-base-2"
         ]
       },
       {
@@ -485,64 +110,23 @@
           "en": "Mastery of protective magic."
         },
         "level": 2,
-        "features": [
-          {
-            "name": {
-              "ru": "Магический барьер",
-              "en": "Arcane Ward"
-            },
-            "description": {
-              "ru": "Вы создаёте защитный барьер из магической силы.",
-              "en": "You create a ward of magical force."
-            }
-          },
-          {
-            "name": {
-              "ru": "Расширенные заклинания",
-              "en": "Expanded Spells"
-            },
-            "description": {
-              "ru": "Дополнительные заклинания вашего архетипа.",
-              "en": "Additional spells of your archetype."
-            },
-            "spell_ids": [
-              "bofa:spell:shield",
-              "bofa:spell:counterspell",
-              "bofa:spell:mage-armor"
-            ]
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 6,
-            "features": [
-              {
-                "name": {
-                  "ru": "Проецируемый барьер",
-                  "en": "Projected Ward"
-                },
-                "description": {
-                  "ru": "Вы защищаете барьером союзника.",
-                  "en": "You protect an ally with your ward."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:wizard-abjuration-level-6-1"
             ]
           },
           {
             "level": 10,
-            "features": [
-              {
-                "name": {
-                  "ru": "Улучшенное ограждение",
-                  "en": "Improved Abjuration"
-                },
-                "description": {
-                  "ru": "Вы добавляете мастерство к проверкам снятия заклинаний.",
-                  "en": "You add your proficiency to counterspell and dispel checks."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:wizard-abjuration-level-10-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:wizard-abjuration-base-1",
+          "bofa:class_action:wizard-abjuration-base-2"
         ]
       },
       {
@@ -556,63 +140,23 @@
           "en": "Mastery of foresight."
         },
         "level": 2,
-        "features": [
-          {
-            "name": {
-              "ru": "Предвестие",
-              "en": "Portent"
-            },
-            "description": {
-              "ru": "Вы записываете два броска и заменяете ими другие броски.",
-              "en": "You record two rolls and substitute them for other rolls."
-            }
-          },
-          {
-            "name": {
-              "ru": "Расширенные заклинания",
-              "en": "Expanded Spells"
-            },
-            "description": {
-              "ru": "Дополнительные заклинания вашего архетипа.",
-              "en": "Additional spells of your archetype."
-            },
-            "spell_ids": [
-              "bofa:spell:detect-magic",
-              "bofa:spell:see-invisibility"
-            ]
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 6,
-            "features": [
-              {
-                "name": {
-                  "ru": "Эксперт-прорицатель",
-                  "en": "Expert Divination"
-                },
-                "description": {
-                  "ru": "Вы восстанавливаете ячейки при прорицании.",
-                  "en": "You recover slots when casting divinations."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:wizard-divination-level-6-1"
             ]
           },
           {
             "level": 10,
-            "features": [
-              {
-                "name": {
-                  "ru": "Третий глаз",
-                  "en": "The Third Eye"
-                },
-                "description": {
-                  "ru": "Вы получаете улучшенное восприятие.",
-                  "en": "You gain enhanced perception."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:wizard-divination-level-10-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:wizard-divination-base-1",
+          "bofa:class_action:wizard-divination-base-2"
         ]
       }
     ],
@@ -627,6 +171,132 @@
       "action": 1,
       "bonus_action": 1,
       "reaction": 1
-    }
+    },
+    "progression": [
+      {
+        "level": 1,
+        "feature_ids": [
+          "bofa:class_action:wizard-level-1-1",
+          "bofa:class_action:wizard-level-1-2"
+        ]
+      },
+      {
+        "level": 2,
+        "feature_ids": [
+          "bofa:class_action:wizard-level-2-1"
+        ]
+      },
+      {
+        "level": 3,
+        "feature_ids": [
+          "bofa:class_action:wizard-level-3-1"
+        ]
+      },
+      {
+        "level": 4,
+        "feature_ids": [
+          "bofa:class_action:wizard-level-4-1"
+        ]
+      },
+      {
+        "level": 5,
+        "feature_ids": [
+          "bofa:class_action:wizard-level-5-1"
+        ]
+      },
+      {
+        "level": 6,
+        "feature_ids": [
+          "bofa:class_action:wizard-level-6-1"
+        ]
+      },
+      {
+        "level": 7,
+        "feature_ids": [
+          "bofa:class_action:wizard-level-7-1"
+        ]
+      },
+      {
+        "level": 8,
+        "feature_ids": [
+          "bofa:class_action:wizard-level-8-1"
+        ]
+      },
+      {
+        "level": 9,
+        "feature_ids": [
+          "bofa:class_action:wizard-level-9-1"
+        ]
+      },
+      {
+        "level": 10,
+        "feature_ids": [
+          "bofa:class_action:wizard-level-10-1"
+        ]
+      },
+      {
+        "level": 11,
+        "feature_ids": [
+          "bofa:class_action:wizard-level-11-1"
+        ]
+      },
+      {
+        "level": 12,
+        "feature_ids": [
+          "bofa:class_action:wizard-level-12-1"
+        ]
+      },
+      {
+        "level": 13,
+        "feature_ids": [
+          "bofa:class_action:wizard-level-13-1"
+        ]
+      },
+      {
+        "level": 14,
+        "feature_ids": [
+          "bofa:class_action:wizard-level-14-1"
+        ]
+      },
+      {
+        "level": 15,
+        "feature_ids": [
+          "bofa:class_action:wizard-level-15-1"
+        ]
+      },
+      {
+        "level": 16,
+        "feature_ids": [
+          "bofa:class_action:wizard-level-16-1"
+        ]
+      },
+      {
+        "level": 17,
+        "feature_ids": [
+          "bofa:class_action:wizard-level-17-1"
+        ]
+      },
+      {
+        "level": 18,
+        "feature_ids": [
+          "bofa:class_action:wizard-level-18-1"
+        ]
+      },
+      {
+        "level": 19,
+        "feature_ids": [
+          "bofa:class_action:wizard-level-19-1"
+        ]
+      },
+      {
+        "level": 20,
+        "feature_ids": [
+          "bofa:class_action:wizard-level-20-1"
+        ]
+      }
+    ],
+    "feature_ids": [
+      "bofa:class_action:wizard-base-1"
+    ]
   }
 }

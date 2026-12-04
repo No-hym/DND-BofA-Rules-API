@@ -24,28 +24,6 @@
         "range": 18
       }
     ],
-    "features": [
-      {
-        "name": {
-          "ru": "Несгибаемая выносливость",
-          "en": "Relentless Endurance"
-        },
-        "description": {
-          "ru": "Когда вы падаете до 0 HP, но не умираете, вы можете один раз остаться с 1 HP до следующего долгого отдыха.",
-          "en": "When reduced to 0 HP but not killed, you can once remain at 1 HP until your next long rest."
-        }
-      },
-      {
-        "name": {
-          "ru": "Жестокие атаки",
-          "en": "Savage Attacks"
-        },
-        "description": {
-          "ru": "При критическом попадании оружием вы добавляете ещё один кубик урона оружия.",
-          "en": "On a critical hit with a weapon, you roll one additional weapon damage die."
-        }
-      }
-    ],
     "languages": [
       "Common",
       "Orc"
@@ -58,6 +36,10 @@
       "action": 0,
       "bonus_action": 0,
       "reaction": 0
-    }
+    },
+    "feature_ids": [
+      "bofa:species_action:half-orc-base-1",
+      "bofa:species_action:half-orc-base-2"
+    ]
   }
 }

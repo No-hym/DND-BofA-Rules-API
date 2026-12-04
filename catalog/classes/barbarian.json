@@ -42,53 +42,43 @@
       },
       {
         "type": "weapon",
-        "category": "blades",
+        "category": "simple_melee",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "blades",
+        "category": "simple_melee",
         "grip": "two_handed"
       },
       {
         "type": "weapon",
-        "category": "axes",
+        "category": "simple_ranged",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "axes",
+        "category": "simple_ranged",
         "grip": "two_handed"
       },
       {
         "type": "weapon",
-        "category": "bludgeons",
+        "category": "martial_melee",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "bludgeons",
+        "category": "martial_melee",
         "grip": "two_handed"
       },
       {
         "type": "weapon",
-        "category": "polearms",
+        "category": "martial_ranged",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "polearms",
+        "category": "martial_ranged",
         "grip": "two_handed"
-      },
-      {
-        "type": "weapon",
-        "category": "ranged",
-        "grip": "two_handed"
-      },
-      {
-        "type": "weapon",
-        "category": "thrown",
-        "grip": "one_handed"
       }
     ],
     "saving_throws": [
@@ -106,350 +96,6 @@
         "gold": 20
       }
     },
-    "features": [
-      {
-        "name": {
-          "ru": "Владение навыками",
-          "en": "Skill Proficiencies"
-        },
-        "description": {
-          "ru": "Выберите два навыка из: Уход за животными, Атлетика, Запугивание, Природа, Восприятие, Выживание.",
-          "en": "Choose two skills from Animal Handling, Athletics, Intimidation, Nature, Perception, Survival."
-        }
-      }
-    ],
-    "levels": [
-      {
-        "level": 1,
-        "features": [
-          {
-            "name": {
-              "ru": "Ярость",
-              "en": "Rage"
-            },
-            "description": {
-              "ru": "Дополнительным действием вы входите в ярость: преимущество на проверки и спасброски Силы, бонус к урону оружием Силы, сопротивление дробящему/колющему/рубящему урону. Ярость заканчивается, если вы не атаковали или не получали урон.",
-              "en": "As a bonus action you enter a rage: advantage on Strength checks and saves, a bonus to Strength weapon damage, and resistance to bludgeoning, piercing and slashing damage."
-            }
-          },
-          {
-            "name": {
-              "ru": "Защита без доспеха",
-              "en": "Unarmored Defense"
-            },
-            "description": {
-              "ru": "Без доспеха ваш КД равен 10 + модификатор Ловкости + модификатор Телосложения.",
-              "en": "While unarmoured, your AC equals 10 + your Dexterity modifier + your Constitution modifier."
-            }
-          }
-        ]
-      },
-      {
-        "level": 2,
-        "features": [
-          {
-            "name": {
-              "ru": "Безрассудная атака",
-              "en": "Reckless Attack"
-            },
-            "description": {
-              "ru": "Вы получаете преимущество на атаки до начала вашего следующего хода, но атакующие получают преимущество против вас.",
-              "en": "You gain advantage on attacks until the start of your next turn, but attackers gain advantage against you."
-            }
-          },
-          {
-            "name": {
-              "ru": "Чутьё опасности",
-              "en": "Danger Sense"
-            },
-            "description": {
-              "ru": "Вы имеете преимущество на спасброски Ловкости от видимых эффектов.",
-              "en": "You have advantage on Dexterity saving throws against visible effects."
-            }
-          }
-        ]
-      },
-      {
-        "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Путь дикости",
-              "en": "Primal Path"
-            },
-            "description": {
-              "ru": "Выберите подкласс (путь), определяющий вашу ярость.",
-              "en": "Choose a subclass (path) that defines your rage."
-            }
-          }
-        ]
-      },
-      {
-        "level": 4,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 5,
-        "features": [
-          {
-            "name": {
-              "ru": "Дополнительная атака",
-              "en": "Extra Attack"
-            },
-            "description": {
-              "ru": "Вы совершаете две атаки вместо одной при действии Атака.",
-              "en": "You make two attacks instead of one when you take the Attack action."
-            }
-          },
-          {
-            "name": {
-              "ru": "Быстрое передвижение",
-              "en": "Fast Movement"
-            },
-            "description": {
-              "ru": "Ваша скорость увеличивается на 3 метра, если вы не носите тяжёлую броню.",
-              "en": "Your speed increases by 3 metres while not wearing heavy armour."
-            }
-          }
-        ]
-      },
-      {
-        "level": 6,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность пути",
-              "en": "Path Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашего пути.",
-              "en": "You gain a feature of your path."
-            }
-          }
-        ]
-      },
-      {
-        "level": 7,
-        "features": [
-          {
-            "name": {
-              "ru": "Дикий инстинкт",
-              "en": "Feral Instinct"
-            },
-            "description": {
-              "ru": "Вы имеете преимущество на броски инициативы.",
-              "en": "You have advantage on initiative rolls."
-            }
-          }
-        ]
-      },
-      {
-        "level": 8,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 9,
-        "features": [
-          {
-            "name": {
-              "ru": "Жестокий критический удар",
-              "en": "Brutal Critical"
-            },
-            "description": {
-              "ru": "При критическом попадании вы добавляете один дополнительный кубик урона оружия.",
-              "en": "On a critical hit you add one extra weapon damage die."
-            }
-          }
-        ]
-      },
-      {
-        "level": 10,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность пути",
-              "en": "Path Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашего пути.",
-              "en": "You gain a feature of your path."
-            }
-          }
-        ]
-      },
-      {
-        "level": 11,
-        "features": [
-          {
-            "name": {
-              "ru": "Неукротимая ярость",
-              "en": "Relentless Rage"
-            },
-            "description": {
-              "ru": "Когда вы падаете до 0 HP в ярости, вы можете остаться с 1 HP (сложность растёт с каждым использованием).",
-              "en": "When reduced to 0 HP while raging, you can remain at 1 HP (the difficulty rises with each use)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 12,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 13,
-        "features": [
-          {
-            "name": {
-              "ru": "Жестокий критический удар (2)",
-              "en": "Brutal Critical (2)"
-            },
-            "description": {
-              "ru": "Вы добавляете два дополнительных кубика урона при критическом попадании.",
-              "en": "You add two extra weapon damage dice on a critical hit."
-            }
-          }
-        ]
-      },
-      {
-        "level": 14,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность пути",
-              "en": "Path Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашего пути.",
-              "en": "You gain a feature of your path."
-            }
-          }
-        ]
-      },
-      {
-        "level": 15,
-        "features": [
-          {
-            "name": {
-              "ru": "Стойкая ярость",
-              "en": "Persistent Rage"
-            },
-            "description": {
-              "ru": "Ваша ярость заканчивается только если вы теряете сознание или решаете её завершить.",
-              "en": "Your rage ends only if you fall unconscious or choose to end it."
-            }
-          }
-        ]
-      },
-      {
-        "level": 16,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 17,
-        "features": [
-          {
-            "name": {
-              "ru": "Жестокий критический удар (3)",
-              "en": "Brutal Critical (3)"
-            },
-            "description": {
-              "ru": "Вы добавляете три дополнительных кубика урона при критическом попадании.",
-              "en": "You add three extra weapon damage dice on a critical hit."
-            }
-          }
-        ]
-      },
-      {
-        "level": 18,
-        "features": [
-          {
-            "name": {
-              "ru": "Неукротимая мощь",
-              "en": "Indomitable Might"
-            },
-            "description": {
-              "ru": "Если проверка Силы ниже вашего значения Силы, вы можете использовать значение Силы вместо результата.",
-              "en": "If a Strength check result is lower than your Strength score, you can use your Strength score instead."
-            }
-          }
-        ]
-      },
-      {
-        "level": 19,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 20,
-        "features": [
-          {
-            "name": {
-              "ru": "Изначальный чемпион",
-              "en": "Primal Champion"
-            },
-            "description": {
-              "ru": "Ваши Сила и Телосложение увеличиваются на 4, а их максимум становится 24.",
-              "en": "Your Strength and Constitution increase by 4, and their maximum becomes 24."
-            }
-          }
-        ]
-      }
-    ],
     "subclasses": [
       {
         "slug": "berserker",
@@ -462,49 +108,22 @@
           "en": "A path of unbridled fury."
         },
         "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Неистовство",
-              "en": "Frenzy"
-            },
-            "description": {
-              "ru": "В ярости вы можете впадать в неистовство, совершая дополнительную атаку.",
-              "en": "While raging, you can frenzy to make an extra attack."
-            }
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 6,
-            "features": [
-              {
-                "name": {
-                  "ru": "Безрассудная ярость",
-                  "en": "Mindless Rage"
-                },
-                "description": {
-                  "ru": "В ярости вы не можете быть очарованы или испуганы.",
-                  "en": "While raging you cannot be charmed or frightened."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:barbarian-berserker-level-6-1"
             ]
           },
           {
             "level": 14,
-            "features": [
-              {
-                "name": {
-                  "ru": "Возмездие",
-                  "en": "Retaliation"
-                },
-                "description": {
-                  "ru": "Реакцией вы атакуете существо, ранившее вас.",
-                  "en": "As a reaction you attack a creature that damaged you."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:barbarian-berserker-level-14-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:barbarian-berserker-base-1"
         ]
       },
       {
@@ -518,49 +137,22 @@
           "en": "A path of totem spirits."
         },
         "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Тотемный дух",
-              "en": "Totem Spirit"
-            },
-            "description": {
-              "ru": "Вы выбираете тотемное животное, дающее бонусы в ярости.",
-              "en": "You choose a totem animal granting bonuses while raging."
-            }
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 6,
-            "features": [
-              {
-                "name": {
-                  "ru": "Аспект зверя",
-                  "en": "Aspect of the Beast"
-                },
-                "description": {
-                  "ru": "Вы получаете аспект своего тотемного животного.",
-                  "en": "You gain an aspect of your totem animal."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:barbarian-totem-warrior-level-6-1"
             ]
           },
           {
             "level": 14,
-            "features": [
-              {
-                "name": {
-                  "ru": "Тотемное единение",
-                  "en": "Totemic Attunement"
-                },
-                "description": {
-                  "ru": "Вы получаете способность, связанную с вашим тотемом.",
-                  "en": "You gain an ability tied to your totem."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:barbarian-totem-warrior-level-14-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:barbarian-totem-warrior-base-1"
         ]
       },
       {
@@ -574,49 +166,22 @@
           "en": "A fervent divine warrior."
         },
         "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Божественная ярость",
-              "en": "Divine Fury"
-            },
-            "description": {
-              "ru": "В ярости ваши атаки наносят дополнительный урон.",
-              "en": "While raging your attacks deal bonus damage."
-            }
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 6,
-            "features": [
-              {
-                "name": {
-                  "ru": "Воин богов",
-                  "en": "Warrior of the Gods"
-                },
-                "description": {
-                  "ru": "Вас легче воскресить.",
-                  "en": "You are easier to resurrect."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:barbarian-zealot-level-6-1"
             ]
           },
           {
             "level": 14,
-            "features": [
-              {
-                "name": {
-                  "ru": "Неистовство фанатика",
-                  "en": "Rage Beyond Death"
-                },
-                "description": {
-                  "ru": "Вы продолжаете сражаться при 0 HP, пока в ярости.",
-                  "en": "You keep fighting at 0 HP while raging."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:barbarian-zealot-level-14-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:barbarian-zealot-base-1"
         ]
       }
     ],
@@ -631,6 +196,134 @@
       "action": 1,
       "bonus_action": 1,
       "reaction": 1
-    }
+    },
+    "progression": [
+      {
+        "level": 1,
+        "feature_ids": [
+          "bofa:class_action:barbarian-level-1-1",
+          "bofa:class_action:barbarian-level-1-2"
+        ]
+      },
+      {
+        "level": 2,
+        "feature_ids": [
+          "bofa:class_action:barbarian-level-2-1",
+          "bofa:class_action:barbarian-level-2-2"
+        ]
+      },
+      {
+        "level": 3,
+        "feature_ids": [
+          "bofa:class_action:barbarian-level-3-1"
+        ]
+      },
+      {
+        "level": 4,
+        "feature_ids": [
+          "bofa:class_action:barbarian-level-4-1"
+        ]
+      },
+      {
+        "level": 5,
+        "feature_ids": [
+          "bofa:class_action:barbarian-level-5-1",
+          "bofa:class_action:barbarian-level-5-2"
+        ]
+      },
+      {
+        "level": 6,
+        "feature_ids": [
+          "bofa:class_action:barbarian-level-6-1"
+        ]
+      },
+      {
+        "level": 7,
+        "feature_ids": [
+          "bofa:class_action:barbarian-level-7-1"
+        ]
+      },
+      {
+        "level": 8,
+        "feature_ids": [
+          "bofa:class_action:barbarian-level-8-1"
+        ]
+      },
+      {
+        "level": 9,
+        "feature_ids": [
+          "bofa:class_action:barbarian-level-9-1"
+        ]
+      },
+      {
+        "level": 10,
+        "feature_ids": [
+          "bofa:class_action:barbarian-level-10-1"
+        ]
+      },
+      {
+        "level": 11,
+        "feature_ids": [
+          "bofa:class_action:barbarian-level-11-1"
+        ]
+      },
+      {
+        "level": 12,
+        "feature_ids": [
+          "bofa:class_action:barbarian-level-12-1"
+        ]
+      },
+      {
+        "level": 13,
+        "feature_ids": [
+          "bofa:class_action:barbarian-level-13-1"
+        ]
+      },
+      {
+        "level": 14,
+        "feature_ids": [
+          "bofa:class_action:barbarian-level-14-1"
+        ]
+      },
+      {
+        "level": 15,
+        "feature_ids": [
+          "bofa:class_action:barbarian-level-15-1"
+        ]
+      },
+      {
+        "level": 16,
+        "feature_ids": [
+          "bofa:class_action:barbarian-level-16-1"
+        ]
+      },
+      {
+        "level": 17,
+        "feature_ids": [
+          "bofa:class_action:barbarian-level-17-1"
+        ]
+      },
+      {
+        "level": 18,
+        "feature_ids": [
+          "bofa:class_action:barbarian-level-18-1"
+        ]
+      },
+      {
+        "level": 19,
+        "feature_ids": [
+          "bofa:class_action:barbarian-level-19-1"
+        ]
+      },
+      {
+        "level": 20,
+        "feature_ids": [
+          "bofa:class_action:barbarian-level-20-1"
+        ]
+      }
+    ],
+    "feature_ids": [
+      "bofa:class_action:barbarian-base-1"
+    ]
   }
 }

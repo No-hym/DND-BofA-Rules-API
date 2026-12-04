@@ -18,38 +18,6 @@
       "strength": 2,
       "constitution": 1
     },
-    "features": [
-      {
-        "name": {
-          "ru": "Мощное сложение",
-          "en": "Powerful Build"
-        },
-        "description": {
-          "ru": "При переноске веса вы считаетесь на один размер больше.",
-          "en": "For carrying capacity, you count as one size larger."
-        }
-      },
-      {
-        "name": {
-          "ru": "Каменная выносливость",
-          "en": "Stone's Endurance"
-        },
-        "description": {
-          "ru": "Когда вы получаете урон, вы можете реакцией уменьшить его на 1d12 + модификатор Телосложения (раз в короткий отдых).",
-          "en": "When you take damage, you can use your reaction to reduce it by 1d12 + your Constitution modifier (once per short rest)."
-        }
-      },
-      {
-        "name": {
-          "ru": "Рождённый горами",
-          "en": "Mountain Born"
-        },
-        "description": {
-          "ru": "Вы привычны к большой высоте и холодному климату.",
-          "en": "You are acclimated to high altitude and cold climates."
-        }
-      }
-    ],
     "languages": [
       "Common",
       "Giant"
@@ -68,6 +36,11 @@
       "scaling_attributes": [
         "dexterity"
       ]
-    }
+    },
+    "feature_ids": [
+      "bofa:species_action:goliath-base-1",
+      "bofa:species_action:goliath-base-2",
+      "bofa:species_action:goliath-base-3"
+    ]
   }
 }

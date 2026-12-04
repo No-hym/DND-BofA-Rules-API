@@ -6,12 +6,12 @@
 
 - `BOFA_RULES.md` — утверждённые игровые правила; `TODO.md` — вопросы без решения.
 - `API_SPECIFICATION.md` — формат объектов и пакетов; `CHANGELOG.md` — история формата.
-- `schemas/` — схемы JSON (общие определения + 13 категорий); `ruleset/` — системные справочники RU/EN.
-- `catalog/<kind>/` — отдельный JSON для каждого будущего утверждённого объекта.
+- `schemas/` — схемы JSON (общие определения + 18 категорий); `ruleset/` — системные справочники RU/EN.
+- `catalog/<directory>/` — отдельный JSON для каждого будущего утверждённого объекта.
 - `examples/` — валидные образцы всех категорий, исключённые из публикации.
 - `scripts/bofa_catalog.py` — локальная проверка и сборка; `dist/` — результат сборки.
 
-Категории (`kind`): `equipment`, `consumable`, `creature`, `spell`, `action`, `effect`, `resource`, `species`, `class`, `background`, `feat`, `recipe`, `enchantment`.
+Категории (`kind`): `weapon`, `armor`, `gear`, `tool`, `consumable`, `creature`, `spell`, `action`, `class_action`, `species_action`, `effect`, `resource`, `species`, `class`, `background`, `feat`, `recipe`, `enchantment`. Оружие, доспехи, снаряжение и инструменты — четыре отдельные категории раздела «Снаряжение»; способности классов и видов — самостоятельные объекты; прогрессия класса, подкласса, вида и подвида хранится независимо в `data.progression`.
 
 ## Добавление и изменение объектов
 

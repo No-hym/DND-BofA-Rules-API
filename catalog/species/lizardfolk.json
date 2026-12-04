@@ -24,48 +24,6 @@
         "dexterity"
       ]
     },
-    "features": [
-      {
-        "name": {
-          "ru": "Укус",
-          "en": "Bite"
-        },
-        "description": {
-          "ru": "Ваши зубы — природное оружие: атака без оружия наносит колющий урон 1d6 + Сила.",
-          "en": "Your fangs are natural weapons: an unarmed strike deals 1d6 + Strength piercing damage."
-        }
-      },
-      {
-        "name": {
-          "ru": "Задержка дыхания",
-          "en": "Hold Breath"
-        },
-        "description": {
-          "ru": "Вы можете задерживать дыхание до 15 минут.",
-          "en": "You can hold your breath for up to 15 minutes."
-        }
-      },
-      {
-        "name": {
-          "ru": "Голодные челюсти",
-          "en": "Hungry Jaws"
-        },
-        "description": {
-          "ru": "Дополнительным действием вы совершаете атаку укусом и восстанавливаете здоровье, равное модификатору Телосложения (раз в короткий отдых).",
-          "en": "As a bonus action you make a bite attack and regain hit points equal to your Constitution modifier (once per short rest)."
-        }
-      },
-      {
-        "name": {
-          "ru": "Прирождённый пловец",
-          "en": "Natural Swimmer"
-        },
-        "description": {
-          "ru": "У вас есть скорость плавания 9 метров.",
-          "en": "You have a swimming speed of 9 metres."
-        }
-      }
-    ],
     "languages": [
       "Common",
       "Draconic"
@@ -78,6 +36,12 @@
       "action": 0,
       "bonus_action": 0,
       "reaction": 0
-    }
+    },
+    "feature_ids": [
+      "bofa:species_action:lizardfolk-base-1",
+      "bofa:species_action:lizardfolk-base-2",
+      "bofa:species_action:lizardfolk-base-3",
+      "bofa:species_action:lizardfolk-base-4"
+    ]
   }
 }

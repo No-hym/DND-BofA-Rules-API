@@ -1,0 +1,59 @@
+{
+  "id": "bofa:weapon:pike",
+  "version": 1,
+  "kind": "weapon",
+  "name": {
+    "ru": "Пика",
+    "en": "Pike"
+  },
+  "description": {
+    "ru": "Длинное колющее древковое оружие.",
+    "en": "A long thrusting polearm."
+  },
+  "references": [],
+  "data": {
+    "category": "martial_melee",
+    "family": "polearms",
+    "properties": [
+      "heavy",
+      "reach",
+      "two_handed"
+    ],
+    "mastery": "push",
+    "level": 0,
+    "rarity": "common",
+    "price": {
+      "amounts": {
+        "gold": 5
+      }
+    },
+    "weight": 8.0,
+    "slots": [
+      "main_hand",
+      "off_hand"
+    ],
+    "attacks": [
+      {
+        "type": "action",
+        "cost": 1,
+        "grip": "two_handed",
+        "target": {
+          "kind": "creature",
+          "range": 3
+        },
+        "attack": {
+          "attribute": "strength"
+        },
+        "damage": [
+          {
+            "id": "pierce",
+            "dice_count": 1,
+            "dice_size": 10,
+            "damage_type": "piercing",
+            "scaling_attribute": "strength"
+          }
+        ]
+      }
+    ]
+  }
+}

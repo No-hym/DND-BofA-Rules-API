@@ -1,0 +1,57 @@
+{
+  "id": "bofa:weapon:scimitar",
+  "version": 1,
+  "kind": "weapon",
+  "name": {
+    "ru": "Скимитар",
+    "en": "Scimitar"
+  },
+  "description": {
+    "ru": "Изогнутый лёгкий клинок.",
+    "en": "A curved, light blade."
+  },
+  "references": [],
+  "data": {
+    "category": "martial_melee",
+    "family": "blades",
+    "properties": [
+      "finesse",
+      "light"
+    ],
+    "mastery": "nick",
+    "level": 0,
+    "rarity": "common",
+    "price": {
+      "amounts": {
+        "gold": 25
+      }
+    },
+    "weight": 1.5,
+    "slots": [
+      "main_hand"
+    ],
+    "attacks": [
+      {
+        "type": "action",
+        "cost": 1,
+        "grip": "one_handed",
+        "target": {
+          "kind": "creature",
+          "range": 1.5
+        },
+        "attack": {
+          "attribute": "dexterity"
+        },
+        "damage": [
+          {
+            "id": "slash",
+            "dice_count": 1,
+            "dice_size": 6,
+            "damage_type": "slashing",
+            "scaling_attribute": "dexterity"
+          }
+        ]
+      }
+    ]
+  }
+}

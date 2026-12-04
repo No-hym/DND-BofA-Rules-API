@@ -34,33 +34,23 @@
       },
       {
         "type": "weapon",
-        "category": "blades",
+        "category": "simple_melee",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "blades",
+        "category": "simple_melee",
         "grip": "two_handed"
       },
       {
         "type": "weapon",
-        "category": "bludgeons",
+        "category": "simple_ranged",
         "grip": "one_handed"
       },
       {
         "type": "weapon",
-        "category": "bludgeons",
+        "category": "simple_ranged",
         "grip": "two_handed"
-      },
-      {
-        "type": "weapon",
-        "category": "ranged",
-        "grip": "two_handed"
-      },
-      {
-        "type": "weapon",
-        "category": "thrown",
-        "grip": "one_handed"
       }
     ],
     "saving_throws": [
@@ -78,340 +68,6 @@
         "gold": 25
       }
     },
-    "features": [
-      {
-        "name": {
-          "ru": "Владение навыками",
-          "en": "Skill Proficiencies"
-        },
-        "description": {
-          "ru": "Выберите четыре навыка из: Акробатика, Атлетика, Обман, Проницательность, Запугивание, Расследование, Восприятие, Выступление, Убеждение, Ловкость рук, Скрытность.",
-          "en": "Choose four skills from Acrobatics, Athletics, Deception, Insight, Intimidation, Investigation, Perception, Performance, Persuasion, Sleight of Hand, Stealth."
-        }
-      }
-    ],
-    "levels": [
-      {
-        "level": 1,
-        "features": [
-          {
-            "name": {
-              "ru": "Экспертиза",
-              "en": "Expertise"
-            },
-            "description": {
-              "ru": "Выберите два владения навыками или инструментами; для них бонус мастерства удваивается.",
-              "en": "Choose two skill or tool proficiencies; your proficiency bonus is doubled for them."
-            }
-          },
-          {
-            "name": {
-              "ru": "Скрытая атака",
-              "en": "Sneak Attack"
-            },
-            "description": {
-              "ru": "Раз в ход вы наносите дополнительный 1d6 урона при преимуществе или наличии союзника рядом с целью.",
-              "en": "Once per turn you deal an extra 1d6 damage when you have advantage or an ally is adjacent to the target."
-            }
-          },
-          {
-            "name": {
-              "ru": "Воровской жаргон",
-              "en": "Thieves' Cant"
-            },
-            "description": {
-              "ru": "Вы знаете тайный воровской жаргон.",
-              "en": "You know the secret thieves' cant."
-            }
-          }
-        ]
-      },
-      {
-        "level": 2,
-        "features": [
-          {
-            "name": {
-              "ru": "Хитрое действие",
-              "en": "Cunning Action"
-            },
-            "description": {
-              "ru": "Дополнительным действием вы можете совершить Рывок, Отход или Скрытность.",
-              "en": "As a bonus action you can Dash, Disengage or Hide."
-            }
-          }
-        ]
-      },
-      {
-        "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Плутовской архетип",
-              "en": "Roguish Archetype"
-            },
-            "description": {
-              "ru": "Выберите подкласс (архетип).",
-              "en": "Choose a subclass (archetype)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 4,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 5,
-        "features": [
-          {
-            "name": {
-              "ru": "Непредсказуемое уклонение",
-              "en": "Uncanny Dodge"
-            },
-            "description": {
-              "ru": "Реакцией вы уменьшаете вдвое урон от видимой атаки.",
-              "en": "As a reaction you halve the damage of a visible attack."
-            }
-          }
-        ]
-      },
-      {
-        "level": 6,
-        "features": [
-          {
-            "name": {
-              "ru": "Экспертиза (2)",
-              "en": "Expertise (2)"
-            },
-            "description": {
-              "ru": "Выберите ещё два владения для удвоенного бонуса мастерства.",
-              "en": "Choose two more proficiencies for double proficiency bonus."
-            }
-          }
-        ]
-      },
-      {
-        "level": 7,
-        "features": [
-          {
-            "name": {
-              "ru": "Уклонение",
-              "en": "Evasion"
-            },
-            "description": {
-              "ru": "При спасбросках Ловкости вы получаете полный эффект на успехе и половину на провале.",
-              "en": "On Dexterity saves you take full effect on success and half on failure."
-            }
-          }
-        ]
-      },
-      {
-        "level": 8,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 9,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность архетипа",
-              "en": "Archetype Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашего архетипа.",
-              "en": "You gain a feature of your archetype."
-            }
-          }
-        ]
-      },
-      {
-        "level": 10,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 11,
-        "features": [
-          {
-            "name": {
-              "ru": "Надёжный талант",
-              "en": "Reliable Talent"
-            },
-            "description": {
-              "ru": "Для проверок, к которым применяется бонус мастерства, результат ниже 10 считается за 10.",
-              "en": "For checks using your proficiency bonus, any result below 10 counts as 10."
-            }
-          }
-        ]
-      },
-      {
-        "level": 12,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 13,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность архетипа",
-              "en": "Archetype Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашего архетипа.",
-              "en": "You gain a feature of your archetype."
-            }
-          }
-        ]
-      },
-      {
-        "level": 14,
-        "features": [
-          {
-            "name": {
-              "ru": "Слепое чувство",
-              "en": "Blindsense"
-            },
-            "description": {
-              "ru": "Вы ощущаете присутствие невидимых существ в радиусе 3 метров.",
-              "en": "You sense invisible creatures within 3 metres."
-            }
-          }
-        ]
-      },
-      {
-        "level": 15,
-        "features": [
-          {
-            "name": {
-              "ru": "Изворотливый ум",
-              "en": "Slippery Mind"
-            },
-            "description": {
-              "ru": "Вы получаете владение спасбросками Мудрости.",
-              "en": "You gain proficiency in Wisdom saving throws."
-            }
-          }
-        ]
-      },
-      {
-        "level": 16,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 17,
-        "features": [
-          {
-            "name": {
-              "ru": "Особенность архетипа",
-              "en": "Archetype Feature"
-            },
-            "description": {
-              "ru": "Вы получаете способность вашего архетипа.",
-              "en": "You gain a feature of your archetype."
-            }
-          }
-        ]
-      },
-      {
-        "level": 18,
-        "features": [
-          {
-            "name": {
-              "ru": "Неуловимость",
-              "en": "Elusive"
-            },
-            "description": {
-              "ru": "Ни одна атака не имеет против вас преимущества, пока вы не недееспособны.",
-              "en": "No attack has advantage against you while you are not incapacitated."
-            }
-          }
-        ]
-      },
-      {
-        "level": 19,
-        "features": [
-          {
-            "name": {
-              "ru": "Увеличение характеристик",
-              "en": "Ability Score Increase"
-            },
-            "description": {
-              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
-              "en": "+2 to one ability score or +1 to two (or a feat)."
-            }
-          }
-        ]
-      },
-      {
-        "level": 20,
-        "features": [
-          {
-            "name": {
-              "ru": "Удача",
-              "en": "Stroke of Luck"
-            },
-            "description": {
-              "ru": "Раз в короткий отдых вы можете превратить промах в попадание или заменить проверку на 20.",
-              "en": "Once per short rest you can turn a miss into a hit or replace a check with a 20."
-            }
-          }
-        ]
-      }
-    ],
     "subclasses": [
       {
         "slug": "thief",
@@ -424,49 +80,22 @@
           "en": "A master of agility and burglary."
         },
         "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Быстрые руки",
-              "en": "Fast Hands"
-            },
-            "description": {
-              "ru": "Вы можете использовать предметы дополнительным действием.",
-              "en": "You can use items as a bonus action."
-            }
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 9,
-            "features": [
-              {
-                "name": {
-                  "ru": "Высшая скрытность",
-                  "en": "Supreme Sneak"
-                },
-                "description": {
-                  "ru": "Вы получаете преимущество на Скрытность при медленном движении.",
-                  "en": "You gain advantage on Stealth when moving slowly."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:rogue-thief-level-9-1"
             ]
           },
           {
             "level": 13,
-            "features": [
-              {
-                "name": {
-                  "ru": "Использование магических предметов",
-                  "en": "Use Magic Device"
-                },
-                "description": {
-                  "ru": "Вы игнорируете требования классов и видов к магическим предметам.",
-                  "en": "You ignore class and species requirements for magic items."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:rogue-thief-level-13-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:rogue-thief-base-1"
         ]
       },
       {
@@ -480,49 +109,22 @@
           "en": "A killer who deals deadly strikes."
         },
         "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Убийство",
-              "en": "Assassinate"
-            },
-            "description": {
-              "ru": "Вы получаете преимущество против застигнутых врасплох целей.",
-              "en": "You gain advantage against surprised targets."
-            }
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 9,
-            "features": [
-              {
-                "name": {
-                  "ru": "Мастер внедрения",
-                  "en": "Infiltration Expertise"
-                },
-                "description": {
-                  "ru": "Вы можете создавать ложные личности за неделю.",
-                  "en": "You can fabricate false identities over a week."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:rogue-assassin-level-9-1"
             ]
           },
           {
             "level": 13,
-            "features": [
-              {
-                "name": {
-                  "ru": "Самозванец",
-                  "en": "Impostor"
-                },
-                "description": {
-                  "ru": "Вы безупречно подражаете речи и повадкам другого человека.",
-                  "en": "You flawlessly imitate another's speech and mannerisms."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:rogue-assassin-level-13-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:rogue-assassin-base-1"
         ]
       },
       {
@@ -536,49 +138,22 @@
           "en": "A rogue who blends thievery and magic."
         },
         "level": 3,
-        "features": [
-          {
-            "name": {
-              "ru": "Использование заклинаний",
-              "en": "Spellcasting"
-            },
-            "description": {
-              "ru": "Вы получаете заклинания волшебника.",
-              "en": "You gain wizard spells."
-            }
-          }
-        ],
-        "levels": [
+        "progression": [
           {
             "level": 9,
-            "features": [
-              {
-                "name": {
-                  "ru": "Магическая засада",
-                  "en": "Magical Ambush"
-                },
-                "description": {
-                  "ru": "Скрытные заклинания дают цели помеху на спасбросок.",
-                  "en": "Spells cast from hiding impose disadvantage on saves."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:rogue-arcane-trickster-level-9-1"
             ]
           },
           {
             "level": 13,
-            "features": [
-              {
-                "name": {
-                  "ru": "Ловкие заклинания",
-                  "en": "Versatile Trickster"
-                },
-                "description": {
-                  "ru": "Вы отвлекаете цель рукой мага.",
-                  "en": "You distract a target with a mage hand."
-                }
-              }
+            "feature_ids": [
+              "bofa:class_action:rogue-arcane-trickster-level-13-1"
             ]
           }
+        ],
+        "feature_ids": [
+          "bofa:class_action:rogue-arcane-trickster-base-1"
         ]
       }
     ],
@@ -593,6 +168,133 @@
       "action": 1,
       "bonus_action": 1,
       "reaction": 1
-    }
+    },
+    "progression": [
+      {
+        "level": 1,
+        "feature_ids": [
+          "bofa:class_action:rogue-level-1-1",
+          "bofa:class_action:rogue-level-1-2",
+          "bofa:class_action:rogue-level-1-3"
+        ]
+      },
+      {
+        "level": 2,
+        "feature_ids": [
+          "bofa:class_action:rogue-level-2-1"
+        ]
+      },
+      {
+        "level": 3,
+        "feature_ids": [
+          "bofa:class_action:rogue-level-3-1"
+        ]
+      },
+      {
+        "level": 4,
+        "feature_ids": [
+          "bofa:class_action:rogue-level-4-1"
+        ]
+      },
+      {
+        "level": 5,
+        "feature_ids": [
+          "bofa:class_action:rogue-level-5-1"
+        ]
+      },
+      {
+        "level": 6,
+        "feature_ids": [
+          "bofa:class_action:rogue-level-6-1"
+        ]
+      },
+      {
+        "level": 7,
+        "feature_ids": [
+          "bofa:class_action:rogue-level-7-1"
+        ]
+      },
+      {
+        "level": 8,
+        "feature_ids": [
+          "bofa:class_action:rogue-level-8-1"
+        ]
+      },
+      {
+        "level": 9,
+        "feature_ids": [
+          "bofa:class_action:rogue-level-9-1"
+        ]
+      },
+      {
+        "level": 10,
+        "feature_ids": [
+          "bofa:class_action:rogue-level-10-1"
+        ]
+      },
+      {
+        "level": 11,
+        "feature_ids": [
+          "bofa:class_action:rogue-level-11-1"
+        ]
+      },
+      {
+        "level": 12,
+        "feature_ids": [
+          "bofa:class_action:rogue-level-12-1"
+        ]
+      },
+      {
+        "level": 13,
+        "feature_ids": [
+          "bofa:class_action:rogue-level-13-1"
+        ]
+      },
+      {
+        "level": 14,
+        "feature_ids": [
+          "bofa:class_action:rogue-level-14-1"
+        ]
+      },
+      {
+        "level": 15,
+        "feature_ids": [
+          "bofa:class_action:rogue-level-15-1"
+        ]
+      },
+      {
+        "level": 16,
+        "feature_ids": [
+          "bofa:class_action:rogue-level-16-1"
+        ]
+      },
+      {
+        "level": 17,
+        "feature_ids": [
+          "bofa:class_action:rogue-level-17-1"
+        ]
+      },
+      {
+        "level": 18,
+        "feature_ids": [
+          "bofa:class_action:rogue-level-18-1"
+        ]
+      },
+      {
+        "level": 19,
+        "feature_ids": [
+          "bofa:class_action:rogue-level-19-1"
+        ]
+      },
+      {
+        "level": 20,
+        "feature_ids": [
+          "bofa:class_action:rogue-level-20-1"
+        ]
+      }
+    ],
+    "feature_ids": [
+      "bofa:class_action:rogue-base-1"
+    ]
   }
 }
