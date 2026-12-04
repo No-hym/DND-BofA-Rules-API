@@ -1,0 +1,35 @@
+{
+  "id": "bofa:creature:green-hag",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Зелёная карга", "en": "Green Hag"},
+  "description": {
+    "ru": "Старуха из лесной чащи, которая обманывает путников иллюзиями и выпивает из них жизнь.",
+    "en": "An old woman of the deep woods who deceives travellers with illusions and drinks the life from them."
+  },
+  "references": [],
+  "data": {
+    "type": "fey",
+    "size": "medium",
+    "threat": 3,
+    "model": "simple",
+    "max_hp": 35,
+    "ac": {"base": 13},
+    "attributes": {"strength": 13, "dexterity": 12, "constitution": 14, "intelligence": 13, "wisdom": 14, "charisma": 16},
+    "speed": 9,
+    "skills": [{"type": "skill", "id": "arcana"}, {"type": "skill", "id": "deception"}, {"type": "skill", "id": "stealth"}],
+    "senses": [{"id": "darkvision", "range": 18}],
+    "languages": ["Common", "Draconic", "Sylvan"],
+    "actions": [
+      {"name": {"ru": "Когти", "en": "Claws"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "slash", "dice_count": 2, "dice_size": 8, "damage_type": "slashing", "scaling_attribute": "strength"}]},
+      {"name": {"ru": "Порча", "en": "Blight"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 9}, "saving_throw": {"attribute": "constitution", "on_success": {"damage": "half"}, "on_failure": {"damage": "full", "condition_ids": ["poisoned"]}}, "damage": [{"id": "necrotic", "dice_count": 2, "dice_size": 6, "damage_type": "necrotic", "scaling_attribute": "charisma"}]}
+    ],
+    "unique_abilities": [
+      {"ru": "Морок: карга может принять облик любой гуманоидной старухи и скрыть своё истинное естество от обычного взгляда.", "en": "Illusory guise: the hag can appear as any humanoid crone and hide her true nature from ordinary sight."},
+      {"ru": "Врождённая магия: карга может накладывать маскировку, невидимость и туманное облако без затрат ячеек.", "en": "Innate magic: the hag can cast disguise self, invisibility and fog cloud without expending slots."},
+      {"ru": "Единение с природой: карга не оставляет следов и не может быть выслежена в лесу без магии.", "en": "One with nature: the hag leaves no tracks and cannot be tracked in a forest without magic."}
+    ],
+    "recommended_xp": 200,
+    "initiative_bonus": 1
+  }
+}

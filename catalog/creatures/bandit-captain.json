@@ -1,0 +1,34 @@
+{
+  "id": "bofa:creature:bandit-captain",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Главарь разбойников", "en": "Bandit Captain"},
+  "description": {
+    "ru": "Опытный налётчик, который держит шайку дисциплиной, клинком и умением считать добычу.",
+    "en": "A seasoned raider who holds a gang together with discipline, a blade and a talent for counting loot."
+  },
+  "references": [],
+  "data": {
+    "type": "humanoid",
+    "size": "medium",
+    "threat": 2,
+    "model": "simple",
+    "max_hp": 30,
+    "ac": {"base": 13},
+    "attributes": {"strength": 15, "dexterity": 14, "constitution": 13, "intelligence": 12, "wisdom": 11, "charisma": 14},
+    "speed": 9,
+    "skills": [{"type": "skill", "id": "athletics"}, {"type": "skill", "id": "deception"}, {"type": "skill", "id": "intimidation"}],
+    "saving_throws": [{"type": "saving_throw", "attribute": "dexterity"}, {"type": "saving_throw", "attribute": "wisdom"}],
+    "languages": ["Common"],
+    "actions": [
+      {"name": {"ru": "Сабря", "en": "Scimitar"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "dexterity"}, "damage": [{"id": "slash", "dice_count": 2, "dice_size": 6, "damage_type": "slashing", "scaling_attribute": "dexterity"}]},
+      {"name": {"ru": "Кинжал", "en": "Dagger"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 12}, "attack": {"attribute": "dexterity"}, "damage": [{"id": "pierce", "dice_count": 1, "dice_size": 4, "damage_type": "piercing", "scaling_attribute": "dexterity"}]},
+      {"name": {"ru": "Парирование", "en": "Parry"}, "type": "reaction", "cost": 1, "description": {"ru": "Главарь добавляет 2 к КД против одной атаки, которую видит.", "en": "The captain adds 2 to its AC against one attack it can see."}, "target": {"kind": "self"}}
+    ],
+    "unique_abilities": [
+      {"ru": "Приказ: бонусным действием главарь может дать одному союзнику в 9 м преимущество на следующую атаку.", "en": "Command: as a bonus action the captain grants one ally within 9 m advantage on its next attack."}
+    ],
+    "recommended_xp": 150,
+    "initiative_bonus": 2
+  }
+}

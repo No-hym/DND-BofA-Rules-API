@@ -1,0 +1,36 @@
+{
+  "id": "bofa:creature:chain-devil",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Цепной дьявол", "en": "Chain Devil"},
+  "description": {
+    "ru": "Тюремщик преисподней, чьи цепи живут собственной волей и опутывают жертву прежде, чем она успеет шагнуть.",
+    "en": "A jailer of the lower planes whose chains live by their own will and bind a victim before it can step."
+  },
+  "references": [],
+  "data": {
+    "type": "fiend",
+    "size": "medium",
+    "threat": 5,
+    "model": "full",
+    "max_hp": 55,
+    "ac": {"base": 14},
+    "attributes": {"strength": 18, "dexterity": 15, "constitution": 18, "intelligence": 11, "wisdom": 12, "charisma": 14},
+    "speed": 9,
+    "senses": [{"id": "darkvision", "range": 18}],
+    "resistances": {"damage_types": ["cold", "bludgeoning", "piercing", "slashing"]},
+    "immunities": {"damage_types": ["fire", "poison"], "conditions": ["poisoned"]},
+    "languages": ["Infernal"],
+    "actions": [
+      {"name": {"ru": "Цепь", "en": "Chain"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 3}, "attack": {"attribute": "strength"}, "damage": [{"id": "bash", "dice_count": 3, "dice_size": 6, "damage_type": "bludgeoning", "scaling_attribute": "strength"}], "condition_ids": ["restrained"]},
+      {"name": {"ru": "Когти", "en": "Claws"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "slash", "dice_count": 3, "dice_size": 6, "damage_type": "slashing", "scaling_attribute": "strength"}]}
+    ],
+    "unique_abilities": [
+      {"ru": "Оживление цепей: дьявол может заставить две цепи в 18 м двигаться и атаковать как его продолжение.", "en": "Animate chains: the devil can animate two chains within 18 m to move and attack as an extension of itself."},
+      {"ru": "Сопротивление магии: дьявол получает преимущество на спасброски от заклинаний и магических эффектов.", "en": "Magic resistance: the devil has advantage on saves against spells and magical effects."},
+      {"ru": "Дьявольское зрение: магическая тьма не мешает дьяволу видеть.", "en": "Devil's sight: magical darkness does not hinder the devil's vision."}
+    ],
+    "recommended_xp": 300,
+    "initiative_bonus": 2
+  }
+}

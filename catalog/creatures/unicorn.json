@@ -1,0 +1,37 @@
+{
+  "id": "bofa:creature:unicorn",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Единорог", "en": "Unicorn"},
+  "description": {
+    "ru": "Светлый хранитель лесных троп, чей рог обращает тьму и лечит достойных.",
+    "en": "A radiant guardian of forest paths whose horn turns back darkness and heals the worthy."
+  },
+  "references": [],
+  "data": {
+    "type": "celestial",
+    "size": "large",
+    "threat": 3,
+    "model": "simple",
+    "max_hp": 40,
+    "ac": {"base": 13},
+    "attributes": {"strength": 18, "dexterity": 14, "constitution": 15, "intelligence": 11, "wisdom": 17, "charisma": 16},
+    "speed": 12,
+    "senses": [{"id": "darkvision", "range": 18}],
+    "immunities": {"damage_types": ["poison"], "conditions": ["charmed", "paralyzed", "poisoned"]},
+    "languages": ["Celestial", "Elvish", "Sylvan"],
+    "saving_throws": [{"type": "saving_throw", "attribute": "wisdom"}, {"type": "saving_throw", "attribute": "charisma"}],
+    "actions": [
+      {"name": {"ru": "Рог", "en": "Horn"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "pierce", "dice_count": 2, "dice_size": 8, "damage_type": "piercing", "scaling_attribute": "strength"}]},
+      {"name": {"ru": "Копыта", "en": "Hooves"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "bash", "dice_count": 2, "dice_size": 6, "damage_type": "bludgeoning", "scaling_attribute": "strength"}]},
+      {"name": {"ru": "Исцеляющее касание", "en": "Healing Touch"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "healing": [{"dice_count": 2, "dice_size": 8, "flat_bonus": 2}]}
+    ],
+    "unique_abilities": [
+      {"ru": "Сопротивление магии: единорог получает преимущество на спасброски от заклинаний и магических эффектов.", "en": "Magic resistance: the unicorn has advantage on saves against spells and magical effects."},
+      {"ru": "Священная аура: союзники единорога в 9 м получают преимущество на спасброски от очарования и испуга.", "en": "Sacred aura: allies within 9 m of the unicorn have advantage on saves against charm and fear."},
+      {"ru": "Лесной шаг: единорог может телепортироваться на 18 м между деревьями один раз в три раунда.", "en": "Forest step: the unicorn can teleport up to 18 m between trees once every three rounds."}
+    ],
+    "recommended_xp": 200,
+    "initiative_bonus": 2
+  }
+}

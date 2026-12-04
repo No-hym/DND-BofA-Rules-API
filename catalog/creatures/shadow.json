@@ -1,0 +1,36 @@
+{
+  "id": "bofa:creature:shadow",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Тень", "en": "Shadow"},
+  "description": {
+    "ru": "Живая тьма, оторванная от прежнего владельца, что гасит свет и тепло одним прикосновением.",
+    "en": "Living darkness torn from its former owner, quenching light and warmth with a touch."
+  },
+  "references": [],
+  "data": {
+    "type": "undead",
+    "size": "medium",
+    "threat": 1,
+    "model": "simple",
+    "max_hp": 16,
+    "ac": {"base": 12},
+    "attributes": {"strength": 6, "dexterity": 14, "constitution": 13, "intelligence": 6, "wisdom": 10, "charisma": 8},
+    "speed": 12,
+    "skills": [{"type": "skill", "id": "stealth"}],
+    "senses": [{"id": "darkvision", "range": 18}],
+    "resistances": {"damage_types": ["acid", "cold", "fire", "lightning", "thunder", "bludgeoning", "piercing", "slashing"]},
+    "immunities": {"damage_types": ["necrotic", "poison"], "conditions": ["charmed", "exhausted", "frightened", "grappled", "paralyzed", "petrified", "poisoned", "prone", "restrained", "unconscious"]},
+    "languages": [],
+    "actions": [
+      {"name": {"ru": "Иссушающее касание", "en": "Draining Touch"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "dexterity"}, "damage": [{"id": "necrotic", "dice_count": 2, "dice_size": 6, "damage_type": "necrotic", "scaling_attribute": "dexterity"}]}
+    ],
+    "unique_abilities": [
+      {"ru": "Слияние с тьмой: в тусклом свете или темноте тень может скрываться бонусным действием.", "en": "Shadow stealth: in dim light or darkness the shadow can hide as a bonus action."},
+      {"ru": "Слабость к свету: при ярком свете тень атакует с помехой.", "en": "Light weakness: in bright light the shadow has disadvantage on attacks."},
+      {"ru": "Бестелесность: тень может двигаться сквозь существ и узкие щели.", "en": "Incorporeal: the shadow can move through creatures and narrow gaps."}
+    ],
+    "recommended_xp": 100,
+    "initiative_bonus": 2
+  }
+}

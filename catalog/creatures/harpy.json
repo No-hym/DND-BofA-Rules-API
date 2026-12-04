@@ -1,0 +1,32 @@
+{
+  "id": "bofa:creature:harpy",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Гарпия", "en": "Harpy"},
+  "description": {
+    "ru": "Полуженщина-полуптица с чарующим голосом, которая заманивает путников в трясину и обрывы.",
+    "en": "A bird-woman with a beguiling voice who lures travellers into bogs and off cliffs."
+  },
+  "references": [],
+  "data": {
+    "type": "monstrosity",
+    "size": "medium",
+    "threat": 1,
+    "model": "simple",
+    "max_hp": 20,
+    "ac": {"base": 11},
+    "attributes": {"strength": 12, "dexterity": 13, "constitution": 12, "intelligence": 7, "wisdom": 10, "charisma": 13},
+    "speed": 6,
+    "languages": ["Common"],
+    "actions": [
+      {"name": {"ru": "Когти", "en": "Claws"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "slash", "dice_count": 2, "dice_size": 4, "damage_type": "slashing", "scaling_attribute": "strength"}]},
+      {"name": {"ru": "Манящая песнь", "en": "Luring Song"}, "type": "action", "cost": 1, "target": {"kind": "area", "area": {"shape": "sphere", "size": 18}}, "saving_throw": {"attribute": "wisdom", "on_success": {"apply_effects": false}, "on_failure": {"apply_effects": true, "condition_ids": ["charmed"]}}}
+    ],
+    "unique_abilities": [
+      {"ru": "Полёт: гарпия летает со скоростью 12 м.", "en": "Flight: the harpy flies at a speed of 12 m."},
+      {"ru": "Песнь длится, пока гарпия концентрируется; очарованная цель приближается к ней по кратчайшему пути.", "en": "The song lasts while the harpy concentrates; a charmed target moves toward her by the shortest route."}
+    ],
+    "recommended_xp": 100,
+    "initiative_bonus": 1
+  }
+}

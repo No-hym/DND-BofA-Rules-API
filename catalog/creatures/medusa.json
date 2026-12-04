@@ -1,0 +1,35 @@
+{
+  "id": "bofa:creature:medusa",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Медуза", "en": "Medusa"},
+  "description": {
+    "ru": "Проклятая женщина со змеями вместо волос, чей взгляд обращает живых в камень.",
+    "en": "A cursed woman with serpents for hair whose gaze turns the living to stone."
+  },
+  "references": [],
+  "data": {
+    "type": "monstrosity",
+    "size": "medium",
+    "threat": 4,
+    "model": "simple",
+    "max_hp": 50,
+    "ac": {"base": 13},
+    "attributes": {"strength": 10, "dexterity": 15, "constitution": 16, "intelligence": 12, "wisdom": 13, "charisma": 15},
+    "speed": 9,
+    "skills": [{"type": "skill", "id": "deception"}, {"type": "skill", "id": "perception"}, {"type": "skill", "id": "stealth"}],
+    "senses": [{"id": "darkvision", "range": 18}],
+    "languages": ["Common"],
+    "actions": [
+      {"name": {"ru": "Змеиные волосы", "en": "Snake Hair"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "dexterity"}, "damage": [{"id": "slash", "dice_count": 2, "dice_size": 6, "damage_type": "slashing", "scaling_attribute": "dexterity"}, {"id": "venom", "dice_count": 1, "dice_size": 6, "damage_type": "poison"}]},
+      {"name": {"ru": "Окаменяющий взгляд", "en": "Petrifying Gaze"}, "type": "action", "cost": 1, "target": {"kind": "area", "area": {"shape": "cone", "size": 9}, "requires_sight": true}, "saving_throw": {"attribute": "constitution", "on_success": {"apply_effects": false}, "on_failure": {"apply_effects": true, "condition_ids": ["petrified"]}}},
+      {"name": {"ru": "Длинный лук", "en": "Longbow"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 36}, "attack": {"attribute": "dexterity"}, "damage": [{"id": "pierce", "dice_count": 1, "dice_size": 8, "damage_type": "piercing", "scaling_attribute": "dexterity"}]}
+    ],
+    "unique_abilities": [
+      {"ru": "Волосы-змеи: змеи на голове медузы независимы и могут жалить даже в свой ход.", "en": "Snake hair: the serpents on the medusa's head act independently and can bite even on her turn."},
+      {"ru": "Отражённый взгляд: при взгляде в зеркало медуза сама рискует окаменеть.", "en": "Reflected gaze: a medusa who meets her own eyes in a mirror risks petrifying herself."}
+    ],
+    "recommended_xp": 250,
+    "initiative_bonus": 2
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "bofa:creature:gnoll",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Гнолл", "en": "Gnoll"},
+  "description": {
+    "ru": "Гиена-гуманоид с ненасытным голодом, которая смеётся над ранеными и добивает упавших.",
+    "en": "A hyena-headed humanoid with an insatiable hunger that laughs at the wounded and finishes the fallen."
+  },
+  "references": [],
+  "data": {
+    "type": "humanoid",
+    "size": "medium",
+    "threat": 1,
+    "model": "simple",
+    "max_hp": 20,
+    "ac": {"base": 12},
+    "attributes": {"strength": 14, "dexterity": 12, "constitution": 13, "intelligence": 6, "wisdom": 10, "charisma": 7},
+    "speed": 12,
+    "senses": [{"id": "darkvision", "range": 18}],
+    "languages": ["Gnoll"],
+    "actions": [
+      {"name": {"ru": "Укус", "en": "Bite"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "pierce", "dice_count": 1, "dice_size": 6, "damage_type": "piercing", "scaling_attribute": "strength"}]},
+      {"name": {"ru": "Копьё", "en": "Spear"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "pierce", "dice_count": 1, "dice_size": 8, "damage_type": "piercing", "scaling_attribute": "strength"}]}
+    ],
+    "unique_abilities": [
+      {"ru": "Кровожадность: когда гнолл своим действием убивает существо, он может бонусным действием переместиться на половину скорости и совершить укус.", "en": "Rampage: when the gnoll kills a creature with an action, it can use a bonus action to move up to half its speed and make a bite attack."}
+    ],
+    "recommended_xp": 100,
+    "variants": [
+      {
+        "slug": "pack-lord",
+        "name": {"ru": "Вожак стаи гноллов", "en": "Gnoll Pack Lord"},
+        "description": {
+          "ru": "Крупный и хитрый гнолл, ведущий стаю на богатую добычу.",
+          "en": "A large, cunning gnoll that leads the pack toward rich prey."
+        },
+        "threat": 2,
+        "max_hp": 30,
+        "ac": {"base": 13},
+        "attributes": {"strength": 16, "charisma": 9},
+        "actions": [
+          {"name": {"ru": "Цеп", "en": "Flail"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "bash", "dice_count": 2, "dice_size": 6, "damage_type": "bludgeoning", "scaling_attribute": "strength"}]}
+        ],
+        "recommended_xp": 150
+      }
+    ],
+    "initiative_bonus": 1
+  }
+}

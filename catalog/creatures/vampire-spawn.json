@@ -1,0 +1,39 @@
+{
+  "id": "bofa:creature:vampire-spawn",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Порождение вампира", "en": "Vampire Spawn"},
+  "description": {
+    "ru": "Недавно обращённый слуга вампира, полный голода и чужой воли, но уже почти неуязвимый.",
+    "en": "A freshly turned vampire servant full of hunger and another's will, yet already nearly unkillable."
+  },
+  "references": [],
+  "data": {
+    "type": "undead",
+    "size": "medium",
+    "threat": 4,
+    "model": "full",
+    "max_hp": 50,
+    "ac": {"base": 14},
+    "attributes": {"strength": 16, "dexterity": 16, "constitution": 16, "intelligence": 11, "wisdom": 10, "charisma": 12},
+    "speed": 9,
+    "skills": [{"type": "skill", "id": "perception"}, {"type": "skill", "id": "stealth"}],
+    "senses": [{"id": "darkvision", "range": 18}],
+    "resistances": {"damage_types": ["necrotic", "bludgeoning", "piercing", "slashing"]},
+    "languages": ["Common"],
+    "actions": [
+      {"name": {"ru": "Когти", "en": "Claws"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "slash", "dice_count": 2, "dice_size": 8, "damage_type": "slashing", "scaling_attribute": "strength"}]},
+      {"name": {"ru": "Укус", "en": "Bite"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "dexterity"}, "damage": [{"id": "pierce", "dice_count": 2, "dice_size": 6, "damage_type": "piercing", "scaling_attribute": "dexterity"}, {"id": "necrotic", "dice_count": 1, "dice_size": 6, "damage_type": "necrotic"}]}
+    ],
+    "passive_effects": [
+      {"trigger": {"event": "on_turn_start"}, "operations": [{"type": "heal", "healing": {"dice_count": 0, "dice_size": 1, "flat_bonus": 10}}]}
+    ],
+    "unique_abilities": [
+      {"ru": "Вампирская регенерация: если у порождения есть хотя бы 1 HP и оно не получало урона излучением или святой водой с прошлого хода, в начале своего хода оно восстанавливает 10 HP.", "en": "Vampiric regeneration: if the spawn has at least 1 HP and took no radiant damage or holy water since its last turn, it regains 10 HP at the start of its turn."},
+      {"ru": "Солнечная чувствительность: при ярком свете порождение атакует с помехой.", "en": "Sunlight sensitivity: in bright light the spawn has disadvantage on attacks."},
+      {"ru": "Смертельная слабость: кол в сердце обездвиженного порождения уничтожает его мгновенно.", "en": "Fatal weakness: a stake through the heart of a restrained spawn destroys it instantly."}
+    ],
+    "recommended_xp": 250,
+    "initiative_bonus": 3
+  }
+}
