@@ -1,0 +1,33 @@
+{
+  "id": "bofa:creature:otyugh",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Отьюг", "en": "Otyugh"},
+  "description": {
+    "ru": "Трёхногая тварь из сточных ям, что приманивает добычу зловонием и хватает щупальцами.",
+    "en": "A three-legged horror of sewage pits that lures prey with its stench and seizes it with tentacles."
+  },
+  "references": [],
+  "data": {
+    "type": "aberration",
+    "size": "large",
+    "threat": 3,
+    "model": "simple",
+    "max_hp": 40,
+    "ac": {"base": 12},
+    "attributes": {"strength": 16, "dexterity": 11, "constitution": 19, "intelligence": 6, "wisdom": 13, "charisma": 6},
+    "speed": 6,
+    "senses": [{"id": "darkvision", "range": 36}],
+    "languages": ["Otyugh"],
+    "actions": [
+      {"name": {"ru": "Щупальце", "en": "Tentacle"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 3}, "attack": {"attribute": "strength"}, "damage": [{"id": "bash", "dice_count": 2, "dice_size": 8, "damage_type": "bludgeoning", "scaling_attribute": "strength"}], "condition_ids": ["poisoned"]},
+      {"name": {"ru": "Укус", "en": "Bite"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "pierce", "dice_count": 2, "dice_size": 6, "damage_type": "piercing", "scaling_attribute": "strength"}]}
+    ],
+    "unique_abilities": [
+      {"ru": "Телепатия: отьюг передаёт образы и простые мысли существам в 36 м.", "en": "Telepathy: the otyugh sends images and simple thoughts to creatures within 36 m."},
+      {"ru": "Зловоние: существа, начинающие ход в 3 м от отьюга, должны преуспеть в спасброске CON, иначе получают помеху на атаки.", "en": "Stench: creatures that start their turn within 3 m of the otyugh must succeed on a CON save or have disadvantage on attacks."}
+    ],
+    "recommended_xp": 200,
+    "initiative_bonus": 0
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "bofa:resource:ki",
+  "version": 1,
+  "kind": "resource",
+  "name": {"ru": "Ки", "en": "Ki"},
+  "description": {"ru": "Внутренняя энергия монаха, расходуемая на способности.", "en": "A monk's inner energy, spent on abilities."},
+  "references": [],
+  "data": {
+    "max_formula": "Equal to the character's monk level.",
+    "restore": [{"on": "short_rest", "amount": "max"}]
+  }
+}

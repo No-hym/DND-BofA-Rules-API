@@ -1,0 +1,12 @@
+{
+  "id": "bofa:resource:lay-on-hands",
+  "version": 1,
+  "kind": "resource",
+  "name": {"ru": "Возложение рук", "en": "Lay on Hands"},
+  "description": {"ru": "Запас целительного касания паладина.", "en": "A paladin's pool of healing touch."},
+  "references": [],
+  "data": {
+    "max_formula": "Equal to 5 × paladin level.",
+    "restore": [{"on": "long_rest", "amount": "max"}]
+  }
+}

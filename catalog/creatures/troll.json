@@ -1,0 +1,100 @@
+{
+  "id": "bofa:creature:troll",
+  "version": 2,
+  "kind": "creature",
+  "name": {
+    "ru": "Тролль",
+    "en": "Troll"
+  },
+  "description": {
+    "ru": "Регенерирующий великан с когтями.",
+    "en": "A regenerating giant with claws."
+  },
+  "references": [],
+  "data": {
+    "type": "giant",
+    "size": "large",
+    "threat": 3,
+    "model": "simple",
+    "max_hp": 84,
+    "ac": {
+      "base": 15
+    },
+    "attributes": {
+      "strength": 18,
+      "dexterity": 13,
+      "constitution": 20,
+      "intelligence": 7,
+      "wisdom": 9,
+      "charisma": 7
+    },
+    "speed": 9,
+    "senses": [
+      {
+        "id": "darkvision",
+        "range": 18
+      }
+    ],
+    "languages": [
+      "Giant"
+    ],
+    "actions": [
+      {
+        "name": {
+          "ru": "Укус",
+          "en": "Bite"
+        },
+        "type": "action",
+        "cost": 1,
+        "target": {
+          "kind": "creature",
+          "range": 1.5
+        },
+        "attack": {
+          "attribute": "strength"
+        },
+        "damage": [
+          {
+            "id": "pierce",
+            "dice_count": 1,
+            "dice_size": 6,
+            "damage_type": "piercing",
+            "scaling_attribute": "strength"
+          }
+        ]
+      },
+      {
+        "name": {
+          "ru": "Когти",
+          "en": "Claws"
+        },
+        "type": "action",
+        "cost": 1,
+        "target": {
+          "kind": "creature",
+          "range": 1.5
+        },
+        "attack": {
+          "attribute": "strength"
+        },
+        "damage": [
+          {
+            "id": "slash",
+            "dice_count": 2,
+            "dice_size": 6,
+            "damage_type": "slashing",
+            "scaling_attribute": "strength"
+          }
+        ]
+      }
+    ],
+    "unique_abilities": [
+      {
+        "ru": "Регенерация: тролль восстанавливает здоровье в начале хода, если не получил урон огнём или кислотой.",
+        "en": "Regeneration: the troll regains hit points at the start of its turn unless it took fire or acid damage."
+      }
+    ],
+    "recommended_xp": 200,
+    "initiative_bonus": 0
+  }
+}

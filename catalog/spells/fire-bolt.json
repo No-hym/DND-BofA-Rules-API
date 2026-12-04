@@ -1,0 +1,49 @@
+{
+  "id": "bofa:spell:fire-bolt",
+  "version": 3,
+  "kind": "spell",
+  "name": {
+    "ru": "Огненный снаряд",
+    "en": "Fire Bolt"
+  },
+  "description": {
+    "ru": "Вы бросаете сгусток огня в цель.",
+    "en": "You hurl a mote of fire at a target."
+  },
+  "references": [],
+  "data": {
+    "level": 0,
+    "school": "evocation",
+    "type": "damage",
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:sorcerer",
+      "bofa:class:artificer"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "creature",
+        "range": 36
+      },
+      "attack": {},
+      "damage": [
+        {
+          "id": "fire",
+          "dice_count": 1,
+          "dice_size": 10,
+          "damage_type": "fire"
+        }
+      ]
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "short_description": {
+      "ru": "При попадании наносит 1d10 урона огнём. Урон увеличивается на 1d10 урона огнём на 5, 11 и 17 уровнях.",
+      "en": "On a hit, deals 1d10 fire damage. Damage increases by 1d10 fire damage at 5th, 11th, and 17th level."
+    }
+  }
+}

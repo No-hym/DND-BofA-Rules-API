@@ -1,0 +1,26 @@
+{
+  "id": "bofa:creature:wraith",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Призрак", "en": "Wraith"},
+  "description": {"ru": "Бестелесный дух, вытягивающий жизнь.", "en": "An incorporeal spirit that drains life."},
+  "references": [],
+  "data": {
+    "type": "undead",
+    "size": "medium",
+    "threat": 3,
+    "model": "simple",
+    "max_hp": 67,
+    "ac": {"base": 13},
+    "attributes": {"strength": 6, "dexterity": 16, "constitution": 16, "intelligence": 12, "wisdom": 14, "charisma": 15},
+    "speed": 0,
+    "senses": [{"id": "darkvision", "range": 18}],
+    "resistances": {"damage_types": ["acid", "cold", "fire", "lightning", "thunder", "bludgeoning", "piercing", "slashing"]},
+    "immunities": {"damage_types": ["necrotic", "poison"], "conditions": ["charmed", "grappled", "paralyzed", "petrified", "poisoned", "prone", "restrained"]},
+    "languages": ["Common"],
+    "actions": [
+      {"name": {"ru": "Вытягивание жизни", "en": "Life Drain"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "dexterity"}, "damage": [{"id": "necrotic", "dice_count": 4, "dice_size": 8, "damage_type": "necrotic", "scaling_attribute": "dexterity"}]}
+    ],
+    "recommended_xp": 200
+  }
+}

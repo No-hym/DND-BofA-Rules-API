@@ -1,0 +1,27 @@
+{
+  "id": "bofa:creature:giant-spider",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Гигантский паук", "en": "Giant Spider"},
+  "description": {"ru": "Крупный ядовитый паук.", "en": "A large venomous spider."},
+  "references": [],
+  "data": {
+    "type": "beast",
+    "size": "large",
+    "threat": 1,
+    "model": "simple",
+    "max_hp": 26,
+    "ac": {"base": 14},
+    "attributes": {"strength": 14, "dexterity": 16, "constitution": 12, "intelligence": 2, "wisdom": 11, "charisma": 4},
+    "speed": 9,
+    "senses": [{"id": "darkvision", "range": 18}],
+    "languages": [],
+    "actions": [
+      {"name": {"ru": "Укус", "en": "Bite"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [
+        {"id": "pierce", "dice_count": 1, "dice_size": 8, "damage_type": "piercing", "scaling_attribute": "strength"},
+        {"id": "poison", "dice_count": 2, "dice_size": 8, "damage_type": "poison"}
+      ]}
+    ],
+    "recommended_xp": 100
+  }
+}

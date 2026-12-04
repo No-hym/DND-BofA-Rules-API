@@ -1,0 +1,32 @@
+{
+  "id": "bofa:creature:brown-bear",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Бурый медведь", "en": "Brown Bear"},
+  "description": {
+    "ru": "Тяжёлый лесной хищник, который поднимается на дыбы и сокрушает добычу когтями.",
+    "en": "A heavy forest predator that rears up and crushes its prey with claws."
+  },
+  "references": [],
+  "data": {
+    "type": "beast",
+    "size": "large",
+    "threat": 1,
+    "model": "simple",
+    "max_hp": 34,
+    "ac": {"base": 11},
+    "attributes": {"strength": 17, "dexterity": 10, "constitution": 15, "intelligence": 2, "wisdom": 12, "charisma": 7},
+    "speed": 12,
+    "skills": [{"type": "skill", "id": "perception"}],
+    "languages": [],
+    "actions": [
+      {"name": {"ru": "Укус", "en": "Bite"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "pierce", "dice_count": 1, "dice_size": 8, "damage_type": "piercing", "scaling_attribute": "strength"}]},
+      {"name": {"ru": "Когти", "en": "Claws"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "slash", "dice_count": 2, "dice_size": 4, "damage_type": "slashing", "scaling_attribute": "strength"}]}
+    ],
+    "unique_abilities": [
+      {"ru": "Медвежья хватка: при попадании когтями медведь может попытаться схватить цель вместо нанесения урона.", "en": "Bear hug: on a claw hit the bear may attempt to grapple the target instead of dealing damage."}
+    ],
+    "recommended_xp": 100,
+    "initiative_bonus": 0
+  }
+}

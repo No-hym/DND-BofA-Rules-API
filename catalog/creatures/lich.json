@@ -1,0 +1,34 @@
+{
+  "id": "bofa:creature:lich",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Лич", "en": "Lich"},
+  "description": {"ru": "Могущественный неживой маг, повелевающий смертью.", "en": "A mighty undead mage who commands death."},
+  "references": [],
+  "data": {
+    "type": "undead",
+    "size": "medium",
+    "threat": 12,
+    "model": "simple",
+    "max_hp": 135,
+    "ac": {"base": 17},
+    "attributes": {"strength": 11, "dexterity": 16, "constitution": 16, "intelligence": 20, "wisdom": 14, "charisma": 16},
+    "speed": 9,
+    "senses": [{"id": "darkvision", "range": 18}],
+    "resistances": {"damage_types": ["cold", "lightning", "necrotic"]},
+    "immunities": {"damage_types": ["poison"], "conditions": ["charmed", "frightened", "paralyzed", "poisoned"]},
+    "languages": ["Common", "Abyssal", "Infernal"],
+    "boss": true,
+    "actions": [
+      {"name": {"ru": "Парализующее касание", "en": "Paralyzing Touch"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "intelligence"}, "damage": [{"id": "cold", "dice_count": 3, "dice_size": 6, "damage_type": "cold"}]}
+    ],
+    "recommended_xp": 650,
+    "phases": [
+      {"name": {"ru": "Пелена смерти", "en": "Death Shroud"},
+       "condition": "HP drops below half of its maximum",
+       "actions": [
+         {"name": {"ru": "Холод могилы", "en": "Grave Chill"}, "type": "action", "cost": 1, "target": {"kind": "area", "area": {"shape": "sphere", "size": 6}}, "saving_throw": {"attribute": "constitution", "on_success": {"damage": "half"}, "on_failure": {"damage": "full"}}, "damage": [{"id": "necrotic", "dice_count": 6, "dice_size": 6, "damage_type": "necrotic"}]}
+       ]}
+    ]
+  }
+}

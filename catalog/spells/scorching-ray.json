@@ -1,0 +1,49 @@
+{
+  "id": "bofa:spell:scorching-ray",
+  "version": 3,
+  "kind": "spell",
+  "name": {
+    "ru": "Палящий луч",
+    "en": "Scorching Ray"
+  },
+  "description": {
+    "ru": "Вы создаёте три огненных луча и направляете их в цели.",
+    "en": "You create three rays of fire and hurl them at targets."
+  },
+  "references": [],
+  "data": {
+    "level": 2,
+    "school": "evocation",
+    "type": "damage",
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:sorcerer"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "creature",
+        "range": 36,
+        "projectiles": 3
+      },
+      "attack": {},
+      "damage": [
+        {
+          "id": "fire",
+          "dice_count": 2,
+          "dice_size": 6,
+          "damage_type": "fire"
+        }
+      ]
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "short_description": {
+      "ru": "Три луча, каждый наносит 2d6 урона огнём при попадании.",
+      "en": "Three rays, each dealing 2d6 fire damage on a hit."
+    }
+  }
+}

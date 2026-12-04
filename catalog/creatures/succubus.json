@@ -1,0 +1,36 @@
+{
+  "id": "bofa:creature:succubus",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Суккуб", "en": "Succubus"},
+  "description": {
+    "ru": "Исчадие обольщения, которое выигрывает битву обещаниями, поцелуями и чужими руками.",
+    "en": "A fiend of seduction that wins battles with promises, kisses and other people's hands."
+  },
+  "references": [],
+  "data": {
+    "type": "fiend",
+    "size": "medium",
+    "threat": 3,
+    "model": "simple",
+    "max_hp": 30,
+    "ac": {"base": 13},
+    "attributes": {"strength": 8, "dexterity": 17, "constitution": 13, "intelligence": 14, "wisdom": 12, "charisma": 20},
+    "speed": 9,
+    "skills": [{"type": "skill", "id": "deception"}, {"type": "skill", "id": "insight"}, {"type": "skill", "id": "persuasion"}],
+    "senses": [{"id": "darkvision", "range": 18}],
+    "resistances": {"damage_types": ["cold", "fire", "lightning", "poison"]},
+    "languages": ["Abyssal", "Common", "Infernal"],
+    "actions": [
+      {"name": {"ru": "Когти", "en": "Claws"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "dexterity"}, "damage": [{"id": "slash", "dice_count": 2, "dice_size": 6, "damage_type": "slashing", "scaling_attribute": "dexterity"}]},
+      {"name": {"ru": "Очаровывающий поцелуй", "en": "Charming Kiss"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "saving_throw": {"attribute": "wisdom", "on_success": {"damage": "half"}, "on_failure": {"damage": "full", "condition_ids": ["charmed"]}}, "damage": [{"id": "psychic", "dice_count": 2, "dice_size": 6, "damage_type": "psychic", "scaling_attribute": "charisma"}]}
+    ],
+    "unique_abilities": [
+      {"ru": "Изменение облика: суккуб может принять облик любого гуманоида, сохраняя игровые параметры.", "en": "Shapechange: the succubus can assume the form of any humanoid while keeping her game statistics."},
+      {"ru": "Полёт: суккуб летает со скоростью 18 м.", "en": "Flight: the succubus flies at a speed of 18 m."},
+      {"ru": "Сопротивление магии: суккуб получает преимущество на спасброски от заклинаний и магических эффектов.", "en": "Magic resistance: the succubus has advantage on saves against spells and magical effects."}
+    ],
+    "recommended_xp": 200,
+    "initiative_bonus": 3
+  }
+}

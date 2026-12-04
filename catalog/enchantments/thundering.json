@@ -1,0 +1,14 @@
+{
+  "id": "bofa:enchantment:thundering",
+  "version": 1,
+  "kind": "enchantment",
+  "name": {"ru": "Громовое зачарование", "en": "Thundering"},
+  "description": {"ru": "Оружие добавляет урон звуком.", "en": "The weapon adds thunder damage."},
+  "references": [],
+  "data": {
+    "effects": [
+      {"operations": [{"type": "damage", "damage": [{"id": "thunder", "dice_count": 1, "dice_size": 6, "damage_type": "thunder"}]}]}
+    ],
+    "permanent": true
+  }
+}

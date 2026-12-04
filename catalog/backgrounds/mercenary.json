@@ -1,0 +1,21 @@
+{
+  "id": "bofa:background:mercenary",
+  "version": 1,
+  "kind": "background",
+  "name": {"ru": "Наёмник", "en": "Mercenary"},
+  "description": {"ru": "Вы сражались за золото, а не за знамя, и знаете цену и мечу, и слову.", "en": "You fought for gold rather than a banner, and know the price of both blade and word."},
+  "references": [],
+  "data": {
+    "group": "military",
+    "attribute_bonuses": {"constitution": 1},
+    "proficiencies": [
+      {"type": "skill", "id": "athletics"},
+      {"type": "skill", "id": "intimidation"}
+    ],
+    "starting_currency": {"amounts": {"gold": 15}},
+    "features": [
+      {"name": {"ru": "Ветеран наёмной роты", "en": "Mercenary Veteran"},
+       "description": {"ru": "Вы знаете, как найти работу меча и не попасть в засаду нанимателя.", "en": "You know how to find sword-work and avoid a client's double-cross."}}
+    ]
+  }
+}

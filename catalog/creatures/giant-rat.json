@@ -1,0 +1,24 @@
+{
+  "id": "bofa:creature:giant-rat",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Гигантская крыса", "en": "Giant Rat"},
+  "description": {"ru": "Крупная агрессивная крыса.", "en": "A large, aggressive rat."},
+  "references": [],
+  "data": {
+    "type": "beast",
+    "size": "tiny",
+    "threat": 0,
+    "model": "simple",
+    "max_hp": 7,
+    "ac": {"base": 12},
+    "attributes": {"strength": 7, "dexterity": 15, "constitution": 11, "intelligence": 2, "wisdom": 10, "charisma": 4},
+    "speed": 9,
+    "senses": [{"id": "darkvision", "range": 18}],
+    "languages": [],
+    "actions": [
+      {"name": {"ru": "Укус", "en": "Bite"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "dexterity"}, "damage": [{"id": "pierce", "dice_count": 1, "dice_size": 4, "damage_type": "piercing", "scaling_attribute": "dexterity"}]}
+    ],
+    "recommended_xp": 50
+  }
+}

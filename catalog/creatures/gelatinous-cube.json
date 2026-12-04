@@ -1,0 +1,62 @@
+{
+  "id": "bofa:creature:gelatinous-cube",
+  "version": 2,
+  "kind": "creature",
+  "name": {
+    "ru": "Желатиновый куб",
+    "en": "Gelatinous Cube"
+  },
+  "description": {
+    "ru": "Прозрачный куб кислотной слизи.",
+    "en": "A transparent cube of acidic slime."
+  },
+  "references": [],
+  "data": {
+    "type": "ooze",
+    "size": "large",
+    "threat": 1,
+    "model": "simple",
+    "max_hp": 84,
+    "ac": {
+      "base": 6
+    },
+    "attributes": {
+      "strength": 14,
+      "dexterity": 3,
+      "constitution": 20,
+      "intelligence": 1,
+      "wisdom": 6,
+      "charisma": 1
+    },
+    "speed": 5,
+    "languages": [],
+    "actions": [
+      {
+        "name": {
+          "ru": "Псевдоподия",
+          "en": "Pseudopod"
+        },
+        "type": "action",
+        "cost": 1,
+        "target": {
+          "kind": "creature",
+          "range": 1.5
+        },
+        "attack": {
+          "attribute": "strength"
+        },
+        "damage": [
+          {
+            "id": "acid",
+            "dice_count": 3,
+            "dice_size": 6,
+            "damage_type": "acid",
+            "scaling_attribute": "strength"
+          }
+        ]
+      }
+    ],
+    "recommended_xp": 100,
+    "initiative_bonus": -2
+  }
+}

@@ -1,0 +1,640 @@
+{
+  "id": "bofa:class:monk",
+  "version": 3,
+  "kind": "class",
+  "name": {
+    "ru": "Монах",
+    "en": "Monk"
+  },
+  "description": {
+    "ru": "Мастер боевых искусств, монах использует внутреннюю энергию ки для стремительных атак и мистической защиты.",
+    "en": "A master of martial arts, the monk channels inner ki for swift strikes and mystical defence."
+  },
+  "references": [],
+  "data": {
+    "category": "martial",
+    "recommended_attributes": [
+      "dexterity",
+      "wisdom"
+    ],
+    "hp_start": 8,
+    "hp_per_level": 5,
+    "hp_minimum": 8,
+    "ac": {
+      "base": 10,
+      "scaling_attributes": [
+        "dexterity",
+        "wisdom"
+      ]
+    },
+    "initiative_attribute": "dexterity",
+    "proficiencies": [
+      {
+        "type": "weapon",
+        "category": "blades",
+        "grip": "one_handed"
+      },
+      {
+        "type": "weapon",
+        "category": "blades",
+        "grip": "two_handed"
+      },
+      {
+        "type": "weapon",
+        "category": "bludgeons",
+        "grip": "one_handed"
+      },
+      {
+        "type": "weapon",
+        "category": "bludgeons",
+        "grip": "two_handed"
+      },
+      {
+        "type": "weapon",
+        "category": "polearms",
+        "grip": "one_handed"
+      },
+      {
+        "type": "weapon",
+        "category": "polearms",
+        "grip": "two_handed"
+      },
+      {
+        "type": "weapon",
+        "category": "ranged",
+        "grip": "two_handed"
+      }
+    ],
+    "saving_throws": [
+      {
+        "type": "saving_throw",
+        "attribute": "strength"
+      },
+      {
+        "type": "saving_throw",
+        "attribute": "dexterity"
+      }
+    ],
+    "starting_currency": {
+      "amounts": {
+        "gold": 20
+      }
+    },
+    "features": [
+      {
+        "name": {
+          "ru": "Владение навыками",
+          "en": "Skill Proficiencies"
+        },
+        "description": {
+          "ru": "Выберите два навыка из: Акробатика, Атлетика, История, Проницательность, Религия, Скрытность.",
+          "en": "Choose two skills from Acrobatics, Athletics, History, Insight, Religion, Stealth."
+        }
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "features": [
+          {
+            "name": {
+              "ru": "Боевые искусства",
+              "en": "Martial Arts"
+            },
+            "description": {
+              "ru": "Ваши атаки без оружия наносят 1d4 дробящего урона и используют Ловкость; вы можете совершить дополнительную атаку без оружия дополнительным действием.",
+              "en": "Your unarmed strikes deal 1d4 bludgeoning damage and use Dexterity; you can make an extra unarmed strike as a bonus action."
+            }
+          },
+          {
+            "name": {
+              "ru": "Защита без доспеха",
+              "en": "Unarmored Defense"
+            },
+            "description": {
+              "ru": "Без доспеха ваш КД равен 10 + модификатор Ловкости + модификатор Мудрости.",
+              "en": "While unarmoured, your AC equals 10 + your Dexterity modifier + your Wisdom modifier."
+            }
+          }
+        ]
+      },
+      {
+        "level": 2,
+        "features": [
+          {
+            "name": {
+              "ru": "Ки",
+              "en": "Ki"
+            },
+            "description": {
+              "ru": "Вы получаете очки ки, равные вашему уровню монаха; они восстанавливаются после короткого отдыха и тратятся на способности.",
+              "en": "You gain ki points equal to your monk level; they recharge on a short rest and fuel your abilities."
+            }
+          },
+          {
+            "name": {
+              "ru": "Безоружное передвижение",
+              "en": "Unarmored Movement"
+            },
+            "description": {
+              "ru": "Ваша скорость увеличивается на 3 метра без доспеха и щита.",
+              "en": "Your speed increases by 3 metres while not wearing armour or a shield."
+            }
+          }
+        ]
+      },
+      {
+        "level": 3,
+        "features": [
+          {
+            "name": {
+              "ru": "Монашеская традиция",
+              "en": "Monastic Tradition"
+            },
+            "description": {
+              "ru": "Выберите подкласс (традицию).",
+              "en": "Choose a subclass (tradition)."
+            }
+          },
+          {
+            "name": {
+              "ru": "Отражение снарядов",
+              "en": "Deflect Missiles"
+            },
+            "description": {
+              "ru": "Реакцией вы уменьшаете урон от дальнобойной атаки на 1d10 + ваш уровень монаха.",
+              "en": "As a reaction you reduce ranged weapon damage by 1d10 + your monk level."
+            }
+          }
+        ]
+      },
+      {
+        "level": 4,
+        "features": [
+          {
+            "name": {
+              "ru": "Увеличение характеристик",
+              "en": "Ability Score Increase"
+            },
+            "description": {
+              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
+              "en": "+2 to one ability score or +1 to two (or a feat)."
+            }
+          },
+          {
+            "name": {
+              "ru": "Медленное падение",
+              "en": "Slow Fall"
+            },
+            "description": {
+              "ru": "Реакцией вы уменьшаете урон от падения.",
+              "en": "As a reaction you reduce falling damage."
+            }
+          }
+        ]
+      },
+      {
+        "level": 5,
+        "features": [
+          {
+            "name": {
+              "ru": "Дополнительная атака",
+              "en": "Extra Attack"
+            },
+            "description": {
+              "ru": "Вы совершаете две атаки вместо одной при действии Атака.",
+              "en": "You make two attacks instead of one when you take the Attack action."
+            }
+          },
+          {
+            "name": {
+              "ru": "Ошеломляющий удар",
+              "en": "Stunning Strike"
+            },
+            "description": {
+              "ru": "При попадании вы можете потратить 1 ки, чтобы цель совершила спасбросок Телосложения или стала ошеломлённой.",
+              "en": "On a hit you can spend 1 ki to force the target to make a Constitution save or be stunned."
+            }
+          }
+        ]
+      },
+      {
+        "level": 6,
+        "features": [
+          {
+            "name": {
+              "ru": "Удары, усиленные ки",
+              "en": "Ki-Empowered Strikes"
+            },
+            "description": {
+              "ru": "Ваши атаки без оружия считаются магическими для преодоления сопротивления.",
+              "en": "Your unarmed strikes count as magical for overcoming resistance."
+            }
+          }
+        ]
+      },
+      {
+        "level": 7,
+        "features": [
+          {
+            "name": {
+              "ru": "Уклонение",
+              "en": "Evasion"
+            },
+            "description": {
+              "ru": "При спасбросках Ловкости вы получаете полный эффект на успехе и половину на провале.",
+              "en": "On Dexterity saves you take full effect on success and half on failure."
+            }
+          },
+          {
+            "name": {
+              "ru": "Безмятежность ума",
+              "en": "Stillness of Mind"
+            },
+            "description": {
+              "ru": "Действием вы прекращаете на себе эффекты очарования или испуга.",
+              "en": "As an action you end one effect causing you to be charmed or frightened."
+            }
+          }
+        ]
+      },
+      {
+        "level": 8,
+        "features": [
+          {
+            "name": {
+              "ru": "Увеличение характеристик",
+              "en": "Ability Score Increase"
+            },
+            "description": {
+              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
+              "en": "+2 to one ability score or +1 to two (or a feat)."
+            }
+          }
+        ]
+      },
+      {
+        "level": 9,
+        "features": [
+          {
+            "name": {
+              "ru": "Улучшенное безоружное передвижение",
+              "en": "Improved Unarmored Movement"
+            },
+            "description": {
+              "ru": "Вы можете передвигаться по вертикальным поверхностям и по воде, не падая.",
+              "en": "You can move along vertical surfaces and across liquids without falling."
+            }
+          }
+        ]
+      },
+      {
+        "level": 10,
+        "features": [
+          {
+            "name": {
+              "ru": "Чистота тела",
+              "en": "Purity of Body"
+            },
+            "description": {
+              "ru": "Вы имеете иммунитет к болезням и яду.",
+              "en": "You are immune to disease and poison."
+            }
+          }
+        ]
+      },
+      {
+        "level": 11,
+        "features": [
+          {
+            "name": {
+              "ru": "Особенность традиции",
+              "en": "Tradition Feature"
+            },
+            "description": {
+              "ru": "Вы получаете способность вашей традиции.",
+              "en": "You gain a feature of your tradition."
+            }
+          }
+        ]
+      },
+      {
+        "level": 12,
+        "features": [
+          {
+            "name": {
+              "ru": "Увеличение характеристик",
+              "en": "Ability Score Increase"
+            },
+            "description": {
+              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
+              "en": "+2 to one ability score or +1 to two (or a feat)."
+            }
+          }
+        ]
+      },
+      {
+        "level": 13,
+        "features": [
+          {
+            "name": {
+              "ru": "Язык солнца и луны",
+              "en": "Tongue of Sun and Moon"
+            },
+            "description": {
+              "ru": "Вы понимаете все разговорные языки.",
+              "en": "You understand all spoken languages."
+            }
+          }
+        ]
+      },
+      {
+        "level": 14,
+        "features": [
+          {
+            "name": {
+              "ru": "Алмазная душа",
+              "en": "Diamond Soul"
+            },
+            "description": {
+              "ru": "Вы имеете владение всеми спасбросками и можете перебросить проваленный спасбросок за 1 ки.",
+              "en": "You have proficiency in all saving throws and can reroll a failed save for 1 ki."
+            }
+          }
+        ]
+      },
+      {
+        "level": 15,
+        "features": [
+          {
+            "name": {
+              "ru": "Безвременное тело",
+              "en": "Timeless Body"
+            },
+            "description": {
+              "ru": "Вы не стареете и не нуждаетесь в пище и воде.",
+              "en": "You suffer no frailty of old age and need no food or water."
+            }
+          }
+        ]
+      },
+      {
+        "level": 16,
+        "features": [
+          {
+            "name": {
+              "ru": "Увеличение характеристик",
+              "en": "Ability Score Increase"
+            },
+            "description": {
+              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
+              "en": "+2 to one ability score or +1 to two (or a feat)."
+            }
+          }
+        ]
+      },
+      {
+        "level": 17,
+        "features": [
+          {
+            "name": {
+              "ru": "Особенность традиции",
+              "en": "Tradition Feature"
+            },
+            "description": {
+              "ru": "Вы получаете способность вашей традиции.",
+              "en": "You gain a feature of your tradition."
+            }
+          }
+        ]
+      },
+      {
+        "level": 18,
+        "features": [
+          {
+            "name": {
+              "ru": "Пустое тело",
+              "en": "Empty Body"
+            },
+            "description": {
+              "ru": "Действием и за 4 ки вы становитесь невидимым на 1 минуту.",
+              "en": "As an action and for 4 ki you become invisible for 1 minute."
+            }
+          }
+        ]
+      },
+      {
+        "level": 19,
+        "features": [
+          {
+            "name": {
+              "ru": "Увеличение характеристик",
+              "en": "Ability Score Increase"
+            },
+            "description": {
+              "ru": "+2 к одной характеристике или +1 к двум (или черта).",
+              "en": "+2 to one ability score or +1 to two (or a feat)."
+            }
+          }
+        ]
+      },
+      {
+        "level": 20,
+        "features": [
+          {
+            "name": {
+              "ru": "Совершенное Я",
+              "en": "Perfect Self"
+            },
+            "description": {
+              "ru": "В начале боя, если у вас 0 ки, вы восстанавливаете 4 очка ки.",
+              "en": "At the start of combat, if you have 0 ki, you regain 4 ki points."
+            }
+          }
+        ]
+      }
+    ],
+    "subclasses": [
+      {
+        "slug": "open-hand",
+        "name": {
+          "ru": "Путь открытой ладони",
+          "en": "Way of the Open Hand"
+        },
+        "description": {
+          "ru": "Классическое боевое искусство.",
+          "en": "The classic martial art."
+        },
+        "level": 3,
+        "features": [
+          {
+            "name": {
+              "ru": "Техника открытой ладони",
+              "en": "Open Hand Technique"
+            },
+            "description": {
+              "ru": "Ваши удары могут сбивать с ног, толкать или лишать реакции.",
+              "en": "Your strikes can knock prone, push, or deny reactions."
+            }
+          }
+        ],
+        "levels": [
+          {
+            "level": 6,
+            "features": [
+              {
+                "name": {
+                  "ru": "Целостность тела",
+                  "en": "Wholeness of Body"
+                },
+                "description": {
+                  "ru": "Действием вы восстанавливаете здоровье за ки.",
+                  "en": "As an action you heal yourself for ki."
+                }
+              }
+            ]
+          },
+          {
+            "level": 11,
+            "features": [
+              {
+                "name": {
+                  "ru": "Спокойствие",
+                  "en": "Tranquility"
+                },
+                "description": {
+                  "ru": "В конце долгого отдыха вы получаете эффект спокойствия.",
+                  "en": "At the end of a long rest you gain an aura of peace."
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "shadow",
+        "name": {
+          "ru": "Путь тени",
+          "en": "Way of Shadow"
+        },
+        "description": {
+          "ru": "Монах, сливающийся с тьмой.",
+          "en": "A monk who blends with darkness."
+        },
+        "level": 3,
+        "features": [
+          {
+            "name": {
+              "ru": "Искусство тени",
+              "en": "Shadow Arts"
+            },
+            "description": {
+              "ru": "Вы можете творить заклинания тьмы за очки ки.",
+              "en": "You can cast shadow spells for ki points."
+            }
+          }
+        ],
+        "levels": [
+          {
+            "level": 6,
+            "features": [
+              {
+                "name": {
+                  "ru": "Шаг тени",
+                  "en": "Shadow Step"
+                },
+                "description": {
+                  "ru": "Вы телепортируетесь между тенями.",
+                  "en": "You teleport between shadows."
+                }
+              }
+            ]
+          },
+          {
+            "level": 11,
+            "features": [
+              {
+                "name": {
+                  "ru": "Плащ теней",
+                  "en": "Cloak of Shadows"
+                },
+                "description": {
+                  "ru": "В тусклом свете вы становитесь невидимым.",
+                  "en": "In dim light you turn invisible."
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "four-elements",
+        "name": {
+          "ru": "Путь четырёх стихий",
+          "en": "Way of the Four Elements"
+        },
+        "description": {
+          "ru": "Монах, владеющий стихийной магией.",
+          "en": "A monk who wields elemental magic."
+        },
+        "level": 3,
+        "features": [
+          {
+            "name": {
+              "ru": "Стихийные техники",
+              "en": "Elemental Disciplines"
+            },
+            "description": {
+              "ru": "Вы тратите ки на стихийные эффекты.",
+              "en": "You spend ki on elemental effects."
+            }
+          }
+        ],
+        "levels": [
+          {
+            "level": 6,
+            "features": [
+              {
+                "name": {
+                  "ru": "Новая техника",
+                  "en": "New Discipline"
+                },
+                "description": {
+                  "ru": "Вы изучаете ещё одну стихийную технику.",
+                  "en": "You learn another elemental discipline."
+                }
+              }
+            ]
+          },
+          {
+            "level": 11,
+            "features": [
+              {
+                "name": {
+                  "ru": "Новая техника",
+                  "en": "New Discipline"
+                },
+                "description": {
+                  "ru": "Вы изучаете ещё одну стихийную технику.",
+                  "en": "You learn another elemental discipline."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "initiative_bonus": 1,
+    "capacity_bonus": 5,
+    "action_bonuses": {
+      "action": 0,
+      "bonus_action": 0,
+      "reaction": 0
+    },
+    "base_actions": {
+      "action": 1,
+      "bonus_action": 1,
+      "reaction": 1
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "bofa:creature:crocodile",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Крокодил", "en": "Crocodile"},
+  "description": {"ru": "Крупная рептилия, подстерегающая у воды.", "en": "A large reptile that lurks by the water."},
+  "references": [],
+  "data": {
+    "type": "beast",
+    "size": "large",
+    "threat": 1,
+    "model": "simple",
+    "max_hp": 19,
+    "ac": {"base": 12},
+    "attributes": {"strength": 15, "dexterity": 10, "constitution": 13, "intelligence": 2, "wisdom": 10, "charisma": 5},
+    "speed": 6,
+    "languages": [],
+    "actions": [
+      {"name": {"ru": "Укус", "en": "Bite"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "pierce", "dice_count": 1, "dice_size": 10, "damage_type": "piercing", "scaling_attribute": "strength"}]}
+    ],
+    "recommended_xp": 100
+  }
+}

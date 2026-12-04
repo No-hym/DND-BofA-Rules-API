@@ -1,0 +1,29 @@
+{
+  "id": "bofa:creature:hell-hound",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Адский пёс", "en": "Hell Hound"},
+  "description": {"ru": "Пылающий пёс нижних планов.", "en": "A fiery hound of the lower planes."},
+  "references": [],
+  "data": {
+    "type": "fiend",
+    "size": "medium",
+    "threat": 2,
+    "model": "simple",
+    "max_hp": 45,
+    "ac": {"base": 15},
+    "attributes": {"strength": 17, "dexterity": 12, "constitution": 14, "intelligence": 6, "wisdom": 13, "charisma": 6},
+    "speed": 15,
+    "senses": [{"id": "darkvision", "range": 18}],
+    "immunities": {"damage_types": ["fire"]},
+    "languages": ["Infernal"],
+    "actions": [
+      {"name": {"ru": "Укус", "en": "Bite"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [
+        {"id": "pierce", "dice_count": 1, "dice_size": 8, "damage_type": "piercing", "scaling_attribute": "strength"},
+        {"id": "fire", "dice_count": 2, "dice_size": 6, "damage_type": "fire"}
+      ]},
+      {"name": {"ru": "Огненное дыхание", "en": "Fire Breath"}, "type": "action", "cost": 1, "target": {"kind": "area", "area": {"shape": "cone", "size": 5}}, "saving_throw": {"attribute": "dexterity", "on_success": {"damage": "half"}, "on_failure": {"damage": "full"}}, "damage": [{"id": "fire", "dice_count": 6, "dice_size": 6, "damage_type": "fire"}]}
+    ],
+    "recommended_xp": 150
+  }
+}

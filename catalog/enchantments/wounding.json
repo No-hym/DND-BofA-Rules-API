@@ -1,0 +1,14 @@
+{
+  "id": "bofa:enchantment:wounding",
+  "version": 1,
+  "kind": "enchantment",
+  "name": {"ru": "Ранящее зачарование", "en": "Wounding"},
+  "description": {"ru": "Оружие наносит некротические раны.", "en": "The weapon deals necrotic wounds."},
+  "references": [],
+  "data": {
+    "effects": [
+      {"operations": [{"type": "damage", "damage": [{"id": "necrotic", "dice_count": 1, "dice_size": 4, "damage_type": "necrotic"}]}]}
+    ],
+    "permanent": true
+  }
+}

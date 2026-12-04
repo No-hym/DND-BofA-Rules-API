@@ -1,0 +1,152 @@
+{
+  "id": "bofa:creature:young-red-dragon",
+  "version": 2,
+  "kind": "creature",
+  "name": {
+    "ru": "Молодой красный дракон",
+    "en": "Young Red Dragon"
+  },
+  "description": {
+    "ru": "Юный, но уже грозный дракон с огненным дыханием.",
+    "en": "A young but already fearsome dragon with fiery breath."
+  },
+  "references": [],
+  "data": {
+    "type": "dragon",
+    "size": "large",
+    "threat": 6,
+    "model": "full",
+    "max_hp": 178,
+    "ac": {
+      "base": 18
+    },
+    "attributes": {
+      "strength": 23,
+      "dexterity": 10,
+      "constitution": 21,
+      "intelligence": 14,
+      "wisdom": 11,
+      "charisma": 19
+    },
+    "speed": 12,
+    "senses": [
+      {
+        "id": "darkvision",
+        "range": 36
+      },
+      {
+        "id": "blindsight",
+        "range": 9
+      }
+    ],
+    "immunities": {
+      "damage_types": [
+        "fire"
+      ]
+    },
+    "languages": [
+      "Common",
+      "Draconic"
+    ],
+    "saving_throws": [
+      {
+        "type": "saving_throw",
+        "attribute": "dexterity"
+      },
+      {
+        "type": "saving_throw",
+        "attribute": "constitution"
+      }
+    ],
+    "actions": [
+      {
+        "name": {
+          "ru": "Укус",
+          "en": "Bite"
+        },
+        "type": "action",
+        "cost": 1,
+        "target": {
+          "kind": "creature",
+          "range": 3
+        },
+        "attack": {
+          "attribute": "strength"
+        },
+        "damage": [
+          {
+            "id": "pierce",
+            "dice_count": 2,
+            "dice_size": 10,
+            "damage_type": "piercing",
+            "scaling_attribute": "strength"
+          },
+          {
+            "id": "fire",
+            "dice_count": 1,
+            "dice_size": 6,
+            "damage_type": "fire"
+          }
+        ]
+      },
+      {
+        "name": {
+          "ru": "Коготь",
+          "en": "Claw"
+        },
+        "type": "action",
+        "cost": 1,
+        "target": {
+          "kind": "creature",
+          "range": 1.5
+        },
+        "attack": {
+          "attribute": "strength"
+        },
+        "damage": [
+          {
+            "id": "slash",
+            "dice_count": 2,
+            "dice_size": 6,
+            "damage_type": "slashing",
+            "scaling_attribute": "strength"
+          }
+        ]
+      },
+      {
+        "name": {
+          "ru": "Огненное дыхание",
+          "en": "Fire Breath"
+        },
+        "type": "action",
+        "cost": 1,
+        "target": {
+          "kind": "area",
+          "area": {
+            "shape": "cone",
+            "size": 9
+          }
+        },
+        "saving_throw": {
+          "attribute": "dexterity",
+          "on_success": {
+            "damage": "half"
+          },
+          "on_failure": {
+            "damage": "full"
+          }
+        },
+        "damage": [
+          {
+            "id": "fire",
+            "dice_count": 16,
+            "dice_size": 6,
+            "damage_type": "fire"
+          }
+        ]
+      }
+    ],
+    "recommended_xp": 350,
+    "initiative_bonus": 1
+  }
+}

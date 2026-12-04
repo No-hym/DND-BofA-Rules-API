@@ -1,0 +1,31 @@
+{
+  "id": "bofa:creature:dire-boar",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Лютый кабан", "en": "Dire Boar"},
+  "description": {
+    "ru": "Огромный косматый кабан, который разгоняется по прямой и сбивает всё на своём пути.",
+    "en": "A huge shaggy boar that charges in a straight line and knocks aside anything in its path."
+  },
+  "references": [],
+  "data": {
+    "type": "beast",
+    "size": "large",
+    "threat": 1,
+    "model": "simple",
+    "max_hp": 26,
+    "ac": {"base": 11},
+    "attributes": {"strength": 17, "dexterity": 10, "constitution": 14, "intelligence": 2, "wisdom": 8, "charisma": 5},
+    "speed": 12,
+    "languages": [],
+    "actions": [
+      {"name": {"ru": "Клыки", "en": "Gore"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "pierce", "dice_count": 1, "dice_size": 10, "damage_type": "piercing", "scaling_attribute": "strength"}]}
+    ],
+    "unique_abilities": [
+      {"ru": "Разбег: если кабан перед атакой прошёл по прямой не менее 6 м, цель должна преуспеть в спасброске STR или упасть ничком, а урон клыков увеличивается на 1d6.", "en": "Charge: if the boar moved at least 6 m straight before the attack, the target must succeed on a STR save or fall prone, and the gore deals an extra 1d6 damage."},
+      {"ru": "Ярость: при получении урона кабан получает преимущество на следующую атаку.", "en": "Ferocity: when the boar takes damage it gains advantage on its next attack."}
+    ],
+    "recommended_xp": 100,
+    "initiative_bonus": 0
+  }
+}

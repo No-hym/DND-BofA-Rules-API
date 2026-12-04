@@ -1,0 +1,88 @@
+{
+  "id": "bofa:creature:bandit",
+  "version": 2,
+  "kind": "creature",
+  "name": {
+    "ru": "Бандит",
+    "en": "Bandit"
+  },
+  "description": {
+    "ru": "Разбойник с большой дороги.",
+    "en": "A highway robber."
+  },
+  "references": [],
+  "data": {
+    "type": "humanoid",
+    "size": "medium",
+    "threat": 0,
+    "model": "simple",
+    "max_hp": 11,
+    "ac": {
+      "base": 12
+    },
+    "attributes": {
+      "strength": 11,
+      "dexterity": 12,
+      "constitution": 12,
+      "intelligence": 10,
+      "wisdom": 10,
+      "charisma": 10
+    },
+    "speed": 9,
+    "languages": [
+      "Common"
+    ],
+    "actions": [
+      {
+        "name": {
+          "ru": "Скимитар",
+          "en": "Scimitar"
+        },
+        "type": "action",
+        "cost": 1,
+        "target": {
+          "kind": "creature",
+          "range": 1.5
+        },
+        "attack": {
+          "attribute": "dexterity"
+        },
+        "damage": [
+          {
+            "id": "slash",
+            "dice_count": 1,
+            "dice_size": 6,
+            "damage_type": "slashing",
+            "scaling_attribute": "dexterity"
+          }
+        ]
+      },
+      {
+        "name": {
+          "ru": "Лёгкий арбалет",
+          "en": "Light Crossbow"
+        },
+        "type": "action",
+        "cost": 1,
+        "target": {
+          "kind": "creature",
+          "range": 24
+        },
+        "attack": {
+          "attribute": "dexterity"
+        },
+        "damage": [
+          {
+            "id": "pierce",
+            "dice_count": 1,
+            "dice_size": 8,
+            "damage_type": "piercing",
+            "scaling_attribute": "dexterity"
+          }
+        ]
+      }
+    ],
+    "recommended_xp": 50,
+    "initiative_bonus": 0
+  }
+}

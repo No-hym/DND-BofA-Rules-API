@@ -1,0 +1,14 @@
+{
+  "id": "bofa:effect:restrained",
+  "version": 1,
+  "kind": "effect",
+  "name": {"ru": "Опутывание", "en": "Restrained"},
+  "description": {"ru": "Накладывает состояние «Опутанный».", "en": "Applies the Restrained condition."},
+  "references": [],
+  "data": {
+    "operations": [
+      {"type": "apply_condition", "condition_id": "restrained"}
+    ],
+    "duration": {"unit": "rounds", "amount": 3}
+  }
+}

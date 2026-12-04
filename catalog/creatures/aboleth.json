@@ -1,0 +1,38 @@
+{
+  "id": "bofa:creature:aboleth",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Аболет", "en": "Aboleth"},
+  "description": {
+    "ru": "Древняя подводная аберрация, что помнит рождение мира и превращает чужие мысли в свои приказы.",
+    "en": "An ancient underwater aberration that remembers the world's birth and turns other minds into its orders."
+  },
+  "references": [],
+  "data": {
+    "type": "aberration",
+    "size": "large",
+    "threat": 6,
+    "model": "full",
+    "max_hp": 70,
+    "ac": {"base": 13},
+    "attributes": {"strength": 21, "dexterity": 9, "constitution": 15, "intelligence": 18, "wisdom": 15, "charisma": 18},
+    "speed": 3,
+    "skills": [{"type": "skill", "id": "history"}, {"type": "skill", "id": "perception"}],
+    "saving_throws": [{"type": "saving_throw", "attribute": "intelligence"}, {"type": "saving_throw", "attribute": "wisdom"}, {"type": "saving_throw", "attribute": "charisma"}],
+    "senses": [{"id": "darkvision", "range": 36}],
+    "languages": ["Deep Speech", "Undercommon"],
+    "actions": [
+      {"name": {"ru": "Щупальце", "en": "Tentacle"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 3}, "attack": {"attribute": "strength"}, "damage": [{"id": "bash", "dice_count": 3, "dice_size": 6, "damage_type": "bludgeoning", "scaling_attribute": "strength"}], "condition_ids": ["poisoned"]},
+      {"name": {"ru": "Порабощение", "en": "Enslave"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 9}, "saving_throw": {"attribute": "wisdom", "on_success": {"apply_effects": false}, "on_failure": {"apply_effects": true, "condition_ids": ["charmed"]}}},
+      {"name": {"ru": "Психический взрыв", "en": "Psychic Blast"}, "type": "action", "cost": 1, "target": {"kind": "area", "area": {"shape": "sphere", "size": 9}}, "saving_throw": {"attribute": "intelligence", "on_success": {"damage": "half"}, "on_failure": {"damage": "full"}}, "damage": [{"id": "psychic", "dice_count": 3, "dice_size": 6, "damage_type": "psychic"}]}
+    ],
+    "unique_abilities": [
+      {"ru": "Телепатия: аболет общается с любым существом в 36 м, знающим хотя бы один язык.", "en": "Telepathy: the aboleth speaks with any creature within 36 m that knows at least one language."},
+      {"ru": "Водное дыхание: аболет дышит только под водой, но может существовать на воздухе 1 час.", "en": "Water breathing: the aboleth breathes only underwater but can survive in air for 1 hour."},
+      {"ru": "Мукозное облако: поражённое щупальцем существо может дышать только водой, пока не завершит длительный отдых.", "en": "Mucous cloud: a creature hit by the tentacle can breathe only water until it finishes a long rest."},
+      {"ru": "Проекция: аболет создаёт иллюзорный образ себя в 9 м, который повторяет его действия.", "en": "Project image: the aboleth creates an illusory copy of itself within 9 m that mirrors its actions."}
+    ],
+    "recommended_xp": 350,
+    "initiative_bonus": -1
+  }
+}

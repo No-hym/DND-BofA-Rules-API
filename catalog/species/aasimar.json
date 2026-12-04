@@ -1,0 +1,191 @@
+{
+  "id": "bofa:species:aasimar",
+  "version": 4,
+  "kind": "species",
+  "name": {
+    "ru": "Аасимар",
+    "en": "Aasimar"
+  },
+  "description": {
+    "ru": "Аасимары несут свет небес в крови, обладая целительной силой и стойкостью к нечистому.",
+    "en": "Aasimar carry the light of the heavens in their blood, with healing power and resistance to corruption."
+  },
+  "references": [],
+  "data": {
+    "size": "medium",
+    "speed": 9,
+    "attribute_bonuses": {
+      "charisma": 2,
+      "wisdom": 1
+    },
+    "senses": [
+      {
+        "id": "darkvision",
+        "range": 18
+      }
+    ],
+    "features": [
+      {
+        "name": {
+          "ru": "Небесная стойкость",
+          "en": "Celestial Resistance"
+        },
+        "description": {
+          "ru": "Вы имеете сопротивление некротическому урону и урону излучением.",
+          "en": "You have resistance to necrotic and radiant damage."
+        }
+      },
+      {
+        "name": {
+          "ru": "Целительные руки",
+          "en": "Healing Hands"
+        },
+        "description": {
+          "ru": "Действием вы касаетесь существа и восстанавливаете ему здоровье; использование восстанавливается после долгого отдыха.",
+          "en": "As an action, you touch a creature and restore hit points to it; this recharges after a long rest."
+        }
+      },
+      {
+        "name": {
+          "ru": "Носитель света",
+          "en": "Light Bearer"
+        },
+        "description": {
+          "ru": "Вы знаете заговор «Свет».",
+          "en": "You know the Light cantrip."
+        }
+      }
+    ],
+    "languages": [
+      "Common",
+      "Celestial"
+    ],
+    "development": [
+      {
+        "level": 1,
+        "features": [
+          {
+            "name": {
+              "ru": "Свет",
+              "en": "Light"
+            },
+            "description": {
+              "ru": "Вы знаете заговор «Свет».",
+              "en": "You know the Light cantrip."
+            }
+          }
+        ]
+      },
+      {
+        "level": 3,
+        "features": [
+          {
+            "name": {
+              "ru": "Небесное преображение",
+              "en": "Celestial Revelation"
+            },
+            "description": {
+              "ru": "Вы обретаете преображающую способность вашего подвида.",
+              "en": "You gain your subrace's revelation ability."
+            }
+          }
+        ]
+      }
+    ],
+    "subspecies": [
+      {
+        "slug": "protector",
+        "name": {
+          "ru": "Заступник",
+          "en": "Protector"
+        },
+        "description": {
+          "ru": "Аасимар, несущий исцеление и свет.",
+          "en": "An aasimar of healing and light."
+        },
+        "attribute_bonuses": {
+          "wisdom": 1
+        },
+        "features": [
+          {
+            "name": {
+              "ru": "Сияющие крылья",
+              "en": "Radiant Soul"
+            },
+            "description": {
+              "ru": "На 3-м уровне вы обретаете сияющие крылья и дополнительный урон излучением.",
+              "en": "At 3rd level you gain radiant wings and bonus radiant damage."
+            }
+          }
+        ]
+      },
+      {
+        "slug": "scourge",
+        "name": {
+          "ru": "Бичующий",
+          "en": "Scourge"
+        },
+        "description": {
+          "ru": "Аасимар, испепеляющий нечестие.",
+          "en": "An aasimar who sears wickedness."
+        },
+        "attribute_bonuses": {
+          "constitution": 1
+        },
+        "features": [
+          {
+            "name": {
+              "ru": "Сияющее потребление",
+              "en": "Radiant Consumption"
+            },
+            "description": {
+              "ru": "На 3-м уровне вы испускаете обжигающий свет вокруг себя.",
+              "en": "At 3rd level you shed searing light around you."
+            }
+          }
+        ]
+      },
+      {
+        "slug": "fallen",
+        "name": {
+          "ru": "Падший",
+          "en": "Fallen"
+        },
+        "description": {
+          "ru": "Аасимар, избравший тьму.",
+          "en": "An aasimar who turned to darkness."
+        },
+        "attribute_bonuses": {
+          "strength": 1
+        },
+        "features": [
+          {
+            "name": {
+              "ru": "Некротический покров",
+              "en": "Necrotic Shroud"
+            },
+            "description": {
+              "ru": "На 3-м уровне вы окутываетесь пугающим мраком.",
+              "en": "At 3rd level you mantle yourself in frightening gloom."
+            }
+          }
+        ]
+      }
+    ],
+    "hp_start": 1,
+    "hp_per_level": 0,
+    "initiative_bonus": 0,
+    "capacity_bonus": 0,
+    "action_bonuses": {
+      "action": 0,
+      "bonus_action": 0,
+      "reaction": 0
+    },
+    "innate_spells": [
+      {
+        "spell_id": "bofa:spell:light",
+        "free": true
+      }
+    ]
+  }
+}

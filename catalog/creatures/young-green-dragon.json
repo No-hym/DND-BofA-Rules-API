@@ -1,0 +1,38 @@
+{
+  "id": "bofa:creature:young-green-dragon",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Молодой зелёный дракон", "en": "Young Green Dragon"},
+  "description": {
+    "ru": "Хитрый лесной дракон, который говорит мягко, лжёт красиво и дышит ядовитым туманом.",
+    "en": "A cunning forest dragon that speaks softly, lies beautifully and breathes a poisonous fog."
+  },
+  "references": [],
+  "data": {
+    "type": "dragon",
+    "size": "large",
+    "threat": 6,
+    "model": "simple",
+    "max_hp": 70,
+    "ac": {"base": 17},
+    "attributes": {"strength": 19, "dexterity": 12, "constitution": 17, "intelligence": 16, "wisdom": 13, "charisma": 15},
+    "speed": 12,
+    "skills": [{"type": "skill", "id": "perception"}, {"type": "skill", "id": "stealth"}, {"type": "skill", "id": "deception"}],
+    "saving_throws": [{"type": "saving_throw", "attribute": "dexterity"}, {"type": "saving_throw", "attribute": "constitution"}, {"type": "saving_throw", "attribute": "wisdom"}, {"type": "saving_throw", "attribute": "charisma"}],
+    "senses": [{"id": "darkvision", "range": 36}, {"id": "blindsight", "range": 18}],
+    "immunities": {"damage_types": ["poison"], "conditions": ["poisoned"]},
+    "languages": ["Common", "Draconic"],
+    "actions": [
+      {"name": {"ru": "Укус", "en": "Bite"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 3}, "attack": {"attribute": "strength"}, "damage": [{"id": "pierce", "dice_count": 2, "dice_size": 10, "damage_type": "piercing", "scaling_attribute": "strength"}, {"id": "venom", "dice_count": 1, "dice_size": 6, "damage_type": "poison"}]},
+      {"name": {"ru": "Когти", "en": "Claws"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "slash", "dice_count": 2, "dice_size": 6, "damage_type": "slashing", "scaling_attribute": "strength"}]},
+      {"name": {"ru": "Ядовитое дыхание", "en": "Poison Breath"}, "type": "action", "cost": 1, "target": {"kind": "area", "area": {"shape": "cone", "size": 9}}, "saving_throw": {"attribute": "constitution", "on_success": {"damage": "half"}, "on_failure": {"damage": "full"}}, "damage": [{"id": "venom", "dice_count": 8, "dice_size": 6, "damage_type": "poison"}]}
+    ],
+    "unique_abilities": [
+      {"ru": "Амфибия: дракон дышит воздухом и водой и плавает со скоростью 12 м.", "en": "Amphibious: the dragon breathes air and water and swims at a speed of 12 m."},
+      {"ru": "Полёт: дракон летает со скоростью 24 м.", "en": "Flight: the dragon flies at a speed of 24 m."},
+      {"ru": "Лесная засада: в лесу дракон получает преимущество на проверки Скрытности.", "en": "Forest ambush: in a forest the dragon has advantage on Stealth checks."}
+    ],
+    "recommended_xp": 350,
+    "initiative_bonus": 1
+  }
+}

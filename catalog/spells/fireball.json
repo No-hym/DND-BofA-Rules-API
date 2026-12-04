@@ -1,0 +1,60 @@
+{
+  "id": "bofa:spell:fireball",
+  "version": 3,
+  "kind": "spell",
+  "name": {
+    "ru": "Огненный шар",
+    "en": "Fireball"
+  },
+  "description": {
+    "ru": "Взрыв пламени охватывает область и всё в ней.",
+    "en": "A burst of flame engulfs an area and everything in it."
+  },
+  "references": [],
+  "data": {
+    "level": 3,
+    "school": "evocation",
+    "type": "damage",
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:sorcerer"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "area",
+        "area": {
+          "shape": "sphere",
+          "size": 6
+        },
+        "range": 45
+      },
+      "saving_throw": {
+        "attribute": "dexterity",
+        "on_success": {
+          "damage": "half"
+        },
+        "on_failure": {
+          "damage": "full"
+        }
+      },
+      "damage": [
+        {
+          "id": "fire",
+          "dice_count": 8,
+          "dice_size": 6,
+          "damage_type": "fire"
+        }
+      ]
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "short_description": {
+      "ru": "8d6 урона огнём. При успешном спасброске — половина. Воспламеняет горючие предметы. Усиление: +1d6 за уровень ячейки выше 3-го.",
+      "en": "8d6 fire damage. Half on a successful save. Ignites flammable objects. At Higher Levels: +1d6 per slot level above 3rd."
+    }
+  }
+}

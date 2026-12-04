@@ -1,0 +1,56 @@
+{
+  "id": "bofa:spell:chain-lightning",
+  "version": 3,
+  "kind": "spell",
+  "name": {
+    "ru": "Цепная молния",
+    "en": "Chain Lightning"
+  },
+  "description": {
+    "ru": "Молния бьёт в цель и перескакивает на соседних существ.",
+    "en": "Lightning strikes a target and arcs to nearby creatures."
+  },
+  "references": [],
+  "data": {
+    "level": 6,
+    "school": "evocation",
+    "type": "damage",
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:sorcerer"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "creature",
+        "range": 45
+      },
+      "saving_throw": {
+        "attribute": "dexterity",
+        "on_success": {
+          "damage": "half"
+        },
+        "on_failure": {
+          "damage": "full"
+        }
+      },
+      "damage": [
+        {
+          "id": "lightning",
+          "dice_count": 10,
+          "dice_size": 8,
+          "damage_type": "lightning"
+        }
+      ]
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "short_description": {
+      "ru": "Наносит 10d8 урона молнией. При успешном спасброске — половина урона.",
+      "en": "Deals 10d8 lightning damage. Half damage on a successful save."
+    }
+  }
+}

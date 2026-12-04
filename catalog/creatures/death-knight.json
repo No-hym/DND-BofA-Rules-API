@@ -1,0 +1,49 @@
+{
+  "id": "bofa:creature:death-knight",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Рыцарь смерти", "en": "Death Knight"},
+  "description": {
+    "ru": "Палавший защитник, которого проклятие приковало к доспехам и заставило служить тьме.",
+    "en": "A fallen defender whose curse bound him to his armour and forced him to serve the dark."
+  },
+  "references": [],
+  "data": {
+    "type": "undead",
+    "size": "medium",
+    "threat": 9,
+    "model": "full",
+    "max_hp": 100,
+    "ac": {"base": 18},
+    "attributes": {"strength": 20, "dexterity": 11, "constitution": 16, "intelligence": 12, "wisdom": 13, "charisma": 18},
+    "speed": 9,
+    "skills": [{"type": "skill", "id": "athletics"}, {"type": "skill", "id": "intimidation"}, {"type": "skill", "id": "perception"}],
+    "saving_throws": [{"type": "saving_throw", "attribute": "wisdom"}, {"type": "saving_throw", "attribute": "charisma"}],
+    "senses": [{"id": "darkvision", "range": 18}],
+    "resistances": {"damage_types": ["necrotic"]},
+    "immunities": {"damage_types": ["poison"], "conditions": ["charmed", "exhausted", "frightened", "poisoned"]},
+    "languages": ["Common", "Abyssal"],
+    "boss": true,
+    "actions": [
+      {"name": {"ru": "Проклятый меч", "en": "Cursed Sword"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "slash", "dice_count": 3, "dice_size": 8, "damage_type": "slashing", "scaling_attribute": "strength"}, {"id": "necrotic", "dice_count": 1, "dice_size": 8, "damage_type": "necrotic"}]},
+      {"name": {"ru": "Волна ужаса", "en": "Wave of Terror"}, "type": "action", "cost": 1, "target": {"kind": "area", "area": {"shape": "sphere", "size": 9}}, "saving_throw": {"attribute": "wisdom", "on_success": {"damage": "none"}, "on_failure": {"damage": "full", "condition_ids": ["frightened"]}}, "damage": [{"id": "psychic", "dice_count": 2, "dice_size": 6, "damage_type": "psychic"}]},
+      {"name": {"ru": "Адское возмездие", "en": "Hellish Rebuke"}, "type": "reaction", "cost": 1, "description": {"ru": "Когда рыцарь получает урон, он отвечает пламенем по атакующему.", "en": "When the knight takes damage, he answers the attacker with flame."}, "target": {"kind": "creature", "range": 18}, "saving_throw": {"attribute": "dexterity", "on_success": {"damage": "half"}, "on_failure": {"damage": "full"}}, "damage": [{"id": "fire", "dice_count": 2, "dice_size": 10, "damage_type": "fire"}]}
+    ],
+    "unique_abilities": [
+      {"ru": "Аура ужаса: враги, начинающие ход в 3 м от рыцаря, получают помеху на атаки, пока не преуспеют в спасброске WIS.", "en": "Aura of dread: foes that start their turn within 3 m of the knight have disadvantage on attacks until they succeed on a WIS save."},
+      {"ru": "Нечестивая стойкость: при опускании до 0 HP рыцарь может один раз остаться с 1 HP.", "en": "Unholy endurance: when reduced to 0 HP, the knight can once remain at 1 HP instead."}
+    ],
+    "recommended_xp": 500,
+    "phases": [
+      {
+        "name": {"ru": "Плащ смерти", "en": "Shroud of Death"},
+        "condition": "HP drops below half of its maximum",
+        "ac": {"base": 19},
+        "actions": [
+          {"name": {"ru": "Разрушительный удар", "en": "Devastating Blow"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "slash", "dice_count": 4, "dice_size": 8, "damage_type": "slashing", "scaling_attribute": "strength"}, {"id": "necrotic", "dice_count": 2, "dice_size": 6, "damage_type": "necrotic"}]}
+        ]
+      }
+    ],
+    "initiative_bonus": 0
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "bofa:creature:wolf",
+  "version": 2,
+  "kind": "creature",
+  "name": {
+    "ru": "Волк",
+    "en": "Wolf"
+  },
+  "description": {
+    "ru": "Стайный хищник, охотящийся в лесах.",
+    "en": "A pack predator that hunts in the wilds."
+  },
+  "references": [],
+  "data": {
+    "type": "beast",
+    "size": "medium",
+    "threat": 0,
+    "model": "simple",
+    "max_hp": 11,
+    "ac": {
+      "base": 12
+    },
+    "attributes": {
+      "strength": 12,
+      "dexterity": 15,
+      "constitution": 12,
+      "intelligence": 3,
+      "wisdom": 12,
+      "charisma": 6
+    },
+    "speed": 12,
+    "skills": [
+      {
+        "type": "skill",
+        "id": "perception"
+      }
+    ],
+    "languages": [],
+    "actions": [
+      {
+        "name": {
+          "ru": "Укус",
+          "en": "Bite"
+        },
+        "type": "action",
+        "cost": 1,
+        "target": {
+          "kind": "creature",
+          "range": 1.5
+        },
+        "attack": {
+          "attribute": "dexterity"
+        },
+        "damage": [
+          {
+            "id": "pierce",
+            "dice_count": 2,
+            "dice_size": 4,
+            "damage_type": "piercing",
+            "scaling_attribute": "dexterity"
+          }
+        ]
+      }
+    ],
+    "recommended_xp": 50,
+    "initiative_bonus": 1
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "bofa:species:half-elf",
+  "version": 3,
+  "kind": "species",
+  "name": {
+    "ru": "Полуэльф",
+    "en": "Half-Elf"
+  },
+  "description": {
+    "ru": "Полуэльфы сочетают гибкость людей с грацией эльфов, легко находя общий язык со всеми.",
+    "en": "Half-elves blend human adaptability with elven grace, at ease among all peoples."
+  },
+  "references": [],
+  "data": {
+    "size": "medium",
+    "speed": 9,
+    "attribute_bonuses": {
+      "charisma": 2
+    },
+    "senses": [
+      {
+        "id": "darkvision",
+        "range": 18
+      }
+    ],
+    "features": [
+      {
+        "name": {
+          "ru": "Наследие фей",
+          "en": "Fey Ancestry"
+        },
+        "description": {
+          "ru": "Вы имеете преимущество на спасброски против очарования, и магия не может усыпить вас.",
+          "en": "You have advantage on saving throws against being charmed, and magic cannot put you to sleep."
+        }
+      },
+      {
+        "name": {
+          "ru": "Универсальность",
+          "en": "Versatile"
+        },
+        "description": {
+          "ru": "Вы получаете +1 к двум другим характеристикам по вашему выбору.",
+          "en": "You gain +1 to two other ability scores of your choice."
+        }
+      }
+    ],
+    "languages": [
+      "Common",
+      "Elvish"
+    ],
+    "hp_start": 1,
+    "hp_per_level": 0,
+    "initiative_bonus": 0,
+    "capacity_bonus": 0,
+    "action_bonuses": {
+      "action": 0,
+      "bonus_action": 0,
+      "reaction": 0
+    }
+  }
+}

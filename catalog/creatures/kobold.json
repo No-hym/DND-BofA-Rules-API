@@ -1,0 +1,34 @@
+{
+  "id": "bofa:creature:kobold",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Кобольд", "en": "Kobold"},
+  "description": {
+    "ru": "Мелкий трусливый ящер, который берёт верх числом, ловушками и подлым оружием.",
+    "en": "A small, cowardly reptile that wins through numbers, traps and dirty tricks."
+  },
+  "references": [],
+  "data": {
+    "type": "humanoid",
+    "size": "small",
+    "threat": 0,
+    "model": "simple",
+    "max_hp": 7,
+    "ac": {"base": 12},
+    "attributes": {"strength": 7, "dexterity": 15, "constitution": 9, "intelligence": 8, "wisdom": 7, "charisma": 8},
+    "speed": 9,
+    "skills": [{"type": "skill", "id": "perception"}],
+    "senses": [{"id": "darkvision", "range": 18}],
+    "languages": ["Common", "Draconic"],
+    "actions": [
+      {"name": {"ru": "Кинжал", "en": "Dagger"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "dexterity"}, "damage": [{"id": "pierce", "dice_count": 1, "dice_size": 4, "damage_type": "piercing", "scaling_attribute": "dexterity"}]},
+      {"name": {"ru": "Праща", "en": "Sling"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 18}, "attack": {"attribute": "dexterity"}, "damage": [{"id": "bash", "dice_count": 1, "dice_size": 4, "damage_type": "bludgeoning", "scaling_attribute": "dexterity"}]}
+    ],
+    "unique_abilities": [
+      {"ru": "Тактика стаи: кобольд получает преимущество на бросок атаки, если в 1,5 м от цели находится его союзник.", "en": "Pack tactics: the kobold has advantage on an attack roll while an ally is within 1.5 m of the target."},
+      {"ru": "Чувствительность к свету: при ярком свете кобольд атакует с помехой.", "en": "Sunlight sensitivity: the kobold has disadvantage on attacks in bright light."}
+    ],
+    "recommended_xp": 50,
+    "initiative_bonus": 2
+  }
+}

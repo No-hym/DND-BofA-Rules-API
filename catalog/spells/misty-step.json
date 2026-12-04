@@ -1,0 +1,38 @@
+{
+  "id": "bofa:spell:misty-step",
+  "version": 3,
+  "kind": "spell",
+  "name": {
+    "ru": "Туманный шаг",
+    "en": "Misty Step"
+  },
+  "description": {
+    "ru": "Вы исчезаете в серебристом тумане и появляетесь рядом.",
+    "en": "You vanish in a silvery mist and reappear nearby."
+  },
+  "references": [],
+  "data": {
+    "level": 2,
+    "school": "conjuration",
+    "type": "movement",
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:sorcerer",
+      "bofa:class:warlock"
+    ],
+    "action": {
+      "type": "bonus_action",
+      "cost": 1,
+      "target": {
+        "kind": "self"
+      }
+    },
+    "components": {
+      "verbal": true
+    },
+    "short_description": {
+      "ru": "Мгновенно телепортирует вас на расстояние до 9 м.",
+      "en": "Teleports you up to 9 m."
+    }
+  }
+}

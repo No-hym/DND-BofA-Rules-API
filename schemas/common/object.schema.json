@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/No-hym/DND-BofA-Rules-API/schemas/common/object.schema.json",
+  "title": "BofA catalog object",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "version", "kind", "name", "description", "references", "data"],
+  "properties": {
+    "id": {"$ref": "definitions.schema.json#/$defs/id"},
+    "version": {"type": "integer", "minimum": 1},
+    "kind": {"type": "string", "minLength": 1},
+    "name": {"$ref": "definitions.schema.json#/$defs/localized"},
+    "description": {"$ref": "definitions.schema.json#/$defs/localized"},
+    "references": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"$ref": "definitions.schema.json#/$defs/id"}
+    },
+    "data": {"type": "object"}
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "bofa:spell:wall-of-fire",
+  "version": 3,
+  "kind": "spell",
+  "name": {
+    "ru": "Стена огня",
+    "en": "Wall of Fire"
+  },
+  "description": {
+    "ru": "Стена пламени разделяет поле боя.",
+    "en": "A wall of flame divides the battlefield."
+  },
+  "references": [],
+  "data": {
+    "level": 4,
+    "school": "evocation",
+    "type": "damage",
+    "class_ids": [
+      "bofa:class:wizard",
+      "bofa:class:druid"
+    ],
+    "action": {
+      "type": "action",
+      "cost": 1,
+      "target": {
+        "kind": "area",
+        "area": {
+          "shape": "line",
+          "size": 18
+        },
+        "range": 36
+      },
+      "damage": [
+        {
+          "id": "fire",
+          "dice_count": 5,
+          "dice_size": 8,
+          "damage_type": "fire"
+        }
+      ],
+      "duration": {
+        "unit": "minutes",
+        "amount": 1
+      }
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true
+    },
+    "concentration": true,
+    "short_description": {
+      "ru": "Наносит 5d8 урона огнём.",
+      "en": "Deals 5d8 fire damage."
+    }
+  }
+}

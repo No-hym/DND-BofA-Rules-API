@@ -1,0 +1,33 @@
+{
+  "id": "bofa:creature:ochre-jelly",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Охровая слизь", "en": "Ochre Jelly"},
+  "description": {
+    "ru": "Жёлтая дрожащая масса, которая растворяет плоть и делится надвое от удара мечом.",
+    "en": "A yellow quivering mass that dissolves flesh and splits in two when struck by a blade."
+  },
+  "references": [],
+  "data": {
+    "type": "ooze",
+    "size": "large",
+    "threat": 2,
+    "model": "simple",
+    "max_hp": 45,
+    "ac": {"base": 8},
+    "attributes": {"strength": 15, "dexterity": 6, "constitution": 14, "intelligence": 2, "wisdom": 6, "charisma": 1},
+    "speed": 3,
+    "senses": [{"id": "blindsight", "range": 18}],
+    "immunities": {"damage_types": ["lightning", "slashing"], "conditions": ["blinded", "charmed", "deafened", "exhausted", "frightened", "prone"]},
+    "languages": [],
+    "actions": [
+      {"name": {"ru": "Псевдоподия", "en": "Pseudopod"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "bash", "dice_count": 2, "dice_size": 6, "damage_type": "bludgeoning", "scaling_attribute": "strength"}, {"id": "acid", "dice_count": 1, "dice_size": 6, "damage_type": "acid"}]}
+    ],
+    "unique_abilities": [
+      {"ru": "Разделение: при попадании рубящим или электрическим уроном слизь может разделиться на две меньшие с половиной HP каждая.", "en": "Split: when hit by slashing or lightning damage, the jelly can split into two smaller jellies with half its hit points each."},
+      {"ru": "Едкая плоть: немагическое оружие, коснувшееся слизи, разъедается и получает помеху до конца боя.", "en": "Corrosive flesh: a nonmagical weapon that touches the jelly is corroded and has disadvantage until the end of the fight."}
+    ],
+    "recommended_xp": 150,
+    "initiative_bonus": -2
+  }
+}

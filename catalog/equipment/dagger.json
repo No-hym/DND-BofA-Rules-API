@@ -1,0 +1,21 @@
+{
+  "id": "bofa:equipment:dagger",
+  "version": 1,
+  "kind": "equipment",
+  "name": {"ru": "Кинжал", "en": "Dagger"},
+  "description": {"ru": "Лёгкий клинок, удобный для метания и ближнего боя.", "en": "A light blade suited to throwing and close combat."},
+  "references": [],
+  "data": {
+    "category": "weapon",
+    "level": 0,
+    "rarity": "common",
+    "price": {"amounts": {"gold": 2}},
+    "weight": 0.5,
+    "slots": ["main_hand"],
+    "weapon_category": "blades",
+    "attacks": [
+      {"type": "action", "cost": 1, "grip": "one_handed", "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "dexterity"}, "damage": [{"id": "pierce", "dice_count": 1, "dice_size": 4, "damage_type": "piercing", "scaling_attribute": "dexterity"}]},
+      {"type": "action", "cost": 1, "grip": "one_handed", "target": {"kind": "creature", "range": 18}, "attack": {"attribute": "dexterity"}, "damage": [{"id": "pierce", "dice_count": 1, "dice_size": 4, "damage_type": "piercing", "scaling_attribute": "dexterity"}]}
+    ]
+  }
+}

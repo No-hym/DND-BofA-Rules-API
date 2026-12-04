@@ -1,0 +1,49 @@
+{
+  "id": "bofa:creature:beholder",
+  "version": 1,
+  "kind": "creature",
+  "name": {"ru": "Наблюдатель", "en": "Beholder"},
+  "description": {
+    "ru": "Парящий шар с одним огромным глазом и сонмом лучей, каждый из которых несёт свою погибель.",
+    "en": "A floating sphere with one vast eye and a host of rays, each carrying its own doom."
+  },
+  "references": [],
+  "data": {
+    "type": "aberration",
+    "size": "large",
+    "threat": 10,
+    "model": "full",
+    "max_hp": 110,
+    "ac": {"base": 16},
+    "attributes": {"strength": 10, "dexterity": 14, "constitution": 18, "intelligence": 17, "wisdom": 15, "charisma": 17},
+    "speed": 0,
+    "skills": [{"type": "skill", "id": "perception"}],
+    "saving_throws": [{"type": "saving_throw", "attribute": "intelligence"}, {"type": "saving_throw", "attribute": "wisdom"}, {"type": "saving_throw", "attribute": "charisma"}],
+    "senses": [{"id": "darkvision", "range": 36}],
+    "languages": ["Deep Speech", "Undercommon"],
+    "boss": true,
+    "actions": [
+      {"name": {"ru": "Укус", "en": "Bite"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 1.5}, "attack": {"attribute": "strength"}, "damage": [{"id": "pierce", "dice_count": 3, "dice_size": 6, "damage_type": "piercing", "scaling_attribute": "strength"}]},
+      {"name": {"ru": "Луч смерти", "en": "Death Ray"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 36}, "saving_throw": {"attribute": "constitution", "on_success": {"damage": "half"}, "on_failure": {"damage": "full"}}, "damage": [{"id": "necrotic", "dice_count": 6, "dice_size": 6, "damage_type": "necrotic"}]},
+      {"name": {"ru": "Окаменяющий луч", "en": "Petrifying Ray"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 36}, "saving_throw": {"attribute": "constitution", "on_success": {"apply_effects": false}, "on_failure": {"apply_effects": true, "condition_ids": ["petrified"]}}},
+      {"name": {"ru": "Луч страха", "en": "Fear Ray"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 36}, "saving_throw": {"attribute": "wisdom", "on_success": {"apply_effects": false}, "on_failure": {"apply_effects": true, "condition_ids": ["frightened"]}}},
+      {"name": {"ru": "Телекинетический луч", "en": "Telekinesis Ray"}, "type": "action", "cost": 1, "target": {"kind": "creature", "range": 36}, "saving_throw": {"attribute": "strength", "on_success": {"damage": "none"}, "on_failure": {"damage": "full"}}, "damage": [{"id": "force", "dice_count": 4, "dice_size": 6, "damage_type": "force"}]}
+    ],
+    "unique_abilities": [
+      {"ru": "Парение: наблюдатель парит и не может быть сбит с ног.", "en": "Hover: the beholder hovers and cannot be knocked prone."},
+      {"ru": "Антимагический глаз: центральный глаз подавляет магию в конусе 36 м, пока наблюдатель концентрируется.", "en": "Antimagic eye: the central eye suppresses magic in a 36 m cone while the beholder concentrates."},
+      {"ru": "Глаза-лучи: наблюдатель может направить до трёх разных лучей за ход, но не один и тот же дважды.", "en": "Eye rays: the beholder can fire up to three different rays per turn, but never the same ray twice."}
+    ],
+    "recommended_xp": 550,
+    "phases": [
+      {
+        "name": {"ru": "Смертельный конус", "en": "Death Cone"},
+        "condition": "HP drops below half of its maximum",
+        "actions": [
+          {"name": {"ru": "Смертельный конус", "en": "Cone of Death"}, "type": "action", "cost": 1, "target": {"kind": "area", "area": {"shape": "cone", "size": 18}}, "saving_throw": {"attribute": "dexterity", "on_success": {"damage": "half"}, "on_failure": {"damage": "full"}}, "damage": [{"id": "necrotic", "dice_count": 8, "dice_size": 6, "damage_type": "necrotic"}]}
+        ]
+      }
+    ],
+    "initiative_bonus": 2
+  }
+}

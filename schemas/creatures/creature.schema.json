@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/No-hym/DND-BofA-Rules-API/schemas/creatures/creature.schema.json",
+  "allOf": [
+    {"$ref": "../common/object.schema.json"},
+    {
+      "type": "object",
+      "required": ["kind", "data"],
+      "properties": {
+        "kind": {"const": "creature"},
+        "data": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "size", "threat", "model", "max_hp", "ac", "attributes", "speed"],
+          "properties": {
+            "type": {"type": "string", "minLength": 1},
+            "size": {"type": "string", "minLength": 1},
+            "threat": {"type": "integer", "minimum": 0},
+            "model": {"enum": ["simple", "full"]},
+            "max_hp": {"type": "integer", "minimum": 0},
+            "ac": {"$ref": "../common/definitions.schema.json#/$defs/ac"},
+            "attributes": {"type": "object", "additionalProperties": {"type": "integer"}},
+            "skills": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/proficiency"}},
+            "saving_throws": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/proficiency"}},
+            "speed": {"type": "number", "minimum": 0},
+            "initiative_bonus": {"type": "integer"},
+            "action_counts": {"$ref": "../common/definitions.schema.json#/$defs/action_counts"},
+            "actions": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/action"}},
+            "action_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/id"}},
+            "passive_effects": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/effect"}},
+            "unique_abilities": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/localized"}},
+            "spell_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/id"}},
+            "resources": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/resource_cost"}},
+            "resistances": {"$ref": "#/$defs/defenses"},
+            "vulnerabilities": {"$ref": "#/$defs/defenses"},
+            "immunities": {"$ref": "#/$defs/defenses"},
+            "senses": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/sense"}},
+            "languages": {"type": "array", "items": {"type": "string", "minLength": 1}},
+            "equipment_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/id"}},
+            "variants": {"type": "array", "items": {"$ref": "#/$defs/variant"}},
+            "boss": {"type": "boolean"},
+            "phases": {"type": "array", "items": {"$ref": "#/$defs/phase"}},
+            "recommended_xp": {"type": "integer", "minimum": 0}
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "defenses": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "damage_types": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "conditions": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}}
+      }
+    },
+    "variant": {
+      "type": "object",
+      "required": ["slug", "name", "description"],
+      "additionalProperties": false,
+      "properties": {
+        "slug": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+        "name": {"$ref": "../common/definitions.schema.json#/$defs/localized"},
+        "description": {"$ref": "../common/definitions.schema.json#/$defs/localized"},
+        "threat": {"type": "integer", "minimum": 0},
+        "max_hp": {"type": "integer", "minimum": 0},
+        "ac": {"$ref": "../common/definitions.schema.json#/$defs/ac"},
+        "attributes": {"type": "object", "additionalProperties": {"type": "integer"}},
+        "actions": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/action"}},
+        "action_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/id"}},
+        "spell_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/id"}},
+        "resources": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/resource_cost"}},
+        "resistances": {"$ref": "#/$defs/defenses"},
+        "vulnerabilities": {"$ref": "#/$defs/defenses"},
+        "immunities": {"$ref": "#/$defs/defenses"},
+        "recommended_xp": {"type": "integer", "minimum": 0}
+      }
+    },
+    "phase": {
+      "type": "object",
+      "required": ["name", "condition"],
+      "additionalProperties": false,
+      "properties": {
+        "name": {"$ref": "../common/definitions.schema.json#/$defs/localized"},
+        "condition": {"type": "string", "minLength": 1},
+        "max_hp": {"type": "integer", "minimum": 0},
+        "ac": {"$ref": "../common/definitions.schema.json#/$defs/ac"},
+        "actions": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/action"}},
+        "action_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/id"}},
+        "resources": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/resource_cost"}},
+        "resistances": {"$ref": "#/$defs/defenses"},
+        "immunities": {"$ref": "#/$defs/defenses"}
+      }
+    }
+  }
+}
