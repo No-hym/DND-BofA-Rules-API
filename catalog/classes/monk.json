@@ -1,0 +1,32 @@
+{
+  "id": "class.monk",
+  "name": {"ru": "Монах", "en": "Monk"},
+  "description": {"ru": "Базовый класс монаха по Player’s Handbook 2024 с концентрацией, боевыми искусствами и очками FP.", "en": "The 2024 Monk base class with Monk’s Focus, Martial Arts, and Focus Points."},
+  "source": "Player’s Handbook 2024; Basic Rules 2024",
+  "tags": ["monk", "martial", "phb2024"],
+  "hit_die": 8,
+  "primary_abilities": ["dexterity", "wisdom"],
+  "max_level": 20,
+  "subclass_unlock_level": 3,
+  "creation": {
+    "initial_hp": {"type": "custom", "description": {"ru": "8 + модификатор CON", "en": "8 + CON modifier"}},
+    "saving_throw_proficiencies": [{"type": "saving_throw", "id": "strength"}, {"type": "saving_throw", "id": "dexterity"}],
+    "skill_choices": {"id": "monk_skills", "choose": 2, "options": ["acrobatics", "athletics", "history", "insight", "religion", "stealth"]},
+    "weapon_proficiencies": [{"type": "weapon", "category": "simple"}, {"type": "weapon", "category": "martial_light"}],
+    "tool_choices": {"id": "monk_tool", "choose": 1, "options": ["artisan_tool", "musical_instrument"]},
+    "starting_money_options": [{"amount": 11, "currency": "gp"}, {"amount": 50, "currency": "gp"}]
+  },
+  "multiclassing": {"requirements": [{"requirement_type": "ability_score", "target": "dexterity", "operator": ">=", "value": 13}, {"requirement_type": "ability_score", "target": "wisdom", "operator": ">=", "value": 13}]},
+  "progression": [
+    {"level": 1, "feature_upgrades": [{"ru": "Боевые искусства, Защита без доспехов", "en": "Martial Arts, Unarmored Defense"}]},
+    {"level": 2, "feature_upgrades": [{"ru": "Концентрация монаха, Движение без доспехов, Необычайный метаболизм", "en": "Monk’s Focus, Unarmored Movement, Uncanny Metabolism"}]}, {"level": 3, "subclass_selection": true, "feature_upgrades": [{"ru": "Отражение атак", "en": "Deflect Attacks"}]},
+    {"level": 4, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}], "feature_upgrades": [{"ru": "Медленное падение", "en": "Slow Fall"}]},
+    {"level": 5, "feature_upgrades": [{"ru": "Дополнительная атака, Ошеломляющий удар", "en": "Extra Attack, Stunning Strike"}]}, {"level": 6}, {"level": 7, "feature_upgrades": [{"ru": "Уклонение", "en": "Evasion"}]},
+    {"level": 8, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 9, "feature_upgrades": [{"ru": "Акробатическое движение", "en": "Acrobatic Movement"}]}, {"level": 10, "feature_upgrades": [{"ru": "Усиленная концентрация, Самовосстановление", "en": "Heightened Focus, Self-Restoration"}]},
+    {"level": 11}, {"level": 12, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 13, "feature_upgrades": [{"ru": "Отражение энергии", "en": "Deflect Energy"}]}, {"level": 14},
+    {"level": 15, "feature_upgrades": [{"ru": "Совершенная концентрация", "en": "Perfect Focus"}]}, {"level": 16, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 17},
+    {"level": 18, "feature_upgrades": [{"ru": "Превосходная защита", "en": "Superior Defense"}]}, {"level": 19, "feat_grants": [{"ru": "Эпический дар или другая допустимая черта", "en": "Epic Boon or another eligible feat"}]}, {"level": 20, "feature_upgrades": [{"ru": "Тело и разум", "en": "Body and Mind"}]}
+  ],
+  "spellcasting": null,
+  "automation_mode": "manual_review"
+}
