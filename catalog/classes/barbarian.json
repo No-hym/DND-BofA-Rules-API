@@ -1,0 +1,41 @@
+{
+  "id": "class.barbarian",
+  "name": {"ru": "Варвар", "en": "Barbarian"},
+  "description": {"ru": "Базовый класс варвара по Player’s Handbook 2024.", "en": "The Barbarian base class from the 2024 Player’s Handbook."},
+  "source": "Player’s Handbook 2024; Basic Rules 2024 / SRD 5.2.1",
+  "tags": ["barbarian", "martial", "phb2024"],
+  "hit_die": 12,
+  "primary_abilities": ["strength"],
+  "max_level": 20,
+  "subclass_unlock_level": 3,
+  "creation": {
+    "initial_hp": {"type": "custom", "description": {"ru": "12 + модификатор CON", "en": "12 + CON modifier"}},
+    "saving_throw_proficiencies": [{"type": "saving_throw", "id": "strength"}, {"type": "saving_throw", "id": "constitution"}],
+    "skill_choices": {"id": "barbarian_skills", "choose": 2, "options": ["athletics", "perception", "survival", "intimidation", "nature", "animal_handling"]},
+    "weapon_proficiencies": [{"type": "weapon", "category": "simple"}, {"type": "weapon", "category": "martial"}],
+    "armor_training": [{"type": "armor", "category": "light"}, {"type": "armor", "category": "medium"}, {"type": "shield"}],
+    "starting_money_options": [{"amount": 15, "currency": "gp"}, {"amount": 75, "currency": "gp"}]
+  },
+  "multiclassing": {"requirements": [{"requirement_type": "ability_score", "target": "strength", "operator": ">=", "value": 13}], "granted_proficiencies": [{"type": "weapon", "category": "martial"}, {"type": "shield"}]},
+  "progression": [
+    {"level": 1, "feature_upgrades": [{"ru": "Ярость, Защита без доспехов, Мастерство оружия (2)", "en": "Rage, Unarmored Defense, Weapon Mastery (2)"}]},
+    {"level": 2, "feature_upgrades": [{"ru": "Чувство опасности, Безрассудная атака", "en": "Danger Sense, Reckless Attack"}]},
+    {"level": 3, "subclass_selection": true, "feature_upgrades": [{"ru": "Первобытные знания", "en": "Primal Knowledge"}]},
+    {"level": 4, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
+    {"level": 5, "feature_upgrades": [{"ru": "Дополнительная атака, Быстрое передвижение", "en": "Extra Attack, Fast Movement"}]},
+    {"level": 6}, {"level": 7, "feature_upgrades": [{"ru": "Дикий инстинкт, Инстинктивный рывок", "en": "Feral Instinct, Instinctive Pounce"}]},
+    {"level": 8, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
+    {"level": 9, "feature_upgrades": [{"ru": "Жестокий удар", "en": "Brutal Strike"}]}, {"level": 10},
+    {"level": 11, "feature_upgrades": [{"ru": "Неукротимая ярость", "en": "Relentless Rage"}]},
+    {"level": 12, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
+    {"level": 13, "feature_upgrades": [{"ru": "Улучшенный жестокий удар", "en": "Improved Brutal Strike"}]}, {"level": 14},
+    {"level": 15, "feature_upgrades": [{"ru": "Непрекращающаяся ярость", "en": "Persistent Rage"}]},
+    {"level": 16, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
+    {"level": 17, "feature_upgrades": [{"ru": "Улучшенный жестокий удар", "en": "Improved Brutal Strike"}]},
+    {"level": 18, "feature_upgrades": [{"ru": "Неукротимая мощь", "en": "Indomitable Might"}]},
+    {"level": 19, "feat_grants": [{"ru": "Эпический дар или другая допустимая черта", "en": "Epic Boon or another eligible feat"}]},
+    {"level": 20, "feature_upgrades": [{"ru": "Первобытный чемпион", "en": "Primal Champion"}]}
+  ],
+  "spellcasting": null,
+  "automation_mode": "manual_review"
+}

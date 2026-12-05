@@ -1,0 +1,32 @@
+{
+  "id": "class.warlock",
+  "name": {"ru": "Колдун", "en": "Warlock"},
+  "description": {"ru": "Базовый класс колдуна по Player’s Handbook 2024 с Магией договора и Таинственными воззваниями.", "en": "The 2024 Warlock base class with Pact Magic and Eldritch Invocations."},
+  "source": "Player’s Handbook 2024; Basic Rules 2024",
+  "tags": ["warlock", "pact_magic", "phb2024"],
+  "hit_die": 8,
+  "primary_abilities": ["charisma"],
+  "max_level": 20,
+  "subclass_unlock_level": 3,
+  "creation": {
+    "initial_hp": {"type": "custom", "description": {"ru": "8 + модификатор CON", "en": "8 + CON modifier"}},
+    "saving_throw_proficiencies": [{"type": "saving_throw", "id": "wisdom"}, {"type": "saving_throw", "id": "charisma"}],
+    "skill_choices": {"id": "warlock_skills", "choose": 2, "options": ["arcana", "deception", "history", "intimidation", "investigation", "nature", "religion"]},
+    "weapon_proficiencies": [{"type": "weapon", "category": "simple"}],
+    "armor_training": [{"type": "armor", "category": "light"}],
+    "starting_money_options": [{"amount": 15, "currency": "gp"}, {"amount": 100, "currency": "gp"}]
+  },
+  "multiclassing": {"requirements": [{"requirement_type": "ability_score", "target": "charisma", "operator": ">=", "value": 13}], "granted_armor_training": [{"type": "armor", "category": "light"}]},
+  "progression": [
+    {"level": 1, "feature_upgrades": [{"ru": "Магия договора, Таинственные воззвания", "en": "Pact Magic, Eldritch Invocations"}]},
+    {"level": 2, "feature_upgrades": [{"ru": "Магическая хитрость", "en": "Magical Cunning"}]}, {"level": 3, "subclass_selection": true},
+    {"level": 4, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 5}, {"level": 6}, {"level": 7},
+    {"level": 8, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 9, "feature_upgrades": [{"ru": "Связь с покровителем", "en": "Contact Patron"}]}, {"level": 10},
+    {"level": 11, "feature_upgrades": [{"ru": "Мистический аркан 6", "en": "Mystic Arcanum 6th"}]}, {"level": 12, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
+    {"level": 13, "feature_upgrades": [{"ru": "Мистический аркан 7", "en": "Mystic Arcanum 7th"}]}, {"level": 14}, {"level": 15, "feature_upgrades": [{"ru": "Мистический аркан 8", "en": "Mystic Arcanum 8th"}]},
+    {"level": 16, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 17, "feature_upgrades": [{"ru": "Мистический аркан 9", "en": "Mystic Arcanum 9th"}]}, {"level": 18},
+    {"level": 19, "feat_grants": [{"ru": "Эпический дар или другая допустимая черта", "en": "Epic Boon or another eligible feat"}]}, {"level": 20, "feature_upgrades": [{"ru": "Мастер таинств", "en": "Eldritch Master"}]}
+  ],
+  "spellcasting": {"enabled": true, "unlock_level": 1, "ability": "charisma", "casting_system": "pact_slots", "caster_progression": "pact", "preparation_mode": "prepared", "ritual_casting": {"ru": "Подготовленные ритуальные заклинания можно накладывать как ритуалы.", "en": "Prepared ritual spells can be cast as rituals."}, "spellcasting_focus": ["arcane_focus"]},
+  "automation_mode": "manual_review"
+}

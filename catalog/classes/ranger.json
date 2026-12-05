@@ -1,0 +1,33 @@
+{
+  "id": "class.ranger",
+  "name": {"ru": "Следопыт", "en": "Ranger"},
+  "description": {"ru": "Базовый класс следопыта по Player’s Handbook 2024.", "en": "The Ranger base class from the 2024 Player’s Handbook."},
+  "source": "Player’s Handbook 2024; Basic Rules 2024",
+  "tags": ["ranger", "half_caster", "phb2024"],
+  "hit_die": 10,
+  "primary_abilities": ["dexterity", "wisdom"],
+  "max_level": 20,
+  "subclass_unlock_level": 3,
+  "creation": {
+    "initial_hp": {"type": "custom", "description": {"ru": "10 + модификатор CON", "en": "10 + CON modifier"}},
+    "saving_throw_proficiencies": [{"type": "saving_throw", "id": "strength"}, {"type": "saving_throw", "id": "dexterity"}],
+    "skill_choices": {"id": "ranger_skills", "choose": 3, "options": ["athletics", "stealth", "investigation", "nature", "perception", "survival", "insight", "animal_handling"]},
+    "weapon_proficiencies": [{"type": "weapon", "category": "simple"}, {"type": "weapon", "category": "martial"}],
+    "armor_training": [{"type": "armor", "category": "light"}, {"type": "armor", "category": "medium"}, {"type": "shield"}],
+    "starting_money_options": [{"amount": 7, "currency": "gp"}, {"amount": 150, "currency": "gp"}]
+  },
+  "multiclassing": {"requirements": [{"requirement_type": "ability_score", "target": "dexterity", "operator": ">=", "value": 13}, {"requirement_type": "ability_score", "target": "wisdom", "operator": ">=", "value": 13}], "granted_proficiencies": [{"type": "weapon", "category": "martial"}, {"type": "skill"}], "granted_armor_training": [{"type": "armor", "category": "light"}, {"type": "armor", "category": "medium"}, {"type": "shield"}]},
+  "progression": [
+    {"level": 1, "feature_upgrades": [{"ru": "Использование заклинаний, Избранный враг, Мастерство оружия", "en": "Spellcasting, Favored Enemy, Weapon Mastery"}]},
+    {"level": 2, "feature_upgrades": [{"ru": "Искусный исследователь, Боевой стиль", "en": "Deft Explorer, Fighting Style"}]}, {"level": 3, "subclass_selection": true},
+    {"level": 4, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
+    {"level": 5, "feature_upgrades": [{"ru": "Дополнительная атака", "en": "Extra Attack"}]}, {"level": 6, "feature_upgrades": [{"ru": "Странник", "en": "Roving"}]}, {"level": 7},
+    {"level": 8, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 9}, {"level": 10, "feature_upgrades": [{"ru": "Неутомимость", "en": "Tireless"}]}, {"level": 11},
+    {"level": 12, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 13, "feature_upgrades": [{"ru": "Неумолимый охотник", "en": "Relentless Hunter"}]},
+    {"level": 14, "feature_upgrades": [{"ru": "Покров природы", "en": "Nature’s Veil"}]}, {"level": 15},
+    {"level": 16, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 17, "feature_upgrades": [{"ru": "Меткий охотник", "en": "Precise Hunter"}]},
+    {"level": 18, "feature_upgrades": [{"ru": "Звериные чувства", "en": "Feral Senses"}]}, {"level": 19, "feat_grants": [{"ru": "Эпический дар или другая допустимая черта", "en": "Epic Boon or another eligible feat"}]}, {"level": 20, "feature_upgrades": [{"ru": "Убийца врагов", "en": "Foe Slayer"}]}
+  ],
+  "spellcasting": {"enabled": true, "unlock_level": 1, "ability": "wisdom", "casting_system": "spell_slots", "caster_progression": "half_round_up", "preparation_mode": "prepared", "ritual_casting": {"ru": "Подготовленные ритуальные заклинания можно накладывать как ритуалы.", "en": "Prepared ritual spells can be cast as rituals."}, "spellcasting_focus": ["druidic_focus"]},
+  "automation_mode": "manual_review"
+}

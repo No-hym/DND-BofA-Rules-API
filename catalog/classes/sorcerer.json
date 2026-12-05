@@ -1,0 +1,31 @@
+{
+  "id": "class.sorcerer",
+  "name": {"ru": "Чародей", "en": "Sorcerer"},
+  "description": {"ru": "Базовый класс чародея по Player’s Handbook 2024.", "en": "The Sorcerer base class from the 2024 Player’s Handbook."},
+  "source": "Player’s Handbook 2024; Basic Rules 2024",
+  "tags": ["sorcerer", "full_caster", "phb2024"],
+  "hit_die": 6,
+  "primary_abilities": ["charisma"],
+  "max_level": 20,
+  "subclass_unlock_level": 3,
+  "creation": {
+    "initial_hp": {"type": "custom", "description": {"ru": "6 + модификатор CON", "en": "6 + CON modifier"}},
+    "saving_throw_proficiencies": [{"type": "saving_throw", "id": "constitution"}, {"type": "saving_throw", "id": "charisma"}],
+    "skill_choices": {"id": "sorcerer_skills", "choose": 2, "options": ["arcana", "deception", "insight", "intimidation", "persuasion", "religion"]},
+    "weapon_proficiencies": [{"type": "weapon", "category": "simple"}],
+    "starting_money_options": [{"amount": 28, "currency": "gp"}, {"amount": 50, "currency": "gp"}]
+  },
+  "multiclassing": {"requirements": [{"requirement_type": "ability_score", "target": "charisma", "operator": ">=", "value": 13}]},
+  "progression": [
+    {"level": 1, "feature_upgrades": [{"ru": "Использование заклинаний, Врождённое чародейство", "en": "Spellcasting, Innate Sorcery"}]},
+    {"level": 2, "feature_upgrades": [{"ru": "Источник магии, Метамагия", "en": "Font of Magic, Metamagic"}]}, {"level": 3, "subclass_selection": true},
+    {"level": 4, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
+    {"level": 5, "feature_upgrades": [{"ru": "Чародейское восстановление", "en": "Sorcerous Restoration"}]}, {"level": 6}, {"level": 7, "feature_upgrades": [{"ru": "Воплощённое чародейство", "en": "Sorcery Incarnate"}]},
+    {"level": 8, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 9}, {"level": 10}, {"level": 11},
+    {"level": 12, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 13}, {"level": 14}, {"level": 15},
+    {"level": 16, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 17}, {"level": 18},
+    {"level": 19, "feat_grants": [{"ru": "Эпический дар или другая допустимая черта", "en": "Epic Boon or another eligible feat"}]}, {"level": 20, "feature_upgrades": [{"ru": "Магический апофеоз", "en": "Arcane Apotheosis"}]}
+  ],
+  "spellcasting": {"enabled": true, "unlock_level": 1, "ability": "charisma", "casting_system": "spell_slots", "caster_progression": "full", "preparation_mode": "known_and_prepared", "ritual_casting": {"ru": "Подготовленные ритуальные заклинания можно накладывать как ритуалы.", "en": "Prepared ritual spells can be cast as rituals."}, "spellcasting_focus": ["arcane_focus"]},
+  "automation_mode": "manual_review"
+}

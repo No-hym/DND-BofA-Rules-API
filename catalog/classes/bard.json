@@ -1,0 +1,39 @@
+{
+  "id": "class.bard",
+  "name": {"ru": "Бард", "en": "Bard"},
+  "description": {"ru": "Базовый класс барда по Player’s Handbook 2024.", "en": "The Bard base class from the 2024 Player’s Handbook."},
+  "source": "Player’s Handbook 2024; Basic Rules 2024",
+  "tags": ["bard", "full_caster", "phb2024"],
+  "hit_die": 8,
+  "primary_abilities": ["charisma"],
+  "max_level": 20,
+  "subclass_unlock_level": 3,
+  "creation": {
+    "initial_hp": {"type": "custom", "description": {"ru": "8 + модификатор CON", "en": "8 + CON modifier"}},
+    "saving_throw_proficiencies": [{"type": "saving_throw", "id": "dexterity"}, {"type": "saving_throw", "id": "charisma"}],
+    "skill_choices": {"id": "bard_skills", "choose": 3, "options": ["athletics", "acrobatics", "sleight_of_hand", "stealth", "arcana", "history", "investigation", "nature", "religion", "animal_handling", "insight", "medicine", "perception", "survival", "deception", "intimidation", "performance", "persuasion"]},
+    "weapon_proficiencies": [{"type": "weapon", "category": "simple"}],
+    "armor_training": [{"type": "armor", "category": "light"}],
+    "tool_choices": {"id": "bard_musical_instruments", "choose": 3, "options": ["bagpipes", "drum", "dulcimer", "flute", "horn", "lute", "lyre", "pan_flute", "shawm", "viol"]},
+    "starting_money_options": [{"amount": 19, "currency": "gp"}, {"amount": 90, "currency": "gp"}]
+  },
+  "multiclassing": {"requirements": [{"requirement_type": "ability_score", "target": "charisma", "operator": ">=", "value": 13}], "granted_proficiencies": [{"type": "skill"}, {"type": "tool", "category": "musical_instrument"}], "granted_armor_training": [{"type": "armor", "category": "light"}]},
+  "progression": [
+    {"level": 1, "feature_upgrades": [{"ru": "Использование заклинаний, Вдохновение барда", "en": "Spellcasting, Bardic Inspiration"}]},
+    {"level": 2, "feature_upgrades": [{"ru": "Компетентность, Мастер на все руки", "en": "Expertise, Jack of All Trades"}]},
+    {"level": 3, "subclass_selection": true},
+    {"level": 4, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
+    {"level": 5, "feature_upgrades": [{"ru": "Источник вдохновения", "en": "Font of Inspiration"}]}, {"level": 6},
+    {"level": 7, "feature_upgrades": [{"ru": "Контрочарование", "en": "Countercharm"}]},
+    {"level": 8, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
+    {"level": 9, "feature_upgrades": [{"ru": "Компетентность", "en": "Expertise"}]},
+    {"level": 10, "feature_upgrades": [{"ru": "Магические тайны", "en": "Magical Secrets"}]}, {"level": 11},
+    {"level": 12, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 13}, {"level": 14},
+    {"level": 15}, {"level": 16, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 17},
+    {"level": 18, "feature_upgrades": [{"ru": "Превосходное вдохновение", "en": "Superior Inspiration"}]},
+    {"level": 19, "feat_grants": [{"ru": "Эпический дар или другая допустимая черта", "en": "Epic Boon or another eligible feat"}]},
+    {"level": 20, "feature_upgrades": [{"ru": "Слова творения", "en": "Words of Creation"}]}
+  ],
+  "spellcasting": {"enabled": true, "unlock_level": 1, "ability": "charisma", "casting_system": "spell_slots", "caster_progression": "full", "preparation_mode": "known_and_prepared", "ritual_casting": {"ru": "Подготовленные ритуальные заклинания можно накладывать как ритуалы.", "en": "Prepared ritual spells can be cast as rituals."}, "spellcasting_focus": ["musical_instrument"]},
+  "automation_mode": "manual_review"
+}

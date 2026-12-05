@@ -1,0 +1,38 @@
+{
+  "id": "class.paladin",
+  "name": {"ru": "Паладин", "en": "Paladin"},
+  "description": {"ru": "Базовый класс паладина по Player’s Handbook 2024.", "en": "The Paladin base class from the 2024 Player’s Handbook."},
+  "source": "Player’s Handbook 2024; Basic Rules 2024",
+  "tags": ["paladin", "half_caster", "phb2024"],
+  "hit_die": 10,
+  "primary_abilities": ["strength", "charisma"],
+  "max_level": 20,
+  "subclass_unlock_level": 3,
+  "creation": {
+    "initial_hp": {"type": "custom", "description": {"ru": "10 + модификатор CON", "en": "10 + CON modifier"}},
+    "saving_throw_proficiencies": [{"type": "saving_throw", "id": "wisdom"}, {"type": "saving_throw", "id": "charisma"}],
+    "skill_choices": {"id": "paladin_skills", "choose": 2, "options": ["athletics", "insight", "intimidation", "medicine", "persuasion", "religion"]},
+    "weapon_proficiencies": [{"type": "weapon", "category": "simple"}, {"type": "weapon", "category": "martial"}],
+    "armor_training": [{"type": "armor", "category": "light"}, {"type": "armor", "category": "medium"}, {"type": "armor", "category": "heavy"}, {"type": "shield"}],
+    "starting_money_options": [{"amount": 9, "currency": "gp"}, {"amount": 150, "currency": "gp"}]
+  },
+  "multiclassing": {"requirements": [{"requirement_type": "ability_score", "target": "strength", "operator": ">=", "value": 13}, {"requirement_type": "ability_score", "target": "charisma", "operator": ">=", "value": 13}], "granted_proficiencies": [{"type": "weapon", "category": "martial"}], "granted_armor_training": [{"type": "armor", "category": "light"}, {"type": "armor", "category": "medium"}, {"type": "shield"}]},
+  "progression": [
+    {"level": 1, "feature_upgrades": [{"ru": "Наложение рук, Использование заклинаний, Мастерство оружия", "en": "Lay on Hands, Spellcasting, Weapon Mastery"}]},
+    {"level": 2, "feature_upgrades": [{"ru": "Боевой стиль, Кара паладина", "en": "Fighting Style, Paladin’s Smite"}]},
+    {"level": 3, "subclass_selection": true, "feature_upgrades": [{"ru": "Божественный канал, Божественное чувство", "en": "Channel Divinity, Divine Sense"}]},
+    {"level": 4, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
+    {"level": 5, "feature_upgrades": [{"ru": "Дополнительная атака, Верный скакун", "en": "Extra Attack, Faithful Steed"}]},
+    {"level": 6, "feature_upgrades": [{"ru": "Аура защиты", "en": "Aura of Protection"}]}, {"level": 7},
+    {"level": 8, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
+    {"level": 9, "feature_upgrades": [{"ru": "Отвержение врагов", "en": "Abjure Foes"}]}, {"level": 10, "feature_upgrades": [{"ru": "Аура отваги", "en": "Aura of Courage"}]},
+    {"level": 11, "feature_upgrades": [{"ru": "Сияющие удары", "en": "Radiant Strikes"}]},
+    {"level": 12, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 13},
+    {"level": 14, "feature_upgrades": [{"ru": "Восстанавливающее касание", "en": "Restoring Touch"}]}, {"level": 15},
+    {"level": 16, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 17},
+    {"level": 18, "feature_upgrades": [{"ru": "Расширение ауры", "en": "Aura Expansion"}]},
+    {"level": 19, "feat_grants": [{"ru": "Эпический дар или другая допустимая черта", "en": "Epic Boon or another eligible feat"}]}, {"level": 20}
+  ],
+  "spellcasting": {"enabled": true, "unlock_level": 1, "ability": "charisma", "casting_system": "spell_slots", "caster_progression": "half_round_up", "preparation_mode": "prepared", "ritual_casting": {"ru": "Подготовленные ритуальные заклинания можно накладывать как ритуалы.", "en": "Prepared ritual spells can be cast as rituals."}, "spellcasting_focus": ["holy_symbol"]},
+  "automation_mode": "manual_review"
+}
