@@ -1,0 +1,39 @@
+{
+  "id": "class.fighter",
+  "name": {"ru": "Воин", "en": "Fighter"},
+  "description": {"ru": "Базовый класс воина по Player’s Handbook 2024 с учётом актуальных общих правил.", "en": "The Fighter base class from the 2024 Player’s Handbook using current general rules."},
+  "source": "Player’s Handbook 2024; Basic Rules 2024 / SRD 5.2.1",
+  "tags": ["fighter", "martial", "phb2024"],
+  "hit_die": 10,
+  "primary_abilities": ["strength", "dexterity"],
+  "max_level": 20,
+  "subclass_unlock_level": 3,
+  "creation": {
+    "initial_hp": {"type": "custom", "description": {"ru": "10 + модификатор CON", "en": "10 + CON modifier"}},
+    "saving_throw_proficiencies": [{"type": "saving_throw", "id": "strength"}, {"type": "saving_throw", "id": "constitution"}],
+    "skill_choices": {"id": "fighter_skills", "choose": 2, "options": ["acrobatics", "animal_handling", "athletics", "history", "insight", "intimidation", "persuasion", "perception", "survival"]},
+    "weapon_proficiencies": [{"type": "weapon", "category": "simple"}, {"type": "weapon", "category": "martial"}],
+    "armor_training": [{"type": "armor", "category": "light"}, {"type": "armor", "category": "medium"}, {"type": "armor", "category": "heavy"}, {"type": "shield"}],
+    "starting_money_options": [{"amount": 4, "currency": "gp"}, {"amount": 11, "currency": "gp"}, {"amount": 155, "currency": "gp"}]
+  },
+  "multiclassing": {"requirements": [{"requirement_type": "ability_score", "target": "strength", "operator": ">=", "value": 13}, {"requirement_type": "ability_score", "target": "dexterity", "operator": ">=", "value": 13}], "granted_proficiencies": [{"type": "weapon", "category": "simple"}, {"type": "weapon", "category": "martial"}], "granted_armor_training": [{"type": "armor", "category": "light"}, {"type": "armor", "category": "medium"}, {"type": "shield"}]},
+  "progression": [
+    {"level": 1, "feature_upgrades": [{"ru": "Боевой стиль, Второе дыхание, Мастерство оружия", "en": "Fighting Style, Second Wind, Weapon Mastery"}]},
+    {"level": 2, "feature_upgrades": [{"ru": "Всплеск действий, Тактический разум", "en": "Action Surge, Tactical Mind"}]},
+    {"level": 3, "subclass_selection": true},
+    {"level": 4, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
+    {"level": 5, "feature_upgrades": [{"ru": "Дополнительная атака, Тактический сдвиг", "en": "Extra Attack, Tactical Shift"}]},
+    {"level": 6, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
+    {"level": 7}, {"level": 8, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
+    {"level": 9, "feature_upgrades": [{"ru": "Несгибаемый, Тактический мастер", "en": "Indomitable, Tactical Master"}]},
+    {"level": 10}, {"level": 11, "feature_upgrades": [{"ru": "Две дополнительные атаки", "en": "Two Extra Attacks"}]},
+    {"level": 12, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
+    {"level": 13, "feature_upgrades": [{"ru": "Изученные атаки", "en": "Studied Attacks"}]},
+    {"level": 14, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 15},
+    {"level": 16, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 17}, {"level": 18},
+    {"level": 19, "feat_grants": [{"ru": "Эпический дар или другая допустимая черта", "en": "Epic Boon or another eligible feat"}]},
+    {"level": 20, "feature_upgrades": [{"ru": "Три дополнительные атаки", "en": "Three Extra Attacks"}]}
+  ],
+  "spellcasting": null,
+  "automation_mode": "manual_review"
+}
