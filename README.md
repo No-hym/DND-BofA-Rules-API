@@ -12,6 +12,10 @@
 - `catalog/<категория>/` — объекты каталога (по одному JSON на объект).
 - `scripts/bofa_catalog.py` — проверка и сборка; `scripts/check_jsonschema.py` — независимая проверка схем; `tests/` — тесты.
 - `dist/` — результат сборки (не коммитится).
+- [research/DND_SPECIES_MASTER_LIST.md](research/DND_SPECIES_MASTER_LIST.md) — предоставленный пользователем реестр видов и подвидов.
+- [research/species_inventory.json](research/species_inventory.json) — структурированный индекс 91 отдельной записи, источников и известных групп вариантов. Создаётся командой `python scripts/import_species_inventory.py`.
+
+Реестр видов имеет статус `research_inventory`: он предназначен для сверки источников и планирования наполнения. Полных механик в исходном документе нет, поэтому записи пока не добавлены в `catalog/species/` и не входят в выпускной пакет. Варианты PHB 2024, старые подрасы, самостоятельные виды MPMM и сеттинговые версии в индексе различаются.
 
 Категории (`kind`): `weapon`, `armor`, `class`, `subclass`, `species`, `lineage`, `spell`, `ammunition`, `consumable`, `feature`, `action`, `effect`, `resource`, `feat`, `background`, `spell_list`, `spellcasting_table`.
 

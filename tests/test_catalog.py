@@ -36,6 +36,20 @@ def _weapon(identifier: str, **overrides):
 
 
 class CatalogTests(unittest.TestCase):
+    def test_species_research_inventory(self):
+        inventory = json.loads((ROOT / "research" / "species_inventory.json").read_text(encoding="utf-8"))
+        entries = inventory["entries"]
+        by_id = {entry["id"]: entry for entry in entries}
+        self.assertEqual(len(entries), 91)
+        self.assertEqual(len(by_id), len(entries))
+        self.assertEqual(inventory["status"], "research_inventory")
+        self.assertEqual(sum(entry["category"] == "core" for entry in entries), 10)
+        self.assertEqual(sum(entry["category"] == "crossover" for entry in entries), 17)
+        self.assertEqual(len(inventory["legacy_dragonmarks_2019"]), 12)
+        self.assertEqual(len(by_id["dragonborn"]["variant_groups"][0]["options"]), 10)
+        self.assertEqual(by_id["deep_gnome"]["family"], "Gnome")
+        self.assertEqual(len(by_id["tiefling"]["variant_groups"][2]["options"]), 9)
+
     def test_class_and_subclass_levels_have_feature_links(self):
         subclasses = {}
         for file in (ROOT / "catalog" / "subclasses").glob("*.json"):
