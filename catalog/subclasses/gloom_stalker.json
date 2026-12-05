@@ -1,11 +1,62 @@
 {
   "id": "subclass.gloom_stalker",
-  "name": {"ru": "Сумрачный охотник", "en": "Gloom Stalker"},
-  "description": {"ru": "Актуальная версия/официальное дополнение; legacy-версия отдельно. Сведения импортированы из Ranger_2024_правила.md.", "en": "Актуальная версия/официальное дополнение; legacy-версия отдельно. Imported from Ranger_2024_правила.md."},
+  "name": {
+    "ru": "Сумрачный охотник",
+    "en": "Gloom Stalker"
+  },
+  "description": {
+    "ru": "Актуальная версия/официальное дополнение; legacy-версия отдельно. Сведения импортированы из Ranger_2024_правила.md.",
+    "en": "Актуальная версия/официальное дополнение; legacy-версия отдельно. Imported from Ranger_2024_правила.md."
+  },
   "source": "Ranger_2024_правила.md",
-  "tags": ["ranger", "subclass", "research_import"],
+  "tags": [
+    "ranger",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.ranger",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 7}, {"class_level": 11}, {"class_level": 15}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.gloom_stalker_dread_ambusher",
+        "feature.gloom_stalker_gloom_stalker_spells",
+        "feature.gloom_stalker_umbral_sight"
+      ]
+    },
+    {
+      "class_level": 7,
+      "feature_grants": [
+        "feature.gloom_stalker_iron_mind"
+      ]
+    },
+    {
+      "class_level": 11,
+      "feature_grants": [
+        "feature.gloom_stalker_stalkers_flurry"
+      ]
+    },
+    {
+      "class_level": 15,
+      "feature_grants": [
+        "feature.gloom_stalker_shadowy_dodge"
+      ],
+      "action_grants": [
+        "action.gloom_stalker_shadowy_dodge"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.gloom_stalker_dread_ambusher",
+    "feature.gloom_stalker_gloom_stalker_spells",
+    "feature.gloom_stalker_umbral_sight",
+    "feature.gloom_stalker_iron_mind",
+    "feature.gloom_stalker_stalkers_flurry",
+    "feature.gloom_stalker_shadowy_dodge"
+  ],
+  "action_ids": [
+    "action.gloom_stalker_shadowy_dodge"
+  ]
 }

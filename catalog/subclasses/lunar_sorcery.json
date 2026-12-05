@@ -1,11 +1,70 @@
 {
   "id": "subclass.lunar_sorcery",
-  "name": {"ru": "Лунное чародейство", "en": "Lunar Sorcery"},
-  "description": {"ru": "Официальное дополнение; требует сверки источника. Сведения импортированы из Sorcerer_2024_правила.md.", "en": "Официальное дополнение; требует сверки источника. Imported from Sorcerer_2024_правила.md."},
+  "name": {
+    "ru": "Лунное чародейство",
+    "en": "Lunar Sorcery"
+  },
+  "description": {
+    "ru": "Официальное дополнение; требует сверки источника. Сведения импортированы из Sorcerer_2024_правила.md.",
+    "en": "Официальное дополнение; требует сверки источника. Imported from Sorcerer_2024_правила.md."
+  },
   "source": "Sorcerer_2024_правила.md",
-  "tags": ["sorcerer", "subclass", "research_import"],
+  "tags": [
+    "sorcerer",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.sorcerer",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 14}, {"class_level": 18}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.lunar_sorcery_lunar_embodiment",
+        "feature.lunar_sorcery_moon_fire"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.lunar_sorcery_lunar_boons",
+        "feature.lunar_sorcery_waxing_and_waning"
+      ],
+      "action_grants": [
+        "action.lunar_sorcery_waxing_and_waning"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.lunar_sorcery_lunar_empowerment"
+      ],
+      "action_grants": [
+        "action.lunar_sorcery_lunar_empowerment"
+      ]
+    },
+    {
+      "class_level": 18,
+      "feature_grants": [
+        "feature.lunar_sorcery_lunar_phenomenon"
+      ],
+      "action_grants": [
+        "action.lunar_sorcery_lunar_phenomenon"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.lunar_sorcery_lunar_embodiment",
+    "feature.lunar_sorcery_moon_fire",
+    "feature.lunar_sorcery_lunar_boons",
+    "feature.lunar_sorcery_waxing_and_waning",
+    "feature.lunar_sorcery_lunar_empowerment",
+    "feature.lunar_sorcery_lunar_phenomenon"
+  ],
+  "action_ids": [
+    "action.lunar_sorcery_waxing_and_waning",
+    "action.lunar_sorcery_lunar_empowerment",
+    "action.lunar_sorcery_lunar_phenomenon"
+  ]
 }

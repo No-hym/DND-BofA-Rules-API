@@ -1,11 +1,60 @@
 {
   "id": "subclass.spellfire_sorcery",
-  "name": {"ru": "Чародейство магического огня", "en": "Spellfire Sorcery"},
-  "description": {"ru": "Официальное дополнение; требует сверки источника. Сведения импортированы из Sorcerer_2024_правила.md.", "en": "Официальное дополнение; требует сверки источника. Imported from Sorcerer_2024_правила.md."},
+  "name": {
+    "ru": "Чародейство магического огня",
+    "en": "Spellfire Sorcery"
+  },
+  "description": {
+    "ru": "Официальное дополнение; требует сверки источника. Сведения импортированы из Sorcerer_2024_правила.md.",
+    "en": "Официальное дополнение; требует сверки источника. Imported from Sorcerer_2024_правила.md."
+  },
   "source": "Sorcerer_2024_правила.md",
-  "tags": ["sorcerer", "subclass", "research_import"],
+  "tags": [
+    "sorcerer",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.sorcerer",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 14}, {"class_level": 18}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.spellfire_sorcery_spellfire_burst",
+        "feature.spellfire_sorcery_spellfire_spells"
+      ],
+      "action_grants": [
+        "action.spellfire_sorcery_spellfire_burst"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.spellfire_sorcery_absorb_spells"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.spellfire_sorcery_honed_spellfire"
+      ]
+    },
+    {
+      "class_level": 18,
+      "feature_grants": [
+        "feature.spellfire_sorcery_crown_of_spellfire"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.spellfire_sorcery_spellfire_burst",
+    "feature.spellfire_sorcery_spellfire_spells",
+    "feature.spellfire_sorcery_absorb_spells",
+    "feature.spellfire_sorcery_honed_spellfire",
+    "feature.spellfire_sorcery_crown_of_spellfire"
+  ],
+  "action_ids": [
+    "action.spellfire_sorcery_spellfire_burst"
+  ]
 }

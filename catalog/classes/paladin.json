@@ -1,38 +1,428 @@
 {
   "id": "class.paladin",
-  "name": {"ru": "Паладин", "en": "Paladin"},
-  "description": {"ru": "Базовый класс паладина по Player’s Handbook 2024.", "en": "The Paladin base class from the 2024 Player’s Handbook."},
+  "name": {
+    "ru": "Паладин",
+    "en": "Paladin"
+  },
+  "description": {
+    "ru": "Базовый класс паладина по Player’s Handbook 2024.",
+    "en": "The Paladin base class from the 2024 Player’s Handbook."
+  },
   "source": "Player’s Handbook 2024; Basic Rules 2024",
-  "tags": ["paladin", "half_caster", "phb2024"],
+  "tags": [
+    "paladin",
+    "half_caster",
+    "phb2024"
+  ],
   "hit_die": 10,
-  "primary_abilities": ["strength", "charisma"],
+  "primary_abilities": [
+    "str",
+    "cha"
+  ],
   "max_level": 20,
   "subclass_unlock_level": 3,
   "creation": {
-    "initial_hp": {"type": "custom", "description": {"ru": "10 + модификатор CON", "en": "10 + CON modifier"}},
-    "saving_throw_proficiencies": [{"type": "saving_throw", "id": "wisdom"}, {"type": "saving_throw", "id": "charisma"}],
-    "skill_choices": {"id": "paladin_skills", "choose": 2, "options": ["athletics", "insight", "intimidation", "medicine", "persuasion", "religion"]},
-    "weapon_proficiencies": [{"type": "weapon", "category": "simple"}, {"type": "weapon", "category": "martial"}],
-    "armor_training": [{"type": "armor", "category": "light"}, {"type": "armor", "category": "medium"}, {"type": "armor", "category": "heavy"}, {"type": "shield"}],
-    "starting_money_options": [{"amount": 9, "currency": "gp"}, {"amount": 150, "currency": "gp"}]
+    "initial_hp": {
+      "type": "custom",
+      "description": {
+        "ru": "10 + модификатор CON",
+        "en": "10 + CON modifier"
+      }
+    },
+    "saving_throw_proficiencies": [
+      {
+        "type": "saving_throw",
+        "id": "wis"
+      },
+      {
+        "type": "saving_throw",
+        "id": "cha"
+      }
+    ],
+    "skill_choices": {
+      "id": "paladin_skills",
+      "choose": 2,
+      "options": [
+        "athletics",
+        "insight",
+        "intimidation",
+        "medicine",
+        "persuasion",
+        "religion"
+      ]
+    },
+    "weapon_proficiencies": [
+      {
+        "type": "weapon",
+        "category": "simple"
+      },
+      {
+        "type": "weapon",
+        "category": "martial"
+      }
+    ],
+    "armor_training": [
+      {
+        "type": "armor",
+        "category": "light"
+      },
+      {
+        "type": "armor",
+        "category": "medium"
+      },
+      {
+        "type": "armor",
+        "category": "heavy"
+      },
+      {
+        "type": "shield"
+      }
+    ],
+    "starting_money_options": [
+      {
+        "amount": 9,
+        "currency": "gp"
+      },
+      {
+        "amount": 150,
+        "currency": "gp"
+      }
+    ]
   },
-  "multiclassing": {"requirements": [{"requirement_type": "ability_score", "target": "strength", "operator": ">=", "value": 13}, {"requirement_type": "ability_score", "target": "charisma", "operator": ">=", "value": 13}], "granted_proficiencies": [{"type": "weapon", "category": "martial"}], "granted_armor_training": [{"type": "armor", "category": "light"}, {"type": "armor", "category": "medium"}, {"type": "shield"}]},
+  "multiclassing": {
+    "requirements": [
+      {
+        "requirement_type": "ability_score",
+        "target": "str",
+        "operator": ">=",
+        "value": 13
+      },
+      {
+        "requirement_type": "ability_score",
+        "target": "cha",
+        "operator": ">=",
+        "value": 13
+      }
+    ],
+    "granted_proficiencies": [
+      {
+        "type": "weapon",
+        "category": "martial"
+      }
+    ],
+    "granted_armor_training": [
+      {
+        "type": "armor",
+        "category": "light"
+      },
+      {
+        "type": "armor",
+        "category": "medium"
+      },
+      {
+        "type": "shield"
+      }
+    ]
+  },
   "progression": [
-    {"level": 1, "feature_upgrades": [{"ru": "Наложение рук, Использование заклинаний, Мастерство оружия", "en": "Lay on Hands, Spellcasting, Weapon Mastery"}]},
-    {"level": 2, "feature_upgrades": [{"ru": "Боевой стиль, Кара паладина", "en": "Fighting Style, Paladin’s Smite"}]},
-    {"level": 3, "subclass_selection": true, "feature_upgrades": [{"ru": "Божественный канал, Божественное чувство", "en": "Channel Divinity, Divine Sense"}]},
-    {"level": 4, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
-    {"level": 5, "feature_upgrades": [{"ru": "Дополнительная атака, Верный скакун", "en": "Extra Attack, Faithful Steed"}]},
-    {"level": 6, "feature_upgrades": [{"ru": "Аура защиты", "en": "Aura of Protection"}]}, {"level": 7},
-    {"level": 8, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
-    {"level": 9, "feature_upgrades": [{"ru": "Отвержение врагов", "en": "Abjure Foes"}]}, {"level": 10, "feature_upgrades": [{"ru": "Аура отваги", "en": "Aura of Courage"}]},
-    {"level": 11, "feature_upgrades": [{"ru": "Сияющие удары", "en": "Radiant Strikes"}]},
-    {"level": 12, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 13},
-    {"level": 14, "feature_upgrades": [{"ru": "Восстанавливающее касание", "en": "Restoring Touch"}]}, {"level": 15},
-    {"level": 16, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 17},
-    {"level": 18, "feature_upgrades": [{"ru": "Расширение ауры", "en": "Aura Expansion"}]},
-    {"level": 19, "feat_grants": [{"ru": "Эпический дар или другая допустимая черта", "en": "Epic Boon or another eligible feat"}]}, {"level": 20}
+    {
+      "level": 1,
+      "feature_upgrades": [
+        {
+          "ru": "Наложение рук, Использование заклинаний, Мастерство оружия",
+          "en": "Lay on Hands, Spellcasting, Weapon Mastery"
+        }
+      ],
+      "feature_grants": [
+        "feature.paladin_lay_on_hands",
+        "feature.paladin_spellcasting",
+        "feature.paladin_weapon_mastery"
+      ],
+      "action_grants": [
+        "action.paladin_lay_on_hands"
+      ]
+    },
+    {
+      "level": 2,
+      "feature_upgrades": [
+        {
+          "ru": "Боевой стиль, Кара паладина",
+          "en": "Fighting Style, Paladin’s Smite"
+        }
+      ],
+      "feature_grants": [
+        "feature.paladin_fighting_style",
+        "feature.paladin_paladins_smite"
+      ],
+      "action_grants": [
+        "action.paladin_paladins_smite"
+      ]
+    },
+    {
+      "level": 3,
+      "subclass_selection": true,
+      "feature_upgrades": [
+        {
+          "ru": "Божественный канал, Божественное чувство",
+          "en": "Channel Divinity, Divine Sense"
+        },
+        {
+          "ru": "Выбор подкласса и его способности",
+          "en": "Choose a subclass and gain its features"
+        }
+      ],
+      "feature_grants": [
+        "feature.paladin_channel_divinity",
+        "feature.paladin_subclass_level_3"
+      ],
+      "action_grants": [
+        "action.paladin_channel_divinity"
+      ]
+    },
+    {
+      "level": 4,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "feature_upgrades": [
+        {
+          "ru": "Дополнительная атака, Верный скакун",
+          "en": "Extra Attack, Faithful Steed"
+        }
+      ],
+      "feature_grants": [
+        "feature.paladin_extra_attack",
+        "feature.paladin_faithful_steed"
+      ],
+      "action_grants": [
+        "action.paladin_extra_attack",
+        "action.paladin_faithful_steed"
+      ]
+    },
+    {
+      "level": 6,
+      "feature_upgrades": [
+        {
+          "ru": "Аура защиты",
+          "en": "Aura of Protection"
+        }
+      ],
+      "feature_grants": [
+        "feature.paladin_aura_of_protection"
+      ]
+    },
+    {
+      "level": 7,
+      "feature_upgrades": [
+        {
+          "ru": "Способности выбранного подкласса",
+          "en": "Features of the chosen subclass"
+        }
+      ],
+      "feature_grants": [
+        "feature.paladin_subclass_level_7"
+      ]
+    },
+    {
+      "level": 8,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 9,
+      "feature_upgrades": [
+        {
+          "ru": "Отвержение врагов",
+          "en": "Abjure Foes"
+        }
+      ],
+      "feature_grants": [
+        "feature.paladin_abjure_foes"
+      ],
+      "action_grants": [
+        "action.paladin_abjure_foes"
+      ]
+    },
+    {
+      "level": 10,
+      "feature_upgrades": [
+        {
+          "ru": "Аура отваги",
+          "en": "Aura of Courage"
+        }
+      ],
+      "feature_grants": [
+        "feature.paladin_aura_of_courage"
+      ]
+    },
+    {
+      "level": 11,
+      "feature_upgrades": [
+        {
+          "ru": "Сияющие удары",
+          "en": "Radiant Strikes"
+        }
+      ],
+      "feature_grants": [
+        "feature.paladin_radiant_strikes"
+      ],
+      "action_grants": [
+        "action.paladin_radiant_strikes"
+      ]
+    },
+    {
+      "level": 12,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 13
+    },
+    {
+      "level": 14,
+      "feature_upgrades": [
+        {
+          "ru": "Восстанавливающее касание",
+          "en": "Restoring Touch"
+        }
+      ],
+      "feature_grants": [
+        "feature.paladin_restoring_touch"
+      ]
+    },
+    {
+      "level": 15,
+      "feature_upgrades": [
+        {
+          "ru": "Способности выбранного подкласса",
+          "en": "Features of the chosen subclass"
+        }
+      ],
+      "feature_grants": [
+        "feature.paladin_subclass_level_15"
+      ]
+    },
+    {
+      "level": 16,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 17
+    },
+    {
+      "level": 18,
+      "feature_upgrades": [
+        {
+          "ru": "Расширение ауры",
+          "en": "Aura Expansion"
+        }
+      ],
+      "feature_grants": [
+        "feature.paladin_aura_expansion"
+      ]
+    },
+    {
+      "level": 19,
+      "feat_grants": [
+        {
+          "ru": "Эпический дар или другая допустимая черта",
+          "en": "Epic Boon or another eligible feat"
+        }
+      ]
+    },
+    {
+      "level": 20,
+      "feature_upgrades": [
+        {
+          "ru": "Способности выбранного подкласса",
+          "en": "Features of the chosen subclass"
+        }
+      ],
+      "feature_grants": [
+        "feature.paladin_subclass_level_20"
+      ]
+    }
   ],
-  "spellcasting": {"enabled": true, "unlock_level": 1, "ability": "charisma", "casting_system": "spell_slots", "caster_progression": "half_round_up", "preparation_mode": "prepared", "ritual_casting": {"ru": "Подготовленные ритуальные заклинания можно накладывать как ритуалы.", "en": "Prepared ritual spells can be cast as rituals."}, "spellcasting_focus": ["holy_symbol"]},
-  "automation_mode": "manual_review"
+  "spellcasting": {
+    "enabled": true,
+    "unlock_level": 1,
+    "ability": "cha",
+    "casting_system": "standard",
+    "caster_progression": "half",
+    "preparation_mode": "prepared",
+    "ritual_casting": {
+      "ru": "Подготовленные ритуальные заклинания можно накладывать как ритуалы.",
+      "en": "Prepared ritual spells can be cast as rituals."
+    },
+    "spellcasting_focus": [
+      "holy_symbol"
+    ]
+  },
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.paladin_lay_on_hands",
+    "feature.paladin_spellcasting",
+    "feature.paladin_weapon_mastery",
+    "feature.paladin_fighting_style",
+    "feature.paladin_paladins_smite",
+    "feature.paladin_channel_divinity",
+    "feature.paladin_extra_attack",
+    "feature.paladin_faithful_steed",
+    "feature.paladin_aura_of_protection",
+    "feature.paladin_abjure_foes",
+    "feature.paladin_aura_of_courage",
+    "feature.paladin_radiant_strikes",
+    "feature.paladin_restoring_touch",
+    "feature.paladin_aura_expansion",
+    "feature.paladin_subclass_level_3",
+    "feature.paladin_subclass_level_7",
+    "feature.paladin_subclass_level_15",
+    "feature.paladin_subclass_level_20"
+  ],
+  "action_ids": [
+    "action.paladin_lay_on_hands",
+    "action.paladin_paladins_smite",
+    "action.paladin_channel_divinity",
+    "action.paladin_extra_attack",
+    "action.paladin_faithful_steed",
+    "action.paladin_abjure_foes",
+    "action.paladin_radiant_strikes"
+  ],
+  "subclass_ids": [
+    "subclass.oath_devotion",
+    "subclass.oath_glory",
+    "subclass.oath_ancients",
+    "subclass.oath_vengeance",
+    "subclass.oath_crown",
+    "subclass.oath_conquest",
+    "subclass.oath_redemption",
+    "subclass.oath_watchers",
+    "subclass.oathbreaker",
+    "subclass.oath_noble_genies",
+    "subclass.oath_holy",
+    "subclass.oath_ebon_blade"
+  ],
+  "resource_ids": [
+    "resource.paladin_lay_on_hands",
+    "resource.paladin_channel_divinity"
+  ]
 }

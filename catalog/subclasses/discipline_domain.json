@@ -1,11 +1,61 @@
 {
   "id": "subclass.discipline_domain",
-  "name": {"ru": "Домен Дисциплины", "en": "Discipline Domain"},
-  "description": {"ru": "Официальный кроссовер 2026; требует сверки источника. Сведения импортированы из Жрец — предметная документация.md.", "en": "Официальный кроссовер 2026; требует сверки источника. Imported from Жрец — предметная документация.md."},
+  "name": {
+    "ru": "Домен Дисциплины",
+    "en": "Discipline Domain"
+  },
+  "description": {
+    "ru": "Официальный кроссовер 2026; требует сверки источника. Сведения импортированы из Жрец — предметная документация.md.",
+    "en": "Официальный кроссовер 2026; требует сверки источника. Imported from Жрец — предметная документация.md."
+  },
   "source": "Жрец — предметная документация.md",
-  "tags": ["cleric", "subclass", "research_import"],
+  "tags": [
+    "cleric",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.cleric",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 17}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.discipline_domain_holy_bolt",
+        "feature.discipline_domain_atonement"
+      ],
+      "action_grants": [
+        "action.discipline_domain_holy_bolt"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.discipline_domain_luminous_barrier"
+      ],
+      "action_grants": [
+        "action.discipline_domain_luminous_barrier"
+      ]
+    },
+    {
+      "class_level": 17,
+      "feature_grants": [
+        "feature.discipline_domain_ultimate_penitence"
+      ],
+      "action_grants": [
+        "action.discipline_domain_ultimate_penitence"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.discipline_domain_holy_bolt",
+    "feature.discipline_domain_atonement",
+    "feature.discipline_domain_luminous_barrier",
+    "feature.discipline_domain_ultimate_penitence"
+  ],
+  "action_ids": [
+    "action.discipline_domain_holy_bolt",
+    "action.discipline_domain_luminous_barrier",
+    "action.discipline_domain_ultimate_penitence"
+  ]
 }

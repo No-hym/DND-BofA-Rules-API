@@ -36,20 +36,39 @@ def _weapon(identifier: str, **overrides):
 
 
 class CatalogTests(unittest.TestCase):
-    def test_validate_empty_repository(self):
+    def test_class_and_subclass_levels_have_feature_links(self):
+        subclasses = {}
+        for file in (ROOT / "catalog" / "subclasses").glob("*.json"):
+            subclass = json.loads(file.read_text(encoding="utf-8"))
+            subclasses[subclass["id"]] = subclass
+            for row in subclass["progression"]:
+                self.assertTrue(row.get("feature_grants"), f"{file.name}: level {row['class_level']}")
+        for file in (ROOT / "catalog" / "classes").glob("*.json"):
+            character_class = json.loads(file.read_text(encoding="utf-8"))
+            self.assertTrue(character_class.get("subclass_ids"), file.name)
+            for level in (row["class_level"] for row in subclasses[
+                    character_class["subclass_ids"][0]]["progression"]):
+                row = character_class["progression"][level - 1]
+                self.assertIn(f"feature.{file.stem}_subclass_level_{level}",
+                              row.get("feature_grants", []))
+
+    def test_validate_catalog(self):
         manifest, catalog = bofa_catalog.validate()
         self.assertEqual(manifest["format_version"], 6)
         self.assertEqual(manifest["ruleset"], "bofa")
         self.assertEqual(manifest["languages"], ["ru", "en"])
-        self.assertEqual(len(catalog), 0)
+        self.assertGreaterEqual(len(catalog), 13 + 137)
+        self.assertEqual(sum(kind == "classes" for kind, _ in catalog), 13)
+        self.assertEqual(sum(kind == "subclasses" for kind, _ in catalog), 137)
 
     def test_build_and_verify_release(self):
         result = bofa_catalog.build()
         self.assertTrue(result.exists())
         release = bofa_catalog.verify_release(ROOT / "dist" / "manifest.json")
         self.assertIn("foundation", release["packages"])
-        self.assertEqual(release["object_count"], 0)
-        self.assertEqual(release["catalog_ids"], [])
+        self.assertEqual(release["object_count"], len(bofa_catalog.catalog_files()))
+        self.assertIn("class.fighter", release["catalog_ids"])
+        self.assertIn("feature.circle_dreams_balm_of_the_summer_court", release["catalog_ids"])
 
     def test_unknown_rarity_rejected(self):
         path = ROOT / "catalog" / "weapons" / "bad-rarity.json"

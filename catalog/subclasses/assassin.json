@@ -1,11 +1,64 @@
 {
   "id": "subclass.assassin",
-  "name": {"ru": "Убийца", "en": "Assassin"},
-  "description": {"ru": "Актуальная версия PHB24. Сведения импортированы из Rogue_rules_2024.md.", "en": "Актуальная версия PHB24. Imported from Rogue_rules_2024.md."},
+  "name": {
+    "ru": "Убийца",
+    "en": "Assassin"
+  },
+  "description": {
+    "ru": "Актуальная версия PHB24. Сведения импортированы из Rogue_rules_2024.md.",
+    "en": "Актуальная версия PHB24. Imported from Rogue_rules_2024.md."
+  },
   "source": "Rogue_rules_2024.md",
-  "tags": ["rogue", "subclass", "research_import"],
+  "tags": [
+    "rogue",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.rogue",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 9}, {"class_level": 13}, {"class_level": 17}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.assassin_assassinate",
+        "feature.assassin_assassins_tools"
+      ]
+    },
+    {
+      "class_level": 9,
+      "feature_grants": [
+        "feature.assassin_infiltration_expertise"
+      ]
+    },
+    {
+      "class_level": 13,
+      "feature_grants": [
+        "feature.assassin_envenom_weapons"
+      ],
+      "action_grants": [
+        "action.assassin_envenom_weapons"
+      ]
+    },
+    {
+      "class_level": 17,
+      "feature_grants": [
+        "feature.assassin_death_strike"
+      ],
+      "action_grants": [
+        "action.assassin_death_strike"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.assassin_assassinate",
+    "feature.assassin_assassins_tools",
+    "feature.assassin_infiltration_expertise",
+    "feature.assassin_envenom_weapons",
+    "feature.assassin_death_strike"
+  ],
+  "action_ids": [
+    "action.assassin_envenom_weapons",
+    "action.assassin_death_strike"
+  ]
 }

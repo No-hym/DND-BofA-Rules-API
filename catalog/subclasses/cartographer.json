@@ -1,11 +1,59 @@
 {
   "id": "subclass.cartographer",
-  "name": {"ru": "Картограф", "en": "Cartographer"},
-  "description": {"ru": "Актуальная версия EFotA. Сведения импортированы из Изобретатель — предметная документация D&D.md.", "en": "Актуальная версия EFotA. Imported from Изобретатель — предметная документация D&D.md."},
+  "name": {
+    "ru": "Картограф",
+    "en": "Cartographer"
+  },
+  "description": {
+    "ru": "Актуальная версия EFotA. Сведения импортированы из Изобретатель — предметная документация D&D.md.",
+    "en": "Актуальная версия EFotA. Imported from Изобретатель — предметная документация D&D.md."
+  },
   "source": "Изобретатель — предметная документация D&D.md",
-  "tags": ["artificer", "subclass", "research_import"],
+  "tags": [
+    "artificer",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.artificer",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 5}, {"class_level": 9}, {"class_level": 15}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.cartographer_tools_of_the_trade",
+        "feature.cartographer_cartographer_spells",
+        "feature.cartographer_adventurers_atlas",
+        "feature.cartographer_mapping_magic"
+      ]
+    },
+    {
+      "class_level": 5,
+      "feature_grants": [
+        "feature.cartographer_guided_precision"
+      ]
+    },
+    {
+      "class_level": 9,
+      "feature_grants": [
+        "feature.cartographer_ingenious_movement"
+      ]
+    },
+    {
+      "class_level": 15,
+      "feature_grants": [
+        "feature.cartographer_superior_atlas"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.cartographer_tools_of_the_trade",
+    "feature.cartographer_cartographer_spells",
+    "feature.cartographer_adventurers_atlas",
+    "feature.cartographer_mapping_magic",
+    "feature.cartographer_guided_precision",
+    "feature.cartographer_ingenious_movement",
+    "feature.cartographer_superior_atlas"
+  ],
+  "action_ids": []
 }

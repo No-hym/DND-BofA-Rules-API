@@ -1,0 +1,30 @@
+{
+  "id": "resource.paladin_lay_on_hands",
+  "name": {
+    "ru": "Наложение рук",
+    "en": "Lay on Hands"
+  },
+  "description": {
+    "ru": "Классовый запас: Наложение рук. Максимум: 5 × уровень паладина.",
+    "en": "Lay on Hands class resource. See the class feature for recovery details."
+  },
+  "source": "Paladin_DnD_2024.md#4",
+  "owner_id": "class.paladin",
+  "automation_mode": "manual",
+  "max_value_formula": {
+    "type": "custom",
+    "description": {
+      "ru": "5 × уровень паладина",
+      "en": "See Lay on Hands class feature"
+    }
+  },
+  "recovery_rules": [
+    {
+      "trigger": "long_rest",
+      "description": {
+        "ru": "По условиям способности на продолжительном отдыхе",
+        "en": "As specified by the feature on a long rest"
+      }
+    }
+  ]
+}

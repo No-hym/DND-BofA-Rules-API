@@ -1,11 +1,60 @@
 {
   "id": "subclass.hollow_warden",
-  "name": {"ru": "Полый страж", "en": "Hollow Warden"},
-  "description": {"ru": "Указан в справочнике; требуется проверка источника. Сведения импортированы из Ranger_2024_правила.md.", "en": "Указан в справочнике; требуется проверка источника. Imported from Ranger_2024_правила.md."},
+  "name": {
+    "ru": "Полый страж",
+    "en": "Hollow Warden"
+  },
+  "description": {
+    "ru": "Указан в справочнике; требуется проверка источника. Сведения импортированы из Ranger_2024_правила.md.",
+    "en": "Указан в справочнике; требуется проверка источника. Imported from Ranger_2024_правила.md."
+  },
   "source": "Ranger_2024_правила.md",
-  "tags": ["ranger", "subclass", "research_import"],
+  "tags": [
+    "ranger",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.ranger",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 7}, {"class_level": 11}, {"class_level": 15}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.hollow_warden_hollow_warden_spells",
+        "feature.hollow_warden_wrath_of_the_wild"
+      ],
+      "action_grants": [
+        "action.hollow_warden_wrath_of_the_wild"
+      ]
+    },
+    {
+      "class_level": 7,
+      "feature_grants": [
+        "feature.hollow_warden_hungering_might"
+      ]
+    },
+    {
+      "class_level": 11,
+      "feature_grants": [
+        "feature.hollow_warden_rot_and_violence"
+      ]
+    },
+    {
+      "class_level": 15,
+      "feature_grants": [
+        "feature.hollow_warden_ancient_might"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.hollow_warden_hollow_warden_spells",
+    "feature.hollow_warden_wrath_of_the_wild",
+    "feature.hollow_warden_hungering_might",
+    "feature.hollow_warden_rot_and_violence",
+    "feature.hollow_warden_ancient_might"
+  ],
+  "action_ids": [
+    "action.hollow_warden_wrath_of_the_wild"
+  ]
 }

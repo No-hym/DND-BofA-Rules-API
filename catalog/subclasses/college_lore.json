@@ -1,11 +1,53 @@
 {
   "id": "subclass.college_lore",
-  "name": {"ru": "Коллегия знаний", "en": "College of Lore"},
-  "description": {"ru": "Актуальная версия 2024; legacy-версия хранится отдельно. Сведения импортированы из Bard_DnD_2024.md.", "en": "Актуальная версия 2024; legacy-версия хранится отдельно. Imported from Bard_DnD_2024.md."},
+  "name": {
+    "ru": "Коллегия знаний",
+    "en": "College of Lore"
+  },
+  "description": {
+    "ru": "Актуальная версия 2024; legacy-версия хранится отдельно. Сведения импортированы из Bard_DnD_2024.md.",
+    "en": "Актуальная версия 2024; legacy-версия хранится отдельно. Imported from Bard_DnD_2024.md."
+  },
   "source": "Bard_DnD_2024.md",
-  "tags": ["bard", "subclass", "research_import"],
+  "tags": [
+    "bard",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.bard",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 14}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.college_lore_bonus_proficiencies",
+        "feature.college_lore_cutting_words"
+      ],
+      "action_grants": [
+        "action.college_lore_cutting_words"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.college_lore_magical_discoveries"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.college_lore_peerless_skill"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.college_lore_bonus_proficiencies",
+    "feature.college_lore_cutting_words",
+    "feature.college_lore_magical_discoveries",
+    "feature.college_lore_peerless_skill"
+  ],
+  "action_ids": [
+    "action.college_lore_cutting_words"
+  ]
 }

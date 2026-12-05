@@ -1,11 +1,57 @@
 {
   "id": "subclass.shadow_domain",
-  "name": {"ru": "Домен Тени", "en": "Shadow Domain"},
-  "description": {"ru": "Официальный кроссовер 2026; требует сверки источника. Сведения импортированы из Жрец — предметная документация.md.", "en": "Официальный кроссовер 2026; требует сверки источника. Imported from Жрец — предметная документация.md."},
+  "name": {
+    "ru": "Домен Тени",
+    "en": "Shadow Domain"
+  },
+  "description": {
+    "ru": "Официальный кроссовер 2026; требует сверки источника. Сведения импортированы из Жрец — предметная документация.md.",
+    "en": "Официальный кроссовер 2026; требует сверки источника. Imported from Жрец — предметная документация.md."
+  },
   "source": "Жрец — предметная документация.md",
-  "tags": ["cleric", "subclass", "research_import"],
+  "tags": [
+    "cleric",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.cleric",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 17}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.shadow_domain_shadowform",
+        "feature.shadow_domain_devouring_plague"
+      ],
+      "action_grants": [
+        "action.shadow_domain_shadowform"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.shadow_domain_dispersion"
+      ],
+      "action_grants": [
+        "action.shadow_domain_dispersion"
+      ]
+    },
+    {
+      "class_level": 17,
+      "feature_grants": [
+        "feature.shadow_domain_vampiric_embrace"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.shadow_domain_shadowform",
+    "feature.shadow_domain_devouring_plague",
+    "feature.shadow_domain_dispersion",
+    "feature.shadow_domain_vampiric_embrace"
+  ],
+  "action_ids": [
+    "action.shadow_domain_shadowform",
+    "action.shadow_domain_dispersion"
+  ]
 }

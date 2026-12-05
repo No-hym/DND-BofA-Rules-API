@@ -1,11 +1,70 @@
 {
   "id": "subclass.oath_crown",
-  "name": {"ru": "Клятва короны", "en": "Oath of the Crown"},
-  "description": {"ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Paladin_DnD_2024.md.", "en": "Legacy-вариант; отдельная версия. Imported from Paladin_DnD_2024.md."},
+  "name": {
+    "ru": "Клятва короны",
+    "en": "Oath of the Crown"
+  },
+  "description": {
+    "ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Paladin_DnD_2024.md.",
+    "en": "Legacy-вариант; отдельная версия. Imported from Paladin_DnD_2024.md."
+  },
   "source": "Paladin_DnD_2024.md",
-  "tags": ["paladin", "subclass", "research_import"],
+  "tags": [
+    "paladin",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.paladin",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 7}, {"class_level": 15}, {"class_level": 20}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.oath_crown_champion_challenge",
+        "feature.oath_crown_turn_the_tide"
+      ],
+      "action_grants": [
+        "action.oath_crown_champion_challenge",
+        "action.oath_crown_turn_the_tide"
+      ]
+    },
+    {
+      "class_level": 7,
+      "feature_grants": [
+        "feature.oath_crown_divine_allegiance"
+      ],
+      "action_grants": [
+        "action.oath_crown_divine_allegiance"
+      ]
+    },
+    {
+      "class_level": 15,
+      "feature_grants": [
+        "feature.oath_crown_unyielding_saint"
+      ]
+    },
+    {
+      "class_level": 20,
+      "feature_grants": [
+        "feature.oath_crown_exalted_champion"
+      ],
+      "action_grants": [
+        "action.oath_crown_exalted_champion"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.oath_crown_champion_challenge",
+    "feature.oath_crown_turn_the_tide",
+    "feature.oath_crown_divine_allegiance",
+    "feature.oath_crown_unyielding_saint",
+    "feature.oath_crown_exalted_champion"
+  ],
+  "action_ids": [
+    "action.oath_crown_champion_challenge",
+    "action.oath_crown_turn_the_tide",
+    "action.oath_crown_divine_allegiance",
+    "action.oath_crown_exalted_champion"
+  ]
 }

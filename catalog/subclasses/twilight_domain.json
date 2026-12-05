@@ -1,11 +1,65 @@
 {
   "id": "subclass.twilight_domain",
-  "name": {"ru": "Домен Сумерек", "en": "Twilight Domain"},
-  "description": {"ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Жрец — предметная документация.md.", "en": "Legacy-вариант; отдельная версия. Imported from Жрец — предметная документация.md."},
+  "name": {
+    "ru": "Домен Сумерек",
+    "en": "Twilight Domain"
+  },
+  "description": {
+    "ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Жрец — предметная документация.md.",
+    "en": "Legacy-вариант; отдельная версия. Imported from Жрец — предметная документация.md."
+  },
   "source": "Жрец — предметная документация.md",
-  "tags": ["cleric", "subclass", "research_import"],
+  "tags": [
+    "cleric",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.cleric",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 17}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.twilight_domain_bonus_proficiencies",
+        "feature.twilight_domain_eyes_of_night",
+        "feature.twilight_domain_vigilant_blessing",
+        "feature.twilight_domain_twilight_sanctuary"
+      ],
+      "action_grants": [
+        "action.twilight_domain_eyes_of_night",
+        "action.twilight_domain_vigilant_blessing",
+        "action.twilight_domain_twilight_sanctuary"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.twilight_domain_steps_of_night"
+      ],
+      "action_grants": [
+        "action.twilight_domain_steps_of_night"
+      ]
+    },
+    {
+      "class_level": 17,
+      "feature_grants": [
+        "feature.twilight_domain_twilight_shroud"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.twilight_domain_bonus_proficiencies",
+    "feature.twilight_domain_eyes_of_night",
+    "feature.twilight_domain_vigilant_blessing",
+    "feature.twilight_domain_twilight_sanctuary",
+    "feature.twilight_domain_steps_of_night",
+    "feature.twilight_domain_twilight_shroud"
+  ],
+  "action_ids": [
+    "action.twilight_domain_eyes_of_night",
+    "action.twilight_domain_vigilant_blessing",
+    "action.twilight_domain_twilight_sanctuary",
+    "action.twilight_domain_steps_of_night"
+  ]
 }

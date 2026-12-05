@@ -1,11 +1,74 @@
 {
   "id": "subclass.storm_sorcery",
-  "name": {"ru": "Штормовое чародейство", "en": "Storm Sorcery"},
-  "description": {"ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Sorcerer_2024_правила.md.", "en": "Legacy-вариант; отдельная версия. Imported from Sorcerer_2024_правила.md."},
+  "name": {
+    "ru": "Штормовое чародейство",
+    "en": "Storm Sorcery"
+  },
+  "description": {
+    "ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Sorcerer_2024_правила.md.",
+    "en": "Legacy-вариант; отдельная версия. Imported from Sorcerer_2024_правила.md."
+  },
   "source": "Sorcerer_2024_правила.md",
-  "tags": ["sorcerer", "subclass", "research_import"],
+  "tags": [
+    "sorcerer",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.sorcerer",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 14}, {"class_level": 18}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.storm_sorcery_wind_speaker",
+        "feature.storm_sorcery_tempestuous_magic"
+      ],
+      "action_grants": [
+        "action.storm_sorcery_tempestuous_magic"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.storm_sorcery_heart_of_the_storm",
+        "feature.storm_sorcery_storm_guide"
+      ],
+      "action_grants": [
+        "action.storm_sorcery_storm_guide"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.storm_sorcery_storms_fury"
+      ],
+      "action_grants": [
+        "action.storm_sorcery_storms_fury"
+      ]
+    },
+    {
+      "class_level": 18,
+      "feature_grants": [
+        "feature.storm_sorcery_wind_soul"
+      ],
+      "action_grants": [
+        "action.storm_sorcery_wind_soul"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.storm_sorcery_wind_speaker",
+    "feature.storm_sorcery_tempestuous_magic",
+    "feature.storm_sorcery_heart_of_the_storm",
+    "feature.storm_sorcery_storm_guide",
+    "feature.storm_sorcery_storms_fury",
+    "feature.storm_sorcery_wind_soul"
+  ],
+  "action_ids": [
+    "action.storm_sorcery_tempestuous_magic",
+    "action.storm_sorcery_storm_guide",
+    "action.storm_sorcery_storms_fury",
+    "action.storm_sorcery_wind_soul"
+  ]
 }

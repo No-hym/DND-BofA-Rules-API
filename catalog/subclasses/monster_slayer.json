@@ -1,11 +1,72 @@
 {
   "id": "subclass.monster_slayer",
-  "name": {"ru": "Убийца монстров", "en": "Monster Slayer"},
-  "description": {"ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Ranger_2024_правила.md.", "en": "Legacy-вариант; отдельная версия. Imported from Ranger_2024_правила.md."},
+  "name": {
+    "ru": "Убийца монстров",
+    "en": "Monster Slayer"
+  },
+  "description": {
+    "ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Ranger_2024_правила.md.",
+    "en": "Legacy-вариант; отдельная версия. Imported from Ranger_2024_правила.md."
+  },
   "source": "Ranger_2024_правила.md",
-  "tags": ["ranger", "subclass", "research_import"],
+  "tags": [
+    "ranger",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.ranger",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 7}, {"class_level": 11}, {"class_level": 15}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.monster_slayer_monster_slayer_magic",
+        "feature.monster_slayer_hunters_sense",
+        "feature.monster_slayer_slayers_prey"
+      ],
+      "action_grants": [
+        "action.monster_slayer_hunters_sense",
+        "action.monster_slayer_slayers_prey"
+      ]
+    },
+    {
+      "class_level": 7,
+      "feature_grants": [
+        "feature.monster_slayer_supernatural_defense"
+      ]
+    },
+    {
+      "class_level": 11,
+      "feature_grants": [
+        "feature.monster_slayer_magic_users_nemesis"
+      ],
+      "action_grants": [
+        "action.monster_slayer_magic_users_nemesis"
+      ]
+    },
+    {
+      "class_level": 15,
+      "feature_grants": [
+        "feature.monster_slayer_slayers_counter"
+      ],
+      "action_grants": [
+        "action.monster_slayer_slayers_counter"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.monster_slayer_monster_slayer_magic",
+    "feature.monster_slayer_hunters_sense",
+    "feature.monster_slayer_slayers_prey",
+    "feature.monster_slayer_supernatural_defense",
+    "feature.monster_slayer_magic_users_nemesis",
+    "feature.monster_slayer_slayers_counter"
+  ],
+  "action_ids": [
+    "action.monster_slayer_hunters_sense",
+    "action.monster_slayer_slayers_prey",
+    "action.monster_slayer_magic_users_nemesis",
+    "action.monster_slayer_slayers_counter"
+  ]
 }

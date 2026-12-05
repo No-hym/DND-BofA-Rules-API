@@ -1,11 +1,81 @@
 {
   "id": "subclass.psi_warrior",
-  "name": {"ru": "Пси-воин", "en": "Psi Warrior"},
-  "description": {"ru": "Официальный подкласс воина с псионической костью.", "en": "Официальный подкласс воина с псионической костью."},
+  "name": {
+    "ru": "Пси-воин",
+    "en": "Psi Warrior"
+  },
+  "description": {
+    "ru": "Официальный подкласс воина с псионической костью.",
+    "en": "Официальный подкласс воина с псионической костью."
+  },
   "source": "fighter-reference.md; official 5e publication set",
-  "tags": ["fighter", "subclass", "research_import"],
+  "tags": [
+    "fighter",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.fighter",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 7}, {"class_level": 10}, {"class_level": 15}, {"class_level": 18}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.psi_warrior_psionic_power",
+        "feature.psi_warrior_protective_field",
+        "feature.psi_warrior_psionic_strike",
+        "feature.psi_warrior_telekinetic_movement"
+      ]
+    },
+    {
+      "class_level": 7,
+      "feature_grants": [
+        "feature.psi_warrior_psi_powered_leap",
+        "feature.psi_warrior_telekinetic_thrust"
+      ],
+      "action_grants": [
+        "action.psi_warrior_psi_powered_leap"
+      ]
+    },
+    {
+      "class_level": 10,
+      "feature_grants": [
+        "feature.psi_warrior_guarded_mind"
+      ]
+    },
+    {
+      "class_level": 15,
+      "feature_grants": [
+        "feature.psi_warrior_bulwark_of_force"
+      ],
+      "action_grants": [
+        "action.psi_warrior_bulwark_of_force"
+      ]
+    },
+    {
+      "class_level": 18,
+      "feature_grants": [
+        "feature.psi_warrior_telekinetic_master"
+      ],
+      "action_grants": [
+        "action.psi_warrior_telekinetic_master"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.psi_warrior_psionic_power",
+    "feature.psi_warrior_protective_field",
+    "feature.psi_warrior_psionic_strike",
+    "feature.psi_warrior_telekinetic_movement",
+    "feature.psi_warrior_psi_powered_leap",
+    "feature.psi_warrior_telekinetic_thrust",
+    "feature.psi_warrior_guarded_mind",
+    "feature.psi_warrior_bulwark_of_force",
+    "feature.psi_warrior_telekinetic_master"
+  ],
+  "action_ids": [
+    "action.psi_warrior_psi_powered_leap",
+    "action.psi_warrior_bulwark_of_force",
+    "action.psi_warrior_telekinetic_master"
+  ]
 }

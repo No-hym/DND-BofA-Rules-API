@@ -1,11 +1,60 @@
 {
   "id": "subclass.undying",
-  "name": {"ru": "Бессмертный", "en": "The Undying"},
-  "description": {"ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Warlock_DnD_2024.md.", "en": "Legacy-вариант; отдельная версия. Imported from Warlock_DnD_2024.md."},
+  "name": {
+    "ru": "Бессмертный",
+    "en": "The Undying"
+  },
+  "description": {
+    "ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Warlock_DnD_2024.md.",
+    "en": "Legacy-вариант; отдельная версия. Imported from Warlock_DnD_2024.md."
+  },
   "source": "Warlock_DnD_2024.md",
-  "tags": ["warlock", "subclass", "research_import"],
+  "tags": [
+    "warlock",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.warlock",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 10}, {"class_level": 14}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.undying_expanded_spell_list",
+        "feature.undying_among_the_dead"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.undying_defy_death"
+      ]
+    },
+    {
+      "class_level": 10,
+      "feature_grants": [
+        "feature.undying_undying_nature"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.undying_indestructible_life"
+      ],
+      "action_grants": [
+        "action.undying_indestructible_life"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.undying_expanded_spell_list",
+    "feature.undying_among_the_dead",
+    "feature.undying_defy_death",
+    "feature.undying_undying_nature",
+    "feature.undying_indestructible_life"
+  ],
+  "action_ids": [
+    "action.undying_indestructible_life"
+  ]
 }

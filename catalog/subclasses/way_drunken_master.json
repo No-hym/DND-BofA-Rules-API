@@ -1,11 +1,68 @@
 {
   "id": "subclass.way_drunken_master",
-  "name": {"ru": "Путь пьяного мастера", "en": "Way of the Drunken Master"},
-  "description": {"ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Monk_DnD_2024.md.", "en": "Legacy-вариант; отдельная версия. Imported from Monk_DnD_2024.md."},
+  "name": {
+    "ru": "Путь пьяного мастера",
+    "en": "Way of the Drunken Master"
+  },
+  "description": {
+    "ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Monk_DnD_2024.md.",
+    "en": "Legacy-вариант; отдельная версия. Imported from Monk_DnD_2024.md."
+  },
   "source": "Monk_DnD_2024.md",
-  "tags": ["monk", "subclass", "research_import"],
+  "tags": [
+    "monk",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.monk",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 11}, {"class_level": 17}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.way_drunken_master_bonus_proficiencies",
+        "feature.way_drunken_master_drunken_technique"
+      ],
+      "action_grants": [
+        "action.way_drunken_master_drunken_technique"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.way_drunken_master_tipsy_sway"
+      ],
+      "action_grants": [
+        "action.way_drunken_master_tipsy_sway"
+      ]
+    },
+    {
+      "class_level": 11,
+      "feature_grants": [
+        "feature.way_drunken_master_drunkards_luck"
+      ],
+      "action_grants": [
+        "action.way_drunken_master_drunkards_luck"
+      ]
+    },
+    {
+      "class_level": 17,
+      "feature_grants": [
+        "feature.way_drunken_master_intoxicated_frenzy"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.way_drunken_master_bonus_proficiencies",
+    "feature.way_drunken_master_drunken_technique",
+    "feature.way_drunken_master_tipsy_sway",
+    "feature.way_drunken_master_drunkards_luck",
+    "feature.way_drunken_master_intoxicated_frenzy"
+  ],
+  "action_ids": [
+    "action.way_drunken_master_drunken_technique",
+    "action.way_drunken_master_tipsy_sway",
+    "action.way_drunken_master_drunkards_luck"
+  ]
 }

@@ -1,11 +1,66 @@
 {
   "id": "subclass.winter_walker",
-  "name": {"ru": "Зимний странник", "en": "Winter Walker"},
-  "description": {"ru": "Указан в справочнике; требуется проверка источника. Сведения импортированы из Ranger_2024_правила.md.", "en": "Указан в справочнике; требуется проверка источника. Imported from Ranger_2024_правила.md."},
+  "name": {
+    "ru": "Зимний странник",
+    "en": "Winter Walker"
+  },
+  "description": {
+    "ru": "Указан в справочнике; требуется проверка источника. Сведения импортированы из Ranger_2024_правила.md.",
+    "en": "Указан в справочнике; требуется проверка источника. Imported from Ranger_2024_правила.md."
+  },
   "source": "Ranger_2024_правила.md",
-  "tags": ["ranger", "subclass", "research_import"],
+  "tags": [
+    "ranger",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.ranger",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 7}, {"class_level": 11}, {"class_level": 15}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.winter_walker_frigid_explorer",
+        "feature.winter_walker_hunters_rime",
+        "feature.winter_walker_winter_walker_spells"
+      ]
+    },
+    {
+      "class_level": 7,
+      "feature_grants": [
+        "feature.winter_walker_fortifying_soul"
+      ],
+      "action_grants": [
+        "action.winter_walker_fortifying_soul"
+      ]
+    },
+    {
+      "class_level": 11,
+      "feature_grants": [
+        "feature.winter_walker_chilling_retribution"
+      ],
+      "action_grants": [
+        "action.winter_walker_chilling_retribution"
+      ]
+    },
+    {
+      "class_level": 15,
+      "feature_grants": [
+        "feature.winter_walker_frozen_haunt"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.winter_walker_frigid_explorer",
+    "feature.winter_walker_hunters_rime",
+    "feature.winter_walker_winter_walker_spells",
+    "feature.winter_walker_fortifying_soul",
+    "feature.winter_walker_chilling_retribution",
+    "feature.winter_walker_frozen_haunt"
+  ],
+  "action_ids": [
+    "action.winter_walker_fortifying_soul",
+    "action.winter_walker_chilling_retribution"
+  ]
 }

@@ -1,11 +1,60 @@
 {
   "id": "subclass.celestial",
-  "name": {"ru": "Небожитель", "en": "Celestial Patron"},
-  "description": {"ru": "Актуальная версия PHB24. Сведения импортированы из Warlock_DnD_2024.md.", "en": "Актуальная версия PHB24. Imported from Warlock_DnD_2024.md."},
+  "name": {
+    "ru": "Небожитель",
+    "en": "Celestial Patron"
+  },
+  "description": {
+    "ru": "Актуальная версия PHB24. Сведения импортированы из Warlock_DnD_2024.md.",
+    "en": "Актуальная версия PHB24. Imported from Warlock_DnD_2024.md."
+  },
   "source": "Warlock_DnD_2024.md",
-  "tags": ["warlock", "subclass", "research_import"],
+  "tags": [
+    "warlock",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.warlock",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 10}, {"class_level": 14}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.celestial_celestial_spells",
+        "feature.celestial_healing_light"
+      ],
+      "action_grants": [
+        "action.celestial_healing_light"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.celestial_radiant_soul"
+      ]
+    },
+    {
+      "class_level": 10,
+      "feature_grants": [
+        "feature.celestial_celestial_resilience"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.celestial_searing_vengeance"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.celestial_celestial_spells",
+    "feature.celestial_healing_light",
+    "feature.celestial_radiant_soul",
+    "feature.celestial_celestial_resilience",
+    "feature.celestial_searing_vengeance"
+  ],
+  "action_ids": [
+    "action.celestial_healing_light"
+  ]
 }

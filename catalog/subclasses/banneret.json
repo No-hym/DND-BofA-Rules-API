@@ -1,11 +1,67 @@
 {
   "id": "subclass.banneret",
-  "name": {"ru": "Знаменосец", "en": "Banneret"},
-  "description": {"ru": "Официальный подкласс воина с поддержкой союзников.", "en": "Официальный подкласс воина с поддержкой союзников."},
+  "name": {
+    "ru": "Знаменосец",
+    "en": "Banneret"
+  },
+  "description": {
+    "ru": "Официальный подкласс воина с поддержкой союзников.",
+    "en": "Официальный подкласс воина с поддержкой союзников."
+  },
   "source": "fighter-reference.md; official 5e publication set",
-  "tags": ["fighter", "subclass", "research_import"],
+  "tags": [
+    "fighter",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.fighter",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 7}, {"class_level": 10}, {"class_level": 15}, {"class_level": 18}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.banneret_knightly_envoy",
+        "feature.banneret_group_recovery"
+      ]
+    },
+    {
+      "class_level": 7,
+      "feature_grants": [
+        "feature.banneret_team_tactics"
+      ]
+    },
+    {
+      "class_level": 10,
+      "feature_grants": [
+        "feature.banneret_rallying_surge"
+      ],
+      "action_grants": [
+        "action.banneret_rallying_surge"
+      ]
+    },
+    {
+      "class_level": 15,
+      "feature_grants": [
+        "feature.banneret_shared_resilience"
+      ]
+    },
+    {
+      "class_level": 18,
+      "feature_grants": [
+        "feature.banneret_inspiring_commander"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.banneret_knightly_envoy",
+    "feature.banneret_group_recovery",
+    "feature.banneret_team_tactics",
+    "feature.banneret_rallying_surge",
+    "feature.banneret_shared_resilience",
+    "feature.banneret_inspiring_commander"
+  ],
+  "action_ids": [
+    "action.banneret_rallying_surge"
+  ]
 }

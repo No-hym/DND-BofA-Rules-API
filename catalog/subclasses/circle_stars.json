@@ -1,11 +1,64 @@
 {
   "id": "subclass.circle_stars",
-  "name": {"ru": "Круг Звёзд", "en": "Circle of the Stars"},
-  "description": {"ru": "Официальный вариант дополнения. Сведения импортированы из Druid_rules_reference.md.", "en": "Официальный вариант дополнения. Imported from Druid_rules_reference.md."},
+  "name": {
+    "ru": "Круг Звёзд",
+    "en": "Circle of the Stars"
+  },
+  "description": {
+    "ru": "Официальный вариант дополнения. Сведения импортированы из Druid_rules_reference.md.",
+    "en": "Официальный вариант дополнения. Imported from Druid_rules_reference.md."
+  },
   "source": "Druid_rules_reference.md",
-  "tags": ["druid", "subclass", "research_import"],
+  "tags": [
+    "druid",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.druid",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 10}, {"class_level": 14}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.circle_stars_star_map",
+        "feature.circle_stars_starry_form"
+      ],
+      "action_grants": [
+        "action.circle_stars_starry_form"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.circle_stars_cosmic_omen"
+      ],
+      "action_grants": [
+        "action.circle_stars_cosmic_omen"
+      ]
+    },
+    {
+      "class_level": 10,
+      "feature_grants": [
+        "feature.circle_stars_twinkling_constellations"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.circle_stars_full_of_stars"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.circle_stars_star_map",
+    "feature.circle_stars_starry_form",
+    "feature.circle_stars_cosmic_omen",
+    "feature.circle_stars_twinkling_constellations",
+    "feature.circle_stars_full_of_stars"
+  ],
+  "action_ids": [
+    "action.circle_stars_starry_form",
+    "action.circle_stars_cosmic_omen"
+  ]
 }

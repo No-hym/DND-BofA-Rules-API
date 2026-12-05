@@ -1,34 +1,415 @@
 {
   "id": "class.rogue",
-  "name": {"ru": "Плут", "en": "Rogue"},
-  "description": {"ru": "Базовый класс плута по Player’s Handbook 2024.", "en": "The Rogue base class from the 2024 Player’s Handbook."},
+  "name": {
+    "ru": "Плут",
+    "en": "Rogue"
+  },
+  "description": {
+    "ru": "Базовый класс плута по Player’s Handbook 2024.",
+    "en": "The Rogue base class from the 2024 Player’s Handbook."
+  },
   "source": "Player’s Handbook 2024; SRD 5.2",
-  "tags": ["rogue", "martial", "phb2024"],
+  "tags": [
+    "rogue",
+    "martial",
+    "phb2024"
+  ],
   "hit_die": 8,
-  "primary_abilities": ["dexterity"],
+  "primary_abilities": [
+    "dex"
+  ],
   "max_level": 20,
   "subclass_unlock_level": 3,
   "creation": {
-    "initial_hp": {"type": "custom", "description": {"ru": "8 + модификатор CON", "en": "8 + CON modifier"}},
-    "saving_throw_proficiencies": [{"type": "saving_throw", "id": "dexterity"}, {"type": "saving_throw", "id": "intelligence"}],
-    "skill_choices": {"id": "rogue_skills", "choose": 4, "options": ["acrobatics", "athletics", "deception", "insight", "intimidation", "investigation", "perception", "persuasion", "sleight_of_hand", "stealth"]},
-    "weapon_proficiencies": [{"type": "weapon", "category": "simple"}, {"type": "weapon", "category": "martial_finesse_or_light"}],
-    "armor_training": [{"type": "armor", "category": "light"}],
-    "tool_proficiencies": [{"type": "tool", "id": "thieves_tools"}],
-    "starting_money_options": [{"amount": 8, "currency": "gp"}, {"amount": 100, "currency": "gp"}]
+    "initial_hp": {
+      "type": "custom",
+      "description": {
+        "ru": "8 + модификатор CON",
+        "en": "8 + CON modifier"
+      }
+    },
+    "saving_throw_proficiencies": [
+      {
+        "type": "saving_throw",
+        "id": "dex"
+      },
+      {
+        "type": "saving_throw",
+        "id": "int"
+      }
+    ],
+    "skill_choices": {
+      "id": "rogue_skills",
+      "choose": 4,
+      "options": [
+        "acrobatics",
+        "athletics",
+        "deception",
+        "insight",
+        "intimidation",
+        "investigation",
+        "perception",
+        "persuasion",
+        "sleight_of_hand",
+        "stealth"
+      ]
+    },
+    "weapon_proficiencies": [
+      {
+        "type": "weapon",
+        "category": "simple"
+      },
+      {
+        "type": "weapon",
+        "category": "martial_finesse_or_light"
+      }
+    ],
+    "armor_training": [
+      {
+        "type": "armor",
+        "category": "light"
+      }
+    ],
+    "tool_proficiencies": [
+      {
+        "type": "tool",
+        "id": "thieves_tools"
+      }
+    ],
+    "starting_money_options": [
+      {
+        "amount": 8,
+        "currency": "gp"
+      },
+      {
+        "amount": 100,
+        "currency": "gp"
+      }
+    ]
   },
-  "multiclassing": {"requirements": [{"requirement_type": "ability_score", "target": "dexterity", "operator": ">=", "value": 13}], "granted_proficiencies": [{"type": "skill"}, {"type": "tool", "id": "thieves_tools"}], "granted_armor_training": [{"type": "armor", "category": "light"}]},
+  "multiclassing": {
+    "requirements": [
+      {
+        "requirement_type": "ability_score",
+        "target": "dex",
+        "operator": ">=",
+        "value": 13
+      }
+    ],
+    "granted_proficiencies": [
+      {
+        "type": "skill"
+      },
+      {
+        "type": "tool",
+        "id": "thieves_tools"
+      }
+    ],
+    "granted_armor_training": [
+      {
+        "type": "armor",
+        "category": "light"
+      }
+    ]
+  },
   "progression": [
-    {"level": 1, "feature_upgrades": [{"ru": "Компетентность, Скрытая атака, Воровской жаргон, Мастерство оружия", "en": "Expertise, Sneak Attack, Thieves’ Cant, Weapon Mastery"}]},
-    {"level": 2, "feature_upgrades": [{"ru": "Хитрое действие", "en": "Cunning Action"}]}, {"level": 3, "subclass_selection": true, "feature_upgrades": [{"ru": "Точное прицеливание", "en": "Steady Aim"}]},
-    {"level": 4, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
-    {"level": 5, "feature_upgrades": [{"ru": "Хитрый удар, Невероятное уклонение", "en": "Cunning Strike, Uncanny Dodge"}]}, {"level": 6, "feature_upgrades": [{"ru": "Компетентность", "en": "Expertise"}]},
-    {"level": 7, "feature_upgrades": [{"ru": "Увёртливость, Надёжный талант", "en": "Evasion, Reliable Talent"}]}, {"level": 8, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 9},
-    {"level": 10, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 11, "feature_upgrades": [{"ru": "Улучшенный хитрый удар", "en": "Improved Cunning Strike"}]},
-    {"level": 12, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 13}, {"level": 14, "feature_upgrades": [{"ru": "Коварные удары", "en": "Devious Strikes"}]},
-    {"level": 15, "feature_upgrades": [{"ru": "Скользкий ум", "en": "Slippery Mind"}]}, {"level": 16, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 17},
-    {"level": 18, "feature_upgrades": [{"ru": "Неуловимость", "en": "Elusive"}]}, {"level": 19, "feat_grants": [{"ru": "Эпический дар или другая допустимая черта", "en": "Epic Boon or another eligible feat"}]}, {"level": 20, "feature_upgrades": [{"ru": "Удачный случай", "en": "Stroke of Luck"}]}
+    {
+      "level": 1,
+      "feature_upgrades": [
+        {
+          "ru": "Компетентность, Скрытая атака, Воровской жаргон, Мастерство оружия",
+          "en": "Expertise, Sneak Attack, Thieves’ Cant, Weapon Mastery"
+        }
+      ],
+      "feature_grants": [
+        "feature.rogue_expertise",
+        "feature.rogue_sneak_attack",
+        "feature.rogue_thieves_cant",
+        "feature.rogue_weapon_mastery"
+      ],
+      "action_grants": [
+        "action.rogue_sneak_attack"
+      ]
+    },
+    {
+      "level": 2,
+      "feature_upgrades": [
+        {
+          "ru": "Хитрое действие",
+          "en": "Cunning Action"
+        }
+      ],
+      "feature_grants": [
+        "feature.rogue_cunning_action"
+      ],
+      "action_grants": [
+        "action.rogue_cunning_action"
+      ]
+    },
+    {
+      "level": 3,
+      "subclass_selection": true,
+      "feature_upgrades": [
+        {
+          "ru": "Точное прицеливание",
+          "en": "Steady Aim"
+        },
+        {
+          "ru": "Выбор подкласса и его способности",
+          "en": "Choose a subclass and gain its features"
+        }
+      ],
+      "feature_grants": [
+        "feature.rogue_steady_aim",
+        "feature.rogue_subclass_level_3"
+      ],
+      "action_grants": [
+        "action.rogue_steady_aim"
+      ]
+    },
+    {
+      "level": 4,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "feature_upgrades": [
+        {
+          "ru": "Хитрый удар, Невероятное уклонение",
+          "en": "Cunning Strike, Uncanny Dodge"
+        }
+      ],
+      "feature_grants": [
+        "feature.rogue_cunning_strike",
+        "feature.rogue_uncanny_dodge",
+        "feature.rogue_poison",
+        "feature.rogue_trip",
+        "feature.rogue_withdraw"
+      ],
+      "action_grants": [
+        "action.rogue_cunning_strike",
+        "action.rogue_uncanny_dodge"
+      ]
+    },
+    {
+      "level": 6,
+      "feature_upgrades": [
+        {
+          "ru": "Компетентность",
+          "en": "Expertise"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "feature_upgrades": [
+        {
+          "ru": "Увёртливость, Надёжный талант",
+          "en": "Evasion, Reliable Talent"
+        }
+      ],
+      "feature_grants": [
+        "feature.rogue_evasion",
+        "feature.rogue_reliable_talent"
+      ]
+    },
+    {
+      "level": 8,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 9,
+      "feature_upgrades": [
+        {
+          "ru": "Способности выбранного подкласса",
+          "en": "Features of the chosen subclass"
+        }
+      ],
+      "feature_grants": [
+        "feature.rogue_subclass_level_9"
+      ]
+    },
+    {
+      "level": 10,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 11,
+      "feature_upgrades": [
+        {
+          "ru": "Улучшенный хитрый удар",
+          "en": "Improved Cunning Strike"
+        }
+      ]
+    },
+    {
+      "level": 12,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 13,
+      "feature_upgrades": [
+        {
+          "ru": "Способности выбранного подкласса",
+          "en": "Features of the chosen subclass"
+        }
+      ],
+      "feature_grants": [
+        "feature.rogue_subclass_level_13"
+      ]
+    },
+    {
+      "level": 14,
+      "feature_upgrades": [
+        {
+          "ru": "Коварные удары",
+          "en": "Devious Strikes"
+        }
+      ],
+      "feature_grants": [
+        "feature.rogue_devious_strikes"
+      ],
+      "action_grants": [
+        "action.rogue_devious_strikes"
+      ]
+    },
+    {
+      "level": 15,
+      "feature_upgrades": [
+        {
+          "ru": "Скользкий ум",
+          "en": "Slippery Mind"
+        }
+      ],
+      "feature_grants": [
+        "feature.rogue_slippery_mind"
+      ]
+    },
+    {
+      "level": 16,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 17,
+      "feature_upgrades": [
+        {
+          "ru": "Способности выбранного подкласса",
+          "en": "Features of the chosen subclass"
+        }
+      ],
+      "feature_grants": [
+        "feature.rogue_subclass_level_17"
+      ]
+    },
+    {
+      "level": 18,
+      "feature_upgrades": [
+        {
+          "ru": "Неуловимость",
+          "en": "Elusive"
+        }
+      ],
+      "feature_grants": [
+        "feature.rogue_elusive"
+      ]
+    },
+    {
+      "level": 19,
+      "feat_grants": [
+        {
+          "ru": "Эпический дар или другая допустимая черта",
+          "en": "Epic Boon or another eligible feat"
+        }
+      ]
+    },
+    {
+      "level": 20,
+      "feature_upgrades": [
+        {
+          "ru": "Удачный случай",
+          "en": "Stroke of Luck"
+        }
+      ],
+      "feature_grants": [
+        "feature.rogue_stroke_of_luck"
+      ],
+      "action_grants": [
+        "action.rogue_stroke_of_luck"
+      ]
+    }
   ],
   "spellcasting": null,
-  "automation_mode": "manual_review"
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.rogue_expertise",
+    "feature.rogue_sneak_attack",
+    "feature.rogue_thieves_cant",
+    "feature.rogue_weapon_mastery",
+    "feature.rogue_cunning_action",
+    "feature.rogue_steady_aim",
+    "feature.rogue_cunning_strike",
+    "feature.rogue_uncanny_dodge",
+    "feature.rogue_evasion",
+    "feature.rogue_reliable_talent",
+    "feature.rogue_slippery_mind",
+    "feature.rogue_elusive",
+    "feature.rogue_stroke_of_luck",
+    "feature.rogue_poison",
+    "feature.rogue_trip",
+    "feature.rogue_withdraw",
+    "feature.rogue_devious_strikes",
+    "feature.rogue_subclass_level_3",
+    "feature.rogue_subclass_level_9",
+    "feature.rogue_subclass_level_13",
+    "feature.rogue_subclass_level_17"
+  ],
+  "action_ids": [
+    "action.rogue_sneak_attack",
+    "action.rogue_cunning_action",
+    "action.rogue_steady_aim",
+    "action.rogue_cunning_strike",
+    "action.rogue_uncanny_dodge",
+    "action.rogue_stroke_of_luck",
+    "action.rogue_devious_strikes"
+  ],
+  "subclass_ids": [
+    "subclass.thief",
+    "subclass.assassin",
+    "subclass.arcane_trickster",
+    "subclass.soulknife",
+    "subclass.inquisitive",
+    "subclass.mastermind",
+    "subclass.scout",
+    "subclass.swashbuckler",
+    "subclass.scion_of_the_three",
+    "subclass.phantom"
+  ],
+  "resource_ids": [
+    "resource.rogue_stroke_of_luck"
+  ]
 }

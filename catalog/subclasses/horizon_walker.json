@@ -1,11 +1,76 @@
 {
   "id": "subclass.horizon_walker",
-  "name": {"ru": "Странник горизонта", "en": "Horizon Walker"},
-  "description": {"ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Ranger_2024_правила.md.", "en": "Legacy-вариант; отдельная версия. Imported from Ranger_2024_правила.md."},
+  "name": {
+    "ru": "Странник горизонта",
+    "en": "Horizon Walker"
+  },
+  "description": {
+    "ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Ranger_2024_правила.md.",
+    "en": "Legacy-вариант; отдельная версия. Imported from Ranger_2024_правила.md."
+  },
   "source": "Ranger_2024_правила.md",
-  "tags": ["ranger", "subclass", "research_import"],
+  "tags": [
+    "ranger",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.ranger",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 7}, {"class_level": 11}, {"class_level": 15}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.horizon_walker_horizon_walker_magic",
+        "feature.horizon_walker_detect_portal",
+        "feature.horizon_walker_planar_warrior"
+      ],
+      "action_grants": [
+        "action.horizon_walker_detect_portal",
+        "action.horizon_walker_planar_warrior"
+      ]
+    },
+    {
+      "class_level": 7,
+      "feature_grants": [
+        "feature.horizon_walker_ethereal_step"
+      ],
+      "action_grants": [
+        "action.horizon_walker_ethereal_step"
+      ]
+    },
+    {
+      "class_level": 11,
+      "feature_grants": [
+        "feature.horizon_walker_distant_strike"
+      ],
+      "action_grants": [
+        "action.horizon_walker_distant_strike"
+      ]
+    },
+    {
+      "class_level": 15,
+      "feature_grants": [
+        "feature.horizon_walker_spectral_defense"
+      ],
+      "action_grants": [
+        "action.horizon_walker_spectral_defense"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.horizon_walker_horizon_walker_magic",
+    "feature.horizon_walker_detect_portal",
+    "feature.horizon_walker_planar_warrior",
+    "feature.horizon_walker_ethereal_step",
+    "feature.horizon_walker_distant_strike",
+    "feature.horizon_walker_spectral_defense"
+  ],
+  "action_ids": [
+    "action.horizon_walker_detect_portal",
+    "action.horizon_walker_planar_warrior",
+    "action.horizon_walker_ethereal_step",
+    "action.horizon_walker_distant_strike",
+    "action.horizon_walker_spectral_defense"
+  ]
 }

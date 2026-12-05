@@ -1,11 +1,60 @@
 {
   "id": "subclass.fiend",
-  "name": {"ru": "Исчадие", "en": "Fiend Patron"},
-  "description": {"ru": "Актуальная версия PHB24. Сведения импортированы из Warlock_DnD_2024.md.", "en": "Актуальная версия PHB24. Imported from Warlock_DnD_2024.md."},
+  "name": {
+    "ru": "Исчадие",
+    "en": "Fiend Patron"
+  },
+  "description": {
+    "ru": "Актуальная версия PHB24. Сведения импортированы из Warlock_DnD_2024.md.",
+    "en": "Актуальная версия PHB24. Imported from Warlock_DnD_2024.md."
+  },
   "source": "Warlock_DnD_2024.md",
-  "tags": ["warlock", "subclass", "research_import"],
+  "tags": [
+    "warlock",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.warlock",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 10}, {"class_level": 14}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.fiend_dark_ones_blessing",
+        "feature.fiend_fiend_spells"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.fiend_dark_ones_own_luck"
+      ],
+      "action_grants": [
+        "action.fiend_dark_ones_own_luck"
+      ]
+    },
+    {
+      "class_level": 10,
+      "feature_grants": [
+        "feature.fiend_fiendish_resilience"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.fiend_hurl_through_hell"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.fiend_dark_ones_blessing",
+    "feature.fiend_fiend_spells",
+    "feature.fiend_dark_ones_own_luck",
+    "feature.fiend_fiendish_resilience",
+    "feature.fiend_hurl_through_hell"
+  ],
+  "action_ids": [
+    "action.fiend_dark_ones_own_luck"
+  ]
 }

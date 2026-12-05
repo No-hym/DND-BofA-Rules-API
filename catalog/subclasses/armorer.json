@@ -1,11 +1,68 @@
 {
   "id": "subclass.armorer",
-  "name": {"ru": "Бронник", "en": "Armorer"},
-  "description": {"ru": "Актуальная версия EFotA. Сведения импортированы из Изобретатель — предметная документация D&D.md.", "en": "Актуальная версия EFotA. Imported from Изобретатель — предметная документация D&D.md."},
+  "name": {
+    "ru": "Бронник",
+    "en": "Armorer"
+  },
+  "description": {
+    "ru": "Актуальная версия EFotA. Сведения импортированы из Изобретатель — предметная документация D&D.md.",
+    "en": "Актуальная версия EFotA. Imported from Изобретатель — предметная документация D&D.md."
+  },
   "source": "Изобретатель — предметная документация D&D.md",
-  "tags": ["artificer", "subclass", "research_import"],
+  "tags": [
+    "artificer",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.artificer",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 5}, {"class_level": 9}, {"class_level": 15}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.armorer_tools_of_the_trade",
+        "feature.armorer_armorer_spells",
+        "feature.armorer_arcane_armor",
+        "feature.armorer_armor_model"
+      ],
+      "action_grants": [
+        "action.armorer_arcane_armor"
+      ]
+    },
+    {
+      "class_level": 5,
+      "feature_grants": [
+        "feature.armorer_extra_attack"
+      ],
+      "action_grants": [
+        "action.armorer_extra_attack"
+      ]
+    },
+    {
+      "class_level": 9,
+      "feature_grants": [
+        "feature.armorer_improved_armorer"
+      ]
+    },
+    {
+      "class_level": 15,
+      "feature_grants": [
+        "feature.armorer_perfected_armor"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.armorer_tools_of_the_trade",
+    "feature.armorer_armorer_spells",
+    "feature.armorer_arcane_armor",
+    "feature.armorer_armor_model",
+    "feature.armorer_extra_attack",
+    "feature.armorer_improved_armorer",
+    "feature.armorer_perfected_armor"
+  ],
+  "action_ids": [
+    "action.armorer_arcane_armor",
+    "action.armorer_extra_attack"
+  ]
 }

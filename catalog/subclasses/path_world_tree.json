@@ -1,11 +1,58 @@
 {
   "id": "subclass.path_world_tree",
-  "name": {"ru": "Путь мирового древа", "en": "Path of the World Tree"},
-  "description": {"ru": "Актуальная версия 2024. Сведения импортированы из Barbarian_2024_reference.md.", "en": "Актуальная версия 2024. Imported from Barbarian_2024_reference.md."},
+  "name": {
+    "ru": "Путь мирового древа",
+    "en": "Path of the World Tree"
+  },
+  "description": {
+    "ru": "Актуальная версия 2024. Сведения импортированы из Barbarian_2024_reference.md.",
+    "en": "Актуальная версия 2024. Imported from Barbarian_2024_reference.md."
+  },
   "source": "Barbarian_2024_reference.md",
-  "tags": ["barbarian", "subclass", "research_import"],
+  "tags": [
+    "barbarian",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.barbarian",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 10}, {"class_level": 14}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.path_world_tree_vitality_of_the_tree"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.path_world_tree_branches_of_the_tree"
+      ],
+      "action_grants": [
+        "action.path_world_tree_branches_of_the_tree"
+      ]
+    },
+    {
+      "class_level": 10,
+      "feature_grants": [
+        "feature.path_world_tree_battering_roots"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.path_world_tree_travel_along_the_tree"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.path_world_tree_vitality_of_the_tree",
+    "feature.path_world_tree_branches_of_the_tree",
+    "feature.path_world_tree_battering_roots",
+    "feature.path_world_tree_travel_along_the_tree"
+  ],
+  "action_ids": [
+    "action.path_world_tree_branches_of_the_tree"
+  ]
 }

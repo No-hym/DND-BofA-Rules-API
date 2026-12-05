@@ -1,11 +1,69 @@
 {
   "id": "subclass.arcane_archer",
-  "name": {"ru": "Магический лучник", "en": "Arcane Archer"},
-  "description": {"ru": "Официальный подкласс воина с магическими выстрелами.", "en": "Официальный подкласс воина с магическими выстрелами."},
+  "name": {
+    "ru": "Магический лучник",
+    "en": "Arcane Archer"
+  },
+  "description": {
+    "ru": "Официальный подкласс воина с магическими выстрелами.",
+    "en": "Официальный подкласс воина с магическими выстрелами."
+  },
   "source": "fighter-reference.md; official 5e publication set",
-  "tags": ["fighter", "subclass", "research_import"],
+  "tags": [
+    "fighter",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.fighter",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 7}, {"class_level": 10}, {"class_level": 15}, {"class_level": 18}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.arcane_archer_arcane_archer_lore",
+        "feature.arcane_archer_arcane_shot"
+      ]
+    },
+    {
+      "class_level": 7,
+      "feature_grants": [
+        "feature.arcane_archer_curving_shot",
+        "feature.arcane_archer_magical_ammunition"
+      ],
+      "action_grants": [
+        "action.arcane_archer_curving_shot"
+      ]
+    },
+    {
+      "class_level": 10,
+      "feature_grants": [
+        "feature.arcane_archer_ever_ready_shot"
+      ]
+    },
+    {
+      "class_level": 15,
+      "feature_grants": [
+        "feature.arcane_archer_indomitable_teleport"
+      ]
+    },
+    {
+      "class_level": 18,
+      "feature_grants": [
+        "feature.arcane_archer_masterful_shots"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.arcane_archer_arcane_archer_lore",
+    "feature.arcane_archer_arcane_shot",
+    "feature.arcane_archer_curving_shot",
+    "feature.arcane_archer_magical_ammunition",
+    "feature.arcane_archer_ever_ready_shot",
+    "feature.arcane_archer_indomitable_teleport",
+    "feature.arcane_archer_masterful_shots"
+  ],
+  "action_ids": [
+    "action.arcane_archer_curving_shot"
+  ]
 }

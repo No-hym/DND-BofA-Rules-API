@@ -1,11 +1,68 @@
 {
   "id": "subclass.divine_soul",
-  "name": {"ru": "Божественная душа", "en": "Divine Soul"},
-  "description": {"ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Sorcerer_2024_правила.md.", "en": "Legacy-вариант; отдельная версия. Imported from Sorcerer_2024_правила.md."},
+  "name": {
+    "ru": "Божественная душа",
+    "en": "Divine Soul"
+  },
+  "description": {
+    "ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Sorcerer_2024_правила.md.",
+    "en": "Legacy-вариант; отдельная версия. Imported from Sorcerer_2024_правила.md."
+  },
   "source": "Sorcerer_2024_правила.md",
-  "tags": ["sorcerer", "subclass", "research_import"],
+  "tags": [
+    "sorcerer",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.sorcerer",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 14}, {"class_level": 18}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.divine_soul_divine_magic",
+        "feature.divine_soul_favored_by_the_gods"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.divine_soul_empowered_healing"
+      ],
+      "action_grants": [
+        "action.divine_soul_empowered_healing"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.divine_soul_angelic_form"
+      ],
+      "action_grants": [
+        "action.divine_soul_angelic_form"
+      ]
+    },
+    {
+      "class_level": 18,
+      "feature_grants": [
+        "feature.divine_soul_unearthly_recovery"
+      ],
+      "action_grants": [
+        "action.divine_soul_unearthly_recovery"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.divine_soul_divine_magic",
+    "feature.divine_soul_favored_by_the_gods",
+    "feature.divine_soul_empowered_healing",
+    "feature.divine_soul_angelic_form",
+    "feature.divine_soul_unearthly_recovery"
+  ],
+  "action_ids": [
+    "action.divine_soul_empowered_healing",
+    "action.divine_soul_angelic_form",
+    "action.divine_soul_unearthly_recovery"
+  ]
 }

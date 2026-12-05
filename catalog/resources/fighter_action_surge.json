@@ -1,0 +1,37 @@
+{
+  "id": "resource.fighter_action_surge",
+  "name": {
+    "ru": "Всплеск действий",
+    "en": "Action Surge"
+  },
+  "description": {
+    "ru": "Классовый запас: Всплеск действий. Максимум: 1.",
+    "en": "Action Surge class resource. See the class feature for recovery details."
+  },
+  "source": "fighter-reference.md#1",
+  "owner_id": "class.fighter",
+  "automation_mode": "manual",
+  "max_value": 1,
+  "progression": [
+    {
+      "level": 17,
+      "value": 2
+    }
+  ],
+  "recovery_rules": [
+    {
+      "trigger": "short_rest",
+      "description": {
+        "ru": "По условиям способности на коротком отдыхе",
+        "en": "As specified by the feature on a short rest"
+      }
+    },
+    {
+      "trigger": "long_rest",
+      "description": {
+        "ru": "По условиям способности на продолжительном отдыхе",
+        "en": "As specified by the feature on a long rest"
+      }
+    }
+  ]
+}

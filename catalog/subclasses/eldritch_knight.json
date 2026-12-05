@@ -1,11 +1,79 @@
 {
   "id": "subclass.eldritch_knight",
-  "name": {"ru": "Мистический рыцарь", "en": "Eldritch Knight"},
-  "description": {"ru": "Официальный подкласс воина с ограниченным колдовством.", "en": "Официальный подкласс воина с ограниченным колдовством."},
+  "name": {
+    "ru": "Мистический рыцарь",
+    "en": "Eldritch Knight"
+  },
+  "description": {
+    "ru": "Официальный подкласс воина с ограниченным колдовством.",
+    "en": "Официальный подкласс воина с ограниченным колдовством."
+  },
   "source": "fighter-reference.md; official 5e publication set",
-  "tags": ["fighter", "subclass", "research_import"],
+  "tags": [
+    "fighter",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.fighter",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 7}, {"class_level": 10}, {"class_level": 15}, {"class_level": 18}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.eldritch_knight_spellcasting",
+        "feature.eldritch_knight_war_bond"
+      ],
+      "action_grants": [
+        "action.eldritch_knight_war_bond"
+      ]
+    },
+    {
+      "class_level": 7,
+      "feature_grants": [
+        "feature.eldritch_knight_war_magic"
+      ],
+      "action_grants": [
+        "action.eldritch_knight_war_magic"
+      ]
+    },
+    {
+      "class_level": 10,
+      "feature_grants": [
+        "feature.eldritch_knight_eldritch_strike"
+      ]
+    },
+    {
+      "class_level": 15,
+      "feature_grants": [
+        "feature.eldritch_knight_arcane_charge"
+      ],
+      "action_grants": [
+        "action.eldritch_knight_arcane_charge"
+      ]
+    },
+    {
+      "class_level": 18,
+      "feature_grants": [
+        "feature.eldritch_knight_improved_war_magic"
+      ],
+      "action_grants": [
+        "action.eldritch_knight_improved_war_magic"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.eldritch_knight_spellcasting",
+    "feature.eldritch_knight_war_bond",
+    "feature.eldritch_knight_war_magic",
+    "feature.eldritch_knight_eldritch_strike",
+    "feature.eldritch_knight_arcane_charge",
+    "feature.eldritch_knight_improved_war_magic"
+  ],
+  "action_ids": [
+    "action.eldritch_knight_war_bond",
+    "action.eldritch_knight_war_magic",
+    "action.eldritch_knight_arcane_charge",
+    "action.eldritch_knight_improved_war_magic"
+  ]
 }

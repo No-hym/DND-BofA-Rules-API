@@ -1,31 +1,405 @@
 {
   "id": "class.artificer",
-  "name": {"ru": "Изобретатель", "en": "Artificer"},
-  "description": {"ru": "Класс изобретателя по Eberron: Forge of the Artificer с магическими предметами, чертежами и инструментами.", "en": "The Artificer class from Eberron: Forge of the Artificer with magical items, schematics, and tools."},
+  "name": {
+    "ru": "Изобретатель",
+    "en": "Artificer"
+  },
+  "description": {
+    "ru": "Класс изобретателя по Eberron: Forge of the Artificer с магическими предметами, чертежами и инструментами.",
+    "en": "The Artificer class from Eberron: Forge of the Artificer with magical items, schematics, and tools."
+  },
   "source": "Eberron: Forge of the Artificer 2025; official 2024 rules",
-  "tags": ["artificer", "half_caster", "efota"],
+  "tags": [
+    "artificer",
+    "half_caster",
+    "efota"
+  ],
   "hit_die": 8,
-  "primary_abilities": ["intelligence"],
+  "primary_abilities": [
+    "int"
+  ],
   "max_level": 20,
   "subclass_unlock_level": 3,
   "creation": {
-    "initial_hp": {"type": "custom", "description": {"ru": "8 + модификатор CON", "en": "8 + CON modifier"}},
-    "saving_throw_proficiencies": [{"type": "saving_throw", "id": "constitution"}, {"type": "saving_throw", "id": "intelligence"}],
-    "skill_choices": {"id": "artificer_skills", "choose": 2, "options": ["arcana", "history", "investigation", "medicine", "nature", "perception", "sleight_of_hand"]},
-    "weapon_proficiencies": [{"type": "weapon", "category": "simple"}],
-    "armor_training": [{"type": "armor", "category": "light"}, {"type": "armor", "category": "medium"}, {"type": "shield"}],
-    "tool_proficiencies": [{"type": "tool", "id": "thieves_tools"}, {"type": "tool", "id": "tinkers_tools"}],
-    "starting_money_options": [{"amount": 16, "currency": "gp"}, {"amount": 150, "currency": "gp"}]
+    "initial_hp": {
+      "type": "custom",
+      "description": {
+        "ru": "8 + модификатор CON",
+        "en": "8 + CON modifier"
+      }
+    },
+    "saving_throw_proficiencies": [
+      {
+        "type": "saving_throw",
+        "id": "con"
+      },
+      {
+        "type": "saving_throw",
+        "id": "int"
+      }
+    ],
+    "skill_choices": {
+      "id": "artificer_skills",
+      "choose": 2,
+      "options": [
+        "arcana",
+        "history",
+        "investigation",
+        "medicine",
+        "nature",
+        "perception",
+        "sleight_of_hand"
+      ]
+    },
+    "weapon_proficiencies": [
+      {
+        "type": "weapon",
+        "category": "simple"
+      }
+    ],
+    "armor_training": [
+      {
+        "type": "armor",
+        "category": "light"
+      },
+      {
+        "type": "armor",
+        "category": "medium"
+      },
+      {
+        "type": "shield"
+      }
+    ],
+    "tool_proficiencies": [
+      {
+        "type": "tool",
+        "id": "thieves_tools"
+      },
+      {
+        "type": "tool",
+        "id": "tinkers_tools"
+      }
+    ],
+    "starting_money_options": [
+      {
+        "amount": 16,
+        "currency": "gp"
+      },
+      {
+        "amount": 150,
+        "currency": "gp"
+      }
+    ]
   },
-  "multiclassing": {"requirements": [{"requirement_type": "ability_score", "target": "intelligence", "operator": ">=", "value": 13}], "granted_proficiencies": [{"type": "skill"}, {"type": "tool", "id": "tinkers_tools"}], "granted_armor_training": [{"type": "armor", "category": "light"}, {"type": "armor", "category": "medium"}, {"type": "shield"}]},
+  "multiclassing": {
+    "requirements": [
+      {
+        "requirement_type": "ability_score",
+        "target": "int",
+        "operator": ">=",
+        "value": 13
+      }
+    ],
+    "granted_proficiencies": [
+      {
+        "type": "skill"
+      },
+      {
+        "type": "tool",
+        "id": "tinkers_tools"
+      }
+    ],
+    "granted_armor_training": [
+      {
+        "type": "armor",
+        "category": "light"
+      },
+      {
+        "type": "armor",
+        "category": "medium"
+      },
+      {
+        "type": "shield"
+      }
+    ]
+  },
   "progression": [
-    {"level": 1, "feature_upgrades": [{"ru": "Использование заклинаний, Магия жестянщика", "en": "Spellcasting, Tinker’s Magic"}]}, {"level": 2, "feature_upgrades": [{"ru": "Воспроизведение магического предмета", "en": "Replicate Magic Item"}]}, {"level": 3, "subclass_selection": true},
-    {"level": 4, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 5}, {"level": 6, "feature_upgrades": [{"ru": "Работа с магическими предметами", "en": "Magic Item Tinker"}]}, {"level": 7, "feature_upgrades": [{"ru": "Проблеск гениальности", "en": "Flash of Genius"}]},
-    {"level": 8, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 9}, {"level": 10, "feature_upgrades": [{"ru": "Знаток магических предметов", "en": "Magic Item Adept"}]}, {"level": 11, "feature_upgrades": [{"ru": "Хранение заклинания в предмете", "en": "Spell-Storing Item"}]},
-    {"level": 12, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 13}, {"level": 14, "feature_upgrades": [{"ru": "Продвинутое изобретательство", "en": "Advanced Artifice"}]}, {"level": 15},
-    {"level": 16, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 17}, {"level": 18, "feature_upgrades": [{"ru": "Мастер магических предметов", "en": "Magic Item Master"}]},
-    {"level": 19, "feat_grants": [{"ru": "Эпический дар или другая допустимая черта", "en": "Epic Boon or another eligible feat"}]}, {"level": 20, "feature_upgrades": [{"ru": "Душа изобретательства", "en": "Soul of Artifice"}]}
+    {
+      "level": 1,
+      "feature_upgrades": [
+        {
+          "ru": "Использование заклинаний, Магия жестянщика",
+          "en": "Spellcasting, Tinker’s Magic"
+        }
+      ],
+      "feature_grants": [
+        "feature.artificer_spellcasting",
+        "feature.artificer_tinkers_magic"
+      ],
+      "action_grants": [
+        "action.artificer_tinkers_magic"
+      ]
+    },
+    {
+      "level": 2,
+      "feature_upgrades": [
+        {
+          "ru": "Воспроизведение магического предмета",
+          "en": "Replicate Magic Item"
+        }
+      ],
+      "feature_grants": [
+        "feature.artificer_replicate_magic_item"
+      ]
+    },
+    {
+      "level": 3,
+      "subclass_selection": true,
+      "feature_upgrades": [
+        {
+          "ru": "Выбор подкласса и его способности",
+          "en": "Choose a subclass and gain its features"
+        }
+      ],
+      "feature_grants": [
+        "feature.artificer_subclass_level_3"
+      ]
+    },
+    {
+      "level": 4,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "feature_upgrades": [
+        {
+          "ru": "Способности выбранного подкласса",
+          "en": "Features of the chosen subclass"
+        }
+      ],
+      "feature_grants": [
+        "feature.artificer_subclass_level_5"
+      ]
+    },
+    {
+      "level": 6,
+      "feature_upgrades": [
+        {
+          "ru": "Работа с магическими предметами",
+          "en": "Magic Item Tinker"
+        }
+      ],
+      "feature_grants": [
+        "feature.artificer_magic_item_tinker"
+      ],
+      "action_grants": [
+        "action.artificer_magic_item_tinker"
+      ]
+    },
+    {
+      "level": 7,
+      "feature_upgrades": [
+        {
+          "ru": "Проблеск гениальности",
+          "en": "Flash of Genius"
+        }
+      ],
+      "feature_grants": [
+        "feature.artificer_flash_of_genius"
+      ],
+      "action_grants": [
+        "action.artificer_flash_of_genius"
+      ]
+    },
+    {
+      "level": 8,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 9,
+      "feature_upgrades": [
+        {
+          "ru": "Способности выбранного подкласса",
+          "en": "Features of the chosen subclass"
+        }
+      ],
+      "feature_grants": [
+        "feature.artificer_subclass_level_9"
+      ]
+    },
+    {
+      "level": 10,
+      "feature_upgrades": [
+        {
+          "ru": "Знаток магических предметов",
+          "en": "Magic Item Adept"
+        }
+      ],
+      "feature_grants": [
+        "feature.artificer_magic_item_adept"
+      ]
+    },
+    {
+      "level": 11,
+      "feature_upgrades": [
+        {
+          "ru": "Хранение заклинания в предмете",
+          "en": "Spell-Storing Item"
+        }
+      ],
+      "feature_grants": [
+        "feature.artificer_spell_storing_item"
+      ],
+      "action_grants": [
+        "action.artificer_spell_storing_item"
+      ]
+    },
+    {
+      "level": 12,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 13
+    },
+    {
+      "level": 14,
+      "feature_upgrades": [
+        {
+          "ru": "Продвинутое изобретательство",
+          "en": "Advanced Artifice"
+        }
+      ],
+      "feature_grants": [
+        "feature.artificer_advanced_artifice"
+      ]
+    },
+    {
+      "level": 15,
+      "feature_upgrades": [
+        {
+          "ru": "Способности выбранного подкласса",
+          "en": "Features of the chosen subclass"
+        }
+      ],
+      "feature_grants": [
+        "feature.artificer_subclass_level_15"
+      ]
+    },
+    {
+      "level": 16,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 17
+    },
+    {
+      "level": 18,
+      "feature_upgrades": [
+        {
+          "ru": "Мастер магических предметов",
+          "en": "Magic Item Master"
+        }
+      ],
+      "feature_grants": [
+        "feature.artificer_magic_item_master"
+      ]
+    },
+    {
+      "level": 19,
+      "feat_grants": [
+        {
+          "ru": "Эпический дар или другая допустимая черта",
+          "en": "Epic Boon or another eligible feat"
+        }
+      ]
+    },
+    {
+      "level": 20,
+      "feature_upgrades": [
+        {
+          "ru": "Душа изобретательства",
+          "en": "Soul of Artifice"
+        }
+      ],
+      "feature_grants": [
+        "feature.artificer_soul_of_artifice"
+      ],
+      "action_grants": [
+        "action.artificer_soul_of_artifice"
+      ]
+    }
   ],
-  "spellcasting": {"enabled": true, "unlock_level": 1, "ability": "intelligence", "casting_system": "spell_slots", "caster_progression": "half_round_up", "preparation_mode": "prepared", "ritual_casting": {"ru": "Подготовленные ритуальные заклинания можно накладывать как ритуалы.", "en": "Prepared ritual spells can be cast as rituals."}, "spellcasting_focus": ["thieves_tools", "tinkers_tools", "artisan_tools"]},
-  "automation_mode": "manual_review"
+  "spellcasting": {
+    "enabled": true,
+    "unlock_level": 1,
+    "ability": "int",
+    "casting_system": "standard",
+    "caster_progression": "half",
+    "preparation_mode": "prepared",
+    "ritual_casting": {
+      "ru": "Подготовленные ритуальные заклинания можно накладывать как ритуалы.",
+      "en": "Prepared ritual spells can be cast as rituals."
+    },
+    "spellcasting_focus": [
+      "thieves_tools",
+      "tinkers_tools",
+      "artisan_tools"
+    ]
+  },
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.artificer_spellcasting",
+    "feature.artificer_tinkers_magic",
+    "feature.artificer_replicate_magic_item",
+    "feature.artificer_magic_item_tinker",
+    "feature.artificer_flash_of_genius",
+    "feature.artificer_magic_item_adept",
+    "feature.artificer_spell_storing_item",
+    "feature.artificer_advanced_artifice",
+    "feature.artificer_magic_item_master",
+    "feature.artificer_soul_of_artifice",
+    "feature.artificer_subclass_level_3",
+    "feature.artificer_subclass_level_5",
+    "feature.artificer_subclass_level_9",
+    "feature.artificer_subclass_level_15"
+  ],
+  "action_ids": [
+    "action.artificer_tinkers_magic",
+    "action.artificer_magic_item_tinker",
+    "action.artificer_flash_of_genius",
+    "action.artificer_spell_storing_item",
+    "action.artificer_soul_of_artifice"
+  ],
+  "subclass_ids": [
+    "subclass.alchemist",
+    "subclass.armorer",
+    "subclass.artillerist",
+    "subclass.battle_smith",
+    "subclass.cartographer",
+    "subclass.reanimator"
+  ],
+  "resource_ids": [
+    "resource.artificer_tinkers_magic",
+    "resource.artificer_flash_of_genius"
+  ]
 }

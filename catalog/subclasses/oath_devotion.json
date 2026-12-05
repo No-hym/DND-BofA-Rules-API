@@ -1,11 +1,58 @@
 {
   "id": "subclass.oath_devotion",
-  "name": {"ru": "Клятва преданности", "en": "Oath of Devotion"},
-  "description": {"ru": "Актуальная версия PHB24. Сведения импортированы из Paladin_DnD_2024.md.", "en": "Актуальная версия PHB24. Imported from Paladin_DnD_2024.md."},
+  "name": {
+    "ru": "Клятва преданности",
+    "en": "Oath of Devotion"
+  },
+  "description": {
+    "ru": "Актуальная версия PHB24. Сведения импортированы из Paladin_DnD_2024.md.",
+    "en": "Актуальная версия PHB24. Imported from Paladin_DnD_2024.md."
+  },
   "source": "Paladin_DnD_2024.md",
-  "tags": ["paladin", "subclass", "research_import"],
+  "tags": [
+    "paladin",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.paladin",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 7}, {"class_level": 15}, {"class_level": 20}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.oath_devotion_sacred_weapon"
+      ]
+    },
+    {
+      "class_level": 7,
+      "feature_grants": [
+        "feature.oath_devotion_aura_of_devotion"
+      ]
+    },
+    {
+      "class_level": 15,
+      "feature_grants": [
+        "feature.oath_devotion_smite_of_protection"
+      ]
+    },
+    {
+      "class_level": 20,
+      "feature_grants": [
+        "feature.oath_devotion_holy_nimbus"
+      ],
+      "action_grants": [
+        "action.oath_devotion_holy_nimbus"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.oath_devotion_sacred_weapon",
+    "feature.oath_devotion_aura_of_devotion",
+    "feature.oath_devotion_smite_of_protection",
+    "feature.oath_devotion_holy_nimbus"
+  ],
+  "action_ids": [
+    "action.oath_devotion_holy_nimbus"
+  ]
 }

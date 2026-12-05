@@ -1,39 +1,407 @@
 {
   "id": "class.fighter",
-  "name": {"ru": "Воин", "en": "Fighter"},
-  "description": {"ru": "Базовый класс воина по Player’s Handbook 2024 с учётом актуальных общих правил.", "en": "The Fighter base class from the 2024 Player’s Handbook using current general rules."},
+  "name": {
+    "ru": "Воин",
+    "en": "Fighter"
+  },
+  "description": {
+    "ru": "Базовый класс воина по Player’s Handbook 2024 с учётом актуальных общих правил.",
+    "en": "The Fighter base class from the 2024 Player’s Handbook using current general rules."
+  },
   "source": "Player’s Handbook 2024; Basic Rules 2024 / SRD 5.2.1",
-  "tags": ["fighter", "martial", "phb2024"],
+  "tags": [
+    "fighter",
+    "martial",
+    "phb2024"
+  ],
   "hit_die": 10,
-  "primary_abilities": ["strength", "dexterity"],
+  "primary_abilities": [
+    "str",
+    "dex"
+  ],
   "max_level": 20,
   "subclass_unlock_level": 3,
   "creation": {
-    "initial_hp": {"type": "custom", "description": {"ru": "10 + модификатор CON", "en": "10 + CON modifier"}},
-    "saving_throw_proficiencies": [{"type": "saving_throw", "id": "strength"}, {"type": "saving_throw", "id": "constitution"}],
-    "skill_choices": {"id": "fighter_skills", "choose": 2, "options": ["acrobatics", "animal_handling", "athletics", "history", "insight", "intimidation", "persuasion", "perception", "survival"]},
-    "weapon_proficiencies": [{"type": "weapon", "category": "simple"}, {"type": "weapon", "category": "martial"}],
-    "armor_training": [{"type": "armor", "category": "light"}, {"type": "armor", "category": "medium"}, {"type": "armor", "category": "heavy"}, {"type": "shield"}],
-    "starting_money_options": [{"amount": 4, "currency": "gp"}, {"amount": 11, "currency": "gp"}, {"amount": 155, "currency": "gp"}]
+    "initial_hp": {
+      "type": "custom",
+      "description": {
+        "ru": "10 + модификатор CON",
+        "en": "10 + CON modifier"
+      }
+    },
+    "saving_throw_proficiencies": [
+      {
+        "type": "saving_throw",
+        "id": "str"
+      },
+      {
+        "type": "saving_throw",
+        "id": "con"
+      }
+    ],
+    "skill_choices": {
+      "id": "fighter_skills",
+      "choose": 2,
+      "options": [
+        "acrobatics",
+        "animal_handling",
+        "athletics",
+        "history",
+        "insight",
+        "intimidation",
+        "persuasion",
+        "perception",
+        "survival"
+      ]
+    },
+    "weapon_proficiencies": [
+      {
+        "type": "weapon",
+        "category": "simple"
+      },
+      {
+        "type": "weapon",
+        "category": "martial"
+      }
+    ],
+    "armor_training": [
+      {
+        "type": "armor",
+        "category": "light"
+      },
+      {
+        "type": "armor",
+        "category": "medium"
+      },
+      {
+        "type": "armor",
+        "category": "heavy"
+      },
+      {
+        "type": "shield"
+      }
+    ],
+    "starting_money_options": [
+      {
+        "amount": 4,
+        "currency": "gp"
+      },
+      {
+        "amount": 11,
+        "currency": "gp"
+      },
+      {
+        "amount": 155,
+        "currency": "gp"
+      }
+    ]
   },
-  "multiclassing": {"requirements": [{"requirement_type": "ability_score", "target": "strength", "operator": ">=", "value": 13}, {"requirement_type": "ability_score", "target": "dexterity", "operator": ">=", "value": 13}], "granted_proficiencies": [{"type": "weapon", "category": "simple"}, {"type": "weapon", "category": "martial"}], "granted_armor_training": [{"type": "armor", "category": "light"}, {"type": "armor", "category": "medium"}, {"type": "shield"}]},
+  "multiclassing": {
+    "requirements": [
+      {
+        "requirement_type": "ability_score",
+        "target": "str",
+        "operator": ">=",
+        "value": 13
+      },
+      {
+        "requirement_type": "ability_score",
+        "target": "dex",
+        "operator": ">=",
+        "value": 13
+      }
+    ],
+    "granted_proficiencies": [
+      {
+        "type": "weapon",
+        "category": "simple"
+      },
+      {
+        "type": "weapon",
+        "category": "martial"
+      }
+    ],
+    "granted_armor_training": [
+      {
+        "type": "armor",
+        "category": "light"
+      },
+      {
+        "type": "armor",
+        "category": "medium"
+      },
+      {
+        "type": "shield"
+      }
+    ]
+  },
   "progression": [
-    {"level": 1, "feature_upgrades": [{"ru": "Боевой стиль, Второе дыхание, Мастерство оружия", "en": "Fighting Style, Second Wind, Weapon Mastery"}]},
-    {"level": 2, "feature_upgrades": [{"ru": "Всплеск действий, Тактический разум", "en": "Action Surge, Tactical Mind"}]},
-    {"level": 3, "subclass_selection": true},
-    {"level": 4, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
-    {"level": 5, "feature_upgrades": [{"ru": "Дополнительная атака, Тактический сдвиг", "en": "Extra Attack, Tactical Shift"}]},
-    {"level": 6, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
-    {"level": 7}, {"level": 8, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
-    {"level": 9, "feature_upgrades": [{"ru": "Несгибаемый, Тактический мастер", "en": "Indomitable, Tactical Master"}]},
-    {"level": 10}, {"level": 11, "feature_upgrades": [{"ru": "Две дополнительные атаки", "en": "Two Extra Attacks"}]},
-    {"level": 12, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
-    {"level": 13, "feature_upgrades": [{"ru": "Изученные атаки", "en": "Studied Attacks"}]},
-    {"level": 14, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 15},
-    {"level": 16, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 17}, {"level": 18},
-    {"level": 19, "feat_grants": [{"ru": "Эпический дар или другая допустимая черта", "en": "Epic Boon or another eligible feat"}]},
-    {"level": 20, "feature_upgrades": [{"ru": "Три дополнительные атаки", "en": "Three Extra Attacks"}]}
+    {
+      "level": 1,
+      "feature_upgrades": [
+        {
+          "ru": "Боевой стиль, Второе дыхание, Мастерство оружия",
+          "en": "Fighting Style, Second Wind, Weapon Mastery"
+        }
+      ],
+      "feature_grants": [
+        "feature.fighter_fighting_style",
+        "feature.fighter_second_wind",
+        "feature.fighter_weapon_mastery"
+      ],
+      "action_grants": [
+        "action.fighter_second_wind"
+      ]
+    },
+    {
+      "level": 2,
+      "feature_upgrades": [
+        {
+          "ru": "Всплеск действий, Тактический разум",
+          "en": "Action Surge, Tactical Mind"
+        }
+      ],
+      "feature_grants": [
+        "feature.fighter_action_surge",
+        "feature.fighter_tactical_mind"
+      ],
+      "action_grants": [
+        "action.fighter_action_surge",
+        "action.fighter_tactical_mind"
+      ]
+    },
+    {
+      "level": 3,
+      "subclass_selection": true,
+      "feature_upgrades": [
+        {
+          "ru": "Выбор подкласса и его способности",
+          "en": "Choose a subclass and gain its features"
+        }
+      ],
+      "feature_grants": [
+        "feature.fighter_subclass_level_3"
+      ]
+    },
+    {
+      "level": 4,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "feature_upgrades": [
+        {
+          "ru": "Дополнительная атака, Тактический сдвиг",
+          "en": "Extra Attack, Tactical Shift"
+        }
+      ],
+      "feature_grants": [
+        "feature.fighter_extra_attack",
+        "feature.fighter_tactical_shift"
+      ],
+      "action_grants": [
+        "action.fighter_tactical_shift"
+      ]
+    },
+    {
+      "level": 6,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "feature_upgrades": [
+        {
+          "ru": "Способности выбранного подкласса",
+          "en": "Features of the chosen subclass"
+        }
+      ],
+      "feature_grants": [
+        "feature.fighter_subclass_level_7"
+      ]
+    },
+    {
+      "level": 8,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 9,
+      "feature_upgrades": [
+        {
+          "ru": "Несгибаемый, Тактический мастер",
+          "en": "Indomitable, Tactical Master"
+        }
+      ],
+      "feature_grants": [
+        "feature.fighter_indomitable",
+        "feature.fighter_tactical_master"
+      ],
+      "action_grants": [
+        "action.fighter_indomitable"
+      ]
+    },
+    {
+      "level": 10,
+      "feature_upgrades": [
+        {
+          "ru": "Способности выбранного подкласса",
+          "en": "Features of the chosen subclass"
+        }
+      ],
+      "feature_grants": [
+        "feature.fighter_subclass_level_10"
+      ]
+    },
+    {
+      "level": 11,
+      "feature_upgrades": [
+        {
+          "ru": "Две дополнительные атаки",
+          "en": "Two Extra Attacks"
+        }
+      ]
+    },
+    {
+      "level": 12,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 13,
+      "feature_upgrades": [
+        {
+          "ru": "Изученные атаки",
+          "en": "Studied Attacks"
+        }
+      ],
+      "feature_grants": [
+        "feature.fighter_studied_attacks"
+      ]
+    },
+    {
+      "level": 14,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 15,
+      "feature_upgrades": [
+        {
+          "ru": "Способности выбранного подкласса",
+          "en": "Features of the chosen subclass"
+        }
+      ],
+      "feature_grants": [
+        "feature.fighter_subclass_level_15"
+      ]
+    },
+    {
+      "level": 16,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 17
+    },
+    {
+      "level": 18,
+      "feature_upgrades": [
+        {
+          "ru": "Способности выбранного подкласса",
+          "en": "Features of the chosen subclass"
+        }
+      ],
+      "feature_grants": [
+        "feature.fighter_subclass_level_18"
+      ]
+    },
+    {
+      "level": 19,
+      "feat_grants": [
+        {
+          "ru": "Эпический дар или другая допустимая черта",
+          "en": "Epic Boon or another eligible feat"
+        }
+      ]
+    },
+    {
+      "level": 20,
+      "feature_upgrades": [
+        {
+          "ru": "Три дополнительные атаки",
+          "en": "Three Extra Attacks"
+        }
+      ]
+    }
   ],
   "spellcasting": null,
-  "automation_mode": "manual_review"
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.fighter_fighting_style",
+    "feature.fighter_second_wind",
+    "feature.fighter_weapon_mastery",
+    "feature.fighter_action_surge",
+    "feature.fighter_tactical_mind",
+    "feature.fighter_extra_attack",
+    "feature.fighter_tactical_shift",
+    "feature.fighter_indomitable",
+    "feature.fighter_tactical_master",
+    "feature.fighter_studied_attacks",
+    "feature.fighter_subclass_level_3",
+    "feature.fighter_subclass_level_7",
+    "feature.fighter_subclass_level_10",
+    "feature.fighter_subclass_level_15",
+    "feature.fighter_subclass_level_18"
+  ],
+  "action_ids": [
+    "action.fighter_second_wind",
+    "action.fighter_action_surge",
+    "action.fighter_tactical_mind",
+    "action.fighter_tactical_shift",
+    "action.fighter_indomitable"
+  ],
+  "subclass_ids": [
+    "subclass.champion",
+    "subclass.battle_master",
+    "subclass.eldritch_knight",
+    "subclass.psi_warrior",
+    "subclass.banneret",
+    "subclass.arcane_archer",
+    "subclass.sorrow_knight",
+    "subclass.cavalier",
+    "subclass.samurai",
+    "subclass.echo_knight",
+    "subclass.rune_knight"
+  ],
+  "resource_ids": [
+    "resource.fighter_second_wind",
+    "resource.fighter_action_surge",
+    "resource.fighter_indomitable"
+  ]
 }

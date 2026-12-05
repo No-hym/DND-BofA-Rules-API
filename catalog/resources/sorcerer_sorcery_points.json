@@ -1,0 +1,30 @@
+{
+  "id": "resource.sorcerer_sorcery_points",
+  "name": {
+    "ru": "Очки чародейства",
+    "en": "Sorcery Points"
+  },
+  "description": {
+    "ru": "Классовый запас: Очки чародейства. Максимум: уровень чародея.",
+    "en": "Sorcery Points class resource. See the class feature for recovery details."
+  },
+  "source": "Sorcerer_2024_правила.md#3",
+  "owner_id": "class.sorcerer",
+  "automation_mode": "manual",
+  "max_value_formula": {
+    "type": "custom",
+    "description": {
+      "ru": "уровень чародея",
+      "en": "See Sorcery Points class feature"
+    }
+  },
+  "recovery_rules": [
+    {
+      "trigger": "long_rest",
+      "description": {
+        "ru": "По условиям способности на продолжительном отдыхе",
+        "en": "As specified by the feature on a long rest"
+      }
+    }
+  ]
+}

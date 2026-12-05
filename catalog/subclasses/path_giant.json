@@ -1,11 +1,55 @@
 {
   "id": "subclass.path_giant",
-  "name": {"ru": "Путь великана", "en": "Path of the Giant"},
-  "description": {"ru": "Актуальная версия 2024/дополнение. Сведения импортированы из Barbarian_2024_reference.md.", "en": "Актуальная версия 2024/дополнение. Imported from Barbarian_2024_reference.md."},
+  "name": {
+    "ru": "Путь великана",
+    "en": "Path of the Giant"
+  },
+  "description": {
+    "ru": "Актуальная версия 2024/дополнение. Сведения импортированы из Barbarian_2024_reference.md.",
+    "en": "Актуальная версия 2024/дополнение. Imported from Barbarian_2024_reference.md."
+  },
   "source": "Barbarian_2024_reference.md",
-  "tags": ["barbarian", "subclass", "research_import"],
+  "tags": [
+    "barbarian",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.barbarian",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 10}, {"class_level": 14}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.path_giant_giants_power",
+        "feature.path_giant_giants_havoc"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.path_giant_elemental_cleaver"
+      ]
+    },
+    {
+      "class_level": 10,
+      "feature_grants": [
+        "feature.path_giant_mighty_impel"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.path_giant_demiurgic_colossus"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.path_giant_giants_power",
+    "feature.path_giant_giants_havoc",
+    "feature.path_giant_elemental_cleaver",
+    "feature.path_giant_mighty_impel",
+    "feature.path_giant_demiurgic_colossus"
+  ],
+  "action_ids": []
 }

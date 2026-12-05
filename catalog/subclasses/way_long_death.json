@@ -1,11 +1,70 @@
 {
   "id": "subclass.way_long_death",
-  "name": {"ru": "Путь долгой смерти", "en": "Way of the Long Death"},
-  "description": {"ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Monk_DnD_2024.md.", "en": "Legacy-вариант; отдельная версия. Imported from Monk_DnD_2024.md."},
+  "name": {
+    "ru": "Путь долгой смерти",
+    "en": "Way of the Long Death"
+  },
+  "description": {
+    "ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Monk_DnD_2024.md.",
+    "en": "Legacy-вариант; отдельная версия. Imported from Monk_DnD_2024.md."
+  },
   "source": "Monk_DnD_2024.md",
-  "tags": ["monk", "subclass", "research_import"],
+  "tags": [
+    "monk",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.monk",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 11}, {"class_level": 17}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.way_long_death_touch_of_death"
+      ],
+      "action_grants": [
+        "action.way_long_death_touch_of_death"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.way_long_death_hour_of_reaping"
+      ],
+      "action_grants": [
+        "action.way_long_death_hour_of_reaping"
+      ]
+    },
+    {
+      "class_level": 11,
+      "feature_grants": [
+        "feature.way_long_death_mastery_of_death"
+      ],
+      "action_grants": [
+        "action.way_long_death_mastery_of_death"
+      ]
+    },
+    {
+      "class_level": 17,
+      "feature_grants": [
+        "feature.way_long_death_touch_of_the_long_death"
+      ],
+      "action_grants": [
+        "action.way_long_death_touch_of_the_long_death"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.way_long_death_touch_of_death",
+    "feature.way_long_death_hour_of_reaping",
+    "feature.way_long_death_mastery_of_death",
+    "feature.way_long_death_touch_of_the_long_death"
+  ],
+  "action_ids": [
+    "action.way_long_death_touch_of_death",
+    "action.way_long_death_hour_of_reaping",
+    "action.way_long_death_mastery_of_death",
+    "action.way_long_death_touch_of_the_long_death"
+  ]
 }

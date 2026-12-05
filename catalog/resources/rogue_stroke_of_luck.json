@@ -1,0 +1,31 @@
+{
+  "id": "resource.rogue_stroke_of_luck",
+  "name": {
+    "ru": "Удачный случай",
+    "en": "Stroke of Luck"
+  },
+  "description": {
+    "ru": "Классовый запас: Удачный случай. Максимум: 1.",
+    "en": "Stroke of Luck class resource. See the class feature for recovery details."
+  },
+  "source": "Rogue_rules_2024.md#4",
+  "owner_id": "class.rogue",
+  "automation_mode": "manual",
+  "max_value": 1,
+  "recovery_rules": [
+    {
+      "trigger": "short_rest",
+      "description": {
+        "ru": "По условиям способности на коротком отдыхе",
+        "en": "As specified by the feature on a short rest"
+      }
+    },
+    {
+      "trigger": "long_rest",
+      "description": {
+        "ru": "По условиям способности на продолжительном отдыхе",
+        "en": "As specified by the feature on a long rest"
+      }
+    }
+  ]
+}

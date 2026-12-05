@@ -1,41 +1,395 @@
 {
   "id": "class.barbarian",
-  "name": {"ru": "Варвар", "en": "Barbarian"},
-  "description": {"ru": "Базовый класс варвара по Player’s Handbook 2024.", "en": "The Barbarian base class from the 2024 Player’s Handbook."},
+  "name": {
+    "ru": "Варвар",
+    "en": "Barbarian"
+  },
+  "description": {
+    "ru": "Базовый класс варвара по Player’s Handbook 2024.",
+    "en": "The Barbarian base class from the 2024 Player’s Handbook."
+  },
   "source": "Player’s Handbook 2024; Basic Rules 2024 / SRD 5.2.1",
-  "tags": ["barbarian", "martial", "phb2024"],
+  "tags": [
+    "barbarian",
+    "martial",
+    "phb2024"
+  ],
   "hit_die": 12,
-  "primary_abilities": ["strength"],
+  "primary_abilities": [
+    "str"
+  ],
   "max_level": 20,
   "subclass_unlock_level": 3,
   "creation": {
-    "initial_hp": {"type": "custom", "description": {"ru": "12 + модификатор CON", "en": "12 + CON modifier"}},
-    "saving_throw_proficiencies": [{"type": "saving_throw", "id": "strength"}, {"type": "saving_throw", "id": "constitution"}],
-    "skill_choices": {"id": "barbarian_skills", "choose": 2, "options": ["athletics", "perception", "survival", "intimidation", "nature", "animal_handling"]},
-    "weapon_proficiencies": [{"type": "weapon", "category": "simple"}, {"type": "weapon", "category": "martial"}],
-    "armor_training": [{"type": "armor", "category": "light"}, {"type": "armor", "category": "medium"}, {"type": "shield"}],
-    "starting_money_options": [{"amount": 15, "currency": "gp"}, {"amount": 75, "currency": "gp"}]
+    "initial_hp": {
+      "type": "custom",
+      "description": {
+        "ru": "12 + модификатор CON",
+        "en": "12 + CON modifier"
+      }
+    },
+    "saving_throw_proficiencies": [
+      {
+        "type": "saving_throw",
+        "id": "str"
+      },
+      {
+        "type": "saving_throw",
+        "id": "con"
+      }
+    ],
+    "skill_choices": {
+      "id": "barbarian_skills",
+      "choose": 2,
+      "options": [
+        "athletics",
+        "perception",
+        "survival",
+        "intimidation",
+        "nature",
+        "animal_handling"
+      ]
+    },
+    "weapon_proficiencies": [
+      {
+        "type": "weapon",
+        "category": "simple"
+      },
+      {
+        "type": "weapon",
+        "category": "martial"
+      }
+    ],
+    "armor_training": [
+      {
+        "type": "armor",
+        "category": "light"
+      },
+      {
+        "type": "armor",
+        "category": "medium"
+      },
+      {
+        "type": "shield"
+      }
+    ],
+    "starting_money_options": [
+      {
+        "amount": 15,
+        "currency": "gp"
+      },
+      {
+        "amount": 75,
+        "currency": "gp"
+      }
+    ]
   },
-  "multiclassing": {"requirements": [{"requirement_type": "ability_score", "target": "strength", "operator": ">=", "value": 13}], "granted_proficiencies": [{"type": "weapon", "category": "martial"}, {"type": "shield"}]},
+  "multiclassing": {
+    "requirements": [
+      {
+        "requirement_type": "ability_score",
+        "target": "str",
+        "operator": ">=",
+        "value": 13
+      }
+    ],
+    "granted_proficiencies": [
+      {
+        "type": "weapon",
+        "category": "martial"
+      },
+      {
+        "type": "shield"
+      }
+    ]
+  },
   "progression": [
-    {"level": 1, "feature_upgrades": [{"ru": "Ярость, Защита без доспехов, Мастерство оружия (2)", "en": "Rage, Unarmored Defense, Weapon Mastery (2)"}]},
-    {"level": 2, "feature_upgrades": [{"ru": "Чувство опасности, Безрассудная атака", "en": "Danger Sense, Reckless Attack"}]},
-    {"level": 3, "subclass_selection": true, "feature_upgrades": [{"ru": "Первобытные знания", "en": "Primal Knowledge"}]},
-    {"level": 4, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
-    {"level": 5, "feature_upgrades": [{"ru": "Дополнительная атака, Быстрое передвижение", "en": "Extra Attack, Fast Movement"}]},
-    {"level": 6}, {"level": 7, "feature_upgrades": [{"ru": "Дикий инстинкт, Инстинктивный рывок", "en": "Feral Instinct, Instinctive Pounce"}]},
-    {"level": 8, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
-    {"level": 9, "feature_upgrades": [{"ru": "Жестокий удар", "en": "Brutal Strike"}]}, {"level": 10},
-    {"level": 11, "feature_upgrades": [{"ru": "Неукротимая ярость", "en": "Relentless Rage"}]},
-    {"level": 12, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
-    {"level": 13, "feature_upgrades": [{"ru": "Улучшенный жестокий удар", "en": "Improved Brutal Strike"}]}, {"level": 14},
-    {"level": 15, "feature_upgrades": [{"ru": "Непрекращающаяся ярость", "en": "Persistent Rage"}]},
-    {"level": 16, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
-    {"level": 17, "feature_upgrades": [{"ru": "Улучшенный жестокий удар", "en": "Improved Brutal Strike"}]},
-    {"level": 18, "feature_upgrades": [{"ru": "Неукротимая мощь", "en": "Indomitable Might"}]},
-    {"level": 19, "feat_grants": [{"ru": "Эпический дар или другая допустимая черта", "en": "Epic Boon or another eligible feat"}]},
-    {"level": 20, "feature_upgrades": [{"ru": "Первобытный чемпион", "en": "Primal Champion"}]}
+    {
+      "level": 1,
+      "feature_upgrades": [
+        {
+          "ru": "Ярость, Защита без доспехов, Мастерство оружия (2)",
+          "en": "Rage, Unarmored Defense, Weapon Mastery (2)"
+        }
+      ],
+      "feature_grants": [
+        "feature.barbarian_rage",
+        "feature.barbarian_unarmored_defense",
+        "feature.barbarian_weapon_mastery"
+      ],
+      "action_grants": [
+        "action.barbarian_rage"
+      ]
+    },
+    {
+      "level": 2,
+      "feature_upgrades": [
+        {
+          "ru": "Чувство опасности, Безрассудная атака",
+          "en": "Danger Sense, Reckless Attack"
+        }
+      ],
+      "feature_grants": [
+        "feature.barbarian_danger_sense",
+        "feature.barbarian_reckless_attack"
+      ],
+      "action_grants": [
+        "action.barbarian_reckless_attack"
+      ]
+    },
+    {
+      "level": 3,
+      "subclass_selection": true,
+      "feature_upgrades": [
+        {
+          "ru": "Первобытные знания",
+          "en": "Primal Knowledge"
+        },
+        {
+          "ru": "Выбор подкласса и его способности",
+          "en": "Choose a subclass and gain its features"
+        }
+      ],
+      "feature_grants": [
+        "feature.barbarian_primal_knowledge",
+        "feature.barbarian_subclass_level_3"
+      ]
+    },
+    {
+      "level": 4,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "feature_upgrades": [
+        {
+          "ru": "Дополнительная атака, Быстрое передвижение",
+          "en": "Extra Attack, Fast Movement"
+        }
+      ],
+      "feature_grants": [
+        "feature.barbarian_extra_attack",
+        "feature.barbarian_fast_movement"
+      ],
+      "action_grants": [
+        "action.barbarian_extra_attack"
+      ]
+    },
+    {
+      "level": 6,
+      "feature_upgrades": [
+        {
+          "ru": "Способности выбранного подкласса",
+          "en": "Features of the chosen subclass"
+        }
+      ],
+      "feature_grants": [
+        "feature.barbarian_subclass_level_6"
+      ]
+    },
+    {
+      "level": 7,
+      "feature_upgrades": [
+        {
+          "ru": "Дикий инстинкт, Инстинктивный рывок",
+          "en": "Feral Instinct, Instinctive Pounce"
+        }
+      ],
+      "feature_grants": [
+        "feature.barbarian_feral_instinct",
+        "feature.barbarian_instinctive_pounce"
+      ]
+    },
+    {
+      "level": 8,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 9,
+      "feature_upgrades": [
+        {
+          "ru": "Жестокий удар",
+          "en": "Brutal Strike"
+        }
+      ],
+      "feature_grants": [
+        "feature.barbarian_brutal_strike"
+      ]
+    },
+    {
+      "level": 10,
+      "feature_upgrades": [
+        {
+          "ru": "Способности выбранного подкласса",
+          "en": "Features of the chosen subclass"
+        }
+      ],
+      "feature_grants": [
+        "feature.barbarian_subclass_level_10"
+      ]
+    },
+    {
+      "level": 11,
+      "feature_upgrades": [
+        {
+          "ru": "Неукротимая ярость",
+          "en": "Relentless Rage"
+        }
+      ],
+      "feature_grants": [
+        "feature.barbarian_relentless_rage"
+      ],
+      "action_grants": [
+        "action.barbarian_relentless_rage"
+      ]
+    },
+    {
+      "level": 12,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 13,
+      "feature_upgrades": [
+        {
+          "ru": "Улучшенный жестокий удар",
+          "en": "Improved Brutal Strike"
+        }
+      ]
+    },
+    {
+      "level": 14,
+      "feature_upgrades": [
+        {
+          "ru": "Способности выбранного подкласса",
+          "en": "Features of the chosen subclass"
+        }
+      ],
+      "feature_grants": [
+        "feature.barbarian_subclass_level_14"
+      ]
+    },
+    {
+      "level": 15,
+      "feature_upgrades": [
+        {
+          "ru": "Непрекращающаяся ярость",
+          "en": "Persistent Rage"
+        }
+      ],
+      "feature_grants": [
+        "feature.barbarian_persistent_rage"
+      ]
+    },
+    {
+      "level": 16,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 17,
+      "feature_upgrades": [
+        {
+          "ru": "Улучшенный жестокий удар",
+          "en": "Improved Brutal Strike"
+        }
+      ]
+    },
+    {
+      "level": 18,
+      "feature_upgrades": [
+        {
+          "ru": "Неукротимая мощь",
+          "en": "Indomitable Might"
+        }
+      ],
+      "feature_grants": [
+        "feature.barbarian_indomitable_might"
+      ]
+    },
+    {
+      "level": 19,
+      "feat_grants": [
+        {
+          "ru": "Эпический дар или другая допустимая черта",
+          "en": "Epic Boon or another eligible feat"
+        }
+      ]
+    },
+    {
+      "level": 20,
+      "feature_upgrades": [
+        {
+          "ru": "Первобытный чемпион",
+          "en": "Primal Champion"
+        }
+      ],
+      "feature_grants": [
+        "feature.barbarian_primal_champion"
+      ]
+    }
   ],
   "spellcasting": null,
-  "automation_mode": "manual_review"
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.barbarian_rage",
+    "feature.barbarian_unarmored_defense",
+    "feature.barbarian_weapon_mastery",
+    "feature.barbarian_danger_sense",
+    "feature.barbarian_reckless_attack",
+    "feature.barbarian_primal_knowledge",
+    "feature.barbarian_extra_attack",
+    "feature.barbarian_fast_movement",
+    "feature.barbarian_feral_instinct",
+    "feature.barbarian_instinctive_pounce",
+    "feature.barbarian_brutal_strike",
+    "feature.barbarian_relentless_rage",
+    "feature.barbarian_persistent_rage",
+    "feature.barbarian_indomitable_might",
+    "feature.barbarian_primal_champion",
+    "feature.barbarian_subclass_level_3",
+    "feature.barbarian_subclass_level_6",
+    "feature.barbarian_subclass_level_10",
+    "feature.barbarian_subclass_level_14"
+  ],
+  "action_ids": [
+    "action.barbarian_rage",
+    "action.barbarian_reckless_attack",
+    "action.barbarian_extra_attack",
+    "action.barbarian_relentless_rage"
+  ],
+  "subclass_ids": [
+    "subclass.path_berserker",
+    "subclass.path_wild_heart",
+    "subclass.path_world_tree",
+    "subclass.path_zealot",
+    "subclass.path_spiritual_guardian",
+    "subclass.path_battlerager",
+    "subclass.path_storm_herald",
+    "subclass.path_beast",
+    "subclass.path_wild_magic",
+    "subclass.path_giant",
+    "subclass.path_elements"
+  ],
+  "resource_ids": [
+    "resource.barbarian_rage"
+  ]
 }

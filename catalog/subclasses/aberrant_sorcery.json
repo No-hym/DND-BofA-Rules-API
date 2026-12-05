@@ -1,11 +1,70 @@
 {
   "id": "subclass.aberrant_sorcery",
-  "name": {"ru": "Аберантное чародейство", "en": "Aberrant Sorcery"},
-  "description": {"ru": "Актуальная версия PHB24. Сведения импортированы из Sorcerer_2024_правила.md.", "en": "Актуальная версия PHB24. Imported from Sorcerer_2024_правила.md."},
+  "name": {
+    "ru": "Аберантное чародейство",
+    "en": "Aberrant Sorcery"
+  },
+  "description": {
+    "ru": "Актуальная версия PHB24. Сведения импортированы из Sorcerer_2024_правила.md.",
+    "en": "Актуальная версия PHB24. Imported from Sorcerer_2024_правила.md."
+  },
   "source": "Sorcerer_2024_правила.md",
-  "tags": ["sorcerer", "subclass", "research_import"],
+  "tags": [
+    "sorcerer",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.sorcerer",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 14}, {"class_level": 18}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.aberrant_sorcery_psionic_spells",
+        "feature.aberrant_sorcery_telepathic_speech"
+      ],
+      "action_grants": [
+        "action.aberrant_sorcery_telepathic_speech"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.aberrant_sorcery_psionic_sorcery",
+        "feature.aberrant_sorcery_psychic_defenses"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.aberrant_sorcery_revelation_in_flesh"
+      ],
+      "action_grants": [
+        "action.aberrant_sorcery_revelation_in_flesh"
+      ]
+    },
+    {
+      "class_level": 18,
+      "feature_grants": [
+        "feature.aberrant_sorcery_warping_implosion"
+      ],
+      "action_grants": [
+        "action.aberrant_sorcery_warping_implosion"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.aberrant_sorcery_psionic_spells",
+    "feature.aberrant_sorcery_telepathic_speech",
+    "feature.aberrant_sorcery_psionic_sorcery",
+    "feature.aberrant_sorcery_psychic_defenses",
+    "feature.aberrant_sorcery_revelation_in_flesh",
+    "feature.aberrant_sorcery_warping_implosion"
+  ],
+  "action_ids": [
+    "action.aberrant_sorcery_telepathic_speech",
+    "action.aberrant_sorcery_revelation_in_flesh",
+    "action.aberrant_sorcery_warping_implosion"
+  ]
 }

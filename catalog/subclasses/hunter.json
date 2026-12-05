@@ -1,11 +1,60 @@
 {
   "id": "subclass.hunter",
-  "name": {"ru": "Охотник", "en": "Hunter"},
-  "description": {"ru": "Актуальная версия PHB24; legacy-версия хранится отдельно. Сведения импортированы из Ranger_2024_правила.md.", "en": "Актуальная версия PHB24; legacy-версия хранится отдельно. Imported from Ranger_2024_правила.md."},
+  "name": {
+    "ru": "Охотник",
+    "en": "Hunter"
+  },
+  "description": {
+    "ru": "Актуальная версия PHB24; legacy-версия хранится отдельно. Сведения импортированы из Ranger_2024_правила.md.",
+    "en": "Актуальная версия PHB24; legacy-версия хранится отдельно. Imported from Ranger_2024_правила.md."
+  },
   "source": "Ranger_2024_правила.md",
-  "tags": ["ranger", "subclass", "research_import"],
+  "tags": [
+    "ranger",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.ranger",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 7}, {"class_level": 11}, {"class_level": 15}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.hunter_hunters_lore",
+        "feature.hunter_hunters_prey"
+      ]
+    },
+    {
+      "class_level": 7,
+      "feature_grants": [
+        "feature.hunter_defensive_tactics"
+      ]
+    },
+    {
+      "class_level": 11,
+      "feature_grants": [
+        "feature.hunter_superior_hunters_prey"
+      ]
+    },
+    {
+      "class_level": 15,
+      "feature_grants": [
+        "feature.hunter_superior_hunters_defense"
+      ],
+      "action_grants": [
+        "action.hunter_superior_hunters_defense"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.hunter_hunters_lore",
+    "feature.hunter_hunters_prey",
+    "feature.hunter_defensive_tactics",
+    "feature.hunter_superior_hunters_prey",
+    "feature.hunter_superior_hunters_defense"
+  ],
+  "action_ids": [
+    "action.hunter_superior_hunters_defense"
+  ]
 }

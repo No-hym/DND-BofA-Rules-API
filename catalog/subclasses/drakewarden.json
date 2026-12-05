@@ -1,11 +1,68 @@
 {
   "id": "subclass.drakewarden",
-  "name": {"ru": "Хранитель дракона", "en": "Drakewarden"},
-  "description": {"ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Ranger_2024_правила.md.", "en": "Legacy-вариант; отдельная версия. Imported from Ranger_2024_правила.md."},
+  "name": {
+    "ru": "Хранитель дракона",
+    "en": "Drakewarden"
+  },
+  "description": {
+    "ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Ranger_2024_правила.md.",
+    "en": "Legacy-вариант; отдельная версия. Imported from Ranger_2024_правила.md."
+  },
   "source": "Ranger_2024_правила.md",
-  "tags": ["ranger", "subclass", "research_import"],
+  "tags": [
+    "ranger",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.ranger",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 7}, {"class_level": 11}, {"class_level": 15}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.drakewarden_draconic_gift",
+        "feature.drakewarden_drake_companion"
+      ],
+      "action_grants": [
+        "action.drakewarden_drake_companion"
+      ]
+    },
+    {
+      "class_level": 7,
+      "feature_grants": [
+        "feature.drakewarden_bond_of_fang_and_scale"
+      ]
+    },
+    {
+      "class_level": 11,
+      "feature_grants": [
+        "feature.drakewarden_drakes_breath"
+      ],
+      "action_grants": [
+        "action.drakewarden_drakes_breath"
+      ]
+    },
+    {
+      "class_level": 15,
+      "feature_grants": [
+        "feature.drakewarden_perfected_bond"
+      ],
+      "action_grants": [
+        "action.drakewarden_perfected_bond"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.drakewarden_draconic_gift",
+    "feature.drakewarden_drake_companion",
+    "feature.drakewarden_bond_of_fang_and_scale",
+    "feature.drakewarden_drakes_breath",
+    "feature.drakewarden_perfected_bond"
+  ],
+  "action_ids": [
+    "action.drakewarden_drake_companion",
+    "action.drakewarden_drakes_breath",
+    "action.drakewarden_perfected_bond"
+  ]
 }

@@ -1,33 +1,424 @@
 {
   "id": "class.ranger",
-  "name": {"ru": "Следопыт", "en": "Ranger"},
-  "description": {"ru": "Базовый класс следопыта по Player’s Handbook 2024.", "en": "The Ranger base class from the 2024 Player’s Handbook."},
+  "name": {
+    "ru": "Следопыт",
+    "en": "Ranger"
+  },
+  "description": {
+    "ru": "Базовый класс следопыта по Player’s Handbook 2024.",
+    "en": "The Ranger base class from the 2024 Player’s Handbook."
+  },
   "source": "Player’s Handbook 2024; Basic Rules 2024",
-  "tags": ["ranger", "half_caster", "phb2024"],
+  "tags": [
+    "ranger",
+    "half_caster",
+    "phb2024"
+  ],
   "hit_die": 10,
-  "primary_abilities": ["dexterity", "wisdom"],
+  "primary_abilities": [
+    "dex",
+    "wis"
+  ],
   "max_level": 20,
   "subclass_unlock_level": 3,
   "creation": {
-    "initial_hp": {"type": "custom", "description": {"ru": "10 + модификатор CON", "en": "10 + CON modifier"}},
-    "saving_throw_proficiencies": [{"type": "saving_throw", "id": "strength"}, {"type": "saving_throw", "id": "dexterity"}],
-    "skill_choices": {"id": "ranger_skills", "choose": 3, "options": ["athletics", "stealth", "investigation", "nature", "perception", "survival", "insight", "animal_handling"]},
-    "weapon_proficiencies": [{"type": "weapon", "category": "simple"}, {"type": "weapon", "category": "martial"}],
-    "armor_training": [{"type": "armor", "category": "light"}, {"type": "armor", "category": "medium"}, {"type": "shield"}],
-    "starting_money_options": [{"amount": 7, "currency": "gp"}, {"amount": 150, "currency": "gp"}]
+    "initial_hp": {
+      "type": "custom",
+      "description": {
+        "ru": "10 + модификатор CON",
+        "en": "10 + CON modifier"
+      }
+    },
+    "saving_throw_proficiencies": [
+      {
+        "type": "saving_throw",
+        "id": "str"
+      },
+      {
+        "type": "saving_throw",
+        "id": "dex"
+      }
+    ],
+    "skill_choices": {
+      "id": "ranger_skills",
+      "choose": 3,
+      "options": [
+        "athletics",
+        "stealth",
+        "investigation",
+        "nature",
+        "perception",
+        "survival",
+        "insight",
+        "animal_handling"
+      ]
+    },
+    "weapon_proficiencies": [
+      {
+        "type": "weapon",
+        "category": "simple"
+      },
+      {
+        "type": "weapon",
+        "category": "martial"
+      }
+    ],
+    "armor_training": [
+      {
+        "type": "armor",
+        "category": "light"
+      },
+      {
+        "type": "armor",
+        "category": "medium"
+      },
+      {
+        "type": "shield"
+      }
+    ],
+    "starting_money_options": [
+      {
+        "amount": 7,
+        "currency": "gp"
+      },
+      {
+        "amount": 150,
+        "currency": "gp"
+      }
+    ]
   },
-  "multiclassing": {"requirements": [{"requirement_type": "ability_score", "target": "dexterity", "operator": ">=", "value": 13}, {"requirement_type": "ability_score", "target": "wisdom", "operator": ">=", "value": 13}], "granted_proficiencies": [{"type": "weapon", "category": "martial"}, {"type": "skill"}], "granted_armor_training": [{"type": "armor", "category": "light"}, {"type": "armor", "category": "medium"}, {"type": "shield"}]},
+  "multiclassing": {
+    "requirements": [
+      {
+        "requirement_type": "ability_score",
+        "target": "dex",
+        "operator": ">=",
+        "value": 13
+      },
+      {
+        "requirement_type": "ability_score",
+        "target": "wis",
+        "operator": ">=",
+        "value": 13
+      }
+    ],
+    "granted_proficiencies": [
+      {
+        "type": "weapon",
+        "category": "martial"
+      },
+      {
+        "type": "skill"
+      }
+    ],
+    "granted_armor_training": [
+      {
+        "type": "armor",
+        "category": "light"
+      },
+      {
+        "type": "armor",
+        "category": "medium"
+      },
+      {
+        "type": "shield"
+      }
+    ]
+  },
   "progression": [
-    {"level": 1, "feature_upgrades": [{"ru": "Использование заклинаний, Избранный враг, Мастерство оружия", "en": "Spellcasting, Favored Enemy, Weapon Mastery"}]},
-    {"level": 2, "feature_upgrades": [{"ru": "Искусный исследователь, Боевой стиль", "en": "Deft Explorer, Fighting Style"}]}, {"level": 3, "subclass_selection": true},
-    {"level": 4, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
-    {"level": 5, "feature_upgrades": [{"ru": "Дополнительная атака", "en": "Extra Attack"}]}, {"level": 6, "feature_upgrades": [{"ru": "Странник", "en": "Roving"}]}, {"level": 7},
-    {"level": 8, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 9}, {"level": 10, "feature_upgrades": [{"ru": "Неутомимость", "en": "Tireless"}]}, {"level": 11},
-    {"level": 12, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 13, "feature_upgrades": [{"ru": "Неумолимый охотник", "en": "Relentless Hunter"}]},
-    {"level": 14, "feature_upgrades": [{"ru": "Покров природы", "en": "Nature’s Veil"}]}, {"level": 15},
-    {"level": 16, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 17, "feature_upgrades": [{"ru": "Меткий охотник", "en": "Precise Hunter"}]},
-    {"level": 18, "feature_upgrades": [{"ru": "Звериные чувства", "en": "Feral Senses"}]}, {"level": 19, "feat_grants": [{"ru": "Эпический дар или другая допустимая черта", "en": "Epic Boon or another eligible feat"}]}, {"level": 20, "feature_upgrades": [{"ru": "Убийца врагов", "en": "Foe Slayer"}]}
+    {
+      "level": 1,
+      "feature_upgrades": [
+        {
+          "ru": "Использование заклинаний, Избранный враг, Мастерство оружия",
+          "en": "Spellcasting, Favored Enemy, Weapon Mastery"
+        }
+      ],
+      "feature_grants": [
+        "feature.ranger_spellcasting",
+        "feature.ranger_favored_enemy",
+        "feature.ranger_weapon_mastery"
+      ],
+      "action_grants": [
+        "action.ranger_favored_enemy"
+      ]
+    },
+    {
+      "level": 2,
+      "feature_upgrades": [
+        {
+          "ru": "Искусный исследователь, Боевой стиль",
+          "en": "Deft Explorer, Fighting Style"
+        }
+      ],
+      "feature_grants": [
+        "feature.ranger_deft_explorer",
+        "feature.ranger_fighting_style"
+      ]
+    },
+    {
+      "level": 3,
+      "subclass_selection": true,
+      "feature_upgrades": [
+        {
+          "ru": "Выбор подкласса и его способности",
+          "en": "Choose a subclass and gain its features"
+        }
+      ],
+      "feature_grants": [
+        "feature.ranger_subclass_level_3"
+      ]
+    },
+    {
+      "level": 4,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "feature_upgrades": [
+        {
+          "ru": "Дополнительная атака",
+          "en": "Extra Attack"
+        }
+      ],
+      "feature_grants": [
+        "feature.ranger_extra_attack"
+      ],
+      "action_grants": [
+        "action.ranger_extra_attack"
+      ]
+    },
+    {
+      "level": 6,
+      "feature_upgrades": [
+        {
+          "ru": "Странник",
+          "en": "Roving"
+        }
+      ],
+      "feature_grants": [
+        "feature.ranger_roving"
+      ]
+    },
+    {
+      "level": 7,
+      "feature_upgrades": [
+        {
+          "ru": "Способности выбранного подкласса",
+          "en": "Features of the chosen subclass"
+        }
+      ],
+      "feature_grants": [
+        "feature.ranger_subclass_level_7"
+      ]
+    },
+    {
+      "level": 8,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 9,
+      "feature_grants": [
+        "feature.ranger_expertise"
+      ]
+    },
+    {
+      "level": 10,
+      "feature_upgrades": [
+        {
+          "ru": "Неутомимость",
+          "en": "Tireless"
+        }
+      ],
+      "feature_grants": [
+        "feature.ranger_tireless"
+      ],
+      "action_grants": [
+        "action.ranger_tireless"
+      ]
+    },
+    {
+      "level": 11,
+      "feature_upgrades": [
+        {
+          "ru": "Способности выбранного подкласса",
+          "en": "Features of the chosen subclass"
+        }
+      ],
+      "feature_grants": [
+        "feature.ranger_subclass_level_11"
+      ]
+    },
+    {
+      "level": 12,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 13,
+      "feature_upgrades": [
+        {
+          "ru": "Неумолимый охотник",
+          "en": "Relentless Hunter"
+        }
+      ],
+      "feature_grants": [
+        "feature.ranger_relentless_hunter"
+      ]
+    },
+    {
+      "level": 14,
+      "feature_upgrades": [
+        {
+          "ru": "Покров природы",
+          "en": "Nature’s Veil"
+        }
+      ],
+      "feature_grants": [
+        "feature.ranger_natures_veil"
+      ],
+      "action_grants": [
+        "action.ranger_natures_veil"
+      ]
+    },
+    {
+      "level": 15,
+      "feature_upgrades": [
+        {
+          "ru": "Способности выбранного подкласса",
+          "en": "Features of the chosen subclass"
+        }
+      ],
+      "feature_grants": [
+        "feature.ranger_subclass_level_15"
+      ]
+    },
+    {
+      "level": 16,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 17,
+      "feature_upgrades": [
+        {
+          "ru": "Меткий охотник",
+          "en": "Precise Hunter"
+        }
+      ],
+      "feature_grants": [
+        "feature.ranger_precise_hunter"
+      ]
+    },
+    {
+      "level": 18,
+      "feature_upgrades": [
+        {
+          "ru": "Звериные чувства",
+          "en": "Feral Senses"
+        }
+      ],
+      "feature_grants": [
+        "feature.ranger_feral_senses"
+      ]
+    },
+    {
+      "level": 19,
+      "feat_grants": [
+        {
+          "ru": "Эпический дар или другая допустимая черта",
+          "en": "Epic Boon or another eligible feat"
+        }
+      ]
+    },
+    {
+      "level": 20,
+      "feature_upgrades": [
+        {
+          "ru": "Убийца врагов",
+          "en": "Foe Slayer"
+        }
+      ],
+      "feature_grants": [
+        "feature.ranger_foe_slayer"
+      ]
+    }
   ],
-  "spellcasting": {"enabled": true, "unlock_level": 1, "ability": "wisdom", "casting_system": "spell_slots", "caster_progression": "half_round_up", "preparation_mode": "prepared", "ritual_casting": {"ru": "Подготовленные ритуальные заклинания можно накладывать как ритуалы.", "en": "Prepared ritual spells can be cast as rituals."}, "spellcasting_focus": ["druidic_focus"]},
-  "automation_mode": "manual_review"
+  "spellcasting": {
+    "enabled": true,
+    "unlock_level": 1,
+    "ability": "wis",
+    "casting_system": "standard",
+    "caster_progression": "half",
+    "preparation_mode": "prepared",
+    "ritual_casting": {
+      "ru": "Подготовленные ритуальные заклинания можно накладывать как ритуалы.",
+      "en": "Prepared ritual spells can be cast as rituals."
+    },
+    "spellcasting_focus": [
+      "druidic_focus"
+    ]
+  },
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.ranger_spellcasting",
+    "feature.ranger_favored_enemy",
+    "feature.ranger_weapon_mastery",
+    "feature.ranger_deft_explorer",
+    "feature.ranger_fighting_style",
+    "feature.ranger_extra_attack",
+    "feature.ranger_roving",
+    "feature.ranger_expertise",
+    "feature.ranger_tireless",
+    "feature.ranger_relentless_hunter",
+    "feature.ranger_natures_veil",
+    "feature.ranger_precise_hunter",
+    "feature.ranger_feral_senses",
+    "feature.ranger_foe_slayer",
+    "feature.ranger_subclass_level_3",
+    "feature.ranger_subclass_level_7",
+    "feature.ranger_subclass_level_11",
+    "feature.ranger_subclass_level_15"
+  ],
+  "action_ids": [
+    "action.ranger_favored_enemy",
+    "action.ranger_extra_attack",
+    "action.ranger_tireless",
+    "action.ranger_natures_veil"
+  ],
+  "subclass_ids": [
+    "subclass.beast_master",
+    "subclass.hunter",
+    "subclass.fey_wanderer",
+    "subclass.gloom_stalker",
+    "subclass.winter_walker",
+    "subclass.hollow_warden",
+    "subclass.horizon_walker",
+    "subclass.monster_slayer",
+    "subclass.swarmkeeper",
+    "subclass.drakewarden"
+  ],
+  "resource_ids": [
+    "resource.ranger_favored_enemy",
+    "resource.ranger_tireless",
+    "resource.ranger_natures_veil"
+  ]
 }

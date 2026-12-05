@@ -1,11 +1,60 @@
 {
   "id": "subclass.circle_sea",
-  "name": {"ru": "Круг Моря", "en": "Circle of the Sea"},
-  "description": {"ru": "Актуальная версия PHB24/дополнение. Сведения импортированы из Druid_rules_reference.md.", "en": "Актуальная версия PHB24/дополнение. Imported from Druid_rules_reference.md."},
+  "name": {
+    "ru": "Круг Моря",
+    "en": "Circle of the Sea"
+  },
+  "description": {
+    "ru": "Актуальная версия PHB24/дополнение. Сведения импортированы из Druid_rules_reference.md.",
+    "en": "Актуальная версия PHB24/дополнение. Imported from Druid_rules_reference.md."
+  },
   "source": "Druid_rules_reference.md",
-  "tags": ["druid", "subclass", "research_import"],
+  "tags": [
+    "druid",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.druid",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 10}, {"class_level": 14}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.circle_sea_circle_of_the_sea_spells",
+        "feature.circle_sea_wrath_of_the_sea"
+      ],
+      "action_grants": [
+        "action.circle_sea_wrath_of_the_sea"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.circle_sea_aquatic_affinity"
+      ]
+    },
+    {
+      "class_level": 10,
+      "feature_grants": [
+        "feature.circle_sea_stormborn"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.circle_sea_oceanic_gift"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.circle_sea_circle_of_the_sea_spells",
+    "feature.circle_sea_wrath_of_the_sea",
+    "feature.circle_sea_aquatic_affinity",
+    "feature.circle_sea_stormborn",
+    "feature.circle_sea_oceanic_gift"
+  ],
+  "action_ids": [
+    "action.circle_sea_wrath_of_the_sea"
+  ]
 }

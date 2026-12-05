@@ -1,11 +1,69 @@
 {
   "id": "subclass.rune_knight",
-  "name": {"ru": "Рунный рыцарь", "en": "Rune Knight"},
-  "description": {"ru": "Официальный подкласс воина с рунами и Giant’s Might.", "en": "Официальный подкласс воина с рунами и Giant’s Might."},
+  "name": {
+    "ru": "Рунный рыцарь",
+    "en": "Rune Knight"
+  },
+  "description": {
+    "ru": "Официальный подкласс воина с рунами и Giant’s Might.",
+    "en": "Официальный подкласс воина с рунами и Giant’s Might."
+  },
   "source": "fighter-reference.md; official 5e publication set",
-  "tags": ["fighter", "subclass", "research_import"],
+  "tags": [
+    "fighter",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.fighter",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 7}, {"class_level": 10}, {"class_level": 15}, {"class_level": 18}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.rune_knight_bonus_proficiencies",
+        "feature.rune_knight_rune_carver",
+        "feature.rune_knight_giants_might"
+      ],
+      "action_grants": [
+        "action.rune_knight_giants_might"
+      ]
+    },
+    {
+      "class_level": 7,
+      "feature_grants": [
+        "feature.rune_knight_runic_shield"
+      ]
+    },
+    {
+      "class_level": 10,
+      "feature_grants": [
+        "feature.rune_knight_great_stature"
+      ]
+    },
+    {
+      "class_level": 15,
+      "feature_grants": [
+        "feature.rune_knight_master_of_runes"
+      ]
+    },
+    {
+      "class_level": 18,
+      "feature_grants": [
+        "feature.rune_knight_runic_juggernaut"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.rune_knight_bonus_proficiencies",
+    "feature.rune_knight_rune_carver",
+    "feature.rune_knight_giants_might",
+    "feature.rune_knight_runic_shield",
+    "feature.rune_knight_great_stature",
+    "feature.rune_knight_master_of_runes",
+    "feature.rune_knight_runic_juggernaut"
+  ],
+  "action_ids": [
+    "action.rune_knight_giants_might"
+  ]
 }

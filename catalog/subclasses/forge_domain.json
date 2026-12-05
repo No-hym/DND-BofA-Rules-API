@@ -1,11 +1,50 @@
 {
   "id": "subclass.forge_domain",
-  "name": {"ru": "Домен Кузни", "en": "Forge Domain"},
-  "description": {"ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Жрец — предметная документация.md.", "en": "Legacy-вариант; отдельная версия. Imported from Жрец — предметная документация.md."},
+  "name": {
+    "ru": "Домен Кузни",
+    "en": "Forge Domain"
+  },
+  "description": {
+    "ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Жрец — предметная документация.md.",
+    "en": "Legacy-вариант; отдельная версия. Imported from Жрец — предметная документация.md."
+  },
   "source": "Жрец — предметная документация.md",
-  "tags": ["cleric", "subclass", "research_import"],
+  "tags": [
+    "cleric",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.cleric",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 17}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.forge_domain_bonus_proficiencies",
+        "feature.forge_domain_blessing_of_the_forge",
+        "feature.forge_domain_artisans_blessing"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.forge_domain_soul_of_the_forge"
+      ]
+    },
+    {
+      "class_level": 17,
+      "feature_grants": [
+        "feature.forge_domain_saint_of_forge_and_fire"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.forge_domain_bonus_proficiencies",
+    "feature.forge_domain_blessing_of_the_forge",
+    "feature.forge_domain_artisans_blessing",
+    "feature.forge_domain_soul_of_the_forge",
+    "feature.forge_domain_saint_of_forge_and_fire"
+  ],
+  "action_ids": []
 }

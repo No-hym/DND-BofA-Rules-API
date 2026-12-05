@@ -1,0 +1,24 @@
+{
+  "id": "resource.sorcerer_innate_sorcery",
+  "name": {
+    "ru": "Врождённое чародейство",
+    "en": "Innate Sorcery"
+  },
+  "description": {
+    "ru": "Классовый запас: Врождённое чародейство. Максимум: 2.",
+    "en": "Innate Sorcery class resource. See the class feature for recovery details."
+  },
+  "source": "Sorcerer_2024_правила.md#3",
+  "owner_id": "class.sorcerer",
+  "automation_mode": "manual",
+  "max_value": 2,
+  "recovery_rules": [
+    {
+      "trigger": "long_rest",
+      "description": {
+        "ru": "По условиям способности на продолжительном отдыхе",
+        "en": "As specified by the feature on a long rest"
+      }
+    }
+  ]
+}

@@ -1,11 +1,70 @@
 {
   "id": "subclass.artillerist",
-  "name": {"ru": "Артиллерист", "en": "Artillerist"},
-  "description": {"ru": "Актуальная версия EFotA. Сведения импортированы из Изобретатель — предметная документация D&D.md.", "en": "Актуальная версия EFotA. Imported from Изобретатель — предметная документация D&D.md."},
+  "name": {
+    "ru": "Артиллерист",
+    "en": "Artillerist"
+  },
+  "description": {
+    "ru": "Актуальная версия EFotA. Сведения импортированы из Изобретатель — предметная документация D&D.md.",
+    "en": "Актуальная версия EFotA. Imported from Изобретатель — предметная документация D&D.md."
+  },
   "source": "Изобретатель — предметная документация D&D.md",
-  "tags": ["artificer", "subclass", "research_import"],
+  "tags": [
+    "artificer",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.artificer",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 5}, {"class_level": 9}, {"class_level": 15}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.artillerist_tools_of_the_trade",
+        "feature.artillerist_artillerist_spells",
+        "feature.artillerist_eldritch_cannon"
+      ],
+      "action_grants": [
+        "action.artillerist_eldritch_cannon"
+      ]
+    },
+    {
+      "class_level": 5,
+      "feature_grants": [
+        "feature.artillerist_arcane_firearm"
+      ]
+    },
+    {
+      "class_level": 9,
+      "feature_grants": [
+        "feature.artillerist_explosive_cannon"
+      ],
+      "action_grants": [
+        "action.artillerist_explosive_cannon"
+      ]
+    },
+    {
+      "class_level": 15,
+      "feature_grants": [
+        "feature.artillerist_fortified_position"
+      ],
+      "action_grants": [
+        "action.artillerist_fortified_position"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.artillerist_tools_of_the_trade",
+    "feature.artillerist_artillerist_spells",
+    "feature.artillerist_eldritch_cannon",
+    "feature.artillerist_arcane_firearm",
+    "feature.artillerist_explosive_cannon",
+    "feature.artillerist_fortified_position"
+  ],
+  "action_ids": [
+    "action.artillerist_eldritch_cannon",
+    "action.artillerist_explosive_cannon",
+    "action.artillerist_fortified_position"
+  ]
 }

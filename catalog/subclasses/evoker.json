@@ -1,11 +1,58 @@
 {
   "id": "subclass.evoker",
-  "name": {"ru": "Воплотитель", "en": "Evoker"},
-  "description": {"ru": "Актуальная версия PHB24. Сведения импортированы из Wizard_DnD_2024.md.", "en": "Актуальная версия PHB24. Imported from Wizard_DnD_2024.md."},
+  "name": {
+    "ru": "Воплотитель",
+    "en": "Evoker"
+  },
+  "description": {
+    "ru": "Актуальная версия PHB24. Сведения импортированы из Wizard_DnD_2024.md.",
+    "en": "Актуальная версия PHB24. Imported from Wizard_DnD_2024.md."
+  },
   "source": "Wizard_DnD_2024.md",
-  "tags": ["wizard", "subclass", "research_import"],
+  "tags": [
+    "wizard",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.wizard",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 10}, {"class_level": 14}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.evoker_potent_cantrip"
+      ],
+      "action_grants": [
+        "action.evoker_potent_cantrip"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.evoker_sculpt_spells"
+      ]
+    },
+    {
+      "class_level": 10,
+      "feature_grants": [
+        "feature.evoker_empowered_evocation"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.evoker_overchannel"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.evoker_potent_cantrip",
+    "feature.evoker_sculpt_spells",
+    "feature.evoker_empowered_evocation",
+    "feature.evoker_overchannel"
+  ],
+  "action_ids": [
+    "action.evoker_potent_cantrip"
+  ]
 }

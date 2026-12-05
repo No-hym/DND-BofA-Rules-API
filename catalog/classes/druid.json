@@ -1,38 +1,362 @@
 {
   "id": "class.druid",
-  "name": {"ru": "Друид", "en": "Druid"},
-  "description": {"ru": "Базовый класс друида по Player’s Handbook 2024.", "en": "The Druid base class from the 2024 Player’s Handbook."},
+  "name": {
+    "ru": "Друид",
+    "en": "Druid"
+  },
+  "description": {
+    "ru": "Базовый класс друида по Player’s Handbook 2024.",
+    "en": "The Druid base class from the 2024 Player’s Handbook."
+  },
   "source": "Player’s Handbook 2024; Basic Rules 2024",
-  "tags": ["druid", "full_caster", "phb2024"],
+  "tags": [
+    "druid",
+    "full_caster",
+    "phb2024"
+  ],
   "hit_die": 8,
-  "primary_abilities": ["wisdom"],
+  "primary_abilities": [
+    "wis"
+  ],
   "max_level": 20,
   "subclass_unlock_level": 3,
   "creation": {
-    "initial_hp": {"type": "custom", "description": {"ru": "8 + модификатор CON", "en": "8 + CON modifier"}},
-    "saving_throw_proficiencies": [{"type": "saving_throw", "id": "intelligence"}, {"type": "saving_throw", "id": "wisdom"}],
-    "skill_choices": {"id": "druid_skills", "choose": 2, "options": ["arcana", "animal_handling", "insight", "medicine", "nature", "perception", "religion", "survival"]},
-    "weapon_proficiencies": [{"type": "weapon", "category": "simple"}],
-    "armor_training": [{"type": "armor", "category": "light"}, {"type": "shield"}],
-    "tool_proficiencies": [{"type": "tool", "id": "herbalism_kit"}],
-    "starting_money_options": [{"amount": 9, "currency": "gp"}, {"amount": 50, "currency": "gp"}]
+    "initial_hp": {
+      "type": "custom",
+      "description": {
+        "ru": "8 + модификатор CON",
+        "en": "8 + CON modifier"
+      }
+    },
+    "saving_throw_proficiencies": [
+      {
+        "type": "saving_throw",
+        "id": "int"
+      },
+      {
+        "type": "saving_throw",
+        "id": "wis"
+      }
+    ],
+    "skill_choices": {
+      "id": "druid_skills",
+      "choose": 2,
+      "options": [
+        "arcana",
+        "animal_handling",
+        "insight",
+        "medicine",
+        "nature",
+        "perception",
+        "religion",
+        "survival"
+      ]
+    },
+    "weapon_proficiencies": [
+      {
+        "type": "weapon",
+        "category": "simple"
+      }
+    ],
+    "armor_training": [
+      {
+        "type": "armor",
+        "category": "light"
+      },
+      {
+        "type": "shield"
+      }
+    ],
+    "tool_proficiencies": [
+      {
+        "type": "tool",
+        "id": "herbalism_kit"
+      }
+    ],
+    "starting_money_options": [
+      {
+        "amount": 9,
+        "currency": "gp"
+      },
+      {
+        "amount": 50,
+        "currency": "gp"
+      }
+    ]
   },
-  "multiclassing": {"requirements": [{"requirement_type": "ability_score", "target": "wisdom", "operator": ">=", "value": 13}], "granted_proficiencies": [{"type": "armor", "category": "light"}, {"type": "shield"}]},
+  "multiclassing": {
+    "requirements": [
+      {
+        "requirement_type": "ability_score",
+        "target": "wis",
+        "operator": ">=",
+        "value": 13
+      }
+    ],
+    "granted_proficiencies": [
+      {
+        "type": "armor",
+        "category": "light"
+      },
+      {
+        "type": "shield"
+      }
+    ]
+  },
   "progression": [
-    {"level": 1, "feature_upgrades": [{"ru": "Использование заклинаний, Друидический, Первобытный орден", "en": "Spellcasting, Druidic, Primal Order"}]},
-    {"level": 2, "feature_upgrades": [{"ru": "Дикий облик, Дикий спутник", "en": "Wild Shape, Wild Companion"}]},
-    {"level": 3, "subclass_selection": true},
-    {"level": 4, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
-    {"level": 5, "feature_upgrades": [{"ru": "Дикое возрождение", "en": "Wild Resurgence"}]}, {"level": 6},
-    {"level": 7, "feature_upgrades": [{"ru": "Стихийная ярость", "en": "Elemental Fury"}]},
-    {"level": 8, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 9}, {"level": 10}, {"level": 11},
-    {"level": 12, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 13}, {"level": 14},
-    {"level": 15, "feature_upgrades": [{"ru": "Улучшенная стихийная ярость", "en": "Improved Elemental Fury"}]},
-    {"level": 16, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 17},
-    {"level": 18, "feature_upgrades": [{"ru": "Заклинания зверя", "en": "Beast Spells"}]},
-    {"level": 19, "feat_grants": [{"ru": "Эпический дар или другая допустимая черта", "en": "Epic Boon or another eligible feat"}]},
-    {"level": 20, "feature_upgrades": [{"ru": "Архидруид", "en": "Archdruid"}]}
+    {
+      "level": 1,
+      "feature_upgrades": [
+        {
+          "ru": "Использование заклинаний, Друидический, Первобытный орден",
+          "en": "Spellcasting, Druidic, Primal Order"
+        }
+      ],
+      "feature_grants": [
+        "feature.druid_spellcasting",
+        "feature.druid_druidic",
+        "feature.druid_primal_order"
+      ]
+    },
+    {
+      "level": 2,
+      "feature_upgrades": [
+        {
+          "ru": "Дикий облик, Дикий спутник",
+          "en": "Wild Shape, Wild Companion"
+        }
+      ],
+      "feature_grants": [
+        "feature.druid_wild_shape",
+        "feature.druid_wild_companion"
+      ],
+      "action_grants": [
+        "action.druid_wild_shape",
+        "action.druid_wild_companion"
+      ]
+    },
+    {
+      "level": 3,
+      "subclass_selection": true,
+      "feature_upgrades": [
+        {
+          "ru": "Выбор подкласса и его способности",
+          "en": "Choose a subclass and gain its features"
+        }
+      ],
+      "feature_grants": [
+        "feature.druid_subclass_level_3"
+      ]
+    },
+    {
+      "level": 4,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "feature_upgrades": [
+        {
+          "ru": "Дикое возрождение",
+          "en": "Wild Resurgence"
+        }
+      ],
+      "feature_grants": [
+        "feature.druid_wild_resurgence"
+      ],
+      "action_grants": [
+        "action.druid_wild_resurgence"
+      ]
+    },
+    {
+      "level": 6,
+      "feature_upgrades": [
+        {
+          "ru": "Способности выбранного подкласса",
+          "en": "Features of the chosen subclass"
+        }
+      ],
+      "feature_grants": [
+        "feature.druid_subclass_level_6"
+      ]
+    },
+    {
+      "level": 7,
+      "feature_upgrades": [
+        {
+          "ru": "Стихийная ярость",
+          "en": "Elemental Fury"
+        }
+      ],
+      "feature_grants": [
+        "feature.druid_elemental_fury"
+      ],
+      "action_grants": [
+        "action.druid_elemental_fury"
+      ]
+    },
+    {
+      "level": 8,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 9
+    },
+    {
+      "level": 10,
+      "feature_upgrades": [
+        {
+          "ru": "Способности выбранного подкласса",
+          "en": "Features of the chosen subclass"
+        }
+      ],
+      "feature_grants": [
+        "feature.druid_subclass_level_10"
+      ]
+    },
+    {
+      "level": 11
+    },
+    {
+      "level": 12,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 13
+    },
+    {
+      "level": 14,
+      "feature_upgrades": [
+        {
+          "ru": "Способности выбранного подкласса",
+          "en": "Features of the chosen subclass"
+        }
+      ],
+      "feature_grants": [
+        "feature.druid_subclass_level_14"
+      ]
+    },
+    {
+      "level": 15,
+      "feature_upgrades": [
+        {
+          "ru": "Улучшенная стихийная ярость",
+          "en": "Improved Elemental Fury"
+        }
+      ],
+      "feature_grants": [
+        "feature.druid_improved_elemental_fury"
+      ]
+    },
+    {
+      "level": 16,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 17
+    },
+    {
+      "level": 18,
+      "feature_upgrades": [
+        {
+          "ru": "Заклинания зверя",
+          "en": "Beast Spells"
+        }
+      ],
+      "feature_grants": [
+        "feature.druid_beast_spells"
+      ]
+    },
+    {
+      "level": 19,
+      "feat_grants": [
+        {
+          "ru": "Эпический дар или другая допустимая черта",
+          "en": "Epic Boon or another eligible feat"
+        }
+      ]
+    },
+    {
+      "level": 20,
+      "feature_upgrades": [
+        {
+          "ru": "Архидруид",
+          "en": "Archdruid"
+        }
+      ],
+      "feature_grants": [
+        "feature.druid_archdruid"
+      ]
+    }
   ],
-  "spellcasting": {"enabled": true, "unlock_level": 1, "ability": "wisdom", "casting_system": "spell_slots", "caster_progression": "full", "preparation_mode": "prepared", "ritual_casting": {"ru": "Подготовленные ритуальные заклинания можно накладывать как ритуалы.", "en": "Prepared ritual spells can be cast as rituals."}, "spellcasting_focus": ["druidic_focus"]},
-  "automation_mode": "manual_review"
+  "spellcasting": {
+    "enabled": true,
+    "unlock_level": 1,
+    "ability": "wis",
+    "casting_system": "standard",
+    "caster_progression": "full",
+    "preparation_mode": "prepared",
+    "ritual_casting": {
+      "ru": "Подготовленные ритуальные заклинания можно накладывать как ритуалы.",
+      "en": "Prepared ritual spells can be cast as rituals."
+    },
+    "spellcasting_focus": [
+      "druidic_focus"
+    ]
+  },
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.druid_spellcasting",
+    "feature.druid_druidic",
+    "feature.druid_primal_order",
+    "feature.druid_wild_shape",
+    "feature.druid_wild_companion",
+    "feature.druid_wild_resurgence",
+    "feature.druid_elemental_fury",
+    "feature.druid_improved_elemental_fury",
+    "feature.druid_beast_spells",
+    "feature.druid_archdruid",
+    "feature.druid_subclass_level_3",
+    "feature.druid_subclass_level_6",
+    "feature.druid_subclass_level_10",
+    "feature.druid_subclass_level_14"
+  ],
+  "action_ids": [
+    "action.druid_wild_shape",
+    "action.druid_wild_companion",
+    "action.druid_wild_resurgence",
+    "action.druid_elemental_fury"
+  ],
+  "subclass_ids": [
+    "subclass.circle_land",
+    "subclass.circle_moon",
+    "subclass.circle_sea",
+    "subclass.circle_stars",
+    "subclass.circle_dreams",
+    "subclass.circle_shepherd",
+    "subclass.circle_spores",
+    "subclass.circle_wildfire"
+  ],
+  "resource_ids": [
+    "resource.druid_wild_shape"
+  ]
 }

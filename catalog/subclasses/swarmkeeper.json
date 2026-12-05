@@ -1,11 +1,64 @@
 {
   "id": "subclass.swarmkeeper",
-  "name": {"ru": "Хранитель роя", "en": "Swarmkeeper"},
-  "description": {"ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Ranger_2024_правила.md.", "en": "Legacy-вариант; отдельная версия. Imported from Ranger_2024_правила.md."},
+  "name": {
+    "ru": "Хранитель роя",
+    "en": "Swarmkeeper"
+  },
+  "description": {
+    "ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Ranger_2024_правила.md.",
+    "en": "Legacy-вариант; отдельная версия. Imported from Ranger_2024_правила.md."
+  },
   "source": "Ranger_2024_правила.md",
-  "tags": ["ranger", "subclass", "research_import"],
+  "tags": [
+    "ranger",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.ranger",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 7}, {"class_level": 11}, {"class_level": 15}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.swarmkeeper_gathered_swarm",
+        "feature.swarmkeeper_swarmkeeper_magic"
+      ]
+    },
+    {
+      "class_level": 7,
+      "feature_grants": [
+        "feature.swarmkeeper_writhing_tide"
+      ],
+      "action_grants": [
+        "action.swarmkeeper_writhing_tide"
+      ]
+    },
+    {
+      "class_level": 11,
+      "feature_grants": [
+        "feature.swarmkeeper_mighty_swarm"
+      ]
+    },
+    {
+      "class_level": 15,
+      "feature_grants": [
+        "feature.swarmkeeper_swarming_dispersal"
+      ],
+      "action_grants": [
+        "action.swarmkeeper_swarming_dispersal"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.swarmkeeper_gathered_swarm",
+    "feature.swarmkeeper_swarmkeeper_magic",
+    "feature.swarmkeeper_writhing_tide",
+    "feature.swarmkeeper_mighty_swarm",
+    "feature.swarmkeeper_swarming_dispersal"
+  ],
+  "action_ids": [
+    "action.swarmkeeper_writhing_tide",
+    "action.swarmkeeper_swarming_dispersal"
+  ]
 }

@@ -1,0 +1,34 @@
+{
+  "id": "resource.fighter_indomitable",
+  "name": {
+    "ru": "Несгибаемый",
+    "en": "Indomitable"
+  },
+  "description": {
+    "ru": "Классовый запас: Несгибаемый. Максимум: 1.",
+    "en": "Indomitable class resource. See the class feature for recovery details."
+  },
+  "source": "fighter-reference.md#1",
+  "owner_id": "class.fighter",
+  "automation_mode": "manual",
+  "max_value": 1,
+  "progression": [
+    {
+      "level": 13,
+      "value": 2
+    },
+    {
+      "level": 17,
+      "value": 3
+    }
+  ],
+  "recovery_rules": [
+    {
+      "trigger": "long_rest",
+      "description": {
+        "ru": "По условиям способности на продолжительном отдыхе",
+        "en": "As specified by the feature on a long rest"
+      }
+    }
+  ]
+}

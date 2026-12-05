@@ -1,0 +1,41 @@
+{
+  "id": "resource.cleric_channel_divinity",
+  "name": {
+    "ru": "Божественный канал",
+    "en": "Channel Divinity"
+  },
+  "description": {
+    "ru": "Классовый запас: Божественный канал. Максимум: 2.",
+    "en": "Channel Divinity class resource. See the class feature for recovery details."
+  },
+  "source": "Жрец — предметная документация.md#4",
+  "owner_id": "class.cleric",
+  "automation_mode": "manual",
+  "max_value": 2,
+  "progression": [
+    {
+      "level": 6,
+      "value": 3
+    },
+    {
+      "level": 18,
+      "value": 4
+    }
+  ],
+  "recovery_rules": [
+    {
+      "trigger": "short_rest",
+      "description": {
+        "ru": "По условиям способности на коротком отдыхе",
+        "en": "As specified by the feature on a short rest"
+      }
+    },
+    {
+      "trigger": "long_rest",
+      "description": {
+        "ru": "По условиям способности на продолжительном отдыхе",
+        "en": "As specified by the feature on a long rest"
+      }
+    }
+  ]
+}

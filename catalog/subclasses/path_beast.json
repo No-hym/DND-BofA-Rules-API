@@ -1,11 +1,58 @@
 {
   "id": "subclass.path_beast",
-  "name": {"ru": "Путь зверя", "en": "Path of the Beast"},
-  "description": {"ru": "Legacy-вариант; требуется сверка совместимости. Сведения импортированы из Barbarian_2024_reference.md.", "en": "Legacy-вариант; требуется сверка совместимости. Imported from Barbarian_2024_reference.md."},
+  "name": {
+    "ru": "Путь зверя",
+    "en": "Path of the Beast"
+  },
+  "description": {
+    "ru": "Legacy-вариант; требуется сверка совместимости. Сведения импортированы из Barbarian_2024_reference.md.",
+    "en": "Legacy-вариант; требуется сверка совместимости. Imported from Barbarian_2024_reference.md."
+  },
   "source": "Barbarian_2024_reference.md",
-  "tags": ["barbarian", "subclass", "research_import"],
+  "tags": [
+    "barbarian",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.barbarian",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 10}, {"class_level": 14}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.path_beast_form_of_the_beast"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.path_beast_bestial_soul"
+      ]
+    },
+    {
+      "class_level": 10,
+      "feature_grants": [
+        "feature.path_beast_infectious_fury"
+      ],
+      "action_grants": [
+        "action.path_beast_infectious_fury"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.path_beast_call_the_hunt"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.path_beast_form_of_the_beast",
+    "feature.path_beast_bestial_soul",
+    "feature.path_beast_infectious_fury",
+    "feature.path_beast_call_the_hunt"
+  ],
+  "action_ids": [
+    "action.path_beast_infectious_fury"
+  ]
 }

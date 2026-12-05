@@ -1,11 +1,68 @@
 {
   "id": "subclass.path_wild_magic",
-  "name": {"ru": "Путь дикой магии", "en": "Path of Wild Magic"},
-  "description": {"ru": "Legacy-вариант; требуется сверка совместимости. Сведения импортированы из Barbarian_2024_reference.md.", "en": "Legacy-вариант; требуется сверка совместимости. Imported from Barbarian_2024_reference.md."},
+  "name": {
+    "ru": "Путь дикой магии",
+    "en": "Path of Wild Magic"
+  },
+  "description": {
+    "ru": "Legacy-вариант; требуется сверка совместимости. Сведения импортированы из Barbarian_2024_reference.md.",
+    "en": "Legacy-вариант; требуется сверка совместимости. Imported from Barbarian_2024_reference.md."
+  },
   "source": "Barbarian_2024_reference.md",
-  "tags": ["barbarian", "subclass", "research_import"],
+  "tags": [
+    "barbarian",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.barbarian",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 10}, {"class_level": 14}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.path_wild_magic_magic_awareness",
+        "feature.path_wild_magic_wild_surge"
+      ],
+      "action_grants": [
+        "action.path_wild_magic_magic_awareness"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.path_wild_magic_bolstering_magic"
+      ],
+      "action_grants": [
+        "action.path_wild_magic_bolstering_magic"
+      ]
+    },
+    {
+      "class_level": 10,
+      "feature_grants": [
+        "feature.path_wild_magic_unstable_backlash"
+      ],
+      "action_grants": [
+        "action.path_wild_magic_unstable_backlash"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.path_wild_magic_controlled_surge"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.path_wild_magic_magic_awareness",
+    "feature.path_wild_magic_wild_surge",
+    "feature.path_wild_magic_bolstering_magic",
+    "feature.path_wild_magic_unstable_backlash",
+    "feature.path_wild_magic_controlled_surge"
+  ],
+  "action_ids": [
+    "action.path_wild_magic_magic_awareness",
+    "action.path_wild_magic_bolstering_magic",
+    "action.path_wild_magic_unstable_backlash"
+  ]
 }

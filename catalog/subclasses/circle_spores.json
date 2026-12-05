@@ -1,11 +1,76 @@
 {
   "id": "subclass.circle_spores",
-  "name": {"ru": "Круг Спор", "en": "Circle of Spores"},
-  "description": {"ru": "Legacy-вариант 2014; отдельная версия. Сведения импортированы из Druid_rules_reference.md.", "en": "Legacy-вариант 2014; отдельная версия. Imported from Druid_rules_reference.md."},
+  "name": {
+    "ru": "Круг Спор",
+    "en": "Circle of Spores"
+  },
+  "description": {
+    "ru": "Legacy-вариант 2014; отдельная версия. Сведения импортированы из Druid_rules_reference.md.",
+    "en": "Legacy-вариант 2014; отдельная версия. Imported from Druid_rules_reference.md."
+  },
   "source": "Druid_rules_reference.md",
-  "tags": ["druid", "subclass", "research_import"],
+  "tags": [
+    "druid",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.druid",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 10}, {"class_level": 14}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.circle_spores_circle_spells",
+        "feature.circle_spores_halo_of_spores",
+        "feature.circle_spores_symbiotic_entity"
+      ],
+      "action_grants": [
+        "action.circle_spores_halo_of_spores",
+        "action.circle_spores_symbiotic_entity"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.circle_spores_fungal_infestation"
+      ],
+      "action_grants": [
+        "action.circle_spores_fungal_infestation"
+      ]
+    },
+    {
+      "class_level": 10,
+      "feature_grants": [
+        "feature.circle_spores_spreading_spores"
+      ],
+      "action_grants": [
+        "action.circle_spores_spreading_spores"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.circle_spores_fungal_body"
+      ],
+      "action_grants": [
+        "action.circle_spores_fungal_body"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.circle_spores_circle_spells",
+    "feature.circle_spores_halo_of_spores",
+    "feature.circle_spores_symbiotic_entity",
+    "feature.circle_spores_fungal_infestation",
+    "feature.circle_spores_spreading_spores",
+    "feature.circle_spores_fungal_body"
+  ],
+  "action_ids": [
+    "action.circle_spores_halo_of_spores",
+    "action.circle_spores_symbiotic_entity",
+    "action.circle_spores_fungal_infestation",
+    "action.circle_spores_spreading_spores",
+    "action.circle_spores_fungal_body"
+  ]
 }

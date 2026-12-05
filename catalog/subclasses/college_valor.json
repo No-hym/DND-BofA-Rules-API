@@ -1,11 +1,57 @@
 {
   "id": "subclass.college_valor",
-  "name": {"ru": "Коллегия доблести", "en": "College of Valor"},
-  "description": {"ru": "Актуальная версия 2024; legacy-версия хранится отдельно. Сведения импортированы из Bard_DnD_2024.md.", "en": "Актуальная версия 2024; legacy-версия хранится отдельно. Imported from Bard_DnD_2024.md."},
+  "name": {
+    "ru": "Коллегия доблести",
+    "en": "College of Valor"
+  },
+  "description": {
+    "ru": "Актуальная версия 2024; legacy-версия хранится отдельно. Сведения импортированы из Bard_DnD_2024.md.",
+    "en": "Актуальная версия 2024; legacy-версия хранится отдельно. Imported from Bard_DnD_2024.md."
+  },
   "source": "Bard_DnD_2024.md",
-  "tags": ["bard", "subclass", "research_import"],
+  "tags": [
+    "bard",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.bard",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 14}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.college_valor_combat_inspiration",
+        "feature.college_valor_martial_training"
+      ],
+      "action_grants": [
+        "action.college_valor_combat_inspiration"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.college_valor_extra_attack"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.college_valor_battle_magic"
+      ],
+      "action_grants": [
+        "action.college_valor_battle_magic"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.college_valor_combat_inspiration",
+    "feature.college_valor_martial_training",
+    "feature.college_valor_extra_attack",
+    "feature.college_valor_battle_magic"
+  ],
+  "action_ids": [
+    "action.college_valor_combat_inspiration",
+    "action.college_valor_battle_magic"
+  ]
 }

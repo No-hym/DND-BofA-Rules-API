@@ -1,11 +1,67 @@
 {
   "id": "subclass.battle_master",
-  "name": {"ru": "Мастер боевых приёмов", "en": "Battle Master"},
-  "description": {"ru": "Официальный подкласс воина с костями превосходства и манёврами.", "en": "Официальный подкласс воина с костями превосходства и манёврами."},
+  "name": {
+    "ru": "Мастер боевых приёмов",
+    "en": "Battle Master"
+  },
+  "description": {
+    "ru": "Официальный подкласс воина с костями превосходства и манёврами.",
+    "en": "Официальный подкласс воина с костями превосходства и манёврами."
+  },
   "source": "fighter-reference.md; official 5e publication set",
-  "tags": ["fighter", "subclass", "research_import"],
+  "tags": [
+    "fighter",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.fighter",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 7}, {"class_level": 10}, {"class_level": 15}, {"class_level": 18}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.battle_master_combat_superiority",
+        "feature.battle_master_student_of_war"
+      ]
+    },
+    {
+      "class_level": 7,
+      "feature_grants": [
+        "feature.battle_master_know_your_enemy"
+      ],
+      "action_grants": [
+        "action.battle_master_know_your_enemy"
+      ]
+    },
+    {
+      "class_level": 10,
+      "feature_grants": [
+        "feature.battle_master_improved_combat_superiority"
+      ]
+    },
+    {
+      "class_level": 15,
+      "feature_grants": [
+        "feature.battle_master_relentless"
+      ]
+    },
+    {
+      "class_level": 18,
+      "feature_grants": [
+        "feature.battle_master_ultimate_combat_superiority"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.battle_master_combat_superiority",
+    "feature.battle_master_student_of_war",
+    "feature.battle_master_know_your_enemy",
+    "feature.battle_master_improved_combat_superiority",
+    "feature.battle_master_relentless",
+    "feature.battle_master_ultimate_combat_superiority"
+  ],
+  "action_ids": [
+    "action.battle_master_know_your_enemy"
+  ]
 }

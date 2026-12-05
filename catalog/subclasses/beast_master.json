@@ -1,11 +1,62 @@
 {
   "id": "subclass.beast_master",
-  "name": {"ru": "Повелитель зверей", "en": "Beast Master"},
-  "description": {"ru": "Актуальная версия PHB24. Сведения импортированы из Ranger_2024_правила.md.", "en": "Актуальная версия PHB24. Imported from Ranger_2024_правила.md."},
+  "name": {
+    "ru": "Повелитель зверей",
+    "en": "Beast Master"
+  },
+  "description": {
+    "ru": "Актуальная версия PHB24. Сведения импортированы из Ranger_2024_правила.md.",
+    "en": "Актуальная версия PHB24. Imported from Ranger_2024_правила.md."
+  },
   "source": "Ranger_2024_правила.md",
-  "tags": ["ranger", "subclass", "research_import"],
+  "tags": [
+    "ranger",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.ranger",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 7}, {"class_level": 11}, {"class_level": 15}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.beast_master_primal_companion"
+      ],
+      "action_grants": [
+        "action.beast_master_primal_companion"
+      ]
+    },
+    {
+      "class_level": 7,
+      "feature_grants": [
+        "feature.beast_master_exceptional_training"
+      ],
+      "action_grants": [
+        "action.beast_master_exceptional_training"
+      ]
+    },
+    {
+      "class_level": 11,
+      "feature_grants": [
+        "feature.beast_master_bestial_fury"
+      ]
+    },
+    {
+      "class_level": 15,
+      "feature_grants": [
+        "feature.beast_master_share_spells"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.beast_master_primal_companion",
+    "feature.beast_master_exceptional_training",
+    "feature.beast_master_bestial_fury",
+    "feature.beast_master_share_spells"
+  ],
+  "action_ids": [
+    "action.beast_master_primal_companion",
+    "action.beast_master_exceptional_training"
+  ]
 }

@@ -1,11 +1,60 @@
 {
   "id": "subclass.circle_moon",
-  "name": {"ru": "Круг Луны", "en": "Circle of the Moon"},
-  "description": {"ru": "Актуальная версия PHB24. Сведения импортированы из Druid_rules_reference.md.", "en": "Актуальная версия PHB24. Imported from Druid_rules_reference.md."},
+  "name": {
+    "ru": "Круг Луны",
+    "en": "Circle of the Moon"
+  },
+  "description": {
+    "ru": "Актуальная версия PHB24. Сведения импортированы из Druid_rules_reference.md.",
+    "en": "Актуальная версия PHB24. Imported from Druid_rules_reference.md."
+  },
   "source": "Druid_rules_reference.md",
-  "tags": ["druid", "subclass", "research_import"],
+  "tags": [
+    "druid",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.druid",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 10}, {"class_level": 14}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.circle_moon_circle_forms",
+        "feature.circle_moon_circle_of_the_moon_spells"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.circle_moon_improved_circle_forms"
+      ]
+    },
+    {
+      "class_level": 10,
+      "feature_grants": [
+        "feature.circle_moon_moonlight_step"
+      ],
+      "action_grants": [
+        "action.circle_moon_moonlight_step"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.circle_moon_lunar_form"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.circle_moon_circle_forms",
+    "feature.circle_moon_circle_of_the_moon_spells",
+    "feature.circle_moon_improved_circle_forms",
+    "feature.circle_moon_moonlight_step",
+    "feature.circle_moon_lunar_form"
+  ],
+  "action_ids": [
+    "action.circle_moon_moonlight_step"
+  ]
 }

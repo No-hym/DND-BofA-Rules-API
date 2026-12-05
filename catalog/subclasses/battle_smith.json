@@ -1,11 +1,76 @@
 {
   "id": "subclass.battle_smith",
-  "name": {"ru": "Боевой кузнец", "en": "Battle Smith"},
-  "description": {"ru": "Актуальная версия EFotA. Сведения импортированы из Изобретатель — предметная документация D&D.md.", "en": "Актуальная версия EFotA. Imported from Изобретатель — предметная документация D&D.md."},
+  "name": {
+    "ru": "Боевой кузнец",
+    "en": "Battle Smith"
+  },
+  "description": {
+    "ru": "Актуальная версия EFotA. Сведения импортированы из Изобретатель — предметная документация D&D.md.",
+    "en": "Актуальная версия EFotA. Imported from Изобретатель — предметная документация D&D.md."
+  },
   "source": "Изобретатель — предметная документация D&D.md",
-  "tags": ["artificer", "subclass", "research_import"],
+  "tags": [
+    "artificer",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.artificer",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 5}, {"class_level": 9}, {"class_level": 15}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.battle_smith_tools_of_the_trade",
+        "feature.battle_smith_battle_smith_spells",
+        "feature.battle_smith_battle_ready",
+        "feature.battle_smith_steel_defender"
+      ],
+      "action_grants": [
+        "action.battle_smith_steel_defender"
+      ]
+    },
+    {
+      "class_level": 5,
+      "feature_grants": [
+        "feature.battle_smith_extra_attack"
+      ],
+      "action_grants": [
+        "action.battle_smith_extra_attack"
+      ]
+    },
+    {
+      "class_level": 9,
+      "feature_grants": [
+        "feature.battle_smith_arcane_jolt"
+      ],
+      "action_grants": [
+        "action.battle_smith_arcane_jolt"
+      ]
+    },
+    {
+      "class_level": 15,
+      "feature_grants": [
+        "feature.battle_smith_improved_defender"
+      ],
+      "action_grants": [
+        "action.battle_smith_improved_defender"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.battle_smith_tools_of_the_trade",
+    "feature.battle_smith_battle_smith_spells",
+    "feature.battle_smith_battle_ready",
+    "feature.battle_smith_steel_defender",
+    "feature.battle_smith_extra_attack",
+    "feature.battle_smith_arcane_jolt",
+    "feature.battle_smith_improved_defender"
+  ],
+  "action_ids": [
+    "action.battle_smith_steel_defender",
+    "action.battle_smith_extra_attack",
+    "action.battle_smith_arcane_jolt",
+    "action.battle_smith_improved_defender"
+  ]
 }

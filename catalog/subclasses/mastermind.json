@@ -1,11 +1,64 @@
 {
   "id": "subclass.mastermind",
-  "name": {"ru": "Манипулятор", "en": "Mastermind"},
-  "description": {"ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Rogue_rules_2024.md.", "en": "Legacy-вариант; отдельная версия. Imported from Rogue_rules_2024.md."},
+  "name": {
+    "ru": "Манипулятор",
+    "en": "Mastermind"
+  },
+  "description": {
+    "ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Rogue_rules_2024.md.",
+    "en": "Legacy-вариант; отдельная версия. Imported from Rogue_rules_2024.md."
+  },
   "source": "Rogue_rules_2024.md",
-  "tags": ["rogue", "subclass", "research_import"],
+  "tags": [
+    "rogue",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.rogue",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 9}, {"class_level": 13}, {"class_level": 17}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.mastermind_master_of_intrigue",
+        "feature.mastermind_master_of_tactics"
+      ],
+      "action_grants": [
+        "action.mastermind_master_of_tactics"
+      ]
+    },
+    {
+      "class_level": 9,
+      "feature_grants": [
+        "feature.mastermind_insightful_manipulator"
+      ]
+    },
+    {
+      "class_level": 13,
+      "feature_grants": [
+        "feature.mastermind_misdirection"
+      ],
+      "action_grants": [
+        "action.mastermind_misdirection"
+      ]
+    },
+    {
+      "class_level": 17,
+      "feature_grants": [
+        "feature.mastermind_soul_of_deceit"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.mastermind_master_of_intrigue",
+    "feature.mastermind_master_of_tactics",
+    "feature.mastermind_insightful_manipulator",
+    "feature.mastermind_misdirection",
+    "feature.mastermind_soul_of_deceit"
+  ],
+  "action_ids": [
+    "action.mastermind_master_of_tactics",
+    "action.mastermind_misdirection"
+  ]
 }

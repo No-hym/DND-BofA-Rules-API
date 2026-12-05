@@ -1,11 +1,68 @@
 {
   "id": "subclass.way_ascendant_dragon",
-  "name": {"ru": "Путь восходящего дракона", "en": "Way of the Ascendant Dragon"},
-  "description": {"ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Monk_DnD_2024.md.", "en": "Legacy-вариант; отдельная версия. Imported from Monk_DnD_2024.md."},
+  "name": {
+    "ru": "Путь восходящего дракона",
+    "en": "Way of the Ascendant Dragon"
+  },
+  "description": {
+    "ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Monk_DnD_2024.md.",
+    "en": "Legacy-вариант; отдельная версия. Imported from Monk_DnD_2024.md."
+  },
   "source": "Monk_DnD_2024.md",
-  "tags": ["monk", "subclass", "research_import"],
+  "tags": [
+    "monk",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.monk",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 11}, {"class_level": 17}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.way_ascendant_dragon_draconic_disciple",
+        "feature.way_ascendant_dragon_breath_of_the_dragon"
+      ],
+      "action_grants": [
+        "action.way_ascendant_dragon_draconic_disciple"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.way_ascendant_dragon_wings_unfurled"
+      ],
+      "action_grants": [
+        "action.way_ascendant_dragon_wings_unfurled"
+      ]
+    },
+    {
+      "class_level": 11,
+      "feature_grants": [
+        "feature.way_ascendant_dragon_aspect_of_the_wyrm"
+      ],
+      "action_grants": [
+        "action.way_ascendant_dragon_aspect_of_the_wyrm"
+      ]
+    },
+    {
+      "class_level": 17,
+      "feature_grants": [
+        "feature.way_ascendant_dragon_ascendant_aspect"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.way_ascendant_dragon_draconic_disciple",
+    "feature.way_ascendant_dragon_breath_of_the_dragon",
+    "feature.way_ascendant_dragon_wings_unfurled",
+    "feature.way_ascendant_dragon_aspect_of_the_wyrm",
+    "feature.way_ascendant_dragon_ascendant_aspect"
+  ],
+  "action_ids": [
+    "action.way_ascendant_dragon_draconic_disciple",
+    "action.way_ascendant_dragon_wings_unfurled",
+    "action.way_ascendant_dragon_aspect_of_the_wyrm"
+  ]
 }

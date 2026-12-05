@@ -1,11 +1,62 @@
 {
   "id": "subclass.path_storm_herald",
-  "name": {"ru": "Путь предвестника бури", "en": "Path of the Storm Herald"},
-  "description": {"ru": "Legacy-вариант; требуется сверка совместимости. Сведения импортированы из Barbarian_2024_reference.md.", "en": "Legacy-вариант; требуется сверка совместимости. Imported from Barbarian_2024_reference.md."},
+  "name": {
+    "ru": "Путь предвестника бури",
+    "en": "Path of the Storm Herald"
+  },
+  "description": {
+    "ru": "Legacy-вариант; требуется сверка совместимости. Сведения импортированы из Barbarian_2024_reference.md.",
+    "en": "Legacy-вариант; требуется сверка совместимости. Imported from Barbarian_2024_reference.md."
+  },
   "source": "Barbarian_2024_reference.md",
-  "tags": ["barbarian", "subclass", "research_import"],
+  "tags": [
+    "barbarian",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.barbarian",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 10}, {"class_level": 14}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.path_storm_herald_storm_aura"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.path_storm_herald_storm_soul"
+      ],
+      "action_grants": [
+        "action.path_storm_herald_storm_soul"
+      ]
+    },
+    {
+      "class_level": 10,
+      "feature_grants": [
+        "feature.path_storm_herald_shielding_storm"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.path_storm_herald_raging_storm"
+      ],
+      "action_grants": [
+        "action.path_storm_herald_raging_storm"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.path_storm_herald_storm_aura",
+    "feature.path_storm_herald_storm_soul",
+    "feature.path_storm_herald_shielding_storm",
+    "feature.path_storm_herald_raging_storm"
+  ],
+  "action_ids": [
+    "action.path_storm_herald_storm_soul",
+    "action.path_storm_herald_raging_storm"
+  ]
 }

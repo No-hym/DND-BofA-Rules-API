@@ -1,11 +1,62 @@
 {
   "id": "subclass.alchemist",
-  "name": {"ru": "Алхимик", "en": "Alchemist"},
-  "description": {"ru": "Актуальная версия EFotA. Сведения импортированы из Изобретатель — предметная документация D&D.md.", "en": "Актуальная версия EFotA. Imported from Изобретатель — предметная документация D&D.md."},
+  "name": {
+    "ru": "Алхимик",
+    "en": "Alchemist"
+  },
+  "description": {
+    "ru": "Актуальная версия EFotA. Сведения импортированы из Изобретатель — предметная документация D&D.md.",
+    "en": "Актуальная версия EFotA. Imported from Изобретатель — предметная документация D&D.md."
+  },
   "source": "Изобретатель — предметная документация D&D.md",
-  "tags": ["artificer", "subclass", "research_import"],
+  "tags": [
+    "artificer",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.artificer",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 5}, {"class_level": 9}, {"class_level": 15}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.alchemist_tools_of_the_trade",
+        "feature.alchemist_alchemist_spells",
+        "feature.alchemist_experimental_elixir"
+      ],
+      "action_grants": [
+        "action.alchemist_experimental_elixir"
+      ]
+    },
+    {
+      "class_level": 5,
+      "feature_grants": [
+        "feature.alchemist_alchemical_savant"
+      ]
+    },
+    {
+      "class_level": 9,
+      "feature_grants": [
+        "feature.alchemist_restorative_reagents"
+      ]
+    },
+    {
+      "class_level": 15,
+      "feature_grants": [
+        "feature.alchemist_chemical_mastery"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.alchemist_tools_of_the_trade",
+    "feature.alchemist_alchemist_spells",
+    "feature.alchemist_experimental_elixir",
+    "feature.alchemist_alchemical_savant",
+    "feature.alchemist_restorative_reagents",
+    "feature.alchemist_chemical_mastery"
+  ],
+  "action_ids": [
+    "action.alchemist_experimental_elixir"
+  ]
 }

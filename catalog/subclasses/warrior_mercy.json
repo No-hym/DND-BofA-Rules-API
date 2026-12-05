@@ -1,11 +1,72 @@
 {
   "id": "subclass.warrior_mercy",
-  "name": {"ru": "Воин милосердия", "en": "Warrior of Mercy"},
-  "description": {"ru": "Актуальная версия PHB24. Сведения импортированы из Monk_DnD_2024.md.", "en": "Актуальная версия PHB24. Imported from Monk_DnD_2024.md."},
+  "name": {
+    "ru": "Воин милосердия",
+    "en": "Warrior of Mercy"
+  },
+  "description": {
+    "ru": "Актуальная версия PHB24. Сведения импортированы из Monk_DnD_2024.md.",
+    "en": "Актуальная версия PHB24. Imported from Monk_DnD_2024.md."
+  },
   "source": "Monk_DnD_2024.md",
-  "tags": ["monk", "subclass", "research_import"],
+  "tags": [
+    "monk",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.monk",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 11}, {"class_level": 17}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.warrior_mercy_hand_of_harm",
+        "feature.warrior_mercy_hand_of_healing",
+        "feature.warrior_mercy_implements_of_mercy"
+      ],
+      "action_grants": [
+        "action.warrior_mercy_hand_of_harm",
+        "action.warrior_mercy_hand_of_healing"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.warrior_mercy_physicians_touch"
+      ]
+    },
+    {
+      "class_level": 11,
+      "feature_grants": [
+        "feature.warrior_mercy_flurry_of_healing_and_harm"
+      ],
+      "action_grants": [
+        "action.warrior_mercy_flurry_of_healing_and_harm"
+      ]
+    },
+    {
+      "class_level": 17,
+      "feature_grants": [
+        "feature.warrior_mercy_hand_of_ultimate_mercy"
+      ],
+      "action_grants": [
+        "action.warrior_mercy_hand_of_ultimate_mercy"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.warrior_mercy_hand_of_harm",
+    "feature.warrior_mercy_hand_of_healing",
+    "feature.warrior_mercy_implements_of_mercy",
+    "feature.warrior_mercy_physicians_touch",
+    "feature.warrior_mercy_flurry_of_healing_and_harm",
+    "feature.warrior_mercy_hand_of_ultimate_mercy"
+  ],
+  "action_ids": [
+    "action.warrior_mercy_hand_of_harm",
+    "action.warrior_mercy_hand_of_healing",
+    "action.warrior_mercy_flurry_of_healing_and_harm",
+    "action.warrior_mercy_hand_of_ultimate_mercy"
+  ]
 }

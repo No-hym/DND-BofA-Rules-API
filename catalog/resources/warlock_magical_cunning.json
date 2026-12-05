@@ -1,0 +1,24 @@
+{
+  "id": "resource.warlock_magical_cunning",
+  "name": {
+    "ru": "Магическая хитрость",
+    "en": "Magical Cunning"
+  },
+  "description": {
+    "ru": "Классовый запас: Магическая хитрость. Максимум: 1.",
+    "en": "Magical Cunning class resource. See the class feature for recovery details."
+  },
+  "source": "Warlock_DnD_2024.md#4",
+  "owner_id": "class.warlock",
+  "automation_mode": "manual",
+  "max_value": 1,
+  "recovery_rules": [
+    {
+      "trigger": "long_rest",
+      "description": {
+        "ru": "По условиям способности на продолжительном отдыхе",
+        "en": "As specified by the feature on a long rest"
+      }
+    }
+  ]
+}

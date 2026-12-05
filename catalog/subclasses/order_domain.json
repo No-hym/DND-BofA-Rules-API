@@ -1,11 +1,61 @@
 {
   "id": "subclass.order_domain",
-  "name": {"ru": "Домен Порядка", "en": "Order Domain"},
-  "description": {"ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Жрец — предметная документация.md.", "en": "Legacy-вариант; отдельная версия. Imported from Жрец — предметная документация.md."},
+  "name": {
+    "ru": "Домен Порядка",
+    "en": "Order Domain"
+  },
+  "description": {
+    "ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Жрец — предметная документация.md.",
+    "en": "Legacy-вариант; отдельная версия. Imported from Жрец — предметная документация.md."
+  },
   "source": "Жрец — предметная документация.md",
-  "tags": ["cleric", "subclass", "research_import"],
+  "tags": [
+    "cleric",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.cleric",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 17}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.order_domain_bonus_proficiencies",
+        "feature.order_domain_voice_of_authority",
+        "feature.order_domain_orders_demand"
+      ],
+      "action_grants": [
+        "action.order_domain_voice_of_authority",
+        "action.order_domain_orders_demand"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.order_domain_embodiment_of_the_law"
+      ],
+      "action_grants": [
+        "action.order_domain_embodiment_of_the_law"
+      ]
+    },
+    {
+      "class_level": 17,
+      "feature_grants": [
+        "feature.order_domain_orders_wrath"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.order_domain_bonus_proficiencies",
+    "feature.order_domain_voice_of_authority",
+    "feature.order_domain_orders_demand",
+    "feature.order_domain_embodiment_of_the_law",
+    "feature.order_domain_orders_wrath"
+  ],
+  "action_ids": [
+    "action.order_domain_voice_of_authority",
+    "action.order_domain_orders_demand",
+    "action.order_domain_embodiment_of_the_law"
+  ]
 }

@@ -1,11 +1,74 @@
 {
   "id": "subclass.oath_ebon_blade",
-  "name": {"ru": "Клятва Чёрного Клинка", "en": "Oath of the Ebon Blade"},
-  "description": {"ru": "Указана в справочнике; требуется проверка источника. Сведения импортированы из Paladin_DnD_2024.md.", "en": "Указана в справочнике; требуется проверка источника. Imported from Paladin_DnD_2024.md."},
+  "name": {
+    "ru": "Клятва Чёрного Клинка",
+    "en": "Oath of the Ebon Blade"
+  },
+  "description": {
+    "ru": "Указана в справочнике; требуется проверка источника. Сведения импортированы из Paladin_DnD_2024.md.",
+    "en": "Указана в справочнике; требуется проверка источника. Imported from Paladin_DnD_2024.md."
+  },
   "source": "Paladin_DnD_2024.md",
-  "tags": ["paladin", "subclass", "research_import"],
+  "tags": [
+    "paladin",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.paladin",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 7}, {"class_level": 15}, {"class_level": 20}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.oath_ebon_blade_death_coil",
+        "feature.oath_ebon_blade_runic_smite",
+        "feature.oath_ebon_blade_level_3",
+        "feature.oath_ebon_blade_runeforging",
+        "feature.oath_ebon_blade_runic_power"
+      ],
+      "action_grants": [
+        "action.oath_ebon_blade_death_coil"
+      ]
+    },
+    {
+      "class_level": 7,
+      "feature_grants": [
+        "feature.oath_ebon_blade_aura_of_deathly_endurance"
+      ]
+    },
+    {
+      "class_level": 15,
+      "feature_grants": [
+        "feature.oath_ebon_blade_runic_mastery"
+      ],
+      "action_grants": [
+        "action.oath_ebon_blade_runic_mastery"
+      ]
+    },
+    {
+      "class_level": 20,
+      "feature_grants": [
+        "feature.oath_ebon_blade_aspect_of_the_horsemen"
+      ],
+      "action_grants": [
+        "action.oath_ebon_blade_aspect_of_the_horsemen"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.oath_ebon_blade_death_coil",
+    "feature.oath_ebon_blade_runic_smite",
+    "feature.oath_ebon_blade_level_3",
+    "feature.oath_ebon_blade_runeforging",
+    "feature.oath_ebon_blade_runic_power",
+    "feature.oath_ebon_blade_aura_of_deathly_endurance",
+    "feature.oath_ebon_blade_runic_mastery",
+    "feature.oath_ebon_blade_aspect_of_the_horsemen"
+  ],
+  "action_ids": [
+    "action.oath_ebon_blade_death_coil",
+    "action.oath_ebon_blade_runic_mastery",
+    "action.oath_ebon_blade_aspect_of_the_horsemen"
+  ]
 }

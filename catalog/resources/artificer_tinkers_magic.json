@@ -1,0 +1,30 @@
+{
+  "id": "resource.artificer_tinkers_magic",
+  "name": {
+    "ru": "Магия жестянщика",
+    "en": "Tinker's Magic"
+  },
+  "description": {
+    "ru": "Классовый запас: Магия жестянщика. Максимум: max(1, модификатор Интеллекта).",
+    "en": "Tinker's Magic class resource. See the class feature for recovery details."
+  },
+  "source": "Изобретатель — предметная документация D&D.md#4",
+  "owner_id": "class.artificer",
+  "automation_mode": "manual",
+  "max_value_formula": {
+    "type": "custom",
+    "description": {
+      "ru": "max(1, модификатор Интеллекта)",
+      "en": "See Tinker's Magic class feature"
+    }
+  },
+  "recovery_rules": [
+    {
+      "trigger": "long_rest",
+      "description": {
+        "ru": "По условиям способности на продолжительном отдыхе",
+        "en": "As specified by the feature on a long rest"
+      }
+    }
+  ]
+}

@@ -1,11 +1,57 @@
 {
   "id": "subclass.tempest_domain",
-  "name": {"ru": "Домен Бури", "en": "Tempest Domain"},
-  "description": {"ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Жрец — предметная документация.md.", "en": "Legacy-вариант; отдельная версия. Imported from Жрец — предметная документация.md."},
+  "name": {
+    "ru": "Домен Бури",
+    "en": "Tempest Domain"
+  },
+  "description": {
+    "ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Жрец — предметная документация.md.",
+    "en": "Legacy-вариант; отдельная версия. Imported from Жрец — предметная документация.md."
+  },
   "source": "Жрец — предметная документация.md",
-  "tags": ["cleric", "subclass", "research_import"],
+  "tags": [
+    "cleric",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.cleric",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 17}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.tempest_domain_bonus_proficiencies",
+        "feature.tempest_domain_wrath_of_the_storm",
+        "feature.tempest_domain_destructive_wrath"
+      ],
+      "action_grants": [
+        "action.tempest_domain_wrath_of_the_storm",
+        "action.tempest_domain_destructive_wrath"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.tempest_domain_thunderous_strike"
+      ]
+    },
+    {
+      "class_level": 17,
+      "feature_grants": [
+        "feature.tempest_domain_stormborn"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.tempest_domain_bonus_proficiencies",
+    "feature.tempest_domain_wrath_of_the_storm",
+    "feature.tempest_domain_destructive_wrath",
+    "feature.tempest_domain_thunderous_strike",
+    "feature.tempest_domain_stormborn"
+  ],
+  "action_ids": [
+    "action.tempest_domain_wrath_of_the_storm",
+    "action.tempest_domain_destructive_wrath"
+  ]
 }

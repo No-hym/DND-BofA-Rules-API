@@ -1,11 +1,68 @@
 {
   "id": "subclass.vestige",
-  "name": {"ru": "Остаток божества", "en": "Vestige Patron"},
-  "description": {"ru": "Указан в справочнике; требует проверки источника. Сведения импортированы из Warlock_DnD_2024.md.", "en": "Указан в справочнике; требует проверки источника. Imported from Warlock_DnD_2024.md."},
+  "name": {
+    "ru": "Остаток божества",
+    "en": "Vestige Patron"
+  },
+  "description": {
+    "ru": "Указан в справочнике; требует проверки источника. Сведения импортированы из Warlock_DnD_2024.md.",
+    "en": "Указан в справочнике; требует проверки источника. Imported from Warlock_DnD_2024.md."
+  },
   "source": "Warlock_DnD_2024.md",
-  "tags": ["warlock", "subclass", "research_import"],
+  "tags": [
+    "warlock",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.warlock",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 10}, {"class_level": 14}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.vestige_vestige_companion",
+        "feature.vestige_vestige_spells"
+      ],
+      "action_grants": [
+        "action.vestige_vestige_companion"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.vestige_vestige_power"
+      ]
+    },
+    {
+      "class_level": 10,
+      "feature_grants": [
+        "feature.vestige_vestige_recovery"
+      ],
+      "action_grants": [
+        "action.vestige_vestige_recovery"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.vestige_semblance_of_life"
+      ],
+      "action_grants": [
+        "action.vestige_semblance_of_life"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.vestige_vestige_companion",
+    "feature.vestige_vestige_spells",
+    "feature.vestige_vestige_power",
+    "feature.vestige_vestige_recovery",
+    "feature.vestige_semblance_of_life"
+  ],
+  "action_ids": [
+    "action.vestige_vestige_companion",
+    "action.vestige_vestige_recovery",
+    "action.vestige_semblance_of_life"
+  ]
 }

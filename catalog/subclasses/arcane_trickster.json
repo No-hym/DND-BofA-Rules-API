@@ -1,11 +1,68 @@
 {
   "id": "subclass.arcane_trickster",
-  "name": {"ru": "Мистический ловкач", "en": "Arcane Trickster"},
-  "description": {"ru": "Актуальная версия PHB24. Сведения импортированы из Rogue_rules_2024.md.", "en": "Актуальная версия PHB24. Imported from Rogue_rules_2024.md."},
+  "name": {
+    "ru": "Мистический ловкач",
+    "en": "Arcane Trickster"
+  },
+  "description": {
+    "ru": "Актуальная версия PHB24. Сведения импортированы из Rogue_rules_2024.md.",
+    "en": "Актуальная версия PHB24. Imported from Rogue_rules_2024.md."
+  },
   "source": "Rogue_rules_2024.md",
-  "tags": ["rogue", "subclass", "research_import"],
+  "tags": [
+    "rogue",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.rogue",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 9}, {"class_level": 13}, {"class_level": 17}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.arcane_trickster_spellcasting",
+        "feature.arcane_trickster_mage_hand_legerdemain"
+      ],
+      "action_grants": [
+        "action.arcane_trickster_mage_hand_legerdemain"
+      ]
+    },
+    {
+      "class_level": 9,
+      "feature_grants": [
+        "feature.arcane_trickster_magical_ambush"
+      ]
+    },
+    {
+      "class_level": 13,
+      "feature_grants": [
+        "feature.arcane_trickster_versatile_trickster"
+      ],
+      "action_grants": [
+        "action.arcane_trickster_versatile_trickster"
+      ]
+    },
+    {
+      "class_level": 17,
+      "feature_grants": [
+        "feature.arcane_trickster_spell_thief"
+      ],
+      "action_grants": [
+        "action.arcane_trickster_spell_thief"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.arcane_trickster_spellcasting",
+    "feature.arcane_trickster_mage_hand_legerdemain",
+    "feature.arcane_trickster_magical_ambush",
+    "feature.arcane_trickster_versatile_trickster",
+    "feature.arcane_trickster_spell_thief"
+  ],
+  "action_ids": [
+    "action.arcane_trickster_mage_hand_legerdemain",
+    "action.arcane_trickster_versatile_trickster",
+    "action.arcane_trickster_spell_thief"
+  ]
 }

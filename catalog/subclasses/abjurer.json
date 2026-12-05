@@ -1,11 +1,66 @@
 {
   "id": "subclass.abjurer",
-  "name": {"ru": "Оградитель", "en": "Abjurer"},
-  "description": {"ru": "Актуальная версия PHB24. Сведения импортированы из Wizard_DnD_2024.md.", "en": "Актуальная версия PHB24. Imported from Wizard_DnD_2024.md."},
+  "name": {
+    "ru": "Оградитель",
+    "en": "Abjurer"
+  },
+  "description": {
+    "ru": "Актуальная версия PHB24. Сведения импортированы из Wizard_DnD_2024.md.",
+    "en": "Актуальная версия PHB24. Imported from Wizard_DnD_2024.md."
+  },
   "source": "Wizard_DnD_2024.md",
-  "tags": ["wizard", "subclass", "research_import"],
+  "tags": [
+    "wizard",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.wizard",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 10}, {"class_level": 14}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.abjurer_arcane_ward"
+      ],
+      "action_grants": [
+        "action.abjurer_arcane_ward"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.abjurer_projected_ward"
+      ],
+      "action_grants": [
+        "action.abjurer_projected_ward"
+      ]
+    },
+    {
+      "class_level": 10,
+      "feature_grants": [
+        "feature.abjurer_spell_breaker"
+      ],
+      "action_grants": [
+        "action.abjurer_spell_breaker"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.abjurer_spell_resistance"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.abjurer_arcane_ward",
+    "feature.abjurer_projected_ward",
+    "feature.abjurer_spell_breaker",
+    "feature.abjurer_spell_resistance"
+  ],
+  "action_ids": [
+    "action.abjurer_arcane_ward",
+    "action.abjurer_projected_ward",
+    "action.abjurer_spell_breaker"
+  ]
 }

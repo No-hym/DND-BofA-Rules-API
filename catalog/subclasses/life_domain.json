@@ -1,11 +1,53 @@
 {
   "id": "subclass.life_domain",
-  "name": {"ru": "Домен Жизни", "en": "Life Domain"},
-  "description": {"ru": "Актуальная версия PHB24. Сведения импортированы из Жрец — предметная документация.md.", "en": "Актуальная версия PHB24. Imported from Жрец — предметная документация.md."},
+  "name": {
+    "ru": "Домен Жизни",
+    "en": "Life Domain"
+  },
+  "description": {
+    "ru": "Актуальная версия PHB24. Сведения импортированы из Жрец — предметная документация.md.",
+    "en": "Актуальная версия PHB24. Imported from Жрец — предметная документация.md."
+  },
   "source": "Жрец — предметная документация.md",
-  "tags": ["cleric", "subclass", "research_import"],
+  "tags": [
+    "cleric",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.cleric",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 17}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.life_domain_disciple_of_life",
+        "feature.life_domain_preserve_life"
+      ],
+      "action_grants": [
+        "action.life_domain_preserve_life"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.life_domain_blessed_healer"
+      ]
+    },
+    {
+      "class_level": 17,
+      "feature_grants": [
+        "feature.life_domain_supreme_healing"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.life_domain_disciple_of_life",
+    "feature.life_domain_preserve_life",
+    "feature.life_domain_blessed_healer",
+    "feature.life_domain_supreme_healing"
+  ],
+  "action_ids": [
+    "action.life_domain_preserve_life"
+  ]
 }

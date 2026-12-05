@@ -246,7 +246,7 @@ class Context:
                 raise CatalogError(f"ruleset/{name}.json: duplicate entry id")
             self.tables[name] = set(ids)
         self.records = {}   # id -> (file, value)
-        self.refs = []      # (source_file, target_id, expected_kinds, owner_edge)
+        self.reference_edges = []      # (source_file, target_id, expected_kinds, owner_edge)
 
     def table(self, name):
         return self.tables[name]
@@ -256,7 +256,7 @@ class Context:
             raise CatalogError(f"{file}: malformed reference {target!r}")
         if isinstance(expected, str):
             expected = (expected,)
-        self.refs.append((str(file), target, expected, owner))
+        self.reference_edges.append((str(file), target, expected, owner))
 
     def refs(self, file, targets, expected=None, owner=False):
         for target in targets or []:
@@ -604,7 +604,7 @@ def validate_semantics(ctx: Context):
             ctx.proficiencies(file, multiclassing.get("granted_proficiencies"))
             ctx.proficiencies(file, multiclassing.get("granted_armor_training"))
         elif kind == "subclass":
-            ctx.ref(file, data["class_id"], "class")
+            ctx.ref(file, data["class_id"], "class", owner=True)
             ctx.requirements(file, data.get("requirements"))
             ctx.refs(file, data.get("feature_ids"), "feature")
             ctx.refs(file, data.get("action_ids"), "action")
@@ -837,7 +837,7 @@ def validate_semantics(ctx: Context):
                     raise CatalogError(f"{where}: no more than nine spell levels")
 
     # Resolve references against the full index.
-    for source_file, target, expected, _owner in ctx.refs:
+    for source_file, target, expected, _owner in ctx.reference_edges:
         if target not in ctx.records:
             raise CatalogError(f"{source_file}: missing dependency {target!r}")
         if expected is not None and ctx.records[target][2] not in expected:
@@ -848,7 +848,7 @@ def validate_semantics(ctx: Context):
     adjacency = {identifier: [] for identifier in ctx.records}
     by_file = {str(file.relative_to(ROOT)): identifier
                for identifier, (file, _value, _kind) in ctx.records.items()}
-    for source_file, target, _expected, owner in ctx.refs:
+    for source_file, target, _expected, owner in ctx.reference_edges:
         if owner:
             continue
         source_id = by_file.get(source_file)

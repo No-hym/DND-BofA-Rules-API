@@ -1,11 +1,73 @@
 {
   "id": "subclass.cavalier",
-  "name": {"ru": "Кавалерист", "en": "Cavalier"},
-  "description": {"ru": "Официальный подкласс воина, ориентированный на защиту и верховую езду.", "en": "Официальный подкласс воина, ориентированный на защиту и верховую езду."},
+  "name": {
+    "ru": "Кавалерист",
+    "en": "Cavalier"
+  },
+  "description": {
+    "ru": "Официальный подкласс воина, ориентированный на защиту и верховую езду.",
+    "en": "Официальный подкласс воина, ориентированный на защиту и верховую езду."
+  },
   "source": "fighter-reference.md; official 5e publication set",
-  "tags": ["fighter", "subclass", "research_import"],
+  "tags": [
+    "fighter",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.fighter",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 7}, {"class_level": 10}, {"class_level": 15}, {"class_level": 18}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.cavalier_bonus_proficiency",
+        "feature.cavalier_born_to_the_saddle",
+        "feature.cavalier_unwavering_mark"
+      ],
+      "action_grants": [
+        "action.cavalier_unwavering_mark"
+      ]
+    },
+    {
+      "class_level": 7,
+      "feature_grants": [
+        "feature.cavalier_warding_maneuver"
+      ]
+    },
+    {
+      "class_level": 10,
+      "feature_grants": [
+        "feature.cavalier_hold_the_line"
+      ],
+      "action_grants": [
+        "action.cavalier_hold_the_line"
+      ]
+    },
+    {
+      "class_level": 15,
+      "feature_grants": [
+        "feature.cavalier_ferocious_charger"
+      ]
+    },
+    {
+      "class_level": 18,
+      "feature_grants": [
+        "feature.cavalier_vigilant_defender"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.cavalier_bonus_proficiency",
+    "feature.cavalier_born_to_the_saddle",
+    "feature.cavalier_unwavering_mark",
+    "feature.cavalier_warding_maneuver",
+    "feature.cavalier_hold_the_line",
+    "feature.cavalier_ferocious_charger",
+    "feature.cavalier_vigilant_defender"
+  ],
+  "action_ids": [
+    "action.cavalier_unwavering_mark",
+    "action.cavalier_hold_the_line"
+  ]
 }

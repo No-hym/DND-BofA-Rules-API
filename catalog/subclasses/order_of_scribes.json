@@ -1,11 +1,72 @@
 {
   "id": "subclass.order_of_scribes",
-  "name": {"ru": "Орден писцов", "en": "Order of Scribes"},
-  "description": {"ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Wizard_DnD_2024.md.", "en": "Legacy-вариант; отдельная версия. Imported from Wizard_DnD_2024.md."},
+  "name": {
+    "ru": "Орден писцов",
+    "en": "Order of Scribes"
+  },
+  "description": {
+    "ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Wizard_DnD_2024.md.",
+    "en": "Legacy-вариант; отдельная версия. Imported from Wizard_DnD_2024.md."
+  },
   "source": "Wizard_DnD_2024.md",
-  "tags": ["wizard", "subclass", "research_import"],
+  "tags": [
+    "wizard",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.wizard",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 10}, {"class_level": 14}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.order_of_scribes_wizardly_quill",
+        "feature.order_of_scribes_awakened_spellbook"
+      ],
+      "action_grants": [
+        "action.order_of_scribes_wizardly_quill"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.order_of_scribes_manifest_mind"
+      ],
+      "action_grants": [
+        "action.order_of_scribes_manifest_mind"
+      ]
+    },
+    {
+      "class_level": 10,
+      "feature_grants": [
+        "feature.order_of_scribes_master_scrivener"
+      ],
+      "action_grants": [
+        "action.order_of_scribes_master_scrivener"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.order_of_scribes_one_with_the_word"
+      ],
+      "action_grants": [
+        "action.order_of_scribes_one_with_the_word"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.order_of_scribes_wizardly_quill",
+    "feature.order_of_scribes_awakened_spellbook",
+    "feature.order_of_scribes_manifest_mind",
+    "feature.order_of_scribes_master_scrivener",
+    "feature.order_of_scribes_one_with_the_word"
+  ],
+  "action_ids": [
+    "action.order_of_scribes_wizardly_quill",
+    "action.order_of_scribes_manifest_mind",
+    "action.order_of_scribes_master_scrivener",
+    "action.order_of_scribes_one_with_the_word"
+  ]
 }

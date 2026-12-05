@@ -1,11 +1,68 @@
 {
   "id": "subclass.transmuter",
-  "name": {"ru": "Преобразователь", "en": "Transmuter"},
-  "description": {"ru": "Указан в Arcana Unleashed; требует проверки платного источника. Сведения импортированы из Wizard_DnD_2024.md.", "en": "Указан в Arcana Unleashed; требует проверки платного источника. Imported from Wizard_DnD_2024.md."},
+  "name": {
+    "ru": "Преобразователь",
+    "en": "Transmuter"
+  },
+  "description": {
+    "ru": "Указан в Arcana Unleashed; требует проверки платного источника. Сведения импортированы из Wizard_DnD_2024.md.",
+    "en": "Указан в Arcana Unleashed; требует проверки платного источника. Imported from Wizard_DnD_2024.md."
+  },
   "source": "Wizard_DnD_2024.md",
-  "tags": ["wizard", "subclass", "research_import"],
+  "tags": [
+    "wizard",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.wizard",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 10}, {"class_level": 14}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.transmuter_transmuters_stone",
+        "feature.transmuter_wondrous_alteration"
+      ],
+      "action_grants": [
+        "action.transmuter_transmuters_stone",
+        "action.transmuter_wondrous_alteration"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.transmuter_empowered_transmutation"
+      ]
+    },
+    {
+      "class_level": 10,
+      "feature_grants": [
+        "feature.transmuter_potent_stone",
+        "feature.transmuter_shape_shifter"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.transmuter_master_transmuter"
+      ],
+      "action_grants": [
+        "action.transmuter_master_transmuter"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.transmuter_transmuters_stone",
+    "feature.transmuter_wondrous_alteration",
+    "feature.transmuter_empowered_transmutation",
+    "feature.transmuter_potent_stone",
+    "feature.transmuter_shape_shifter",
+    "feature.transmuter_master_transmuter"
+  ],
+  "action_ids": [
+    "action.transmuter_transmuters_stone",
+    "action.transmuter_wondrous_alteration",
+    "action.transmuter_master_transmuter"
+  ]
 }

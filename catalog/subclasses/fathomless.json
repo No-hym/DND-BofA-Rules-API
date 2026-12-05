@@ -1,11 +1,72 @@
 {
   "id": "subclass.fathomless",
-  "name": {"ru": "Бездонный", "en": "The Fathomless"},
-  "description": {"ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Warlock_DnD_2024.md.", "en": "Legacy-вариант; отдельная версия. Imported from Warlock_DnD_2024.md."},
+  "name": {
+    "ru": "Бездонный",
+    "en": "The Fathomless"
+  },
+  "description": {
+    "ru": "Legacy-вариант; отдельная версия. Сведения импортированы из Warlock_DnD_2024.md.",
+    "en": "Legacy-вариант; отдельная версия. Imported from Warlock_DnD_2024.md."
+  },
   "source": "Warlock_DnD_2024.md",
-  "tags": ["warlock", "subclass", "research_import"],
+  "tags": [
+    "warlock",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.warlock",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 10}, {"class_level": 14}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.fathomless_expanded_spell_list",
+        "feature.fathomless_tentacle_of_the_deep",
+        "feature.fathomless_gift_of_the_sea"
+      ],
+      "action_grants": [
+        "action.fathomless_tentacle_of_the_deep"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.fathomless_oceanic_soul",
+        "feature.fathomless_guardian_coil"
+      ],
+      "action_grants": [
+        "action.fathomless_guardian_coil"
+      ]
+    },
+    {
+      "class_level": 10,
+      "feature_grants": [
+        "feature.fathomless_grasping_tentacles"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.fathomless_fathomless_plunge"
+      ],
+      "action_grants": [
+        "action.fathomless_fathomless_plunge"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.fathomless_expanded_spell_list",
+    "feature.fathomless_tentacle_of_the_deep",
+    "feature.fathomless_gift_of_the_sea",
+    "feature.fathomless_oceanic_soul",
+    "feature.fathomless_guardian_coil",
+    "feature.fathomless_grasping_tentacles",
+    "feature.fathomless_fathomless_plunge"
+  ],
+  "action_ids": [
+    "action.fathomless_tentacle_of_the_deep",
+    "action.fathomless_guardian_coil",
+    "action.fathomless_fathomless_plunge"
+  ]
 }

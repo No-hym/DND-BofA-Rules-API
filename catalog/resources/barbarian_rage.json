@@ -1,0 +1,49 @@
+{
+  "id": "resource.barbarian_rage",
+  "name": {
+    "ru": "Ярость",
+    "en": "Rage"
+  },
+  "description": {
+    "ru": "Классовый запас: Ярость. Максимум: 2.",
+    "en": "Rage class resource. See the class feature for recovery details."
+  },
+  "source": "Barbarian_2024_reference.md#3",
+  "owner_id": "class.barbarian",
+  "automation_mode": "manual",
+  "max_value": 2,
+  "progression": [
+    {
+      "level": 3,
+      "value": 3
+    },
+    {
+      "level": 6,
+      "value": 4
+    },
+    {
+      "level": 12,
+      "value": 5
+    },
+    {
+      "level": 17,
+      "value": 6
+    }
+  ],
+  "recovery_rules": [
+    {
+      "trigger": "short_rest",
+      "description": {
+        "ru": "По условиям способности на коротком отдыхе",
+        "en": "As specified by the feature on a short rest"
+      }
+    },
+    {
+      "trigger": "long_rest",
+      "description": {
+        "ru": "По условиям способности на продолжительном отдыхе",
+        "en": "As specified by the feature on a long rest"
+      }
+    }
+  ]
+}

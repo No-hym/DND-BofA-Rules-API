@@ -1,11 +1,68 @@
 {
   "id": "subclass.reanimator",
-  "name": {"ru": "Реаниматор", "en": "Reanimator"},
-  "description": {"ru": "Официальное дополнение RTHW 2026; требует финальной сверки. Сведения импортированы из Изобретатель — предметная документация D&D.md.", "en": "Официальное дополнение RTHW 2026; требует финальной сверки. Imported from Изобретатель — предметная документация D&D.md."},
+  "name": {
+    "ru": "Реаниматор",
+    "en": "Reanimator"
+  },
+  "description": {
+    "ru": "Официальное дополнение RTHW 2026; требует финальной сверки. Сведения импортированы из Изобретатель — предметная документация D&D.md.",
+    "en": "Официальное дополнение RTHW 2026; требует финальной сверки. Imported from Изобретатель — предметная документация D&D.md."
+  },
   "source": "Изобретатель — предметная документация D&D.md",
-  "tags": ["artificer", "subclass", "research_import"],
+  "tags": [
+    "artificer",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.artificer",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 5}, {"class_level": 9}, {"class_level": 15}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.reanimator_reanimator_spells",
+        "feature.reanimator_reanimators_skill_set",
+        "feature.reanimator_reanimated_companion"
+      ],
+      "action_grants": [
+        "action.reanimator_reanimated_companion"
+      ]
+    },
+    {
+      "class_level": 5,
+      "feature_grants": [
+        "feature.reanimator_strange_modifications"
+      ]
+    },
+    {
+      "class_level": 9,
+      "feature_grants": [
+        "feature.reanimator_improved_reanimation",
+        "feature.reanimator_macabre_modifications"
+      ]
+    },
+    {
+      "class_level": 15,
+      "feature_grants": [
+        "feature.reanimator_refined_reanimation"
+      ],
+      "action_grants": [
+        "action.reanimator_refined_reanimation"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.reanimator_reanimator_spells",
+    "feature.reanimator_reanimators_skill_set",
+    "feature.reanimator_reanimated_companion",
+    "feature.reanimator_strange_modifications",
+    "feature.reanimator_improved_reanimation",
+    "feature.reanimator_macabre_modifications",
+    "feature.reanimator_refined_reanimation"
+  ],
+  "action_ids": [
+    "action.reanimator_reanimated_companion",
+    "action.reanimator_refined_reanimation"
+  ]
 }

@@ -1,30 +1,315 @@
 {
   "id": "class.wizard",
-  "name": {"ru": "Волшебник", "en": "Wizard"},
-  "description": {"ru": "Базовый класс волшебника по Player’s Handbook 2024 с книгой заклинаний и полным колдовством.", "en": "The 2024 Wizard base class with a spellbook and full spellcasting."},
+  "name": {
+    "ru": "Волшебник",
+    "en": "Wizard"
+  },
+  "description": {
+    "ru": "Базовый класс волшебника по Player’s Handbook 2024 с книгой заклинаний и полным колдовством.",
+    "en": "The 2024 Wizard base class with a spellbook and full spellcasting."
+  },
   "source": "Player’s Handbook 2024; Basic Rules 2024",
-  "tags": ["wizard", "full_caster", "phb2024"],
+  "tags": [
+    "wizard",
+    "full_caster",
+    "phb2024"
+  ],
   "hit_die": 6,
-  "primary_abilities": ["intelligence"],
+  "primary_abilities": [
+    "int"
+  ],
   "max_level": 20,
   "subclass_unlock_level": 3,
   "creation": {
-    "initial_hp": {"type": "custom", "description": {"ru": "6 + модификатор CON", "en": "6 + CON modifier"}},
-    "saving_throw_proficiencies": [{"type": "saving_throw", "id": "intelligence"}, {"type": "saving_throw", "id": "wisdom"}],
-    "skill_choices": {"id": "wizard_skills", "choose": 2, "options": ["arcana", "history", "insight", "investigation", "medicine", "nature", "religion"]},
-    "weapon_proficiencies": [{"type": "weapon", "category": "simple"}],
-    "starting_money_options": [{"amount": 5, "currency": "gp"}, {"amount": 55, "currency": "gp"}]
+    "initial_hp": {
+      "type": "custom",
+      "description": {
+        "ru": "6 + модификатор CON",
+        "en": "6 + CON modifier"
+      }
+    },
+    "saving_throw_proficiencies": [
+      {
+        "type": "saving_throw",
+        "id": "int"
+      },
+      {
+        "type": "saving_throw",
+        "id": "wis"
+      }
+    ],
+    "skill_choices": {
+      "id": "wizard_skills",
+      "choose": 2,
+      "options": [
+        "arcana",
+        "history",
+        "insight",
+        "investigation",
+        "medicine",
+        "nature",
+        "religion"
+      ]
+    },
+    "weapon_proficiencies": [
+      {
+        "type": "weapon",
+        "category": "simple"
+      }
+    ],
+    "starting_money_options": [
+      {
+        "amount": 5,
+        "currency": "gp"
+      },
+      {
+        "amount": 55,
+        "currency": "gp"
+      }
+    ]
   },
-  "multiclassing": {"requirements": [{"requirement_type": "ability_score", "target": "intelligence", "operator": ">=", "value": 13}]},
+  "multiclassing": {
+    "requirements": [
+      {
+        "requirement_type": "ability_score",
+        "target": "int",
+        "operator": ">=",
+        "value": 13
+      }
+    ]
+  },
   "progression": [
-    {"level": 1, "feature_upgrades": [{"ru": "Использование заклинаний, Знаток ритуалов, Магическое восстановление", "en": "Spellcasting, Ritual Adept, Arcane Recovery"}]},
-    {"level": 2, "feature_upgrades": [{"ru": "Учёный", "en": "Scholar"}]}, {"level": 3, "subclass_selection": true},
-    {"level": 4, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 5, "feature_upgrades": [{"ru": "Запоминание заклинания", "en": "Memorize Spell"}]}, {"level": 6}, {"level": 7},
-    {"level": 8, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 9}, {"level": 10}, {"level": 11},
-    {"level": 12, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 13}, {"level": 14}, {"level": 15},
-    {"level": 16, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 17}, {"level": 18, "feature_upgrades": [{"ru": "Мастерство заклинаний", "en": "Spell Mastery"}]},
-    {"level": 19, "feat_grants": [{"ru": "Эпический дар или другая допустимая черта", "en": "Epic Boon or another eligible feat"}]}, {"level": 20, "feature_upgrades": [{"ru": "Фирменные заклинания", "en": "Signature Spells"}]}
+    {
+      "level": 1,
+      "feature_upgrades": [
+        {
+          "ru": "Использование заклинаний, Знаток ритуалов, Магическое восстановление",
+          "en": "Spellcasting, Ritual Adept, Arcane Recovery"
+        }
+      ],
+      "feature_grants": [
+        "feature.wizard_spellcasting",
+        "feature.wizard_ritual_adept",
+        "feature.wizard_arcane_recovery"
+      ],
+      "action_grants": [
+        "action.wizard_arcane_recovery"
+      ]
+    },
+    {
+      "level": 2,
+      "feature_upgrades": [
+        {
+          "ru": "Учёный",
+          "en": "Scholar"
+        }
+      ],
+      "feature_grants": [
+        "feature.wizard_scholar"
+      ]
+    },
+    {
+      "level": 3,
+      "subclass_selection": true,
+      "feature_upgrades": [
+        {
+          "ru": "Выбор подкласса и его способности",
+          "en": "Choose a subclass and gain its features"
+        }
+      ],
+      "feature_grants": [
+        "feature.wizard_subclass_level_3"
+      ]
+    },
+    {
+      "level": 4,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "feature_upgrades": [
+        {
+          "ru": "Запоминание заклинания",
+          "en": "Memorize Spell"
+        }
+      ],
+      "feature_grants": [
+        "feature.wizard_memorize_spell"
+      ],
+      "action_grants": [
+        "action.wizard_memorize_spell"
+      ]
+    },
+    {
+      "level": 6,
+      "feature_upgrades": [
+        {
+          "ru": "Способности выбранного подкласса",
+          "en": "Features of the chosen subclass"
+        }
+      ],
+      "feature_grants": [
+        "feature.wizard_subclass_level_6"
+      ]
+    },
+    {
+      "level": 7
+    },
+    {
+      "level": 8,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 9
+    },
+    {
+      "level": 10,
+      "feature_upgrades": [
+        {
+          "ru": "Способности выбранного подкласса",
+          "en": "Features of the chosen subclass"
+        }
+      ],
+      "feature_grants": [
+        "feature.wizard_subclass_level_10"
+      ]
+    },
+    {
+      "level": 11
+    },
+    {
+      "level": 12,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 13
+    },
+    {
+      "level": 14,
+      "feature_upgrades": [
+        {
+          "ru": "Способности выбранного подкласса",
+          "en": "Features of the chosen subclass"
+        }
+      ],
+      "feature_grants": [
+        "feature.wizard_subclass_level_14"
+      ]
+    },
+    {
+      "level": 15
+    },
+    {
+      "level": 16,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 17
+    },
+    {
+      "level": 18,
+      "feature_upgrades": [
+        {
+          "ru": "Мастерство заклинаний",
+          "en": "Spell Mastery"
+        }
+      ],
+      "feature_grants": [
+        "feature.wizard_spell_mastery"
+      ]
+    },
+    {
+      "level": 19,
+      "feat_grants": [
+        {
+          "ru": "Эпический дар или другая допустимая черта",
+          "en": "Epic Boon or another eligible feat"
+        }
+      ]
+    },
+    {
+      "level": 20,
+      "feature_upgrades": [
+        {
+          "ru": "Фирменные заклинания",
+          "en": "Signature Spells"
+        }
+      ],
+      "feature_grants": [
+        "feature.wizard_signature_spells"
+      ]
+    }
   ],
-  "spellcasting": {"enabled": true, "unlock_level": 1, "ability": "intelligence", "casting_system": "spell_slots", "caster_progression": "full", "preparation_mode": "spellbook_prepared", "ritual_casting": {"ru": "Заклинания с тегом Ritual можно накладывать непосредственно из книги как ритуалы.", "en": "Ritual-tagged spells can be cast directly from the spellbook as rituals."}, "spellcasting_focus": ["arcane_focus", "spellbook"]},
-  "automation_mode": "manual_review"
+  "spellcasting": {
+    "enabled": true,
+    "unlock_level": 1,
+    "ability": "int",
+    "casting_system": "standard",
+    "caster_progression": "full",
+    "preparation_mode": "spellbook",
+    "ritual_casting": {
+      "ru": "Заклинания с тегом Ritual можно накладывать непосредственно из книги как ритуалы.",
+      "en": "Ritual-tagged spells can be cast directly from the spellbook as rituals."
+    },
+    "spellcasting_focus": [
+      "arcane_focus",
+      "spellbook"
+    ]
+  },
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.wizard_spellcasting",
+    "feature.wizard_ritual_adept",
+    "feature.wizard_arcane_recovery",
+    "feature.wizard_scholar",
+    "feature.wizard_memorize_spell",
+    "feature.wizard_spell_mastery",
+    "feature.wizard_signature_spells",
+    "feature.wizard_subclass_level_3",
+    "feature.wizard_subclass_level_6",
+    "feature.wizard_subclass_level_10",
+    "feature.wizard_subclass_level_14"
+  ],
+  "action_ids": [
+    "action.wizard_arcane_recovery",
+    "action.wizard_memorize_spell"
+  ],
+  "subclass_ids": [
+    "subclass.abjurer",
+    "subclass.diviner",
+    "subclass.evoker",
+    "subclass.illusionist",
+    "subclass.bladesinger",
+    "subclass.conjurer",
+    "subclass.enchanter",
+    "subclass.necromancer",
+    "subclass.transmuter",
+    "subclass.war_magic",
+    "subclass.chronurgy_magic",
+    "subclass.graviturgy_magic",
+    "subclass.order_of_scribes"
+  ],
+  "resource_ids": [
+    "resource.wizard_arcane_recovery"
+  ]
 }

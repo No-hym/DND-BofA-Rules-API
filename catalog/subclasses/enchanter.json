@@ -1,11 +1,68 @@
 {
   "id": "subclass.enchanter",
-  "name": {"ru": "Очарователь", "en": "Enchanter"},
-  "description": {"ru": "Указан в Arcana Unleashed; требует проверки платного источника. Сведения импортированы из Wizard_DnD_2024.md.", "en": "Указан в Arcana Unleashed; требует проверки платного источника. Imported from Wizard_DnD_2024.md."},
+  "name": {
+    "ru": "Очарователь",
+    "en": "Enchanter"
+  },
+  "description": {
+    "ru": "Указан в Arcana Unleashed; требует проверки платного источника. Сведения импортированы из Wizard_DnD_2024.md.",
+    "en": "Указан в Arcana Unleashed; требует проверки платного источника. Imported from Wizard_DnD_2024.md."
+  },
   "source": "Wizard_DnD_2024.md",
-  "tags": ["wizard", "subclass", "research_import"],
+  "tags": [
+    "wizard",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.wizard",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 10}, {"class_level": 14}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.enchanter_enchanting_conversationalist",
+        "feature.enchanter_hypnotic_presence"
+      ],
+      "action_grants": [
+        "action.enchanter_hypnotic_presence"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.enchanter_split_enchantment"
+      ]
+    },
+    {
+      "class_level": 10,
+      "feature_grants": [
+        "feature.enchanter_instinctive_charm"
+      ],
+      "action_grants": [
+        "action.enchanter_instinctive_charm"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.enchanter_alter_memories"
+      ],
+      "action_grants": [
+        "action.enchanter_alter_memories"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.enchanter_enchanting_conversationalist",
+    "feature.enchanter_hypnotic_presence",
+    "feature.enchanter_split_enchantment",
+    "feature.enchanter_instinctive_charm",
+    "feature.enchanter_alter_memories"
+  ],
+  "action_ids": [
+    "action.enchanter_hypnotic_presence",
+    "action.enchanter_instinctive_charm",
+    "action.enchanter_alter_memories"
+  ]
 }

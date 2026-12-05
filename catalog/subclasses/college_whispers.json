@@ -1,11 +1,57 @@
 {
   "id": "subclass.college_whispers",
-  "name": {"ru": "Коллегия шёпотов", "en": "College of Whispers"},
-  "description": {"ru": "Legacy-вариант; требуется сверка совместимости. Сведения импортированы из Bard_DnD_2024.md.", "en": "Legacy-вариант; требуется сверка совместимости. Imported from Bard_DnD_2024.md."},
+  "name": {
+    "ru": "Коллегия шёпотов",
+    "en": "College of Whispers"
+  },
+  "description": {
+    "ru": "Legacy-вариант; требуется сверка совместимости. Сведения импортированы из Bard_DnD_2024.md.",
+    "en": "Legacy-вариант; требуется сверка совместимости. Imported from Bard_DnD_2024.md."
+  },
   "source": "Bard_DnD_2024.md",
-  "tags": ["bard", "subclass", "research_import"],
+  "tags": [
+    "bard",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.bard",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 14}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.college_whispers_psychic_blades",
+        "feature.college_whispers_words_of_terror"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.college_whispers_mantle_of_whispers"
+      ],
+      "action_grants": [
+        "action.college_whispers_mantle_of_whispers"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.college_whispers_shadow_lore"
+      ],
+      "action_grants": [
+        "action.college_whispers_shadow_lore"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.college_whispers_psychic_blades",
+    "feature.college_whispers_words_of_terror",
+    "feature.college_whispers_mantle_of_whispers",
+    "feature.college_whispers_shadow_lore"
+  ],
+  "action_ids": [
+    "action.college_whispers_mantle_of_whispers",
+    "action.college_whispers_shadow_lore"
+  ]
 }

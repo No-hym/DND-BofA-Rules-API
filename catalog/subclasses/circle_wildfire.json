@@ -1,11 +1,68 @@
 {
   "id": "subclass.circle_wildfire",
-  "name": {"ru": "Круг Дикого огня", "en": "Circle of Wildfire"},
-  "description": {"ru": "Legacy-вариант 2014; отдельная версия. Сведения импортированы из Druid_rules_reference.md.", "en": "Legacy-вариант 2014; отдельная версия. Imported from Druid_rules_reference.md."},
+  "name": {
+    "ru": "Круг Дикого огня",
+    "en": "Circle of Wildfire"
+  },
+  "description": {
+    "ru": "Legacy-вариант 2014; отдельная версия. Сведения импортированы из Druid_rules_reference.md.",
+    "en": "Legacy-вариант 2014; отдельная версия. Imported from Druid_rules_reference.md."
+  },
   "source": "Druid_rules_reference.md",
-  "tags": ["druid", "subclass", "research_import"],
+  "tags": [
+    "druid",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.druid",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 10}, {"class_level": 14}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.circle_wildfire_circle_spells",
+        "feature.circle_wildfire_summon_wildfire_spirit"
+      ],
+      "action_grants": [
+        "action.circle_wildfire_summon_wildfire_spirit"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.circle_wildfire_enhanced_bond"
+      ]
+    },
+    {
+      "class_level": 10,
+      "feature_grants": [
+        "feature.circle_wildfire_cauterizing_flames"
+      ],
+      "action_grants": [
+        "action.circle_wildfire_cauterizing_flames"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.circle_wildfire_blazing_revival"
+      ],
+      "action_grants": [
+        "action.circle_wildfire_blazing_revival"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.circle_wildfire_circle_spells",
+    "feature.circle_wildfire_summon_wildfire_spirit",
+    "feature.circle_wildfire_enhanced_bond",
+    "feature.circle_wildfire_cauterizing_flames",
+    "feature.circle_wildfire_blazing_revival"
+  ],
+  "action_ids": [
+    "action.circle_wildfire_summon_wildfire_spirit",
+    "action.circle_wildfire_cauterizing_flames",
+    "action.circle_wildfire_blazing_revival"
+  ]
 }

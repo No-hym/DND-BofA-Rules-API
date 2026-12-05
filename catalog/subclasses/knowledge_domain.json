@@ -1,11 +1,57 @@
 {
   "id": "subclass.knowledge_domain",
-  "name": {"ru": "Домен Знания", "en": "Knowledge Domain"},
-  "description": {"ru": "Официальное дополнение 2024; требует сверки источника. Сведения импортированы из Жрец — предметная документация.md.", "en": "Официальное дополнение 2024; требует сверки источника. Imported from Жрец — предметная документация.md."},
+  "name": {
+    "ru": "Домен Знания",
+    "en": "Knowledge Domain"
+  },
+  "description": {
+    "ru": "Официальное дополнение 2024; требует сверки источника. Сведения импортированы из Жрец — предметная документация.md.",
+    "en": "Официальное дополнение 2024; требует сверки источника. Imported from Жрец — предметная документация.md."
+  },
   "source": "Жрец — предметная документация.md",
-  "tags": ["cleric", "subclass", "research_import"],
+  "tags": [
+    "cleric",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.cleric",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 17}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.knowledge_domain_blessings_of_knowledge",
+        "feature.knowledge_domain_mind_magic"
+      ],
+      "action_grants": [
+        "action.knowledge_domain_mind_magic"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.knowledge_domain_unfettered_mind"
+      ]
+    },
+    {
+      "class_level": 17,
+      "feature_grants": [
+        "feature.knowledge_domain_divine_foreknowledge"
+      ],
+      "action_grants": [
+        "action.knowledge_domain_divine_foreknowledge"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.knowledge_domain_blessings_of_knowledge",
+    "feature.knowledge_domain_mind_magic",
+    "feature.knowledge_domain_unfettered_mind",
+    "feature.knowledge_domain_divine_foreknowledge"
+  ],
+  "action_ids": [
+    "action.knowledge_domain_mind_magic",
+    "action.knowledge_domain_divine_foreknowledge"
+  ]
 }

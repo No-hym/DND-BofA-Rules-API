@@ -1,11 +1,66 @@
 {
   "id": "subclass.illusionist",
-  "name": {"ru": "Иллюзионист", "en": "Illusionist"},
-  "description": {"ru": "Актуальная версия PHB24. Сведения импортированы из Wizard_DnD_2024.md.", "en": "Актуальная версия PHB24. Imported from Wizard_DnD_2024.md."},
+  "name": {
+    "ru": "Иллюзионист",
+    "en": "Illusionist"
+  },
+  "description": {
+    "ru": "Актуальная версия PHB24. Сведения импортированы из Wizard_DnD_2024.md.",
+    "en": "Актуальная версия PHB24. Imported from Wizard_DnD_2024.md."
+  },
   "source": "Wizard_DnD_2024.md",
-  "tags": ["wizard", "subclass", "research_import"],
+  "tags": [
+    "wizard",
+    "subclass",
+    "research_import"
+  ],
   "class_id": "class.wizard",
   "unlock_level": 3,
-  "progression": [{"class_level": 3}, {"class_level": 6}, {"class_level": 10}, {"class_level": 14}],
-  "automation_mode": "manual_review"
+  "progression": [
+    {
+      "class_level": 3,
+      "feature_grants": [
+        "feature.illusionist_improved_illusions"
+      ],
+      "action_grants": [
+        "action.illusionist_improved_illusions"
+      ]
+    },
+    {
+      "class_level": 6,
+      "feature_grants": [
+        "feature.illusionist_phantasmal_creatures"
+      ]
+    },
+    {
+      "class_level": 10,
+      "feature_grants": [
+        "feature.illusionist_illusory_self"
+      ],
+      "action_grants": [
+        "action.illusionist_illusory_self"
+      ]
+    },
+    {
+      "class_level": 14,
+      "feature_grants": [
+        "feature.illusionist_illusory_reality"
+      ],
+      "action_grants": [
+        "action.illusionist_illusory_reality"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.illusionist_improved_illusions",
+    "feature.illusionist_phantasmal_creatures",
+    "feature.illusionist_illusory_self",
+    "feature.illusionist_illusory_reality"
+  ],
+  "action_ids": [
+    "action.illusionist_improved_illusions",
+    "action.illusionist_illusory_self",
+    "action.illusionist_illusory_reality"
+  ]
 }

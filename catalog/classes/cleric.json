@@ -1,32 +1,355 @@
 {
   "id": "class.cleric",
-  "name": {"ru": "Жрец", "en": "Cleric"},
-  "description": {"ru": "Базовый класс жреца по Player’s Handbook 2024 с Божественным каналом и доменом.", "en": "The 2024 Cleric base class with Channel Divinity and a Divine Order."},
+  "name": {
+    "ru": "Жрец",
+    "en": "Cleric"
+  },
+  "description": {
+    "ru": "Базовый класс жреца по Player’s Handbook 2024 с Божественным каналом и доменом.",
+    "en": "The 2024 Cleric base class with Channel Divinity and a Divine Order."
+  },
   "source": "Player’s Handbook 2024; Basic Rules 2024",
-  "tags": ["cleric", "full_caster", "phb2024"],
+  "tags": [
+    "cleric",
+    "full_caster",
+    "phb2024"
+  ],
   "hit_die": 8,
-  "primary_abilities": ["wisdom"],
+  "primary_abilities": [
+    "wis"
+  ],
   "max_level": 20,
   "subclass_unlock_level": 3,
   "creation": {
-    "initial_hp": {"type": "custom", "description": {"ru": "8 + модификатор CON", "en": "8 + CON modifier"}},
-    "saving_throw_proficiencies": [{"type": "saving_throw", "id": "wisdom"}, {"type": "saving_throw", "id": "charisma"}],
-    "skill_choices": {"id": "cleric_skills", "choose": 2, "options": ["history", "insight", "medicine", "persuasion", "religion"]},
-    "weapon_proficiencies": [{"type": "weapon", "category": "simple"}],
-    "armor_training": [{"type": "armor", "category": "light"}, {"type": "armor", "category": "medium"}, {"type": "shield"}],
-    "starting_money_options": [{"amount": 7, "currency": "gp"}, {"amount": 110, "currency": "gp"}]
+    "initial_hp": {
+      "type": "custom",
+      "description": {
+        "ru": "8 + модификатор CON",
+        "en": "8 + CON modifier"
+      }
+    },
+    "saving_throw_proficiencies": [
+      {
+        "type": "saving_throw",
+        "id": "wis"
+      },
+      {
+        "type": "saving_throw",
+        "id": "cha"
+      }
+    ],
+    "skill_choices": {
+      "id": "cleric_skills",
+      "choose": 2,
+      "options": [
+        "history",
+        "insight",
+        "medicine",
+        "persuasion",
+        "religion"
+      ]
+    },
+    "weapon_proficiencies": [
+      {
+        "type": "weapon",
+        "category": "simple"
+      }
+    ],
+    "armor_training": [
+      {
+        "type": "armor",
+        "category": "light"
+      },
+      {
+        "type": "armor",
+        "category": "medium"
+      },
+      {
+        "type": "shield"
+      }
+    ],
+    "starting_money_options": [
+      {
+        "amount": 7,
+        "currency": "gp"
+      },
+      {
+        "amount": 110,
+        "currency": "gp"
+      }
+    ]
   },
-  "multiclassing": {"requirements": [{"requirement_type": "ability_score", "target": "wisdom", "operator": ">=", "value": 13}], "granted_armor_training": [{"type": "armor", "category": "light"}, {"type": "armor", "category": "medium"}, {"type": "shield"}]},
+  "multiclassing": {
+    "requirements": [
+      {
+        "requirement_type": "ability_score",
+        "target": "wis",
+        "operator": ">=",
+        "value": 13
+      }
+    ],
+    "granted_armor_training": [
+      {
+        "type": "armor",
+        "category": "light"
+      },
+      {
+        "type": "armor",
+        "category": "medium"
+      },
+      {
+        "type": "shield"
+      }
+    ]
+  },
   "progression": [
-    {"level": 1, "feature_upgrades": [{"ru": "Использование заклинаний, Божественное предназначение", "en": "Spellcasting, Divine Order"}]},
-    {"level": 2, "feature_upgrades": [{"ru": "Божественный канал: Божественная искра, Изгнание нежити", "en": "Channel Divinity: Divine Spark, Turn Undead"}]}, {"level": 3, "subclass_selection": true},
-    {"level": 4, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 5, "feature_upgrades": [{"ru": "Испепеление нежити", "en": "Sear Undead"}]}, {"level": 6},
-    {"level": 7, "feature_upgrades": [{"ru": "Благословенные удары", "en": "Blessed Strikes"}]}, {"level": 8, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 9},
-    {"level": 10, "feature_upgrades": [{"ru": "Божественное вмешательство", "en": "Divine Intervention"}]}, {"level": 11}, {"level": 12, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]},
-    {"level": 13}, {"level": 14, "feature_upgrades": [{"ru": "Улучшенные благословенные удары", "en": "Improved Blessed Strikes"}]}, {"level": 15},
-    {"level": 16, "feat_grants": [{"ru": "Черта или улучшение характеристик", "en": "Feat or Ability Score Improvement"}]}, {"level": 17}, {"level": 18},
-    {"level": 19, "feat_grants": [{"ru": "Эпический дар или другая допустимая черта", "en": "Epic Boon or another eligible feat"}]}, {"level": 20, "feature_upgrades": [{"ru": "Великое божественное вмешательство", "en": "Greater Divine Intervention"}]}
+    {
+      "level": 1,
+      "feature_upgrades": [
+        {
+          "ru": "Использование заклинаний, Божественное предназначение",
+          "en": "Spellcasting, Divine Order"
+        }
+      ],
+      "feature_grants": [
+        "feature.cleric_spellcasting",
+        "feature.cleric_divine_order"
+      ]
+    },
+    {
+      "level": 2,
+      "feature_upgrades": [
+        {
+          "ru": "Божественный канал: Божественная искра, Изгнание нежити",
+          "en": "Channel Divinity: Divine Spark, Turn Undead"
+        }
+      ],
+      "feature_grants": [
+        "feature.cleric_channel_divinity",
+        "feature.cleric_divine_spark",
+        "feature.cleric_turn_undead"
+      ],
+      "action_grants": [
+        "action.cleric_divine_spark",
+        "action.cleric_turn_undead"
+      ]
+    },
+    {
+      "level": 3,
+      "subclass_selection": true,
+      "feature_upgrades": [
+        {
+          "ru": "Выбор подкласса и его способности",
+          "en": "Choose a subclass and gain its features"
+        }
+      ],
+      "feature_grants": [
+        "feature.cleric_subclass_level_3"
+      ]
+    },
+    {
+      "level": 4,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "feature_upgrades": [
+        {
+          "ru": "Испепеление нежити",
+          "en": "Sear Undead"
+        }
+      ],
+      "feature_grants": [
+        "feature.cleric_sear_undead"
+      ]
+    },
+    {
+      "level": 6,
+      "feature_upgrades": [
+        {
+          "ru": "Способности выбранного подкласса",
+          "en": "Features of the chosen subclass"
+        }
+      ],
+      "feature_grants": [
+        "feature.cleric_subclass_level_6"
+      ]
+    },
+    {
+      "level": 7,
+      "feature_upgrades": [
+        {
+          "ru": "Благословенные удары",
+          "en": "Blessed Strikes"
+        }
+      ],
+      "feature_grants": [
+        "feature.cleric_blessed_strikes"
+      ]
+    },
+    {
+      "level": 8,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 9
+    },
+    {
+      "level": 10,
+      "feature_upgrades": [
+        {
+          "ru": "Божественное вмешательство",
+          "en": "Divine Intervention"
+        }
+      ],
+      "feature_grants": [
+        "feature.cleric_divine_intervention"
+      ],
+      "action_grants": [
+        "action.cleric_divine_intervention"
+      ]
+    },
+    {
+      "level": 11
+    },
+    {
+      "level": 12,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 13
+    },
+    {
+      "level": 14,
+      "feature_upgrades": [
+        {
+          "ru": "Улучшенные благословенные удары",
+          "en": "Improved Blessed Strikes"
+        }
+      ],
+      "feature_grants": [
+        "feature.cleric_improved_blessed_strikes"
+      ]
+    },
+    {
+      "level": 15
+    },
+    {
+      "level": 16,
+      "feat_grants": [
+        {
+          "ru": "Черта или улучшение характеристик",
+          "en": "Feat or Ability Score Improvement"
+        }
+      ]
+    },
+    {
+      "level": 17,
+      "feature_upgrades": [
+        {
+          "ru": "Способности выбранного подкласса",
+          "en": "Features of the chosen subclass"
+        }
+      ],
+      "feature_grants": [
+        "feature.cleric_subclass_level_17"
+      ]
+    },
+    {
+      "level": 18
+    },
+    {
+      "level": 19,
+      "feat_grants": [
+        {
+          "ru": "Эпический дар или другая допустимая черта",
+          "en": "Epic Boon or another eligible feat"
+        }
+      ]
+    },
+    {
+      "level": 20,
+      "feature_upgrades": [
+        {
+          "ru": "Великое божественное вмешательство",
+          "en": "Greater Divine Intervention"
+        }
+      ],
+      "feature_grants": [
+        "feature.cleric_greater_divine_intervention"
+      ]
+    }
   ],
-  "spellcasting": {"enabled": true, "unlock_level": 1, "ability": "wisdom", "casting_system": "spell_slots", "caster_progression": "full", "preparation_mode": "prepared", "ritual_casting": {"ru": "Подготовленные ритуальные заклинания можно накладывать как ритуалы.", "en": "Prepared ritual spells can be cast as rituals."}, "spellcasting_focus": ["holy_symbol"]},
-  "automation_mode": "manual_review"
+  "spellcasting": {
+    "enabled": true,
+    "unlock_level": 1,
+    "ability": "wis",
+    "casting_system": "standard",
+    "caster_progression": "full",
+    "preparation_mode": "prepared",
+    "ritual_casting": {
+      "ru": "Подготовленные ритуальные заклинания можно накладывать как ритуалы.",
+      "en": "Prepared ritual spells can be cast as rituals."
+    },
+    "spellcasting_focus": [
+      "holy_symbol"
+    ]
+  },
+  "automation_mode": "manual",
+  "feature_ids": [
+    "feature.cleric_spellcasting",
+    "feature.cleric_divine_order",
+    "feature.cleric_channel_divinity",
+    "feature.cleric_sear_undead",
+    "feature.cleric_blessed_strikes",
+    "feature.cleric_divine_intervention",
+    "feature.cleric_improved_blessed_strikes",
+    "feature.cleric_greater_divine_intervention",
+    "feature.cleric_divine_spark",
+    "feature.cleric_turn_undead",
+    "feature.cleric_subclass_level_3",
+    "feature.cleric_subclass_level_6",
+    "feature.cleric_subclass_level_17"
+  ],
+  "action_ids": [
+    "action.cleric_divine_intervention",
+    "action.cleric_divine_spark",
+    "action.cleric_turn_undead"
+  ],
+  "subclass_ids": [
+    "subclass.life_domain",
+    "subclass.light_domain",
+    "subclass.trickery_domain",
+    "subclass.war_domain",
+    "subclass.knowledge_domain",
+    "subclass.grave_domain",
+    "subclass.arcana_domain",
+    "subclass.discipline_domain",
+    "subclass.shadow_domain",
+    "subclass.death_domain",
+    "subclass.forge_domain",
+    "subclass.nature_domain",
+    "subclass.order_domain",
+    "subclass.peace_domain",
+    "subclass.tempest_domain",
+    "subclass.twilight_domain"
+  ],
+  "resource_ids": [
+    "resource.cleric_channel_divinity"
+  ]
 }
