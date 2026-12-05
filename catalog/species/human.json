@@ -1,0 +1,17 @@
+{
+  "id": "species.human",
+  "name": {"ru": "Человек", "en": "Human"},
+  "description": {"ru": "Люди получают героическое вдохновение после долгого отдыха, владение одним навыком и дополнительную черту происхождения.", "en": "Humans gain Heroic Inspiration after a Long Rest, proficiency in one skill, and an additional Origin feat."},
+  "source": "Basic Rules 2024, Character Origins: https://www.dndbeyond.com/sources/dnd/br-2024/character-origins#Human",
+  "creature_type": "humanoid",
+  "size_options": ["small", "medium"],
+  "default_size": "medium",
+  "movement": {"walk": 9.144},
+  "lineage_required": false,
+  "progression": [{"character_level": 1, "feature_upgrades": [
+    {"ru": "Изобретательность. По завершении долгого отдыха получаете героическое вдохновение.", "en": "Resourceful. Gain Heroic Inspiration whenever you finish a Long Rest."},
+    {"ru": "Умелость. Получаете владение одним навыком на выбор.", "en": "Skillful. Gain proficiency in one skill of your choice."},
+    {"ru": "Разносторонность. Получаете одну черту происхождения на выбор дополнительно к черте от предыстории.", "en": "Versatile. Gain one Origin feat of your choice in addition to the feat from your background."}
+  ]}],
+  "automation_mode": "manual"
+}

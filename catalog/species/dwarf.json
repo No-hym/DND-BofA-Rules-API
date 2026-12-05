@@ -1,0 +1,19 @@
+{
+  "id": "species.dwarf",
+  "name": {"ru": "Дварф", "en": "Dwarf"},
+  "description": {"ru": "Дварфы стойки к яду, видят в темноте, обладают повышенной выносливостью и чувствуют вибрации камня.", "en": "Dwarves resist poison, see in darkness, have increased endurance, and sense vibrations through stone."},
+  "source": "Basic Rules 2024, Character Origins: https://www.dndbeyond.com/sources/dnd/br-2024/character-origins#Dwarf",
+  "creature_type": "humanoid",
+  "size_options": ["medium"],
+  "default_size": "medium",
+  "movement": {"walk": 9.144},
+  "senses": [{"id": "darkvision", "range": 36.576}],
+  "lineage_required": false,
+  "resistances": ["poison"],
+  "progression": [{"character_level": 1, "feature_upgrades": [
+    {"ru": "Дварфская стойкость. Преимущество на спасброски против состояния «Отравлен»; сопротивление урону ядом.", "en": "Dwarven Resilience. Advantage on saves to avoid or end Poisoned; resistance to Poison damage."},
+    {"ru": "Дварфская крепость. Максимум хитов увеличивается на 1 при создании и ещё на 1 с каждым новым уровнем персонажа.", "en": "Dwarven Toughness. Maximum Hit Points increase by 1 at creation and by 1 at each character level."},
+    {"ru": "Знание камня. Бонусным действием получаете чувство вибрации на 60 футов на 10 минут, находясь на камне или касаясь его; применений до долгого отдыха — бонус мастерства.", "en": "Stonecunning. As a Bonus Action gain Tremorsense 60 feet for 10 minutes while touching stone; uses per Long Rest equal Proficiency Bonus."}
+  ]}],
+  "automation_mode": "manual"
+}
