@@ -2,91 +2,53 @@
   "entries": [
     {
       "id": "ammunition",
-      "name": {"ru": "Боеприпас", "en": "Ammunition"},
-      "description": {
-        "ru": "Дальнобойная атака возможна, только если есть боеприпас; каждая атака расходует один. После сражения половину потраченных боеприпасов можно восполнить за 1 минуту поиска на поле боя.",
-        "en": "A ranged attack is possible only with ammunition; each attack consumes one. After a battle, half of the spent ammunition can be recovered by searching the battlefield for 1 minute."
-      }
-    },
-    {
-      "id": "two_handed",
-      "name": {"ru": "Двуручное", "en": "Two-Handed"},
-      "description": {
-        "ru": "Оружие нужно держать двумя руками, когда вы им атакуете.",
-        "en": "This weapon must be held in two hands when you attack with it."
-      }
-    },
-    {
-      "id": "range",
-      "name": {"ru": "Дистанция", "en": "Range"},
-      "description": {
-        "ru": "Диапазон состоит из нормальной и максимальной дистанции. За пределами нормальной броски атаки совершаются с помехой, за максимальной атака невозможна.",
-        "en": "The range has a normal and a maximum distance. Attacks beyond normal range have disadvantage; targets beyond maximum range cannot be attacked."
-      }
-    },
-    {
-      "id": "reach",
-      "name": {"ru": "Досягаемость", "en": "Reach"},
-      "description": {
-        "ru": "Добавляет 1,5 м (5 футов) к дистанции рукопашных атак и провоцированных атак этим оружием.",
-        "en": "Adds 1.5 m (5 feet) to the distance of melee attacks and opportunity attacks with this weapon."
-      }
-    },
-    {
-      "id": "light",
-      "name": {"ru": "Лёгкое", "en": "Light"},
-      "description": {
-        "ru": "При действии Атака позволяет дополнительную атаку Бонусным действием другим лёгким оружием; положительный модификатор характеристики к урону этой атаки не добавляется.",
-        "en": "When you take the Attack action, you can make one extra attack as a bonus action with a different light weapon; you do not add a positive ability modifier to that attack's damage."
-      }
-    },
-    {
-      "id": "thrown",
-      "name": {"ru": "Метательное", "en": "Thrown"},
-      "description": {
-        "ru": "Позволяет совершать дальнобойные атаки метанием; оружие вынимается частью атаки. Рукопашное оружие использует ту же характеристику, что и для рукопашных атак.",
-        "en": "You can make ranged attacks by throwing the weapon; drawing it is part of the attack. A melee weapon uses the same ability modifier as its melee attacks."
-      }
-    },
-    {
-      "id": "loading",
-      "name": {"ru": "Перезарядка", "en": "Loading"},
-      "description": {
-        "ru": "Из оружия можно выстрелить только один боеприпас за действие, Бонусное действие или Реакцию, независимо от числа доступных атак.",
-        "en": "You can fire only one piece of ammunition per action, bonus action, or reaction, regardless of the number of attacks you can make."
-      }
-    },
-    {
-      "id": "heavy",
-      "name": {"ru": "Тяжёлое", "en": "Heavy"},
-      "description": {
-        "ru": "Помеха на броски атаки, если для рукопашного оружия Сила меньше 13, а для дальнобойного — Ловкость меньше 13.",
-        "en": "Attack rolls have disadvantage if your Strength is below 13 for a melee weapon or your Dexterity is below 13 for a ranged weapon."
-      }
-    },
-    {
-      "id": "versatile",
-      "name": {"ru": "Универсальное", "en": "Versatile"},
-      "description": {
-        "ru": "Оружием можно пользоваться одной или двумя руками; для двух рук указан отдельный урон.",
-        "en": "This weapon can be used in one or two hands; a different damage value is given for two-handed use."
-      }
+      "name": {"ru": "Боеприпасы", "en": "Ammunition"},
+      "mechanics": {"ru": "Требует снарядов для дальнобойной атаки.", "en": "Requires ammunition for a ranged attack."}
     },
     {
       "id": "finesse",
       "name": {"ru": "Фехтовальное", "en": "Finesse"},
-      "description": {
-        "ru": "При атаке вы выбираете Силу или Ловкость; один и тот же модификатор используется для броска атаки и урона.",
-        "en": "When attacking, choose Strength or Dexterity; the same modifier is used for the attack roll and damage."
-      }
+      "mechanics": {"ru": "Выбор Силы или Ловкости для атаки и урона.", "en": "Choose Strength or Dexterity for attack and damage."}
     },
     {
-      "id": "improvised",
-      "name": {"ru": "Импровизированное", "en": "Improvised"},
-      "description": {
-        "ru": "Обычный предмет, используемый как оружие, или необычное применение оружия; параметры определяет ГМ.",
-        "en": "An ordinary object used as a weapon, or an unusual use of a weapon; the GM sets its parameters."
-      }
+      "id": "heavy",
+      "name": {"ru": "Тяжёлое", "en": "Heavy"},
+      "mechanics": {"ru": "Помеха при недостаточной характеристике.", "en": "Disadvantage with an insufficient ability score."}
+    },
+    {
+      "id": "light",
+      "name": {"ru": "Лёгкое", "en": "Light"},
+      "mechanics": {"ru": "Дополнительная атака другим лёгким оружием.", "en": "Extra attack with another light weapon."}
+    },
+    {
+      "id": "loading",
+      "name": {"ru": "Перезарядка", "en": "Loading"},
+      "mechanics": {"ru": "Ограничивает число выстрелов за действие, бонусное действие или реакцию.", "en": "Limits shots per action, bonus action, or reaction."}
+    },
+    {
+      "id": "range",
+      "name": {"ru": "Дистанция", "en": "Range"},
+      "mechanics": {"ru": "Обычная и максимальная дальность.", "en": "Normal and maximum range."}
+    },
+    {
+      "id": "reach",
+      "name": {"ru": "Досягаемость", "en": "Reach"},
+      "mechanics": {"ru": "Увеличивает дистанцию рукопашной атаки.", "en": "Increases melee attack distance."}
+    },
+    {
+      "id": "thrown",
+      "name": {"ru": "Метательное", "en": "Thrown"},
+      "mechanics": {"ru": "Позволяет бросать оружие.", "en": "Allows the weapon to be thrown."}
+    },
+    {
+      "id": "two_handed",
+      "name": {"ru": "Двуручное", "en": "Two-Handed"},
+      "mechanics": {"ru": "Для атаки необходимы две руки.", "en": "Two hands are required to attack."}
+    },
+    {
+      "id": "versatile",
+      "name": {"ru": "Универсальное", "en": "Versatile"},
+      "mechanics": {"ru": "Разный урон при хвате одной или двумя руками.", "en": "Different damage for one- or two-handed use."}
     }
   ]
 }

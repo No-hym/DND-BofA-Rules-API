@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/No-hym/DND-BofA-Rules-API/schemas/features/feature.schema.json",
+  "title": "Feature",
+  "allOf": [
+    {"$ref": "../common/object.schema.json"},
+    {
+      "type": "object",
+      "required": ["owner_type", "owner_id", "feature_type"],
+      "additionalProperties": false,
+      "properties": {
+        "owner_type": {"type": "string", "minLength": 1},
+        "owner_id": {"$ref": "../common/definitions.schema.json#/$defs/reference"},
+        "feature_type": {"type": "string", "minLength": 1},
+        "unlock_requirements": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/requirement"}},
+        "activation_conditions": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/requirement"}},
+        "action_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "effect_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "resource_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "spell_grants": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/spell_grant"}},
+        "choice_groups": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/choice_group"}},
+        "scaling": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/scaling"}},
+        "replaces": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "modifies": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "stacking_rule": {"type": "string", "minLength": 1},
+        "automation_mode": {"type": "string", "minLength": 1}
+      }
+    }
+  ]
+}

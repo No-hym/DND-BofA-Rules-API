@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/No-hym/DND-BofA-Rules-API/schemas/lineages/lineage.schema.json",
+  "title": "Lineage",
+  "allOf": [
+    {"$ref": "../common/object.schema.json"},
+    {
+      "type": "object",
+      "required": ["species_id", "lineage_type"],
+      "additionalProperties": false,
+      "properties": {
+        "species_id": {"$ref": "../common/definitions.schema.json#/$defs/reference"},
+        "lineage_type": {"type": "string", "minLength": 1},
+        "requirements": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/requirement"}},
+        "creation": {"$ref": "#/$defs/creation"},
+        "progression": {"type": "array", "items": {"$ref": "#/$defs/progression_entry"}},
+        "feature_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "action_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "resource_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "spell_grants": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/spell_grant"}},
+        "movement_modifiers": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/movement"}},
+        "sense_modifiers": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/sense"}},
+        "resistances": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "immunities": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "damage_type": {"type": ["string", "null"], "minLength": 1},
+        "species_feature_modifiers": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/localized"}},
+        "choice_groups": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/choice_group"}},
+        "spellcasting_ability_options": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "automation_mode": {"type": "string", "minLength": 1}
+      }
+    }
+  ],
+  "$defs": {
+    "creation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "feature_grants": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "action_grants": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "spell_grants": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/spell_grant"}},
+        "proficiency_grants": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/proficiency"}},
+        "resource_grants": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "choice_groups": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/choice_group"}}
+      }
+    },
+    "progression_entry": {
+      "type": "object",
+      "required": ["character_level"],
+      "additionalProperties": false,
+      "properties": {
+        "character_level": {"type": "integer", "minimum": 1, "maximum": 20},
+        "feature_grants": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "action_grants": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "spell_grants": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/spell_grant"}},
+        "feature_upgrades": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/localized"}},
+        "resource_updates": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/resource_cost"}},
+        "movement_updates": {"$ref": "../common/definitions.schema.json#/$defs/movement"},
+        "sense_updates": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/sense"}}
+      }
+    }
+  }
+}

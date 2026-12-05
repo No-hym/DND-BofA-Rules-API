@@ -1,14 +1,32 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/No-hym/DND-BofA-Rules-API/schemas/effects/effect.schema.json",
+  "title": "Effect",
   "allOf": [
     {"$ref": "../common/object.schema.json"},
     {
       "type": "object",
-      "required": ["kind", "data"],
+      "required": ["effect_type"],
+      "additionalProperties": false,
       "properties": {
-        "kind": {"const": "effect"},
-        "data": {"$ref": "../common/definitions.schema.json#/$defs/effect"}
+        "effect_type": {"type": "string", "minLength": 1},
+        "source_id": {"$ref": "../common/definitions.schema.json#/$defs/reference"},
+        "target": {"type": "string", "minLength": 1},
+        "trigger": {"type": "string", "minLength": 1},
+        "conditions": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/requirement"}},
+        "value": {"type": "number"},
+        "formula": {"$ref": "../common/definitions.schema.json#/$defs/formula"},
+        "operation": {"type": "string", "minLength": 1},
+        "duration": {"$ref": "../common/definitions.schema.json#/$defs/duration"},
+        "saving_throw": {"$ref": "../common/definitions.schema.json#/$defs/saving_throw"},
+        "stacking_rule": {"type": "string", "minLength": 1},
+        "stacking_group": {"type": "string", "minLength": 1},
+        "priority": {"type": "integer"},
+        "repeat_trigger": {"type": "string", "minLength": 1},
+        "termination_conditions": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/requirement"}},
+        "requires_concentration": {"type": "boolean"},
+        "scaling": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/scaling"}},
+        "automation_mode": {"type": "string", "minLength": 1}
       }
     }
   ]

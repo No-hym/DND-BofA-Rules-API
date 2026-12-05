@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate and build the data-only BofA catalog. No network or server required."""
+"""Validate and build the data-only D&D BofA catalog. No network or server required."""
 
 from __future__ import annotations
 
@@ -17,47 +17,48 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
-# Catalog directory name -> singular object kind (and the ID segment ``bofa:<kind>:<slug>``).
+# Catalog directory -> singular object kind (the ID prefix is ``<kind>.<slug>``).
 KINDS = {
     "weapons": "weapon",
     "armor": "armor",
-    "gear": "gear",
-    "tools": "tool",
-    "consumables": "consumable",
-    "creatures": "creature",
+    "classes": "class",
+    "subclasses": "subclass",
+    "species": "species",
+    "lineages": "lineage",
     "spells": "spell",
+    "ammunition": "ammunition",
+    "consumables": "consumable",
+    "features": "feature",
     "actions": "action",
-    "class_actions": "class_action",
-    "species_actions": "species_action",
     "effects": "effect",
     "resources": "resource",
-    "species": "species",
-    "classes": "class",
-    "backgrounds": "background",
     "feats": "feat",
-    "recipes": "recipe",
-    "enchantments": "enchantment",
+    "backgrounds": "background",
+    "spell_lists": "spell_list",
+    "spellcasting_tables": "spellcasting_table",
 }
 
-# Object kinds that together make up the "equipment" umbrella (weapon/armor/gear/tool)
-# plus consumables, which keep their own kind because of their distinct mechanics.
-ITEM_KINDS = ("weapon", "armor", "gear", "tool")
+# Item kinds referenced by equipment-related fields.
+ITEM_KINDS = ("weapon", "armor", "ammunition", "consumable")
 
-# ruleset/*.json tables with an ``entries`` array of ``{id, name, ...}``.
+# Referenced ruleset tables with an ``entries`` array of ``{id, name, ...}``.
 ENUM_TABLES = {
-    "attributes", "skills", "damage_types", "conditions", "action_types",
-    "spell_schools", "spell_types", "currencies", "rarities", "weapon_categories",
-    "weapon_families", "weapon_properties", "weapon_masteries", "armor_categories", "gear_categories",
-    "creature_types", "creature_sizes", "jewelry_subcategories",
-    "equipment_slots", "proficiency_types", "tool_categories", "senses", "area_shapes",
-    "feat_categories", "background_groups", "class_categories", "alignments",
-    "equipment_sections",
+    "attributes", "damage_types", "rarities", "currencies", "creature_sizes",
+    "senses", "spell_schools", "spell_types", "activation_types", "action_categories",
+    "effect_types", "trigger_events", "requirement_types", "feature_types", "owner_types",
+    "stacking_rules", "usage_methods", "consumable_types", "ammunition_types",
+    "weapon_groups", "weapon_properties", "weapon_masteries", "duration_units",
+    "area_shapes", "target_types", "proficiency_types", "lineage_types",
+    "delivery_types", "automation_modes", "critical_behaviors", "spellcasting_systems",
+    "caster_progressions", "preparation_modes", "recovery_triggers", "level_basis",
+    "consumption_triggers", "conditions",
 }
-# ruleset/*.json tables with a dedicated, non-``entries`` shape.
-POLICY_TABLES = {"xp_table", "proficiency_bonus", "campaign_settings"}
 
-CLASS_MAX_LEVEL = 20
+# ruleset/*.json tables with a dedicated, non-``entries`` shape.
+POLICY_TABLES = {"experience_table", "proficiency_bonus", "multiclass_spell_slots"}
+
 GLOBAL_MAX_LEVEL = 20
+CLASS_MAX_LEVEL = 20
 
 ZIP_DATE = (1980, 1, 1, 0, 0, 0)
 MAX_PACKAGE_SOURCE_BYTES = 8 * 1024 * 1024
@@ -211,10 +212,11 @@ def check_schema(schema, path: Path):
 def catalog_files():
     files = []
     root = ROOT / "catalog"
-    if root.exists():
-        for entry in root.iterdir():
-            if entry.is_symlink() or (entry.name not in KINDS and entry.name != ".gitkeep"):
-                raise CatalogError(f"unexpected catalog category: {entry}")
+    if not root.exists():
+        return files
+    for entry in root.iterdir():
+        if entry.is_symlink() or (entry.name not in KINDS and entry.name != ".gitkeep"):
+            raise CatalogError(f"unexpected catalog category: {entry}")
     for directory in KINDS:
         path = ROOT / "catalog" / directory
         if not path.exists():
@@ -234,277 +236,190 @@ def catalog_files():
 # --------------------------------------------------------------------------- #
 
 class Context:
-    def __init__(self, allow_missing_tables=False):
+    def __init__(self):
         self.tables = {}
         for name in ENUM_TABLES:
             path = ROOT / "ruleset" / f"{name}.json"
-            if allow_missing_tables and not path.exists():
-                # Verifying an older release that predates a newer ruleset table.
-                self.tables[name] = set()
-                continue
             data = read_json(path)
             ids = [row["id"] for row in data["entries"]]
             if len(ids) != len(set(ids)):
                 raise CatalogError(f"ruleset/{name}.json: duplicate entry id")
             self.tables[name] = set(ids)
-        self.attributes = self.tables["attributes"]
-        self.skills = self.tables["skills"]
-        self.damage_types = self.tables["damage_types"]
-        self.conditions = self.tables["conditions"]
-        self.action_types = self.tables["action_types"]
-        self.spell_schools = self.tables["spell_schools"]
-        self.spell_types = self.tables["spell_types"]
-        self.currencies = self.tables["currencies"]
-        self.rarities = self.tables["rarities"]
-        self.weapon_categories = self.tables["weapon_categories"]
-        self.weapon_families = self.tables["weapon_families"]
-        self.weapon_properties = self.tables["weapon_properties"]
-        self.weapon_masteries = self.tables["weapon_masteries"]
-        self.armor_categories = self.tables["armor_categories"]
-        self.gear_categories = self.tables["gear_categories"]
-        self.creature_types = self.tables["creature_types"]
-        self.creature_sizes = self.tables["creature_sizes"]
-        self.jewelry_subcategories = self.tables["jewelry_subcategories"]
-        self.equipment_slots = self.tables["equipment_slots"]
-        self.tool_categories = self.tables["tool_categories"]
-        self.senses = self.tables["senses"]
-        self.area_shapes = self.tables["area_shapes"]
-        self.feat_categories = self.tables["feat_categories"]
-        self.background_groups = self.tables["background_groups"]
-        self.class_categories = self.tables["class_categories"]
-        self.records = {}          # id -> (file, value)
-        self.refs = []             # (source_file, target_id, expected_kind, executes)
+        self.records = {}   # id -> (file, value)
+        self.refs = []      # (source_file, target_id, expected_kinds, owner_edge)
 
-    # -- reference helpers --------------------------------------------------- #
+    def table(self, name):
+        return self.tables[name]
 
-    def ref(self, file, target, expected_kind=None, executes=False):
-        if not isinstance(target, str) or not target.startswith("bofa:"):
+    def ref(self, file, target, expected=None, owner=False):
+        if not isinstance(target, str) or "." not in target:
             raise CatalogError(f"{file}: malformed reference {target!r}")
-        if isinstance(expected_kind, str):
-            expected_kind = (expected_kind,)
-        self.refs.append((str(file), target, expected_kind, executes))
+        if isinstance(expected, str):
+            expected = (expected,)
+        self.refs.append((str(file), target, expected, owner))
 
-    def refs_many(self, file, targets, expected_kind=None, executes=False):
+    def refs(self, file, targets, expected=None, owner=False):
         for target in targets or []:
-            self.ref(file, target, expected_kind, executes)
+            self.ref(file, target, expected, owner)
 
     def member(self, file, value, allowed, label):
         if value not in allowed:
             raise CatalogError(f"{file}: unknown {label} {value!r}")
 
-    def attr_map(self, file, mapping, label="attribute"):
-        for key in (mapping or {}):
-            self.member(file, key, self.attributes, label)
-
-    # -- shared structure checks -------------------------------------------- #
-
-    def price(self, file, node):
-        if node is None:
-            return
-        for amounts in ([node["amounts"]] if "amounts" in node else []) + node.get("alternatives", []):
-            for currency in amounts:
-                self.member(file, currency, self.currencies, "currency")
-
-    def damage_groups(self, file, groups):
-        ids = [group["id"] for group in groups or []]
-        if len(ids) != len(set(ids)):
-            raise CatalogError(f"{file}: duplicate damage group id")
+    def damage(self, file, groups):
         for group in groups or []:
-            self.member(file, group["damage_type"], self.damage_types, "damage type")
-            if "scaling_attribute" in group:
-                self.member(file, group["scaling_attribute"], self.attributes, "scaling attribute")
-        return ids
+            self.member(file, group["damage_type"], self.tables["damage_types"], "damage type")
+            if "critical_behavior" in group:
+                self.member(file, group["critical_behavior"],
+                            self.tables["critical_behaviors"], "critical behavior")
 
-    def healing(self, file, node):
-        if node and "scaling_attribute" in node:
-            self.member(file, node["scaling_attribute"], self.attributes, "scaling attribute")
+    def ability(self, file, value, label="ability"):
+        self.member(file, value, self.tables["attributes"], label)
 
-    def proficiency(self, file, node):
-        kind = node["type"]
-        if kind == "skill":
-            self.member(file, node.get("id", ""), self.skills, "skill")
-        elif kind == "weapon":
-            self.member(file, node.get("category", ""), self.weapon_categories, "weapon category")
-        elif kind == "armor":
-            self.member(file, node.get("category", ""), self.armor_categories - {"shield"}, "armor category")
-        elif kind == "shield":
-            pass
-        elif kind == "tool":
-            self.member(file, node.get("category", ""), self.tool_categories, "tool category")
-        elif kind == "language":
-            pass
-        elif kind == "saving_throw":
-            self.member(file, node.get("attribute", ""), self.attributes, "attribute")
-
-    def requirements(self, file, node):
+    def requirement(self, file, node):
         if not node:
             return
-        self.attr_map(file, node.get("attributes"))
-        self.refs_many(file, node.get("class_ids"), "class")
-        self.refs_many(file, node.get("species_ids"), "species")
-        self.refs_many(file, node.get("feat_ids"), "feat")
-        self.refs_many(file, node.get("action_ids"), "action")
-        for item in node.get("proficiencies", []):
-            self.proficiency(file, item)
-        for cost in node.get("resource_minimums", []):
-            self.ref(file, cost["resource_id"], "resource")
-        for condition in node.get("required_condition_ids", []) + node.get("forbidden_condition_ids", []):
-            self.member(file, condition, self.conditions, "condition")
+        self.member(file, node["requirement_type"], self.tables["requirement_types"],
+                    "requirement type")
+        if "reference_id" in node:
+            self.ref(file, node["reference_id"])
+        for effect in node.get("failure_effects", []):
+            self.effect(file, effect)
 
-    def attack(self, file, node):
-        if node and "attribute" in node:
-            self.member(file, node["attribute"], self.attributes, "attack attribute")
-
-    def saving_throw(self, file, node):
-        if not node:
-            return
-        self.member(file, node["attribute"], self.attributes, "saving throw attribute")
-        for outcome in (node.get("on_success"), node.get("on_failure")):
-            if not outcome:
-                continue
-            self.refs_many(file, outcome.get("effect_ids"), "effect", executes=True)
-            for condition in outcome.get("condition_ids", []):
-                self.member(file, condition, self.conditions, "condition")
-
-    def target(self, file, node):
-        if not node:
-            return
-        area = node.get("area")
-        if area:
-            self.member(file, area["shape"], self.area_shapes, "area shape")
-
-    def duration(self, file, node):
-        if not node:
-            return
-        if node.get("unit") == "condition":
-            self.member(file, node.get("condition_id", ""), self.conditions, "condition")
-
-    def trigger(self, file, node):
-        if not node:
-            return
-        for condition in node.get("condition_ids", []):
-            self.member(file, condition, self.conditions, "condition")
-
-    def modifier(self, file, node):
-        pass  # target names are open-ended; value/stating validated by schema.
-
-    def operation(self, file, node):
-        op_type = node["type"]
-        self.target(file, node.get("target"))
-        self.duration(file, node.get("duration"))
-        if "damage" in node:
-            self.damage_groups(file, node["damage"])
-        if "healing" in node:
-            self.healing(file, node["healing"])
-        if "temporary_hp" in node:
-            self.healing(file, node["temporary_hp"])
-        if "attribute" in node:
-            self.member(file, node["attribute"], self.attributes, "attribute")
-        if "condition_id" in node:
-            self.member(file, node["condition_id"], self.conditions, "condition")
-        if "resource_id" in node:
-            self.ref(file, node["resource_id"], "resource")
-        if "creature_id" in node:
-            self.ref(file, node["creature_id"], "creature", executes=(op_type == "summon_creature"))
-        self.refs_many(file, node.get("effect_ids"), "effect", executes=True)
-        self.refs_many(file, node.get("action_ids"), "action", executes=(op_type == "grant_action"))
+    def requirements(self, file, nodes):
+        for node in nodes or []:
+            self.requirement(file, node)
 
     def effect(self, file, node):
         if not node:
             return
-        self.trigger(file, node.get("trigger"))
-        for condition in node.get("condition_ids", []):
-            self.member(file, condition, self.conditions, "condition")
-        self.target(file, node.get("target"))
-        for operation in node.get("operations", []):
-            self.operation(file, operation)
-        self.duration(file, node.get("duration"))
+        self.member(file, node["effect_type"], self.tables["effect_types"], "effect type")
+        if "trigger" in node and node["trigger"]:
+            self.member(file, node["trigger"], self.tables["trigger_events"], "trigger")
+        if "operation" in node:
+            self.member(file, node["operation"], {"add", "multiply", "replace"}, "operation")
+        if "stacking_rule" in node:
+            self.member(file, node["stacking_rule"], self.tables["stacking_rules"],
+                        "stacking rule")
+        if node.get("saving_throw"):
+            self.saving_throw(file, node["saving_throw"])
+        self.requirements(file, node.get("conditions"))
+        self.requirements(file, node.get("termination_conditions"))
+        self.scaling(file, node.get("scaling"))
+        if "source_id" in node:
+            self.ref(file, node["source_id"])
 
-    def action(self, file, node):
+    def effects(self, file, nodes):
+        for node in nodes or []:
+            self.effect(file, node)
+
+    def scaling(self, file, nodes):
+        levels = [item.get("level") for item in nodes or [] if "level" in item]
+        if len(levels) != len(set(levels)):
+            raise CatalogError(f"{file}: duplicate scaling level")
+
+    def saving_throw(self, file, node):
         if not node:
             return
-        self.member(file, node["type"], self.action_types, "action type")
-        self.target(file, node.get("target"))
-        self.attack(file, node.get("attack"))
-        self.saving_throw(file, node.get("saving_throw"))
-        self.damage_groups(file, node.get("damage"))
-        for group in node.get("healing", []):
-            self.healing(file, group)
-        for effect in node.get("effects", []):
-            self.effect(file, effect)
-        for condition in node.get("condition_ids", []):
-            self.member(file, condition, self.conditions, "condition")
-        self.requirements(file, node.get("requirements"))
-        for trigger in node.get("triggers", []):
-            self.trigger(file, trigger)
-        for cost in node.get("resource_costs", []):
-            self.ref(file, cost["resource_id"], "resource")
-        for cost in node.get("consumable_costs", []):
-            self.ref(file, cost["consumable_id"], "consumable")
-        self.duration(file, node.get("duration"))
+        if "save_ability" in node:
+            self.ability(file, node["save_ability"], "save ability")
+        for key in ("on_save_success", "on_save_failure"):
+            outcome = node.get(key)
+            if outcome:
+                self.effects(file, outcome.get("effects"))
+                for condition in outcome.get("conditions", []):
+                    self.member(file, condition, self.tables["conditions"], "condition")
 
-    def feature_payload(self, file, node):
-        for item in node.get("modifiers", []):
-            self.modifier(file, item)
-        for item in node.get("proficiencies", []):
-            self.proficiency(file, item)
-        for item in node.get("actions", []):
-            self.action(file, item)
-        self.refs_many(file, node.get("action_ids"), "action")
-        self.refs_many(file, node.get("spell_ids"), "spell")
-        self.refs_many(file, node.get("resource_ids"), "resource")
-        for effect in node.get("effects", []):
-            self.effect(file, effect)
-
-    def feature(self, file, node):
+    def targeting(self, file, node):
         if not node:
             return
-        self.feature_payload(file, node)
+        if "target_type" in node:
+            self.member(file, node["target_type"], self.tables["target_types"],
+                        "target type")
+        self.requirements(file, node.get("target_requirements"))
 
-    def progression(self, file, node, feature_kind=None):
-        if not node:
-            return
-        if node.get("features") and node.get("feature_ids"):
-            raise CatalogError(f"{file}: use either features or feature_ids, not both")
-        for feature in node.get("features", []):
-            self.feature(file, feature)
-        self.refs_many(file, node.get("feature_ids"), feature_kind)
-        self.attr_map(file, node.get("attribute_increase"))
-        for gain in node.get("resource_gains", []):
-            self.ref(file, gain["resource_id"], "resource")
-        for innate in node.get("innate_spells", []):
-            self.ref(file, innate["spell_id"], "spell")
+    def area(self, file, node):
+        if node:
+            self.member(file, node["shape"], self.tables["area_shapes"], "area shape")
 
-    def progression_levels(self, file, entries, label, minimum=1, maximum=GLOBAL_MAX_LEVEL, exact=False):
-        """Validate one independent progression: ordered, unique, inside its level range."""
-        levels = [entry["level"] for entry in entries]
-        if exact:
-            expected = list(range(minimum, maximum + 1))
-            if levels != expected:
-                raise CatalogError(
-                    f"{file}: {label} must cover levels {minimum}..{maximum}")
-            return
+    def duration(self, file, node):
+        if node:
+            self.member(file, node["unit"], self.tables["duration_units"], "duration unit")
+
+    def resource_cost(self, file, node):
+        self.ref(file, node["resource_id"], "resource")
+
+    def spell_grant(self, file, node):
+        self.ref(file, node["spell_id"], "spell")
+        if "resource_id" in node:
+            self.ref(file, node["resource_id"], "resource")
+        if "source_id" in node:
+            self.ref(file, node["source_id"])
+        if "level_basis" in node:
+            self.member(file, node["level_basis"], self.tables["level_basis"], "level basis")
+        if "recovery" in node:
+            self.member(file, node["recovery"], self.tables["recovery_triggers"],
+                        "recovery trigger")
+
+    def spell_grants(self, file, nodes):
+        for node in nodes or []:
+            self.spell_grant(file, node)
+
+    def proficiency(self, file, node):
+        self.member(file, node["type"], self.tables["proficiency_types"],
+                    "proficiency type")
+        if node.get("type") == "saving_throw" and node.get("id"):
+            self.ability(file, node["id"], "saving throw ability")
+        if node.get("degree"):
+            self.member(file, node["degree"], {"proficient", "expertise"}, "degree")
+
+    def proficiencies(self, file, nodes):
+        for node in nodes or []:
+            self.proficiency(file, node)
+
+    def choice(self, file, node):
+        if node and "options" not in node:
+            raise CatalogError(f"{file}: choice group needs options")
+
+    def choices(self, file, nodes):
+        for node in nodes or []:
+            self.choice(file, node)
+
+    def price(self, file, node):
+        if node:
+            self.member(file, node["currency"], self.tables["currencies"], "currency")
+
+    def rarity(self, file, value):
+        if value is not None:
+            self.member(file, value, self.tables["rarities"], "rarity")
+
+    def resources(self, file, nodes):
+        for node in nodes or []:
+            self.resource_cost(file, node)
+
+    def item_ref(self, file, target):
+        self.ref(file, target, ITEM_KINDS)
+
+    def progression_levels(self, file, entries, label, minimum=1, maximum=CLASS_MAX_LEVEL,
+                           key="level", exact=False):
+        levels = [entry[key] for entry in entries]
         if len(levels) != len(set(levels)):
             raise CatalogError(f"{file}: duplicate level in {label}")
         if levels != sorted(levels):
             raise CatalogError(f"{file}: {label} levels must be ascending")
+        if exact:
+            if levels != list(range(minimum, maximum + 1)):
+                raise CatalogError(f"{file}: {label} must cover levels {minimum}..{maximum}")
         for level in levels:
             if level < minimum or level > maximum:
-                raise CatalogError(
-                    f"{file}: {label} level {level} outside {minimum}..{maximum}")
+                raise CatalogError(f"{file}: {label} level {level} outside {minimum}..{maximum}")
 
-    def item_amount(self, file, node, label="item"):
-        self.ref(file, node["item_id"], None)
-        if node.get("amount", 1) < 1:
-            raise CatalogError(f"{file}: {label} amount must be positive")
-
-    def defenses(self, file, node):
-        if not node:
-            return
-        for damage_type in node.get("damage_types", []):
-            self.member(file, damage_type, self.damage_types, "damage type")
-        for condition in node.get("conditions", []):
-            self.member(file, condition, self.conditions, "condition")
+    def owner(self, file, owner_id, expected, label):
+        record = self.records.get(owner_id)
+        if record is None:
+            raise CatalogError(f"{file}: missing dependency {owner_id!r}")
+        if record[2] not in expected:
+            raise CatalogError(f"{file}: {label} owner must be {' or '.join(expected)}")
 
 
 # --------------------------------------------------------------------------- #
@@ -521,37 +436,23 @@ def validate_manifest(ctx: Context):
 
 
 def validate_ruleset(ctx: Context):
+    seen = set()
     for file in sorted((ROOT / "ruleset").glob("*.json")):
         name = file.stem
+        seen.add(name)
         data = read_json(file)
         if name in ENUM_TABLES:
             matches(data, read_json(ROOT / "schemas/common/ruleset.schema.json"),
                     ROOT / "schemas/common/ruleset.schema.json", str(file.relative_to(ROOT)))
-            if name == "equipment_sections":
-                listed = []
-                for row in data["entries"]:
-                    section_kinds = row.get("kinds")
-                    if not section_kinds:
-                        raise CatalogError(f"{file}: section {row['id']} needs kinds")
-                    for kind in section_kinds:
-                        if kind not in KINDS.values():
-                            raise CatalogError(f"{file}: unknown kind {kind!r}")
-                        listed.append(kind)
-                expected = (*ITEM_KINDS, "consumable")
-                if sorted(listed) != sorted(expected):
-                    raise CatalogError(
-                        f"{file}: sections must cover every item kind exactly once")
-        elif name == "xp_table":
+        elif name == "experience_table":
             levels = data["levels"]
-            if len(levels) != GLOBAL_MAX_LEVEL:
-                raise CatalogError(f"{file}: xp table must span levels 1..{GLOBAL_MAX_LEVEL}")
-            for i, row in enumerate(levels, start=1):
-                if row["level"] != i or row["xp"] < 0:
-                    raise CatalogError(f"{file}: malformed xp table at level {i}")
-                if i > 1 and row["xp"] <= levels[i - 2]["xp"]:
-                    raise CatalogError(f"{file}: xp must strictly increase")
+            if [row["level"] for row in levels] != list(range(1, GLOBAL_MAX_LEVEL + 1)):
+                raise CatalogError(f"{file}: experience table must cover levels 1..{GLOBAL_MAX_LEVEL}")
             if levels[0]["xp"] != 0:
                 raise CatalogError(f"{file}: level 1 xp must be 0")
+            for previous, current in zip(levels, levels[1:]):
+                if current["xp"] <= previous["xp"]:
+                    raise CatalogError(f"{file}: xp must strictly increase")
         elif name == "proficiency_bonus":
             expected = 1
             for row in data["character_ranges"]:
@@ -560,17 +461,18 @@ def validate_ruleset(ctx: Context):
                 expected = row["max_level"] + 1
             if expected != GLOBAL_MAX_LEVEL + 1:
                 raise CatalogError(f"{file}: proficiency progression must end at level {GLOBAL_MAX_LEVEL}")
-        elif name == "campaign_settings":
-            ids = [row["id"] for row in data["settings"]]
-            if len(ids) != len(set(ids)):
-                raise CatalogError(f"{file}: duplicate campaign setting id")
-            for row in data["settings"]:
-                if row["type"] not in ("boolean", "choice"):
-                    raise CatalogError(f"{file}: invalid setting type {row['type']!r}")
-                if row["type"] == "choice" and (not row.get("options") or row["default"] not in row["options"]):
-                    raise CatalogError(f"{file}: choice setting {row['id']} needs options containing its default")
+        elif name == "multiclass_spell_slots":
+            levels = data["levels"]
+            if [row["level"] for row in levels] != list(range(1, GLOBAL_MAX_LEVEL + 1)):
+                raise CatalogError(f"{file}: multiclass table must cover levels 1..{GLOBAL_MAX_LEVEL}")
+            for row in levels:
+                if len(row["slots"]) > 9:
+                    raise CatalogError(f"{file}: no more than nine spell levels")
         else:
             raise CatalogError(f"{file}: unexpected ruleset file")
+    missing = (ENUM_TABLES | POLICY_TABLES) - seen
+    if missing:
+        raise CatalogError(f"ruleset: missing table(s) {sorted(missing)}")
 
 
 def validate_catalog_structure(ctx: Context):
@@ -585,386 +487,371 @@ def validate_objects(ctx: Context, files):
         schema_file = ROOT / "schemas" / directory / f"{kind}.schema.json"
         matches(value, read_json(schema_file), schema_file, str(file.relative_to(ROOT)))
         identifier = value["id"]
-        if value["kind"] != kind or not identifier.startswith(f"bofa:{kind}:"):
-            raise CatalogError(f"{file}: ID/kind does not match directory")
+        if "." not in identifier or identifier.split(".", 1)[0] != kind:
+            raise CatalogError(f"{file}: ID must start with {kind!r}")
         if identifier in ctx.records:
             raise CatalogError(f"duplicate catalog ID {identifier}")
-        ctx.records[identifier] = (file, value)
+        ctx.records[identifier] = (file, value, kind)
 
 
 def validate_semantics(ctx: Context):
-    for identifier, (file, value) in ctx.records.items():
-        kind = value["kind"]
-        data = value["data"]
+    for identifier, (file, value, kind) in ctx.records.items():
+        data = value
         where = str(file.relative_to(ROOT))
-        # Top-level generic references resolve to any existing object.
-        ctx.refs_many(file, value.get("references"))
         if kind == "weapon":
-            ctx.member(file, data["category"], ctx.weapon_categories, "weapon category")
-            ctx.member(file, data["family"], ctx.weapon_families, "weapon family")
-            properties = data["properties"]
-            for prop in properties:
-                ctx.member(file, prop, ctx.weapon_properties, "weapon property")
-            ctx.member(file, data["mastery"], ctx.weapon_masteries, "weapon mastery")
-            weapon_range = data.get("range")
-            if weapon_range and weapon_range["long"] < weapon_range["normal"]:
-                raise CatalogError(f"{where}: weapon range.long must be >= range.normal")
-            if "ammunition" in properties:
-                if not weapon_range:
-                    raise CatalogError(f"{where}: ammunition weapon requires range")
-                if not data.get("ammunition_id"):
-                    raise CatalogError(f"{where}: ammunition weapon requires ammunition_id")
-            elif data.get("ammunition_id"):
-                raise CatalogError(f"{where}: ammunition_id requires the ammunition property")
-            if ("range" in properties or "thrown" in properties) and not weapon_range:
-                raise CatalogError(f"{where}: ranged weapon requires a range object")
-            if data.get("ammunition_id"):
-                ctx.ref(file, data["ammunition_id"], "consumable")
-            ctx.member(file, data["rarity"], ctx.rarities, "rarity")
-            for slot in data.get("slots", []):
-                ctx.member(file, slot, ctx.equipment_slots, "equipment slot")
-            if not data.get("attacks"):
-                raise CatalogError(f"{where}: weapon requires at least one attack")
-            for attack in data["attacks"]:
-                ctx.action(file, attack)
-            ctx.attr_map(file, data.get("attribute_bonuses"))
-            for item in data.get("modifiers", []):
-                ctx.modifier(file, item)
+            ctx.member(file, data["category"], {"simple", "martial"}, "weapon category")
+            ctx.member(file, data["weapon_type"], {"melee", "ranged"}, "weapon type")
+            ctx.member(file, data["weapon_group"], ctx.tables["weapon_groups"],
+                       "weapon group")
+            for prop in data["properties"]:
+                ctx.member(file, prop, ctx.tables["weapon_properties"], "weapon property")
+            if "mastery" in data:
+                ctx.member(file, data["mastery"], ctx.tables["weapon_masteries"],
+                           "weapon mastery")
+                if data["mastery"] in data["properties"]:
+                    raise CatalogError(f"{where}: mastery must be separate from properties")
+            if "two_handed" in data["properties"] and data["hands_required"] < 2:
+                raise CatalogError(f"{where}: two-handed weapon needs hands_required >= 2")
+            if "ammunition" in data["properties"] and not data.get("ammunition_types"):
+                raise CatalogError(f"{where}: ammunition weapon needs ammunition_types")
+            for group in data.get("ammunition_types", []):
+                ctx.member(file, group, ctx.tables["ammunition_types"], "ammunition type")
+            for ability in data.get("attack_abilities", []):
+                ctx.ability(file, ability, "attack ability")
+            ctx.damage(file, data["damage"])
+            ctx.damage(file, [data["versatile_damage"]] if data.get("versatile_damage") else [])
+            ctx.damage(file, data.get("additional_damage"))
+            if data.get("rarity") is not None:
+                ctx.rarity(file, data["rarity"])
             ctx.requirements(file, data.get("requirements"))
-            for effect in data.get("effects", []):
-                ctx.effect(file, effect)
-            for effect in data.get("hidden_properties", []):
-                ctx.effect(file, effect)
+            ctx.refs(file, data.get("feature_ids"), "feature")
+            ctx.refs(file, data.get("action_ids"), "action")
+            ctx.refs(file, data.get("effect_ids"), "effect")
+            ctx.refs(file, data.get("resource_ids"), "resource")
+            if data.get("base_weapon_id"):
+                ctx.ref(file, data["base_weapon_id"], "weapon")
             ctx.price(file, data.get("price"))
         elif kind == "armor":
-            ctx.member(file, data["category"], ctx.armor_categories, "armor category")
-            ctx.member(file, data["rarity"], ctx.rarities, "rarity")
-            for slot in data.get("slots", []):
-                ctx.member(file, slot, ctx.equipment_slots, "equipment slot")
-            if data["category"] == "shield":
-                if "ac_bonus" not in data:
-                    raise CatalogError(f"{where}: shield requires ac_bonus")
-                if "ac" in data:
-                    raise CatalogError(f"{where}: shield must not define base ac")
-            else:
-                if "ac" not in data:
-                    raise CatalogError(f"{where}: armor requires ac")
-                ctx.attr_map(file, data["ac"].get("scaling_attributes"))
-            ctx.attr_map(file, data.get("attribute_bonuses"))
-            for item in data.get("modifiers", []):
-                ctx.modifier(file, item)
+            ctx.member(file, data["category"], {"unarmored", "light", "medium", "heavy", "shield"},
+                       "armor category")
+            ctx.member(file, data["armor_type"], {"armor", "shield"}, "armor type")
+            if data["armor_type"] == "shield" and data["category"] != "shield":
+                raise CatalogError(f"{where}: shield type needs shield category")
+            if data["category"] == "shield" and data["armor_type"] != "shield":
+                raise CatalogError(f"{where}: shield category needs shield type")
+            if data["armor_type"] == "armor" and data.get("base_ac") is None:
+                raise CatalogError(f"{where}: armor needs base_ac")
+            if data.get("ability_modifier") is not None:
+                ctx.ability(file, data["ability_modifier"], "ability modifier")
+            for damage_type in data.get("resistances", []) + data.get("immunities", []):
+                ctx.member(file, damage_type, ctx.tables["damage_types"], "damage type")
+            if data.get("rarity") is not None:
+                ctx.rarity(file, data["rarity"])
             ctx.requirements(file, data.get("requirements"))
-            for effect in data.get("effects", []):
-                ctx.effect(file, effect)
-            for effect in data.get("hidden_properties", []):
-                ctx.effect(file, effect)
+            ctx.refs(file, data.get("feature_ids"), "feature")
+            ctx.refs(file, data.get("action_ids"), "action")
+            ctx.refs(file, data.get("effect_ids"), "effect")
+            ctx.refs(file, data.get("resource_ids"), "resource")
+            if data.get("base_armor_id"):
+                ctx.ref(file, data["base_armor_id"], "armor")
             ctx.price(file, data.get("price"))
-        elif kind == "gear":
-            ctx.member(file, data["category"], ctx.gear_categories, "gear category")
-            ctx.member(file, data["rarity"], ctx.rarities, "rarity")
-            if data["category"] == "jewelry" and "subcategory" in data:
-                ctx.member(file, data["subcategory"], ctx.jewelry_subcategories,
-                           "jewelry subcategory")
-            for slot in data.get("slots", []):
-                ctx.member(file, slot, ctx.equipment_slots, "equipment slot")
-            ctx.attr_map(file, data.get("attribute_bonuses"))
-            for item in data.get("modifiers", []):
-                ctx.modifier(file, item)
+        elif kind == "class":
+            ctx.member(file, data["hit_die"], {6, 8, 10, 12}, "hit die")
+            for ability in data.get("primary_abilities", []):
+                ctx.ability(file, ability, "primary ability")
+            ctx.refs(file, data.get("subclass_ids"), "subclass")
+            ctx.refs(file, data.get("feature_ids"), "feature")
+            ctx.refs(file, data.get("action_ids"), "action")
+            ctx.refs(file, data.get("resource_ids"), "resource")
+            ctx.refs(file, data.get("spell_list_ids"), "spell_list")
+            ctx.choices(file, data.get("choice_groups"))
+            ctx.progression_levels(file, data["progression"], "class progression",
+                                   maximum=data["max_level"], exact=True)
+            for entry in data["progression"]:
+                ctx.refs(file, entry.get("feature_grants"), "feature")
+                ctx.refs(file, entry.get("action_grants"), "action")
+                ctx.spell_grants(file, entry.get("spell_grants"))
+                ctx.resources(file, entry.get("resource_updates"))
+                ctx.choices(file, entry.get("choice_groups"))
+                ctx.proficiencies(file, entry.get("proficiency_grants"))
+            creation = data.get("creation") or {}
+            ctx.proficiencies(file, creation.get("saving_throw_proficiencies"))
+            ctx.proficiencies(file, creation.get("skill_proficiencies"))
+            ctx.proficiencies(file, creation.get("weapon_proficiencies"))
+            ctx.proficiencies(file, creation.get("armor_training"))
+            ctx.proficiencies(file, creation.get("tool_proficiencies"))
+            ctx.refs(file, creation.get("starting_feature_ids"), "feature")
+            ctx.refs(file, creation.get("starting_action_ids"), "action")
+            ctx.spell_grants(file, creation.get("starting_spell_grants"))
+            ctx.refs(file, creation.get("equipment_options"), ITEM_KINDS)
+            spellcasting = data.get("spellcasting")
+            if spellcasting:
+                if spellcasting.get("ability"):
+                    ctx.ability(file, spellcasting["ability"], "spellcasting ability")
+                if spellcasting.get("casting_system"):
+                    ctx.member(file, spellcasting["casting_system"],
+                               ctx.tables["spellcasting_systems"], "casting system")
+                if spellcasting.get("caster_progression"):
+                    ctx.member(file, spellcasting["caster_progression"],
+                               ctx.tables["caster_progressions"], "caster progression")
+                if spellcasting.get("preparation_mode"):
+                    ctx.member(file, spellcasting["preparation_mode"],
+                               ctx.tables["preparation_modes"], "preparation mode")
+                ctx.refs(file, spellcasting.get("spell_list_ids"), "spell_list")
+                ctx.spell_grants(file, spellcasting.get("additional_spell_grants"))
+            multiclassing = data.get("multiclassing") or {}
+            ctx.requirements(file, multiclassing.get("requirements"))
+            ctx.proficiencies(file, multiclassing.get("granted_proficiencies"))
+            ctx.proficiencies(file, multiclassing.get("granted_armor_training"))
+        elif kind == "subclass":
+            ctx.ref(file, data["class_id"], "class")
             ctx.requirements(file, data.get("requirements"))
-            for effect in data.get("effects", []):
-                ctx.effect(file, effect)
-            for effect in data.get("hidden_properties", []):
-                ctx.effect(file, effect)
-            ctx.refs_many(file, data.get("compatible_consumable_ids"), "consumable")
-            ctx.price(file, data.get("price"))
-        elif kind == "tool":
-            ctx.member(file, data["category"], ctx.tool_categories, "tool category")
-            ctx.member(file, data["rarity"], ctx.rarities, "rarity")
-            for slot in data.get("slots", []):
-                ctx.member(file, slot, ctx.equipment_slots, "equipment slot")
-            for item in data.get("modifiers", []):
-                ctx.modifier(file, item)
-            ctx.requirements(file, data.get("requirements"))
-            for effect in data.get("effects", []):
-                ctx.effect(file, effect)
-            ctx.price(file, data.get("price"))
-        elif kind == "consumable":
-            ctx.member(file, data["rarity"], ctx.rarities, "rarity")
-            ctx.price(file, data.get("price"))
-            for target in data.get("compatible_ids", []):
-                expected = "weapon" if data["group"] == "weapon" else (
-                    "spell" if data["group"] == "magic" else None)
-                ctx.ref(file, target, expected)
-            for change in data.get("damage_changes", []):
-                ctx.damage_groups(file, [change["group"]])
-                if change["operation"] == "replace" and not change.get("replaces_group_id"):
-                    raise CatalogError(f"{where}: replace damage change needs replaces_group_id")
-                if change["operation"] == "replace" and not data.get("compatible_ids"):
-                    raise CatalogError(f"{where}: damage change requires explicit compatible ids")
-            ctx.healing(file, data.get("healing"))
-            for item in data.get("modifiers", []):
-                ctx.modifier(file, item)
-            for condition in data.get("condition_ids", []):
-                ctx.member(file, condition, ctx.conditions, "condition")
-            for effect in data.get("effects", []):
-                ctx.effect(file, effect)
-            ctx.duration(file, data.get("duration"))
-            ctx.target(file, data.get("target"))
-            ctx.action(file, data.get("use"))
-            ctx.requirements(file, data.get("requirements"))
-        elif kind == "creature":
-            ctx.member(file, data["type"], ctx.creature_types, "creature type")
-            ctx.member(file, data["size"], ctx.creature_sizes, "creature size")
-            if set(data["attributes"]) != ctx.attributes:
-                raise CatalogError(f"{where}: creature must define exactly the six attributes")
-            for item in data.get("skills", []) + data.get("saving_throws", []):
-                ctx.proficiency(file, item)
-            for action in data.get("actions", []):
-                ctx.action(file, action)
-            ctx.refs_many(file, data.get("action_ids"), "action")
-            for effect in data.get("passive_effects", []):
-                ctx.effect(file, effect)
-            ctx.refs_many(file, data.get("spell_ids"), "spell")
-            for cost in data.get("resources", []):
-                ctx.ref(file, cost["resource_id"], "resource")
-            for key in ("resistances", "vulnerabilities", "immunities"):
-                ctx.defenses(file, data.get(key))
+            ctx.refs(file, data.get("feature_ids"), "feature")
+            ctx.refs(file, data.get("action_ids"), "action")
+            ctx.refs(file, data.get("resource_ids"), "resource")
+            ctx.spell_grants(file, data.get("spell_grants"))
+            ctx.refs(file, data.get("additional_spell_lists"), "spell_list")
+            ctx.choices(file, data.get("choice_groups"))
+            ctx.progression_levels(file, data["progression"], "subclass progression",
+                                   minimum=data["unlock_level"], key="class_level")
+            creation = data.get("creation") or {}
+            ctx.refs(file, creation.get("feature_grants"), "feature")
+            ctx.refs(file, creation.get("action_grants"), "action")
+            ctx.spell_grants(file, creation.get("spell_grants"))
+            ctx.proficiencies(file, creation.get("proficiency_grants"))
+            ctx.refs(file, creation.get("resource_grants"), "resource")
+            for entry in data["progression"]:
+                ctx.refs(file, entry.get("feature_grants"), "feature")
+                ctx.refs(file, entry.get("action_grants"), "action")
+                ctx.spell_grants(file, entry.get("spell_grants"))
+                ctx.resources(file, entry.get("resource_updates"))
+        elif kind == "species":
+            for size in data["size_options"]:
+                ctx.member(file, size, ctx.tables["creature_sizes"], "size")
+            if data.get("default_size") is not None:
+                ctx.member(file, data["default_size"], ctx.tables["creature_sizes"],
+                           "default size")
             for sense in data.get("senses", []):
-                ctx.member(file, sense["id"], ctx.senses, "sense")
-            ctx.refs_many(file, data.get("equipment_ids"), ITEM_KINDS)
-            variants = [v["slug"] for v in data.get("variants", [])]
-            if len(variants) != len(set(variants)):
-                raise CatalogError(f"{where}: duplicate creature variant slug")
-            for variant in data.get("variants", []):
-                ctx.attr_map(file, variant.get("attributes"))
-                for action in variant.get("actions", []):
-                    ctx.action(file, action)
-                ctx.refs_many(file, variant.get("action_ids"), "action")
-                ctx.refs_many(file, variant.get("spell_ids"), "spell")
-                for cost in variant.get("resources", []):
-                    ctx.ref(file, cost["resource_id"], "resource")
-                for key in ("resistances", "vulnerabilities", "immunities"):
-                    ctx.defenses(file, variant.get(key))
-            if data.get("phases") and not data.get("boss"):
-                raise CatalogError(f"{where}: phases are only allowed for bosses")
-            for phase in data.get("phases", []):
-                for action in phase.get("actions", []):
-                    ctx.action(file, action)
-                ctx.refs_many(file, phase.get("action_ids"), "action")
-                for cost in phase.get("resources", []):
-                    ctx.ref(file, cost["resource_id"], "resource")
-                for key in ("resistances", "immunities"):
-                    ctx.defenses(file, phase.get(key))
-        elif kind == "spell":
-            ctx.member(file, data["school"], ctx.spell_schools, "spell school")
-            ctx.member(file, data["type"], ctx.spell_types, "spell type")
-            if not data.get("class_ids") and not data.get("species_ids"):
-                raise CatalogError(
-                    f"{where}: spell must list class_ids or species_ids")
-            sd = data.get("short_description") or {}
-            for lang in ("ru", "en"):
-                if len(sd.get(lang, "")) > 200:
-                    raise CatalogError(f"{where}: short_description.{lang} exceeds 200 chars")
-            ctx.refs_many(file, data.get("class_ids"), "class")
-            ctx.refs_many(file, data.get("species_ids"), "species")
+                ctx.member(file, sense["id"], ctx.tables["senses"], "sense")
+            for damage_type in data.get("resistances", []) + data.get("immunities", []) + \
+                    data.get("vulnerabilities", []):
+                ctx.member(file, damage_type, ctx.tables["damage_types"], "damage type")
+            ctx.refs(file, data.get("lineage_ids"), "lineage")
+            ctx.refs(file, data.get("feature_ids"), "feature")
+            ctx.refs(file, data.get("action_ids"), "action")
+            ctx.refs(file, data.get("resource_ids"), "resource")
+            ctx.spell_grants(file, data.get("spell_grants"))
+            ctx.choices(file, data.get("choice_groups"))
+            creation = data.get("creation") or {}
+            ctx.refs(file, creation.get("feature_grants"), "feature")
+            ctx.refs(file, creation.get("action_grants"), "action")
+            ctx.spell_grants(file, creation.get("spell_grants"))
+            ctx.refs(file, creation.get("resource_grants"), "resource")
+            ctx.refs(file, creation.get("feat_grants"), "feat")
+            ctx.progression_levels(file, data.get("progression", []), "species progression",
+                                   maximum=GLOBAL_MAX_LEVEL, key="character_level")
+            for entry in data.get("progression", []):
+                ctx.refs(file, entry.get("feature_grants"), "feature")
+                ctx.refs(file, entry.get("action_grants"), "action")
+                ctx.spell_grants(file, entry.get("spell_grants"))
+                for sense in entry.get("sense_updates", []):
+                    ctx.member(file, sense["id"], ctx.tables["senses"], "sense")
+        elif kind == "lineage":
+            ctx.ref(file, data["species_id"], "species")
+            ctx.member(file, data["lineage_type"], ctx.tables["lineage_types"],
+                       "lineage type")
             ctx.requirements(file, data.get("requirements"))
-            ctx.action(file, data["action"])
-            ctx.duration(file, data.get("casting_time"))
-            for cost in data.get("materials", []):
-                ctx.ref(file, cost["consumable_id"], "consumable")
-            for alt_set in data.get("material_alternatives", []):
-                for cost in alt_set:
-                    ctx.ref(file, cost["consumable_id"], "consumable")
-            ctx.duration(file, data.get("ritual_time"))
-            levels = [entry["slot_level"] for entry in data.get("upcast", [])]
-            if len(set(levels)) != len(levels) or any(level <= data["level"] for level in levels):
-                raise CatalogError(f"{where}: upcast slot levels must be distinct and above base level")
-            for entry in data.get("upcast", []):
-                ctx.damage_groups(file, entry.get("damage"))
-                for group in entry.get("healing", []):
-                    ctx.healing(file, group)
-                ctx.duration(file, entry.get("duration"))
-            if "summon" in data:
-                ctx.ref(file, data["summon"]["creature_id"], "creature")
+            ctx.refs(file, data.get("feature_ids"), "feature")
+            ctx.refs(file, data.get("action_ids"), "action")
+            ctx.refs(file, data.get("resource_ids"), "resource")
+            ctx.spell_grants(file, data.get("spell_grants"))
+            for ability in data.get("spellcasting_ability_options", []):
+                ctx.ability(file, ability, "spellcasting ability")
+            for damage_type in data.get("resistances", []) + data.get("immunities", []):
+                ctx.member(file, damage_type, ctx.tables["damage_types"], "damage type")
+            if data.get("damage_type") is not None:
+                ctx.member(file, data["damage_type"], ctx.tables["damage_types"],
+                           "damage type")
+            ctx.progression_levels(file, data.get("progression", []), "lineage progression",
+                                   maximum=GLOBAL_MAX_LEVEL, key="character_level")
+            for entry in data.get("progression", []):
+                ctx.refs(file, entry.get("feature_grants"), "feature")
+                ctx.refs(file, entry.get("action_grants"), "action")
+                ctx.spell_grants(file, entry.get("spell_grants"))
+        elif kind == "spell":
+            ctx.member(file, data["school"], ctx.tables["spell_schools"], "spell school")
+            for spell_type in data["spell_types"]:
+                ctx.member(file, spell_type, ctx.tables["spell_types"], "spell type")
+            ctx.member(file, data["activation_type"], ctx.tables["activation_types"],
+                       "activation type")
+            ctx.duration(file, data["casting_time"])
+            ctx.duration(file, data["duration"])
+            ctx.damage(file, data.get("damage"))
+            ctx.effects(file, data.get("effects"))
+            ctx.refs(file, data.get("class_ids"), "class")
+            ctx.refs(file, data.get("spell_list_ids"), "spell_list")
+            ctx.refs(file, data.get("granted_actions"), "action")
+            ctx.requirements(file, data.get("requirements"))
+            ctx.requirements(file, data.get("termination_conditions"))
+            ctx.saving_throw(file, data.get("saving_throw"))
+            if data.get("attack") and data["attack"].get("ability"):
+                ctx.ability(file, data["attack"]["ability"], "attack ability")
+            ctx.targeting(file, data.get("targeting"))
+            ctx.area(file, data.get("area"))
+            for material in (data.get("components") or {}).get("materials", []):
+                if material.get("item_id"):
+                    ctx.item_ref(file, material["item_id"])
+            for row in (data.get("upcasting") or {}).get("level_thresholds", []):
+                if "level" in row:
+                    pass
+        elif kind == "ammunition":
+            ctx.member(file, data["ammunition_type"], ctx.tables["ammunition_types"],
+                       "ammunition type")
+            ctx.refs(file, data.get("compatible_weapon_ids"), "weapon")
+            for group in data.get("compatible_weapon_groups", []):
+                ctx.member(file, group, ctx.tables["weapon_groups"], "weapon group")
+            ctx.damage(file, data.get("additional_damage"))
+            if data.get("damage_type_override") is not None:
+                ctx.member(file, data["damage_type_override"], ctx.tables["damage_types"],
+                           "damage type")
+            if data.get("rarity") is not None:
+                ctx.rarity(file, data["rarity"])
+            ctx.effects(file, data.get("effects_on_hit"))
+            ctx.effects(file, data.get("effects_on_miss"))
+            ctx.effects(file, data.get("effects_on_impact"))
+            ctx.saving_throw(file, data.get("saving_throw"))
+            ctx.area(file, data.get("area"))
+            ctx.price(file, data.get("purchase_price"))
+        elif kind == "consumable":
+            ctx.member(file, data["consumable_type"], ctx.tables["consumable_types"],
+                       "consumable type")
+            ctx.member(file, data["activation_type"], ctx.tables["activation_types"],
+                       "activation type")
+            ctx.member(file, data["usage_method"], ctx.tables["usage_methods"],
+                       "usage method")
+            if data.get("rarity") is not None:
+                ctx.rarity(file, data["rarity"])
+            if data.get("consumption_trigger"):
+                ctx.member(file, data["consumption_trigger"],
+                           ctx.tables["consumption_triggers"], "consumption trigger")
+            ctx.damage(file, data.get("damage"))
+            ctx.effects(file, data.get("effects"))
+            ctx.effects(file, data.get("side_effects"))
+            ctx.saving_throw(file, data.get("saving_throw"))
+            ctx.area(file, data.get("area"))
+            ctx.targeting(file, data.get("targeting"))
+            if data.get("spell_id"):
+                ctx.ref(file, data["spell_id"], "spell")
+            if data.get("remaining_item_id"):
+                ctx.ref(file, data["remaining_item_id"], ITEM_KINDS)
+            if data.get("scroll"):
+                ctx.refs(file, data["scroll"].get("class_list_requirement"), "class")
+            poison = data.get("poison") or {}
+            if poison.get("delivery_type"):
+                ctx.member(file, poison["delivery_type"], ctx.tables["delivery_types"],
+                           "delivery type")
+            ctx.requirements(file, data.get("requirements"))
+            ctx.price(file, data.get("price"))
+        elif kind == "feature":
+            ctx.member(file, data["owner_type"], ctx.tables["owner_types"], "owner type")
+            expected = {"class": "class", "subclass": "subclass", "species": "species",
+                        "lineage": "lineage", "feat": "feat", "background": "background",
+                        "item": ITEM_KINDS}.get(data["owner_type"], "class")
+            ctx.owner(file, data["owner_id"], expected, "feature")
+            ctx.member(file, data["feature_type"], ctx.tables["feature_types"],
+                       "feature type")
+            ctx.requirements(file, data.get("unlock_requirements"))
+            ctx.requirements(file, data.get("activation_conditions"))
+            ctx.refs(file, data.get("action_ids"), "action")
+            ctx.refs(file, data.get("effect_ids"), "effect")
+            ctx.refs(file, data.get("resource_ids"), "resource")
+            ctx.spell_grants(file, data.get("spell_grants"))
+            ctx.refs(file, data.get("replaces"), "feature")
+            ctx.refs(file, data.get("modifies"), "feature")
+            if data.get("stacking_rule"):
+                ctx.member(file, data["stacking_rule"], ctx.tables["stacking_rules"],
+                           "stacking rule")
         elif kind == "action":
-            ctx.action(file, data)
+            ctx.member(file, data["activation_type"], ctx.tables["activation_types"],
+                       "activation type")
+            if data.get("action_category"):
+                ctx.member(file, data["action_category"], ctx.tables["action_categories"],
+                           "action category")
+            if data.get("feature_id"):
+                ctx.ref(file, data["feature_id"], "feature")
+            ctx.requirements(file, data.get("requirements"))
+            ctx.targeting(file, data.get("targeting"))
+            ctx.area(file, data.get("area"))
+            ctx.duration(file, data.get("duration"))
+            ctx.resources(file, data.get("resource_costs"))
+            ctx.effects(file, data.get("effects"))
+            ctx.area(file, data.get("area"))
         elif kind == "effect":
             ctx.effect(file, data)
+            ctx.requirements(file, data.get("conditions"))
         elif kind == "resource":
-            if "max" not in data and "max_formula" not in data:
-                raise CatalogError(f"{where}: resource needs max or max_formula")
-        elif kind == "species":
-            ctx.member(file, data["size"], {"small", "medium", "large"}, "species size")
-            ctx.attr_map(file, data.get("attribute_bonuses"))
-            ctx.attr_map(file, data.get("attribute_penalties"))
-            ctx.attr_map(file, data.get("ac", {}).get("scaling_attributes"))
-            for action in data.get("unarmed_attacks", []):
-                ctx.action(file, action)
-            for item in data.get("proficiencies", []):
-                ctx.proficiency(file, item)
-            for sense in data.get("senses", []):
-                ctx.member(file, sense["id"], ctx.senses, "sense")
-            for feature in data.get("features", []):
-                ctx.feature(file, feature)
-            ctx.refs_many(file, data.get("feature_ids"), "species_action")
-            for innate in data.get("innate_spells", []):
-                ctx.ref(file, innate["spell_id"], "spell")
-            for cost in data.get("resources", []):
-                ctx.ref(file, cost["resource_id"], "resource")
-            for entry in data.get("progression", []):
-                ctx.progression(file, entry, "species_action")
-            ctx.progression_levels(file, data.get("progression", []), "species progression")
-            for sub in data.get("subspecies", []):
-                ctx.attr_map(file, sub.get("attribute_bonuses"))
-                for feature in sub.get("features", []):
-                    ctx.feature(file, feature)
-                ctx.refs_many(file, sub.get("feature_ids"), "species_action")
-                for item in sub.get("proficiencies", []):
-                    ctx.proficiency(file, item)
-                for sense in sub.get("senses", []):
-                    ctx.member(file, sense["id"], ctx.senses, "sense")
-                for innate in sub.get("innate_spells", []):
-                    ctx.ref(file, innate["spell_id"], "spell")
-                for entry in sub.get("progression", []):
-                    ctx.progression(file, entry, "species_action")
-                ctx.progression_levels(
-                    file, sub.get("progression", []),
-                    f"subspecies progression {sub.get('slug')}")
-        elif kind == "class":
-            ctx.member(file, data["category"], ctx.class_categories, "class category")
-            for attribute in data.get("recommended_attributes", []):
-                ctx.member(file, attribute, ctx.attributes, "attribute")
-            ctx.attr_map(file, data.get("attribute_caps"))
-            ctx.attr_map(file, data.get("ac", {}).get("scaling_attributes"))
-            if data.get("initiative_attribute"):
-                ctx.member(file, data["initiative_attribute"], ctx.attributes, "initiative attribute")
-            for action in data.get("unarmed_attacks", []):
-                ctx.action(file, action)
-            for item in data.get("proficiencies", []) + data.get("saving_throws", []) + data.get("multiclass_proficiencies", []):
-                ctx.proficiency(file, item)
-            for feature in data.get("features", []):
-                ctx.feature(file, feature)
-            ctx.refs_many(file, data.get("feature_ids"), "class_action")
-            for item in data.get("starting_equipment", []):
-                ctx.ref(file, item["item_id"], (*ITEM_KINDS, "consumable"))
-            ctx.requirements(file, data.get("multiclass_requirements"))
-            if data.get("spellcasting"):
-                ctx.member(file, data["spellcasting"]["attribute"], ctx.attributes, "spellcasting attribute")
-            for cost in data.get("resources", []):
-                ctx.ref(file, cost["resource_id"], "resource")
-            ctx.progression_levels(file, data["progression"], "class progression",
-                                  minimum=1, maximum=CLASS_MAX_LEVEL, exact=True)
-            for entry in data["progression"]:
-                ctx.progression(file, entry, "class_action")
-            for sub in data.get("subclasses", []):
-                for feature in sub.get("features", []):
-                    ctx.feature(file, feature)
-                ctx.refs_many(file, sub.get("feature_ids"), "class_action")
-                unlock = sub.get("level", 1)
-                ctx.progression_levels(
-                    file, sub["progression"], f"subclass progression {sub.get('slug')}",
-                    minimum=unlock)
-                for entry in sub["progression"]:
-                    ctx.progression(file, entry, "class_action")
-        elif kind == "class_action":
-            owner = ctx.records.get(data["class_id"])
-            if owner is None:
-                raise CatalogError(f"{where}: missing dependency {data['class_id']!r}")
-            if owner[1]["kind"] != "class":
-                raise CatalogError(f"{where}: class_action owner must be a class")
-            class_data = owner[1]["data"]
-            if data.get("subclass_slug"):
-                subclass = next((item for item in class_data.get("subclasses", [])
-                                 if item["slug"] == data["subclass_slug"]), None)
-                if subclass is None:
-                    raise CatalogError(
-                        f"{where}: unknown subclass {data['subclass_slug']!r}")
-                if data["level"] < subclass.get("level", 1):
-                    raise CatalogError(f"{where}: class_action level is below the subclass unlock level")
-            if "features" in data or "feature_ids" in data:
-                raise CatalogError(f"{where}: class_action must not nest features")
-            ctx.feature_payload(file, data)
-        elif kind == "species_action":
-            owner = ctx.records.get(data["species_id"])
-            if owner is None:
-                raise CatalogError(f"{where}: missing dependency {data['species_id']!r}")
-            if owner[1]["kind"] != "species":
-                raise CatalogError(f"{where}: species_action owner must be a species")
-            species_data = owner[1]["data"]
-            if data.get("subspecies_slug"):
-                subspecies = next((item for item in species_data.get("subspecies", [])
-                                   if item["slug"] == data["subspecies_slug"]), None)
-                if subspecies is None:
-                    raise CatalogError(
-                        f"{where}: unknown subspecies {data['subspecies_slug']!r}")
-            if "features" in data or "feature_ids" in data:
-                raise CatalogError(f"{where}: species_action must not nest features")
-            ctx.feature_payload(file, data)
-        elif kind == "background":
-            ctx.member(file, data.get("group", ""), ctx.background_groups, "background group")
-            ctx.attr_map(file, data.get("attribute_bonuses"))
-            ctx.attr_map(file, data.get("attribute_penalties"))
-            for item in data.get("proficiencies", []):
-                ctx.proficiency(file, item)
-            ctx.refs_many(file, data.get("feat_ids"), "feat")
-            for feature in data.get("features", []):
-                ctx.feature(file, feature)
-            for item in data.get("starting_equipment", []):
-                ctx.ref(file, item["item_id"], (*ITEM_KINDS, "consumable"))
-            ctx.price(file, data.get("starting_currency"))
-            for entry in data.get("scaling", []):
-                ctx.progression(file, entry)
+            ctx.owner(file, data["owner_id"], tuple(KINDS.values()), "resource")
+            if "max_value" not in data and "max_value_formula" not in data:
+                raise CatalogError(f"{where}: resource needs max_value or max_value_formula")
+            for recovery in data.get("recovery_rules", []):
+                ctx.member(file, recovery["trigger"], ctx.tables["recovery_triggers"],
+                           "recovery trigger")
+            for trigger in data.get("reset_triggers", []):
+                ctx.member(file, trigger, ctx.tables["recovery_triggers"], "reset trigger")
+            if data.get("shared_resource_id"):
+                ctx.ref(file, data["shared_resource_id"], "resource")
         elif kind == "feat":
-            ctx.member(file, data["category"], ctx.feat_categories, "feat category")
             ctx.requirements(file, data.get("requirements"))
-            ctx.attr_map(file, data.get("attribute_bonuses"))
-            for item in data.get("modifiers", []):
-                ctx.modifier(file, item)
-            for effect in data.get("effects", []):
-                ctx.effect(file, effect)
-            for feature in data.get("features", []):
-                ctx.feature(file, feature)
-            ctx.refs_many(file, data.get("spell_ids"), "spell")
-            ctx.refs_many(file, data.get("resource_ids"), "resource")
-            for action in data.get("actions", []):
-                ctx.action(file, action)
-        elif kind == "recipe":
-            for item in data["inputs"]:
-                ctx.ref(file, item["item_id"], (*ITEM_KINDS, "consumable"))
-            for item in data["results"]:
-                ctx.ref(file, item["item_id"], (*ITEM_KINDS, "consumable"))
-            if data.get("skill_id"):
-                ctx.member(file, data["skill_id"], ctx.skills, "skill")
-            if data.get("tool_category"):
-                ctx.member(file, data["tool_category"], ctx.tool_categories, "tool category")
-            ctx.duration(file, data.get("time"))
-        elif kind == "enchantment":
-            ctx.requirements(file, data.get("requirements"))
-            for item in data.get("modifiers", []):
-                ctx.modifier(file, item)
-            for effect in data.get("effects", []):
-                ctx.effect(file, effect)
-            ctx.duration(file, data.get("duration"))
+            for increase in data.get("attribute_increases", []):
+                ctx.ability(file, increase["ability"], "ability")
+            ctx.refs(file, data.get("feature_ids"), "feature")
+            ctx.refs(file, data.get("action_ids"), "action")
+            ctx.refs(file, data.get("effect_ids"), "effect")
+            ctx.refs(file, data.get("resource_ids"), "resource")
+            ctx.spell_grants(file, data.get("spell_grants"))
+        elif kind == "background":
+            for increase in data.get("ability_score_increases", []):
+                ctx.ability(file, increase["ability"], "ability")
+            ctx.proficiencies(file, data.get("skill_proficiencies"))
+            ctx.proficiencies(file, data.get("tool_proficiencies"))
+            if data.get("feat_id"):
+                ctx.ref(file, data["feat_id"], "feat")
+            ctx.refs(file, data.get("equipment_ids"), ITEM_KINDS)
+            ctx.refs(file, data.get("feature_ids"), "feature")
+            ctx.refs(file, data.get("action_ids"), "action")
+            ctx.spell_grants(file, data.get("spell_grants"))
+            ctx.price(file, data.get("starting_money"))
+        elif kind == "spell_list":
+            ctx.refs(file, data.get("class_ids"), "class")
+            ctx.refs(file, data.get("spell_ids"), "spell")
+        elif kind == "spellcasting_table":
+            if data.get("class_id"):
+                ctx.ref(file, data["class_id"], "class")
+            levels = [row["level"] for row in data["rows"]]
+            if levels != sorted(levels) or len(levels) != len(set(levels)):
+                raise CatalogError(f"{where}: spellcasting rows must be ascending and unique")
+            if levels and (levels[0] < 1 or levels[-1] > GLOBAL_MAX_LEVEL):
+                raise CatalogError(f"{where}: spellcasting level outside 1..{GLOBAL_MAX_LEVEL}")
+            for row in data["rows"]:
+                if len(row.get("spell_slots", [])) > 9:
+                    raise CatalogError(f"{where}: no more than nine spell levels")
 
-    # Resolve all recorded references against the full index.
-    for source_file, target, expected_kind, _executes in ctx.refs:
+    # Resolve references against the full index.
+    for source_file, target, expected, _owner in ctx.refs:
         if target not in ctx.records:
             raise CatalogError(f"{source_file}: missing dependency {target!r}")
-        if target == ctx.records.get(source_file, (None, None))[0] and False:
-            pass
-        if expected_kind is not None and ctx.records[target][1]["kind"] not in expected_kind:
+        if expected is not None and ctx.records[target][2] not in expected:
             raise CatalogError(
-                f"{source_file}: {target} must reference kind "
-                f"{' or '.join(expected_kind)}")
+                f"{source_file}: {target} must reference kind {' or '.join(expected)}")
 
-    # Detect cycles in the object reference graph.
+    # Detect cycles in the object reference graph (ownership edges excluded).
     adjacency = {identifier: [] for identifier in ctx.records}
-    for source_file, target, _expected, _executes in ctx.refs:
-        source_id = None
-        for identifier, (file, _value) in ctx.records.items():
-            if str(file.relative_to(ROOT)) == source_file:
-                source_id = identifier
-                break
+    by_file = {str(file.relative_to(ROOT)): identifier
+               for identifier, (file, _value, _kind) in ctx.records.items()}
+    for source_file, target, _expected, owner in ctx.refs:
+        if owner:
+            continue
+        source_id = by_file.get(source_file)
         if source_id is not None and target != source_id:
             adjacency[source_id].append(target)
 
@@ -985,8 +872,8 @@ def validate_semantics(ctx: Context):
         visit(node)
 
 
-def validate(allow_missing_tables=False):
-    ctx = Context(allow_missing_tables=allow_missing_tables)
+def validate():
+    ctx = Context()
     manifest = validate_manifest(ctx)
     validate_ruleset(ctx)
     validate_catalog_structure(ctx)
@@ -1035,9 +922,7 @@ def verify_release(path: Path):
     release = read_json(path)
     schema_path = ROOT / "schemas/common/release.schema.json"
     matches(release, read_json(schema_path), schema_path, str(path))
-    # Older local backups stay verifiable with the current code; newly built releases
-    # always carry the current format version.
-    if release.get("format_version") not in (3, 4) or release.get("ruleset") != "bofa":
+    if release.get("format_version") != 6 or release.get("ruleset") != "bofa":
         raise CatalogError(f"{path}: incompatible release")
     packages = release.get("packages")
     if not isinstance(packages, dict) or "foundation" not in packages:
@@ -1102,7 +987,7 @@ def verify_release(path: Path):
         original_root = ROOT
         try:
             ROOT = bundle_root
-            _, catalog = validate(allow_missing_tables=True)
+            _, catalog = validate()
         finally:
             ROOT = original_root
         if len(catalog) != len(actual_ids):
@@ -1231,7 +1116,7 @@ def main():
                   verify_release(ROOT / "dist" / "manifest.json") if args.command == "verify-release" else
                   restore(args.version or ""))
     except (CatalogError, OSError, KeyError, TypeError, zipfile.BadZipFile) as exc:
-        print(f"BofA catalog invalid: {exc}", file=sys.stderr)
+        print(f"D&D BofA catalog invalid: {exc}", file=sys.stderr)
         return 1
     print(f"validated {len(result[1])} catalog object(s)" if args.command == "validate"
           else f"built {result}" if args.command == "build"

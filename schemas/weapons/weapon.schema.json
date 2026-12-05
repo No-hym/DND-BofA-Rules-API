@@ -1,55 +1,42 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/No-hym/DND-BofA-Rules-API/schemas/weapons/weapon.schema.json",
+  "title": "Weapon",
   "allOf": [
     {"$ref": "../common/object.schema.json"},
     {
       "type": "object",
-      "required": ["kind", "data"],
-      "properties": {
-        "kind": {"const": "weapon"},
-        "data": {
-          "type": "object",
-          "additionalProperties": false,
-          "required": ["category", "family", "properties", "mastery", "level", "rarity", "price", "weight", "attacks"],
-          "properties": {
-            "category": {"type": "string", "minLength": 1},
-            "family": {"type": "string", "minLength": 1},
-            "properties": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
-            "mastery": {"type": "string", "minLength": 1},
-            "range": {"$ref": "#/$defs/range"},
-            "ammunition_id": {"$ref": "../common/definitions.schema.json#/$defs/id"},
-            "level": {"type": "integer", "minimum": 0},
-            "required_level": {"type": "integer", "minimum": 0},
-            "rarity": {"type": "string", "minLength": 1},
-            "price": {"$ref": "../common/definitions.schema.json#/$defs/price"},
-            "weight": {"type": "number", "minimum": 0},
-            "slots": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
-            "attacks": {"type": "array", "minItems": 1, "items": {"$ref": "../common/definitions.schema.json#/$defs/action"}},
-            "modifiers": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/modifier"}},
-            "requirements": {"$ref": "../common/definitions.schema.json#/$defs/requirements"},
-            "effects": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/effect"}},
-            "hidden_properties": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/effect"}},
-            "unique_properties": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/localized"}},
-            "attribute_bonuses": {"$ref": "../common/definitions.schema.json#/$defs/attribute_bonus"},
-            "ac_bonus": {"type": "integer"},
-            "initiative_bonus": {"type": "integer"},
-            "limited": {"type": "boolean"},
-            "focus": {"type": "boolean"}
-          }
-        }
-      }
-    }
-  ],
-  "$defs": {
-    "range": {
-      "type": "object",
-      "required": ["normal", "long"],
+      "required": ["category", "weapon_type", "weapon_group", "damage", "properties", "hands_required", "weight"],
       "additionalProperties": false,
       "properties": {
-        "normal": {"type": "number", "minimum": 0},
-        "long": {"type": "number", "minimum": 0}
+        "category": {"enum": ["simple", "martial"]},
+        "weapon_type": {"enum": ["melee", "ranged"]},
+        "weapon_group": {"type": "string", "minLength": 1},
+        "damage": {"type": "array", "minItems": 1, "items": {"$ref": "../common/definitions.schema.json#/$defs/damage"}},
+        "versatile_damage": {"$ref": "../common/definitions.schema.json#/$defs/damage"},
+        "additional_damage": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/damage"}},
+        "attack_abilities": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "attack_bonus": {"type": "integer"},
+        "damage_bonus": {"type": "integer"},
+        "reach": {"type": "number", "minimum": 0},
+        "hands_required": {"type": "integer", "minimum": 1, "maximum": 4},
+        "properties": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "mastery": {"$ref": "../common/definitions.schema.json#/$defs/reference"},
+        "ammunition_types": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "ammunition_per_attack": {"type": "integer", "minimum": 1},
+        "weight": {"type": "number", "minimum": 0},
+        "price": {"$ref": "../common/definitions.schema.json#/$defs/price"},
+        "is_magical": {"type": "boolean"},
+        "rarity": {"type": ["string", "null"], "minLength": 1},
+        "attunement": {"$ref": "../common/definitions.schema.json#/$defs/attunement"},
+        "requirements": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/requirement"}},
+        "feature_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "action_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "effect_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "resource_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "base_weapon_id": {"$ref": "../common/definitions.schema.json#/$defs/reference"},
+        "automation_mode": {"type": "string", "minLength": 1}
       }
     }
-  }
+  ]
 }

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/No-hym/DND-BofA-Rules-API/schemas/spell_lists/spell_list.schema.json",
+  "title": "Spell list",
+  "allOf": [
+    {"$ref": "../common/object.schema.json"},
+    {
+      "type": "object",
+      "required": ["spell_ids"],
+      "additionalProperties": false,
+      "properties": {
+        "class_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "spell_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "levels": {"type": "array", "uniqueItems": true, "items": {"type": "integer", "minimum": 0, "maximum": 9}}
+      }
+    }
+  ]
+}

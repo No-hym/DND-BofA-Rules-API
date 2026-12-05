@@ -1,62 +1,83 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/No-hym/DND-BofA-Rules-API/schemas/species/species.schema.json",
+  "title": "Species",
   "allOf": [
     {"$ref": "../common/object.schema.json"},
     {
       "type": "object",
-      "required": ["kind", "data"],
+      "required": ["size_options", "movement", "lineage_required"],
+      "additionalProperties": false,
       "properties": {
-        "kind": {"const": "species"},
-        "data": {
-          "type": "object",
-          "additionalProperties": false,
-          "required": ["size"],
-          "properties": {
-            "size": {"type": "string", "minLength": 1},
-            "attribute_bonuses": {"$ref": "../common/definitions.schema.json#/$defs/attribute_bonus"},
-            "attribute_penalties": {"$ref": "../common/definitions.schema.json#/$defs/attribute_bonus"},
-            "choices": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/choice"}},
-            "hp_start": {"type": "integer", "minimum": 0},
-            "hp_per_level": {"type": "integer", "minimum": 0},
-            "ac": {"$ref": "../common/definitions.schema.json#/$defs/ac"},
-            "initiative_bonus": {"type": "integer"},
-            "speed": {"type": "number", "minimum": 0},
-            "capacity_bonus": {"type": "number"},
-            "action_bonuses": {"$ref": "../common/definitions.schema.json#/$defs/action_counts"},
-            "unarmed_attacks": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/action"}},
-            "proficiencies": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/proficiency"}},
-            "senses": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/sense"}},
-            "languages": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "features": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/feature"}},
-            "feature_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/id"}},
-            "innate_spells": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/innate_spell"}},
-            "resources": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/resource_cost"}},
-            "progression": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/progression_entry"}},
-            "subspecies": {"type": "array", "items": {"$ref": "#/$defs/subspecies"}}
-          }
-        }
+        "creature_type": {"type": "string", "minLength": 1},
+        "size_options": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "default_size": {"type": ["string", "null"], "minLength": 1},
+        "height_range": {"$ref": "#/$defs/height_range"},
+        "lifespan": {"$ref": "#/$defs/lifespan"},
+        "movement": {"$ref": "../common/definitions.schema.json#/$defs/movement"},
+        "senses": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/sense"}},
+        "creation": {"$ref": "#/$defs/creation"},
+        "progression": {"type": "array", "items": {"$ref": "#/$defs/progression_entry"}},
+        "lineage_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "lineage_required": {"type": "boolean"},
+        "resistances": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "immunities": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "vulnerabilities": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "feature_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "action_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "resource_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "spell_grants": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/spell_grant"}},
+        "choice_groups": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/choice_group"}},
+        "automation_mode": {"type": "string", "minLength": 1}
       }
     }
   ],
   "$defs": {
-    "subspecies": {
+    "height_range": {
       "type": "object",
-      "required": ["slug", "name", "description"],
       "additionalProperties": false,
       "properties": {
-        "slug": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
-        "name": {"$ref": "../common/definitions.schema.json#/$defs/localized"},
-        "description": {"$ref": "../common/definitions.schema.json#/$defs/localized"},
-        "parent_id": {"type": "string", "minLength": 1},
-        "attribute_bonuses": {"$ref": "../common/definitions.schema.json#/$defs/attribute_bonus"},
-        "features": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/feature"}},
-        "feature_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/id"}},
-        "proficiencies": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/proficiency"}},
-        "senses": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/sense"}},
-        "languages": {"type": "array", "items": {"type": "string", "minLength": 1}},
-        "innate_spells": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/innate_spell"}},
-        "progression": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/progression_entry"}}
+        "min": {"type": "number", "minimum": 0},
+        "max": {"type": "number", "minimum": 0}
+      }
+    },
+    "lifespan": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "properties": {
+        "min": {"type": "integer", "minimum": 0},
+        "max": {"type": "integer", "minimum": 0},
+        "notes": {"$ref": "../common/definitions.schema.json#/$defs/localized"}
+      }
+    },
+    "creation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "size_selection": {"$ref": "../common/definitions.schema.json#/$defs/choice_group"},
+        "lineage_selection": {"$ref": "../common/definitions.schema.json#/$defs/choice_group"},
+        "feature_grants": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "action_grants": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "spell_grants": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/spell_grant"}},
+        "proficiency_grants": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/proficiency"}},
+        "resource_grants": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "feat_grants": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "choice_groups": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/choice_group"}}
+      }
+    },
+    "progression_entry": {
+      "type": "object",
+      "required": ["character_level"],
+      "additionalProperties": false,
+      "properties": {
+        "character_level": {"type": "integer", "minimum": 1, "maximum": 20},
+        "feature_grants": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "action_grants": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "spell_grants": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/spell_grant"}},
+        "feature_upgrades": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/localized"}},
+        "resource_updates": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/resource_cost"}},
+        "movement_updates": {"$ref": "../common/definitions.schema.json#/$defs/movement"},
+        "sense_updates": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/sense"}}
       }
     }
   }

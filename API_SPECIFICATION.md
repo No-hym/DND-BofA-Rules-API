@@ -1,137 +1,114 @@
-# BofA Game API: контракт пакетов данных
+# D&D BofA Game API: контракт базы данных
 
-Версия формата: **4**. Этот репозиторий публикует файлы данных, а не HTTP-сервер. Правила игры — `BOFA_RULES.md`, открытые вопросы — `TODO.md`.
+Версия формата: **6**. Источник требований — [DATABASE_SPECIFICATION.md](DATABASE_SPECIFICATION.md). Репозиторий публикует проверенные файлы данных, а не HTTP-сервер; каталог пока пуст по замыслу — заполняется отдельно.
 
 ## Источники
 
-- `manifest.json` — исходный манифест: `format_version=4`, `ruleset=bofa`, SemVer `version`, языки `["ru","en"]`, `status`, `description`.
-- `ruleset/*.json` — системные справочники правил (RU/EN), единый источник перечислений.
-- `catalog/<directory>/**/*.json` — по одному самостоятельному объекту на файл.
-- `schemas/common/*.schema.json` и `schemas/<directory>/*.schema.json` — JSON Schema Draft 2020-12.
-- `examples/` — валидные образцы всех категорий; в сборку не входят.
+- `manifest.json` — `format_version=6`, `ruleset=bofa`, SemVer `version`, языки `["ru","en"]`, `status`, `description`, `content_source`.
+- `ruleset/*.json` — справочники перечислений и таблицы прогрессии (RU/EN).
+- `catalog/<category>/*.json` — по одному объекту на файл; каталоги созданы пустыми.
+- `schemas/common/*.schema.json` и `schemas/<category>/*.schema.json` — JSON Schema Draft 2020-12.
+- `scripts/bofa_catalog.py` — проверка и сборка; `scripts/check_jsonschema.py` — независимая проверка Draft 2020-12.
 
 ## Объект
 
+Объект плоский (без обёртки `data`), общие поля и поля категории лежат на одном уровне:
+
 ```json
 {
-  "id": "bofa:weapon:iron-longsword",
-  "version": 1,
-  "kind": "weapon",
-  "name": {"ru": "Железный длинный меч", "en": "Iron Longsword"},
+  "id": "weapon.longsword",
+  "name": {"ru": "Длинный меч", "en": "Longsword"},
   "description": {"ru": "…", "en": "…"},
-  "references": [],
-  "data": { }
+  "short_description": {"ru": "…", "en": "…"},
+  "image": null,
+  "icon": null,
+  "tags": [],
+  "is_homebrew": false,
+  "is_active": true,
+  "source": "official",
+  "category": "martial",
+  "weapon_type": "melee",
+  "weapon_group": "swords"
 }
 ```
 
-- `id` — постоянный идентификатор `bofa:<kind>:<slug>`. Не меняется при переименовании, не переиспользуется после удаления. Смена `kind` — несовместимое изменение и требует нового ID.
-- `version` — положительное целое, увеличивается при изменении содержания объекта.
-- `name`/`description` — обязательные RU/EN; механика хранится один раз, не дублируется по языкам.
-- `references` — явные перекрёстные ссылки (любой вид объекта).
-- `data` — payload категории; структура задаётся схемой категории.
+- `id` — постоянный `^<категория>.<slug>$`; префикс обязан совпадать с видом объекта (`weapon.`, `class.`, `spell.` …).
+- `name`, `description`, `short_description` — локализованные `{ru, en}`.
+- `image`, `icon` — строка или `null`; `tags` — метки поиска.
+- `is_homebrew`, `is_active` — пользовательский контент и доступность.
+- `source` — обязательный источник контента (правило 26).
+- `version` не используется: версионируется весь выпуск через `manifest.version`.
 
-## Категории объектов (18)
+## Категории (17)
 
-| kind | Каталог | Назначение |
+| Категория | Каталог | Назначение |
 |---|---|---|
-| `weapon` | `weapons` | Оружие: категория владения + вид оружия, атаки и боевые свойства |
-| `armor` | `armor` | Доспехи и щиты: лёгкий/средний/тяжёлый/щит |
-| `gear` | `gear` | Общее снаряжение: контейнеры, материалы, надеваемые аксессуары, украшения, фокусы |
-| `tool` | `tools` | Инструменты: ремесленные, специализированные, музыкальные, игровые, транспорт |
-| `consumable` | `consumables` | Расходники: оружейные (включая боеприпасы) / магические / общие |
-| `creature` | `creatures` | Существа и противники (варианты, фазы боссов) |
-| `spell` | `spells` | Заклинания 0–9 |
-| `action` | `actions` | Универсальные действия и способности |
-| `class_action` | `class_actions` | Способности классов, подклассов и их уровней |
-| `species_action` | `species_actions` | Способности видов, подвидов и их уровней |
-| `effect` | `effects` | Переиспользуемые эффекты |
-| `resource` | `resources` | Ресурсы (ячейки, ки, боевые ресурсы и т.п.) |
-| `species` | `species` | Виды и подвиды |
-| `class` | `classes` | Классы и подклассы |
-| `background` | `backgrounds` | Предыстории |
-| `feat` | `feats` | Черты |
-| `recipe` | `recipes` | Рецепты крафта |
-| `enchantment` | `enchantments` | Зачарования и открытые проклятия |
+| `weapon` | `weapons/` | Оружие: атаки, урон, свойства, мастерство, боеприпасы |
+| `armor` | `armor/` | Броня и щиты, расчёт КД, надевание |
+| `class` | `classes/` | Классы, создание, прогрессия, магия, мультиклассирование |
+| `subclass` | `subclasses/` | Подклассы с собственной прогрессией |
+| `species` | `species/` | Виды: размеры, перемещение, чувства, врождённые способности |
+| `lineage` | `lineages/` | Подвиды, наследия и происхождения |
+| `spell` | `spells/` | Заклинания 0–9 |
+| `ammunition` | `ammunition/` | Снаряды и боеприпасы |
+| `consumable` | `consumables/` | Расходники: зелья, свитки, яды и др. |
+| `feature` | `features/` | Особенности и способности владельцев |
+| `action` | `actions/` | Активные действия |
+| `effect` | `effects/` | Универсальные эффекты |
+| `resource` | `resources/` | Ресурсы и их восстановление |
+| `feat` | `feats/` | Черты |
+| `background` | `backgrounds/` | Предыстории |
+| `spell_list` | `spell_lists/` | Списки заклинаний классов |
+| `spellcasting_table` | `spellcasting_tables/` | Таблицы магии по уровням |
 
-Четыре категории `weapon`, `armor`, `gear`, `tool` образуют раздел «Снаряжение»; `consumable` остаётся отдельным видом объекта из-за собственной механики применения, боеприпасы входят в него. Разделы каталога задаёт `ruleset/equipment_sections.json`: «Оружие» → `weapon`, «Броня» → `armor`, «Снаряжение» → `gear` и `consumable`, «Инструменты» → `tool`; каждый вид входит ровно в один раздел.
-
-Оружие, заклинания, расходники, способности и действия противников используют **единую** структуру универсального действия (`$defs.action`), а эффекты — единую структуру `$defs.effect`. Ссылки на снаряжение принимаются к любому из `weapon`/`armor`/`gear`/`tool` (а стартовое имущество — ещё и к `consumable`).
-
-## Классовые и видовые действия
-
-Способности классов, подклассов, видов и подвидов — самостоятельные объекты `class_action` и `species_action`; класс/вид хранит только ссылки `feature_ids` (базовые способности, по уровням `progression`, у подклассов и подвидов). Вложенные `features` в этих объектах запрещены валидатором, чтобы не было двух источников истины.
-
-- `class_action.data`: `class_id` (класс-владелец), необязательный `subclass_slug`, `level` (уровень класса, для базовых способностей — 1, для подкласса — не ниже уровня открытия) и нагрузка: `modifiers`, `proficiencies`, `actions`, `action_ids`, `spell_ids`, `resource_ids`, `effects`, `choices`.
-- `species_action.data`: `species_id`, необязательный `subspecies_slug`, `level` (общий уровень персонажа) и та же нагрузка.
-- `name`/`description` объекта — название и описание способности; механика хранится в `data`.
-- ID детерминированы: `bofa:class_action:<класс>-level-<N>-<i>`, `bofa:class_action:<класс>-<подкласс>-base-<i>`, `bofa:species_action:<вид>-base-<i>`, `bofa:species_action:<вид>-subspecies-<slug>-base-<i>`.
-
-## Классификация снаряжения
-
-Оружие (`weapon.data`) разделяется по двум независимым осям:
-
-- `category` — категория владения: `simple_melee`, `simple_ranged`, `martial_melee`, `martial_ranged` (`ruleset/weapon_categories.json`);
-- `family` — вид оружия: `blades`, `axes`, `bludgeons`, `polearms`, `ranged`, `thrown`, `magical`, `unarmed` (`ruleset/weapon_families.json`).
-
-Владение оружием — категория × хват (`grip`); вид оружия на владение не влияет.
-
-`properties` — свойства оружия из `ruleset/weapon_properties.json` (боеприпас, двуручное, дистанция, досягаемость, лёгкое, метательное, перезарядка, тяжёлое, универсальное, фехтовальное, импровизированное). `mastery` — одно свойство искусности из `ruleset/weapon_masteries.json`. `range` (`{normal, long}`, метры) обязательно для оружия со свойствами `ammunition`, `thrown` или `range`; `ammunition_id` ссылается на расходник-боеприпас и обязателен при свойстве `ammunition`. В атаке `target.range` — максимальная дистанция, `data.range.normal` — порог помехи, `data.range.long` — предел атаки.
-
-Доспех (`armor.data.category`) — `light`, `medium`, `heavy`, `shield` (`ruleset/armor_categories.json`). Для `light`/`medium`/`heavy` обязателен `ac`; для `shield` обязателен `ac_bonus` и запрещён базовый `ac`.
-
-Снаряжение (`gear.data.category`) — `container`, `material`, `accessory`, `jewelry`, `focus`, `other` (`ruleset/gear_categories.json`); украшения дополнительно используют `subcategory` из `ruleset/jewelry_subcategories.json` (`accessory`, `relic`).
-
-Инструменты (`tool.data.category`) — `artisan`, `specialized`, `musical`, `gaming`, `transport` (`ruleset/tool_categories.json`).
-
-## Прогрессии
-
-Каждая сущность, которая развивается по уровням, хранит **собственную** независимую прогрессию в поле `data.progression` (массив `progression_entry`, уникальные возрастающие `level`). Прогрессии не наследуются и не выводятся из родителя.
-
-| Сущность | Расположение | Диапазон уровней | Полнота |
-|---|---|---|---|
-| Класс | `class.data.progression` | 1…предел класса | обязательна, ровно по одному уровню |
-| Подкласс | `class.data.subclasses[].progression` | уровень открытия…предел класса | обязательна, уровни не ниже открытия |
-| Вид | `species.data.progression` | 1…глобальный предел | необязательна, разрежённая |
-| Подвид | `species.data.subspecies[].progression` | 1…глобальный предел | необязательна, разрежённая |
-
-`level` у вида и подвида — общий уровень персонажа, у класса и подкласса — уровень класса. Записи содержат `features`/`feature_ids`, `attribute_increase`, `choices`, `hp_increase`, `resource_gains`, `innate_spells`.
-
-## Справочники правил (`ruleset/`)
-
-Перечисления (массив `entries` с `id` и `name` RU/EN): `attributes` (6), `skills` (18), `damage_types` (13), `conditions` (15), `action_types` (4), `spell_schools` (8), `spell_types` (10), `currencies` (5), `rarities` (6), `weapon_categories` (4), `weapon_families` (8), `weapon_properties` (11), `weapon_masteries` (8), `armor_categories` (4), `gear_categories` (6), `equipment_sections` (4), `creature_types` (14), `creature_sizes` (6), `jewelry_subcategories` (2), `equipment_slots` (10), `proficiency_types` (7), `tool_categories` (5), `senses` (4), `area_shapes` (5), `feat_categories` (8), `background_groups` (8), `class_categories` (4), `alignments` (9).
-
-Политические таблицы: `xp_table` (XP 1–20), `proficiency_bonus` (PB персонажа по диапазонам + формула PB угрозы), `campaign_settings` (переключатели кампании).
-
-Глобальные пределы (максимум персонажа/класса/заклинания/угрозы) хранятся в одном месте и не копируются в схемы категорий.
+Каталоги плоские (`catalog/<категория>/`), а таблицы прогрессии лежат в `ruleset/`, а не в отдельной папке `progression/`: так проще валидировать и собирать выпуск. Предложенная в спецификации вложенность `equipment/`, `character/`, `mechanics/`, `magic/` сохранена логически — через список категорий, а не через физические подпапки.
 
 ## Общие структуры
 
-`$defs` в `schemas/common/definitions.schema.json`: `localized`, `id`, `reference`, `price` (null = нет цены, `amounts` + необязательные `alternatives`), `damage_group` (тип/кубики/фикс./не более одной характеристики скейлинга), `healing_group`, `modifier` (сумма/наибольший/уникальный), `proficiency` (навык/оружие×хват/броня/щит/инструмент/язык/спасбросок), `requirements`, `attack`, `saving_throw` (с исходом успеха/провала), `target`/`area`/`duration`, `trigger`, `operation`, `effect`, `action`, `ac`, `container`, `feature`, `progression_entry`, `choice`, `sense`, `restore`, `attribute_bonus`, `damage_change`, `action_counts`, `innate_spell`.
+`$defs` в [definitions.schema.json](schemas/common/definitions.schema.json): `localized`, `id`, `reference`, `price` (`{amount, currency}`), `attunement`, `formula` (без исполняемого кода), `damage` (кости, тип, `add_ability_modifier`, `critical_behavior`, условия), `healing`, `range`, `duration`, `area`, `targeting`, `attack`, `saving_throw`, `ability_check`, `outcome`, `effect`, `scaling`, `resource_cost`, `usage_limit`, `action_data`, `resource_data`, `recovery`, `spell_grant`, `requirement`, `requirement_group` (`all`/`any`/`not`), `proficiency`, `choice_group`, `sense`, `movement`, `hp_gain`.
 
-## Боевые параметры
+Единые правила: расстояния в метрах, масса в килограммах, деньги `cp/sp/gp/pp/ap` (5 валют), модификатор характеристики `floor((score − 10) / 2)`, бонус мастерства — от общего уровня.
 
-- `ac` (`{base, scaling_attributes}`) — базовый КД (число и/или скейлинг от модификаторов характеристик); `ac_bonus` (у снаряжения) — отдельный фиксированный бонус к КД (щиты, предметы «+N»). Базовый КД не смешивается с бонусом.
-- `initiative_bonus` — фиксированный бонус/штраф инициативы (без модификатора характеристики и бонуса мастерства); у классов `initiative_attribute` задаёт характеристику инициативы (по умолчанию ловкость).
-- `capacity_bonus` (кг) — дополнительная грузоподъёмность; `STR * 5` учитывается отдельно и в это поле не входит.
-- `base_actions` (у классов) — базовое число действий `{action, bonus_action, reaction}` (обычно 1/1/1); `action_bonuses` — дополнительные действия сверх базовых. Итог по каждому типу не ниже 0.
-- `attribute_bonuses` (снаряжение/виды/черты/предыстории) — фиксированные изменения шести характеристик; производные бонусы не дублируются в других полях.
+## Справочники (`ruleset/`)
 
-## Заклинания и доступность
+Перечисления: `attributes` (6), `damage_types` (13), `rarities` (5), `currencies` (5), `creature_sizes` (6), `senses` (4), `spell_schools` (8), `spell_types` (13), `activation_types` (7), `action_categories` (12), `effect_types` (33), `trigger_events` (22), `requirement_types` (15), `feature_types` (3), `owner_types` (7), `stacking_rules` (4), `usage_methods` (9), `consumable_types` (13), `ammunition_types` (6), `weapon_groups` (9), `weapon_properties` (10), `weapon_masteries` (8), `duration_units` (11), `area_shapes` (6), `target_types` (4), `proficiency_types` (8), `lineage_types` (3), `delivery_types` (4), `automation_modes` (3), `critical_behaviors` (3), `spellcasting_systems` (2), `caster_progressions` (5), `preparation_modes` (4), `recovery_triggers` (7), `level_basis` (2), `consumption_triggers` (4), `conditions` (15).
 
-Уровень заклинания — 0 (заговор) … 9 (предел централизован в схеме и расширяется правкой одного места). Школа (`school`, одно из 8 значений `ruleset/spell_schools.json`) обязательна у каждого заклинания. Доступность обязательна: у заклинания должен быть непустой `class_ids` (классы) и/или `species_ids` (виды, врождённая магия); оба списка непусты, если указаны. Дополнительно `requirements` (уровень/характеристики/владения/черты и т.д.); подклассные заклинания даются через `spell_ids` в чертах подкласса. Врождённая магия видов и подвидов — `innate_spells` (`spell_id` + `uses`/`free`), в том числе по уровням через `progression[].innate_spells`. Владение оружием — всегда «категория × хват» (`grip`). Каждое заклинание несёт обязательное `short_description` (RU/EN, до 200 символов на язык) — краткое описание игровой механики для печатной карточки; полное описание остаётся в `description`.
+Таблицы прогрессии: `experience_table` (1–20), `proficiency_bonus` (диапазоны уровней), `multiclass_spell_slots` (ячейки мультикласса 1–20).
 
-## Валидация
+Свойства оружия и мастерство хранятся отдельными справочниками с полями `name` и `mechanics`; мастерство проверяется отдельно от свойств.
 
-- **Структура** — встроенный валидатор `bofa_catalog.py` и независимый Draft 2020-12 (`check_jsonschema.py`).
-- **Семантика** — принадлежность значений справочникам (тип урона, состояние, школа, редкость, категория оружия/доспеха/снаряжения/инструмента, вид оружия, свойство оружия, свойство искусности), уникальность ID, разрешение ссылок и их типов (включая `species_ids`, `requirements`, `innate_spells`, `spell_ids`, `ammunition_id`, `feature_ids`), владелец `class_action`/`species_action` и его подкласс/подвид, отсутствие циклов в графе зависимостей, полнота и порядок прогрессий класса/подкласса и диапазон прогрессий вида/подвида, обязательные `ac`/`ac_bonus` у доспеха и щита, согласованность `properties` с `range`/`ammunition_id`, монотонность `range.long ≥ range.normal`, фазы только у боссов, уровни усиления выше базового, уровень заклинаний 0–9, владение оружием с хватом.
-- Ошибка указывает файл, ID, поле и причину. Данные исправляются в исходниках, не ослаблением схемы.
+## Прогрессии
+
+- Класс: `progression` — записи 1…`max_level` без пропусков, `level` — уровень класса.
+- Подкласс: `progression` — `class_level` от `unlock_level` до 20, возрастающие уникальные.
+- Вид и подвид: `progression` — `character_level` по общему уровню персонажа, возрастающие уникальные.
+- Бонус мастерства и общий уровень — из таблиц `ruleset/`.
+
+## Проверки
+
+Структура — `bofa_catalog.py` и `check_jsonschema.py`. Семантика:
+
+1. Уникальные ID, префикс ID соответствует категории.
+2. Все ссылки разрешаются; тип ссылки соответствует полю (`class_id` → класс, `class_ids` в заклинании → классы и т.д.).
+3. Значения перечислений входят в справочники (школа, тип урона, редкость, валюта, свойство оружия, мастерство, активация, эффект, триггер, требование).
+4. Уровни заклинаний 0–9; уровни классов 1–20; прогрессия класса полная.
+5. Подкласс ссылается на существующий класс; подвид — на существующий вид.
+6. Мастерство не пересекается со свойствами оружия; двуручное оружие требует `hands_required ≥ 2`; оружие с `ammunition` требует типы боеприпасов.
+7. Максимальная дистанция не меньше обычной.
+8. Ресурс имеет `max_value` или `max_value_formula`; значения неотрицательны.
+9. Владелец особенности/ресурса существует и совпадает по типу (`owner_type`/`owner_id`).
+10. Дубликаты массивов запрещены (`uniqueItems`); количества и уровни неотрицательны.
+11. Формулы — структурированные данные, без исполняемого кода.
+12. Циклы в графе ссылок запрещены (рёбра владения не учитываются).
+
+Ошибка указывает файл, ID, поле и причину. Данные исправляются в исходниках, а не ослаблением схемы.
 
 ## Сборка и выпуск
 
-`python scripts/bofa_catalog.py build` повторяет проверку и собирает детерминированные ZIP: пакет `foundation` (правила + схемы) и пакеты категорий `<directory>-001`, `<directory>-002`, … (имя группы — по каталогу `catalog/<directory>`; до 8 МиБ исходных JSON, объект не разбивается). `dist/manifest.json` содержит версию, перечень пакетов, размеры, SHA-256, количество объектов и отсортированный индекс ID; переключается только после полной успешной сборки. `verify-release` сверяет байты, целостность ZIP и индекс. Хранится пять последних локальных рабочих копий; `restore --version` восстанавливает выбранную. `dist/` не коммитится.
+`python scripts/bofa_catalog.py build` проверяет каталог и собирает детерминированные ZIP: `foundation` (справочники + схемы) и пакеты категорий `<категория>-001`, … при наличии объектов. `dist/manifest.json` содержит версию, пакеты, размеры, SHA-256, количество объектов и индекс ID. `verify-release` сверяет байты и целостность; `restore --version` восстанавливает локальную копию (хранится пять последних). `dist/` не коммитится.
 
-Публикация — ручной workflow `Publish BofA package release`; `version` меняется при изменении опубликованных данных или формата, история формата — в `CHANGELOG.md`.
+Публикация — ручной workflow `Publish BofA package release`.
 
-## Приоритет данных (runtime)
+## Данные персонажей
 
-Основной объект → переопределение кампании → зафиксированные данные выданного экземпляра → индивидуальные правки экземпляра. Предметы не обновляются автоматически после изменения исходника; заклинания и способности Homebrew обновляются у владельцев вне замороженного боя. Сайт хранит каталог локально, импортирует весь выпуск и атомарно переключает активную версию; этот репозиторий сайт не изменяет.
+Каталог описывает только правила. Экземпляры персонажей (`characters`, `character_inventory`, `character_equipment`, `character_spell_slots` и т.д. из §14 спецификации) хранит игровой движок/сайт, а не этот репозиторий. Экипировка: голова, плащ, перчатки, броня, штаны, ботинки, 6 слотов украшений, основная рука, дополнительная рука, два слота за спиной; двуручное занимает два слота, щит за спиной даёт половину бонуса КД с округлением вниз.

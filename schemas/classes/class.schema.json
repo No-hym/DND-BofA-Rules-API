@@ -1,81 +1,119 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/No-hym/DND-BofA-Rules-API/schemas/classes/class.schema.json",
+  "title": "Class",
   "allOf": [
     {"$ref": "../common/object.schema.json"},
     {
       "type": "object",
-      "required": ["kind", "data"],
+      "required": ["hit_die", "max_level", "progression"],
+      "additionalProperties": false,
       "properties": {
-        "kind": {"const": "class"},
-        "data": {
-          "type": "object",
-          "additionalProperties": false,
-          "required": ["category", "progression"],
-          "properties": {
-            "category": {"type": "string", "minLength": 1},
-            "recommended_attributes": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
-            "attribute_caps": {"$ref": "../common/definitions.schema.json#/$defs/attribute_bonus"},
-            "hp_start": {"type": "integer", "minimum": 0},
-            "hp_per_level": {"type": "integer", "minimum": 0},
-            "hp_minimum": {"type": "integer", "minimum": 0},
-            "ac": {"$ref": "../common/definitions.schema.json#/$defs/ac"},
-            "initiative_attribute": {"type": "string", "minLength": 1},
-            "initiative_bonus": {"type": "integer"},
-            "speed_bonus": {"type": "number", "minimum": 0},
-            "capacity_bonus": {"type": "number"},
-            "base_actions": {"$ref": "../common/definitions.schema.json#/$defs/action_counts"},
-            "action_bonuses": {"$ref": "../common/definitions.schema.json#/$defs/action_counts"},
-            "unarmed_attacks": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/action"}},
-            "proficiencies": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/proficiency"}},
-            "saving_throws": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/proficiency"}},
-            "features": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/feature"}},
-            "feature_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/id"}},
-            "starting_equipment": {"type": "array", "items": {"$ref": "#/$defs/item_amount"}},
-            "starting_currency": {"$ref": "../common/definitions.schema.json#/$defs/price"},
-            "multiclass_requirements": {"$ref": "../common/definitions.schema.json#/$defs/requirements"},
-            "multiclass_proficiencies": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/proficiency"}},
-            "spellcasting": {"$ref": "#/$defs/spellcasting"},
-            "resources": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/resource_cost"}},
-            "concentration_limit": {"type": "integer", "minimum": 0},
-            "progression": {"type": "array", "minItems": 1, "items": {"$ref": "../common/definitions.schema.json#/$defs/progression_entry"}},
-            "subclasses": {"type": "array", "items": {"$ref": "#/$defs/subclass"}}
-          }
-        }
+        "hit_die": {"enum": [6, 8, 10, 12]},
+        "primary_abilities": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "max_level": {"type": "integer", "minimum": 1, "maximum": 20},
+        "subclass_unlock_level": {"type": "integer", "minimum": 1, "maximum": 20},
+        "subclass_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "creation": {"$ref": "#/$defs/creation"},
+        "multiclassing": {"$ref": "#/$defs/multiclassing"},
+        "progression": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/progression_entry"}},
+        "spellcasting": {"$ref": "#/$defs/spellcasting"},
+        "feature_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "action_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "resource_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "spell_list_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "choice_groups": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/choice_group"}},
+        "automation_mode": {"type": "string", "minLength": 1}
       }
     }
   ],
   "$defs": {
-    "item_amount": {
+    "creation": {
       "type": "object",
-      "required": ["item_id", "amount"],
       "additionalProperties": false,
       "properties": {
-        "item_id": {"$ref": "../common/definitions.schema.json#/$defs/id"},
-        "amount": {"type": "integer", "minimum": 1}
+        "initial_hp": {"$ref": "../common/definitions.schema.json#/$defs/formula"},
+        "saving_throw_proficiencies": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/proficiency"}},
+        "skill_proficiencies": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/proficiency"}},
+        "skill_choices": {"$ref": "../common/definitions.schema.json#/$defs/choice_group"},
+        "weapon_proficiencies": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/proficiency"}},
+        "armor_training": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/proficiency"}},
+        "tool_proficiencies": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/proficiency"}},
+        "tool_choices": {"$ref": "../common/definitions.schema.json#/$defs/choice_group"},
+        "equipment_options": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "starting_money_options": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/price"}},
+        "starting_feature_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "starting_action_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "starting_spell_grants": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/spell_grant"}},
+        "starting_choices": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/choice_group"}}
+      }
+    },
+    "multiclassing": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "requirements": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/requirement"}},
+        "granted_proficiencies": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/proficiency"}},
+        "granted_armor_training": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/proficiency"}},
+        "caster_level_multiplier": {"type": "number", "minimum": 0},
+        "caster_level_rounding": {"type": "string", "minLength": 1},
+        "feature_stacking_rules": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/localized"}},
+        "excluded_creation_grants": {"type": "array", "items": {"type": "string", "minLength": 1}}
+      }
+    },
+    "progression_entry": {
+      "type": "object",
+      "required": ["level"],
+      "additionalProperties": false,
+      "properties": {
+        "level": {"type": "integer", "minimum": 1, "maximum": 20},
+        "hp_gain": {"$ref": "../common/definitions.schema.json#/$defs/hp_gain"},
+        "hit_dice_gain": {"type": "integer", "minimum": 0},
+        "feature_grants": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "action_grants": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "spell_grants": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/spell_grant"}},
+        "resource_updates": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/resource_cost"}},
+        "spellcasting_updates": {"$ref": "#/$defs/spellcasting_update"},
+        "feature_upgrades": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/localized"}},
+        "choice_groups": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/choice_group"}},
+        "feat_grants": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/localized"}},
+        "proficiency_grants": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/proficiency"}},
+        "replacement_options": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/localized"}},
+        "subclass_selection": {"type": "boolean"}
+      }
+    },
+    "spellcasting_update": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "cantrips_known": {"type": "integer", "minimum": 0},
+        "prepared_spells": {"type": "integer", "minimum": 0},
+        "spell_slots": {"type": "array", "items": {"type": "integer", "minimum": 0}},
+        "pact_slots": {"type": "array", "items": {"type": "integer", "minimum": 0}},
+        "notes": {"$ref": "../common/definitions.schema.json#/$defs/localized"}
       }
     },
     "spellcasting": {
-      "type": "object",
-      "required": ["attribute"],
+      "type": ["object", "null"],
       "additionalProperties": false,
       "properties": {
-        "attribute": {"type": "string", "minLength": 1}
-      }
-    },
-    "subclass": {
-      "type": "object",
-      "required": ["slug", "name", "description", "progression"],
-      "additionalProperties": false,
-      "properties": {
-        "slug": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
-        "name": {"$ref": "../common/definitions.schema.json#/$defs/localized"},
-        "description": {"$ref": "../common/definitions.schema.json#/$defs/localized"},
-        "level": {"type": "integer", "minimum": 1},
-        "required": {"type": "boolean"},
-        "features": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/feature"}},
-        "feature_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/id"}},
-        "progression": {"type": "array", "minItems": 1, "items": {"$ref": "../common/definitions.schema.json#/$defs/progression_entry"}}
+        "enabled": {"type": "boolean"},
+        "unlock_level": {"type": "integer", "minimum": 1, "maximum": 20},
+        "ability": {"type": "string", "minLength": 1},
+        "casting_system": {"type": "string", "minLength": 1},
+        "caster_progression": {"type": "string", "minLength": 1},
+        "preparation_mode": {"type": "string", "minLength": 1},
+        "spell_list_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "cantrips_progression": {"type": "array", "items": {"$ref": "#/$defs/spellcasting_update"}},
+        "prepared_spells_progression": {"type": "array", "items": {"$ref": "#/$defs/spellcasting_update"}},
+        "spellbook_progression": {"type": "array", "items": {"$ref": "#/$defs/spellcasting_update"}},
+        "spell_slots_progression": {"type": "array", "items": {"$ref": "#/$defs/spellcasting_update"}},
+        "pact_slots_progression": {"type": "array", "items": {"$ref": "#/$defs/spellcasting_update"}},
+        "spell_replacement_rules": {"$ref": "../common/definitions.schema.json#/$defs/localized"},
+        "ritual_casting": {"$ref": "../common/definitions.schema.json#/$defs/localized"},
+        "spellcasting_focus": {"type": "array", "items": {"type": "string", "minLength": 1}},
+        "recovery_rules": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/recovery"}},
+        "additional_spell_grants": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/spell_grant"}}
       }
     }
   }

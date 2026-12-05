@@ -1,39 +1,76 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/No-hym/DND-BofA-Rules-API/schemas/consumables/consumable.schema.json",
+  "title": "Consumable",
   "allOf": [
     {"$ref": "../common/object.schema.json"},
     {
       "type": "object",
-      "required": ["kind", "data"],
+      "required": ["consumable_type", "activation_type", "usage_method", "uses_per_item", "weight"],
+      "additionalProperties": false,
       "properties": {
-        "kind": {"const": "consumable"},
-        "data": {
-          "type": "object",
-          "additionalProperties": false,
-          "required": ["group", "level", "rarity", "price", "weight"],
-          "properties": {
-            "group": {"enum": ["weapon", "magic", "general"]},
-            "subcategory": {"type": "string", "minLength": 1},
-            "level": {"type": "integer", "minimum": 0},
-            "required_level": {"type": "integer", "minimum": 0},
-            "rarity": {"type": "string", "minLength": 1},
-            "price": {"$ref": "../common/definitions.schema.json#/$defs/price"},
-            "weight": {"type": "number", "minimum": 0},
-            "compatible_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/id"}},
-            "damage_changes": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/damage_change"}},
-            "healing": {"$ref": "../common/definitions.schema.json#/$defs/healing_group"},
-            "modifiers": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/modifier"}},
-            "condition_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
-            "effects": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/effect"}},
-            "duration": {"$ref": "../common/definitions.schema.json#/$defs/duration"},
-            "target": {"$ref": "../common/definitions.schema.json#/$defs/target"},
-            "use": {"$ref": "../common/definitions.schema.json#/$defs/action"},
-            "requirements": {"$ref": "../common/definitions.schema.json#/$defs/requirements"},
-            "unique_properties": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/localized"}}
-          }
-        }
+        "consumable_type": {"type": "string", "minLength": 1},
+        "rarity": {"type": ["string", "null"], "minLength": 1},
+        "is_magical": {"type": "boolean"},
+        "activation_type": {"type": "string", "minLength": 1},
+        "usage_method": {"type": "string", "minLength": 1},
+        "use_time": {"$ref": "../common/definitions.schema.json#/$defs/duration"},
+        "targeting": {"$ref": "../common/definitions.schema.json#/$defs/targeting"},
+        "range": {"$ref": "../common/definitions.schema.json#/$defs/range"},
+        "area": {"$ref": "../common/definitions.schema.json#/$defs/area"},
+        "duration": {"$ref": "../common/definitions.schema.json#/$defs/duration"},
+        "damage": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/damage"}},
+        "healing": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/healing"}},
+        "temporary_hp": {"$ref": "../common/definitions.schema.json#/$defs/formula"},
+        "saving_throw": {"$ref": "../common/definitions.schema.json#/$defs/saving_throw"},
+        "ability_check": {"$ref": "../common/definitions.schema.json#/$defs/ability_check"},
+        "effects": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/effect"}},
+        "side_effects": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/effect"}},
+        "spell_id": {"$ref": "../common/definitions.schema.json#/$defs/reference"},
+        "spell_level": {"type": ["integer", "null"], "minimum": 0, "maximum": 9},
+        "spellcasting_overrides": {"$ref": "../common/definitions.schema.json#/$defs/localized"},
+        "uses_per_item": {"type": "integer", "minimum": 1},
+        "consumption_per_use": {"type": "integer", "minimum": 1},
+        "consumption_trigger": {"type": "string", "minLength": 1},
+        "destroy_on_empty": {"type": "boolean"},
+        "remaining_item_id": {"$ref": "../common/definitions.schema.json#/$defs/reference"},
+        "recovery_rules": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/recovery"}},
+        "stackable": {"type": "boolean"},
+        "weight": {"type": "number", "minimum": 0},
+        "price": {"$ref": "../common/definitions.schema.json#/$defs/price"},
+        "requirements": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/requirement"}},
+        "crafting": {"$ref": "../common/definitions.schema.json#/$defs/localized"},
+        "scroll": {"$ref": "#/$defs/scroll"},
+        "poison": {"$ref": "#/$defs/poison"},
+        "automation_mode": {"type": "string", "minLength": 1}
       }
     }
-  ]
+  ],
+  "$defs": {
+    "scroll": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "spell_save_dc": {"type": "integer", "minimum": 0},
+        "spell_attack_bonus": {"type": "integer"},
+        "class_list_requirement": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "activation_check": {"$ref": "../common/definitions.schema.json#/$defs/ability_check"},
+        "components_required": {"type": "boolean"},
+        "destroy_on_failure": {"type": "boolean"}
+      }
+    },
+    "poison": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "delivery_type": {"type": "string", "minLength": 1},
+        "application_time": {"$ref": "../common/definitions.schema.json#/$defs/duration"},
+        "applied_duration": {"$ref": "../common/definitions.schema.json#/$defs/duration"},
+        "coating_targets": {"type": "array", "items": {"type": "string", "minLength": 1}},
+        "dose_count": {"type": "integer", "minimum": 1},
+        "repeat_save": {"type": "boolean"},
+        "removal_conditions": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/requirement"}}
+      }
+    }
+  }
 }

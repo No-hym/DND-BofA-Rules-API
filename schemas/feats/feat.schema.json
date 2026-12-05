@@ -1,32 +1,36 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/No-hym/DND-BofA-Rules-API/schemas/feats/feat.schema.json",
+  "title": "Feat",
   "allOf": [
     {"$ref": "../common/object.schema.json"},
     {
       "type": "object",
-      "required": ["kind", "data"],
+      "additionalProperties": false,
       "properties": {
-        "kind": {"const": "feat"},
-        "data": {
-          "type": "object",
-          "additionalProperties": false,
-          "required": ["category"],
-          "properties": {
-            "category": {"type": "string", "minLength": 1},
-            "requirements": {"$ref": "../common/definitions.schema.json#/$defs/requirements"},
-            "repeatable": {"type": "boolean"},
-            "attribute_bonuses": {"$ref": "../common/definitions.schema.json#/$defs/attribute_bonus"},
-            "attribute_cap_override": {"type": "boolean"},
-            "modifiers": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/modifier"}},
-            "effects": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/effect"}},
-            "features": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/feature"}},
-            "spell_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/id"}},
-            "resource_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/id"}},
-            "actions": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/action"}}
-          }
-        }
+        "category": {"type": "string", "minLength": 1},
+        "requirements": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/requirement"}},
+        "repeatable": {"type": "boolean"},
+        "attribute_increases": {"type": "array", "items": {"$ref": "#/$defs/ability_increase"}},
+        "feature_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "action_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "effect_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "resource_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "spell_grants": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/spell_grant"}},
+        "choice_groups": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/choice_group"}},
+        "automation_mode": {"type": "string", "minLength": 1}
       }
     }
-  ]
+  ],
+  "$defs": {
+    "ability_increase": {
+      "type": "object",
+      "required": ["ability", "amount"],
+      "additionalProperties": false,
+      "properties": {
+        "ability": {"type": "string", "minLength": 1},
+        "amount": {"type": "integer", "minimum": 1}
+      }
+    }
+  }
 }

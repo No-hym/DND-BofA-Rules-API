@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/No-hym/DND-BofA-Rules-API/schemas/ammunition/ammunition.schema.json",
+  "title": "Ammunition",
+  "allOf": [
+    {"$ref": "../common/object.schema.json"},
+    {
+      "type": "object",
+      "required": ["ammunition_type", "consumption", "weight_per_unit"],
+      "additionalProperties": false,
+      "properties": {
+        "ammunition_type": {"type": "string", "minLength": 1},
+        "compatible_weapon_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "compatible_weapon_groups": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "attack_bonus": {"type": "integer"},
+        "damage_bonus": {"type": "integer"},
+        "additional_damage": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/damage"}},
+        "damage_type_override": {"type": ["string", "null"], "minLength": 1},
+        "range_modifier": {"$ref": "../common/definitions.schema.json#/$defs/range"},
+        "effects_on_hit": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/effect"}},
+        "effects_on_miss": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/effect"}},
+        "effects_on_impact": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/effect"}},
+        "saving_throw": {"$ref": "../common/definitions.schema.json#/$defs/saving_throw"},
+        "area": {"$ref": "../common/definitions.schema.json#/$defs/area"},
+        "is_magical": {"type": "boolean"},
+        "rarity": {"type": ["string", "null"], "minLength": 1},
+        "consumption": {"$ref": "#/$defs/consumption"},
+        "recovery": {"$ref": "#/$defs/recovery"},
+        "weight_per_unit": {"type": "number", "minimum": 0},
+        "purchase_quantity": {"type": "integer", "minimum": 1},
+        "purchase_price": {"$ref": "../common/definitions.schema.json#/$defs/price"},
+        "stackable": {"type": "boolean"},
+        "max_stack": {"type": ["integer", "null"], "minimum": 1},
+        "requirements": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/requirement"}},
+        "automation_mode": {"type": "string", "minLength": 1}
+      }
+    }
+  ],
+  "$defs": {
+    "consumption": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "quantity": {"type": "integer", "minimum": 1},
+        "trigger": {"type": "string", "minLength": 1}
+      }
+    },
+    "recovery": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "enabled": {"type": "boolean"},
+        "fraction": {"type": "number", "minimum": 0, "maximum": 1},
+        "rounding": {"type": "string", "minLength": 1},
+        "time_minutes": {"type": "number", "minimum": 0}
+      }
+    }
+  }
+}

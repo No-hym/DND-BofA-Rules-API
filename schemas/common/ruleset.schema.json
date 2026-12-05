@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/No-hym/DND-BofA-Rules-API/schemas/common/ruleset.schema.json",
-  "title": "BofA ruleset reference table",
+  "title": "D&D BofA ruleset reference table",
   "type": "object",
   "additionalProperties": false,
   "required": ["entries"],
@@ -17,12 +17,7 @@
           "id": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"},
           "name": {"$ref": "definitions.schema.json#/$defs/localized"},
           "description": {"$ref": "definitions.schema.json#/$defs/localized"},
-          "attribute": {"type": "string", "minLength": 1},
-          "copper_value": {"type": ["integer", "null"]},
-          "convertible": {"type": "boolean"},
-          "limited": {"type": "boolean"},
-          "capacity": {"type": "integer", "minimum": 1},
-          "kinds": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}}
+          "mechanics": {"$ref": "definitions.schema.json#/$defs/localized"}
         }
       }
     }

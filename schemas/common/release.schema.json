@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/No-hym/DND-BofA-Rules-API/schemas/common/release.schema.json",
-  "title": "BofA release manifest",
+  "title": "D&D BofA release manifest",
   "type": "object",
   "additionalProperties": false,
   "required": ["format_version", "ruleset", "version", "languages", "status", "description", "packages", "object_count", "catalog_ids"],
@@ -12,6 +12,7 @@
     "languages": {"type": "array", "items": {"type": "string"}},
     "status": {"type": "string"},
     "description": {"type": "string"},
+    "content_source": {"type": "string"},
     "packages": {"type": "object"},
     "object_count": {"type": "integer", "minimum": 0},
     "catalog_ids": {"type": "array", "items": {"type": "string"}}

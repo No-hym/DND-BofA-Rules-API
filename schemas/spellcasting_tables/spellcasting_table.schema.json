@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/No-hym/DND-BofA-Rules-API/schemas/spellcasting_tables/spellcasting_table.schema.json",
+  "title": "Spellcasting table",
+  "allOf": [
+    {"$ref": "../common/object.schema.json"},
+    {
+      "type": "object",
+      "required": ["rows"],
+      "additionalProperties": false,
+      "properties": {
+        "class_id": {"$ref": "../common/definitions.schema.json#/$defs/reference"},
+        "caster_progression": {"type": "string", "minLength": 1},
+        "rows": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/row"}}
+      }
+    }
+  ],
+  "$defs": {
+    "row": {
+      "type": "object",
+      "required": ["level"],
+      "additionalProperties": false,
+      "properties": {
+        "level": {"type": "integer", "minimum": 1, "maximum": 20},
+        "cantrips_known": {"type": "integer", "minimum": 0},
+        "prepared_spells": {"type": "integer", "minimum": 0},
+        "spell_slots": {"type": "array", "items": {"type": "integer", "minimum": 0}},
+        "pact_slots": {"type": "array", "items": {"type": "integer", "minimum": 0}}
+      }
+    }
+  }
+}

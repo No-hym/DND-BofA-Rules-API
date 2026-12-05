@@ -1,39 +1,42 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/No-hym/DND-BofA-Rules-API/schemas/spells/spell.schema.json",
+  "title": "Spell",
   "allOf": [
     {"$ref": "../common/object.schema.json"},
     {
       "type": "object",
-      "required": ["kind", "data"],
+      "required": ["level", "school", "spell_types", "casting_time", "activation_type", "duration"],
+      "additionalProperties": false,
       "properties": {
-        "kind": {"const": "spell"},
-        "data": {
-          "type": "object",
-          "additionalProperties": false,
-          "required": ["level", "school", "type", "action", "short_description"],
-          "properties": {
-            "level": {"type": "integer", "minimum": 0, "maximum": 9},
-            "school": {"type": "string", "minLength": 1},
-            "type": {"type": "string", "minLength": 1},
-            "short_description": {"$ref": "../common/definitions.schema.json#/$defs/localized"},
-            "class_ids": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/id"}},
-            "species_ids": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/id"}},
-            "requirements": {"$ref": "../common/definitions.schema.json#/$defs/requirements"},
-            "action": {"$ref": "../common/definitions.schema.json#/$defs/action"},
-            "casting_time": {"$ref": "../common/definitions.schema.json#/$defs/duration"},
-            "components": {"$ref": "#/$defs/components"},
-            "materials": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/consumable_cost"}},
-            "material_alternatives": {"type": "array", "items": {"type": "array", "minItems": 1, "items": {"$ref": "../common/definitions.schema.json#/$defs/consumable_cost"}}},
-            "concentration": {"type": "boolean"},
-            "ritual": {"type": "boolean"},
-            "ritual_time": {"$ref": "../common/definitions.schema.json#/$defs/duration"},
-            "upcast": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/upcast"}},
-            "summon": {"$ref": "#/$defs/summon"},
-            "unique_properties": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/localized"}},
-            "restrictions": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/localized"}}
-          }
-        }
+        "level": {"type": "integer", "minimum": 0, "maximum": 9},
+        "school": {"type": "string", "minLength": 1},
+        "spell_types": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "casting_time": {"$ref": "../common/definitions.schema.json#/$defs/duration"},
+        "activation_type": {"type": "string", "minLength": 1},
+        "casting_trigger": {"type": "string", "minLength": 1},
+        "range": {"$ref": "../common/definitions.schema.json#/$defs/range"},
+        "components": {"$ref": "#/$defs/components"},
+        "duration": {"$ref": "../common/definitions.schema.json#/$defs/duration"},
+        "concentration": {"type": "boolean"},
+        "ritual": {"type": "boolean"},
+        "class_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "spell_list_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "targeting": {"$ref": "../common/definitions.schema.json#/$defs/targeting"},
+        "area": {"$ref": "../common/definitions.schema.json#/$defs/area"},
+        "attack": {"$ref": "../common/definitions.schema.json#/$defs/attack"},
+        "saving_throw": {"$ref": "../common/definitions.schema.json#/$defs/saving_throw"},
+        "damage": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/damage"}},
+        "healing": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/healing"}},
+        "effects": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/effect"}},
+        "summons": {"type": "array", "items": {"$ref": "#/$defs/summon"}},
+        "created_objects": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/localized"}},
+        "granted_actions": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/reference"}},
+        "upcasting": {"$ref": "#/$defs/upcasting"},
+        "cantrip_scaling": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/scaling"}},
+        "requirements": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/requirement"}},
+        "termination_conditions": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/requirement"}},
+        "automation_mode": {"type": "string", "minLength": 1}
       }
     }
   ],
@@ -44,28 +47,45 @@
       "properties": {
         "verbal": {"type": "boolean"},
         "somatic": {"type": "boolean"},
-        "material": {"type": "boolean"}
+        "materials": {"type": "array", "items": {"$ref": "#/$defs/material"}}
       }
     },
-    "upcast": {
+    "material": {
       "type": "object",
-      "required": ["slot_level"],
       "additionalProperties": false,
       "properties": {
-        "slot_level": {"type": "integer", "minimum": 1},
-        "damage": {"type": "array", "uniqueItems": true, "items": {"$ref": "../common/definitions.schema.json#/$defs/damage_group"}},
-        "healing": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/healing_group"}},
-        "target_count": {"type": "integer", "minimum": 1},
-        "projectiles": {"type": "integer", "minimum": 1},
-        "duration": {"$ref": "../common/definitions.schema.json#/$defs/duration"}
+        "description": {"$ref": "../common/definitions.schema.json#/$defs/localized"},
+        "item_id": {"$ref": "../common/definitions.schema.json#/$defs/reference"},
+        "quantity": {"type": "number", "minimum": 0},
+        "cost": {"$ref": "../common/definitions.schema.json#/$defs/price"},
+        "consumed": {"type": "boolean"},
+        "consumption_condition": {"$ref": "../common/definitions.schema.json#/$defs/localized"},
+        "focus_substitution_allowed": {"type": "boolean"}
       }
     },
     "summon": {
       "type": "object",
-      "required": ["creature_id"],
       "additionalProperties": false,
       "properties": {
-        "creature_id": {"$ref": "../common/definitions.schema.json#/$defs/id"}
+        "description": {"$ref": "../common/definitions.schema.json#/$defs/localized"},
+        "count": {"type": "integer", "minimum": 1},
+        "statistics": {"$ref": "../common/definitions.schema.json#/$defs/localized"}
+      }
+    },
+    "upcasting": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "properties": {
+        "enabled": {"type": "boolean"},
+        "base_slot_level": {"type": "integer", "minimum": 0, "maximum": 9},
+        "extra_damage_dice": {"type": "integer", "minimum": 0},
+        "extra_healing_dice": {"type": "integer", "minimum": 0},
+        "extra_targets": {"type": "integer", "minimum": 0},
+        "area_scaling": {"$ref": "../common/definitions.schema.json#/$defs/localized"},
+        "duration_scaling": {"$ref": "../common/definitions.schema.json#/$defs/localized"},
+        "summon_scaling": {"$ref": "../common/definitions.schema.json#/$defs/localized"},
+        "effect_scaling": {"$ref": "../common/definitions.schema.json#/$defs/localized"},
+        "level_thresholds": {"type": "array", "items": {"$ref": "../common/definitions.schema.json#/$defs/scaling"}}
       }
     }
   }
