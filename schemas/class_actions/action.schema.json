@@ -1,0 +1,147 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/No-hym/DND-BofA-Rules-API/schemas/class_actions/action.schema.json",
+  "title": "Class Action",
+  "allOf": [
+    {
+      "$ref": "../common/object.schema.json"
+    },
+    {
+      "type": "object",
+      "required": [
+        "activation_type",
+        "class_id"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "../common/definitions.schema.json#/$defs/id"
+        },
+        "name": {
+          "$ref": "../common/definitions.schema.json#/$defs/localized"
+        },
+        "description": {
+          "$ref": "../common/definitions.schema.json#/$defs/localized"
+        },
+        "short_description": {
+          "$ref": "../common/definitions.schema.json#/$defs/localized"
+        },
+        "image": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "icon": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tags": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "is_homebrew": {
+          "type": "boolean"
+        },
+        "is_active": {
+          "type": "boolean"
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "feature_id": {
+          "$ref": "../common/definitions.schema.json#/$defs/reference"
+        },
+        "activation_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "action_category": {
+          "type": "string",
+          "minLength": 1
+        },
+        "trigger": {
+          "type": "string",
+          "minLength": 1
+        },
+        "requirements": {
+          "type": "array",
+          "items": {
+            "$ref": "../common/definitions.schema.json#/$defs/requirement"
+          }
+        },
+        "targeting": {
+          "$ref": "../common/definitions.schema.json#/$defs/targeting"
+        },
+        "range": {
+          "$ref": "../common/definitions.schema.json#/$defs/range"
+        },
+        "area": {
+          "$ref": "../common/definitions.schema.json#/$defs/area"
+        },
+        "attack": {
+          "$ref": "../common/definitions.schema.json#/$defs/attack"
+        },
+        "saving_throw": {
+          "$ref": "../common/definitions.schema.json#/$defs/saving_throw"
+        },
+        "ability_check": {
+          "$ref": "../common/definitions.schema.json#/$defs/ability_check"
+        },
+        "duration": {
+          "$ref": "../common/definitions.schema.json#/$defs/duration"
+        },
+        "resource_costs": {
+          "type": "array",
+          "items": {
+            "$ref": "../common/definitions.schema.json#/$defs/resource_cost"
+          }
+        },
+        "usage_limits": {
+          "type": "array",
+          "items": {
+            "$ref": "../common/definitions.schema.json#/$defs/usage_limit"
+          }
+        },
+        "effects": {
+          "type": "array",
+          "items": {
+            "$ref": "../common/definitions.schema.json#/$defs/effect"
+          }
+        },
+        "scaling": {
+          "type": "array",
+          "items": {
+            "$ref": "../common/definitions.schema.json#/$defs/scaling"
+          }
+        },
+        "is_magical": {
+          "type": "boolean"
+        },
+        "requires_concentration": {
+          "type": "boolean"
+        },
+        "repeatable": {
+          "type": "boolean"
+        },
+        "automation_mode": {
+          "type": "string",
+          "minLength": 1
+        },
+        "class_id": {
+          "$ref": "../common/definitions.schema.json#/$defs/reference"
+        },
+        "subclass_id": {
+          "$ref": "../common/definitions.schema.json#/$defs/reference"
+        }
+      }
+    }
+  ]
+}

@@ -32,6 +32,7 @@ KINDS = {
     "tools": "tool",
     "features": "feature",
     "actions": "action",
+    "class_actions": "action",
     "effects": "effect",
     "resources": "resource",
     "feats": "feat",
@@ -792,6 +793,10 @@ def validate_semantics(ctx: Context):
                            "action category")
             if data.get("feature_id"):
                 ctx.ref(file, data["feature_id"], "feature")
+            if data.get("class_id"):
+                ctx.ref(file, data["class_id"], "class")
+            if data.get("subclass_id"):
+                ctx.ref(file, data["subclass_id"], "subclass")
             ctx.requirements(file, data.get("requirements"))
             ctx.targeting(file, data.get("targeting"))
             ctx.area(file, data.get("area"))
