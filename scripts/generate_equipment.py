@@ -17,6 +17,7 @@ def weapon(edition, slug, ru, en, category, wtype, group, dice, sides, damage,
            props=(), versatile=None, mastery=None, hands=1, weight=0, ranges=None):
     value = {
         "id": f"weapon.{edition}.{slug}", "name": loc(ru, en),
+        "description": loc(f"Немагическое оружие. Урон: {dice}к{sides}.", f"Nonmagical weapon. Damage: {dice}d{sides}."),
         "source": "next.dnd.su|dndvault.ru" if edition == "2024" else "5e14.dnd.su|dndvault.ru",
         "tags": [f"edition_{edition}", "equipment", "nonmagical"],
         "category": category, "weapon_type": wtype, "weapon_group": group,
@@ -92,27 +93,27 @@ def emit_armor():
     ]
     for edition in ("2014","2024"):
       for slug,ru,en,cat,ac,ability,maxmod,stealth,weight in rows:
-        item={"id":f"armor.{edition}.{slug}","name":loc(ru,en),"source":"next.dnd.su|dndvault.ru" if edition=="2024" else "5e14.dnd.su|dndvault.ru","tags":[f"edition_{edition}","equipment","nonmagical"],"category":cat,"armor_type":"armor","base_ac":ac,"ac_bonus":0,"weight":weight,"stealth_disadvantage":stealth,"hands_required":0}
+        item={"id":f"armor.{edition}.{slug}","name":loc(ru,en),"description":loc("Немагический доспех. Базовый КД: "+str(ac)+".","Nonmagical armor. Base AC: "+str(ac)+"."),"source":"next.dnd.su|dndvault.ru" if edition=="2024" else "5e14.dnd.su|dndvault.ru","tags":[f"edition_{edition}","equipment","nonmagical"],"category":cat,"armor_type":"armor","base_ac":ac,"ac_bonus":0,"weight":weight,"stealth_disadvantage":stealth,"hands_required":0}
         if ability: item["ability_modifier"]=ability
         if maxmod is not None: item["max_ability_modifier"]=maxmod
         if cat=="heavy" and slug in ("chain_mail",): item["min_strength"]=13
         if cat=="heavy" and slug in ("splint","plate"): item["min_strength"]=15
         out=ROOT/"catalog"/"armor"/f"{edition}_{slug}.json"; out.write_text(json.dumps(item,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-      shield={"id":f"armor.{edition}.shield","name":loc("Щит","Shield"),"source":"next.dnd.su|dndvault.ru" if edition=="2024" else "5e14.dnd.su|dndvault.ru","tags":[f"edition_{edition}","equipment","nonmagical"],"category":"shield","armor_type":"shield","base_ac":None,"ac_bonus":2,"weight":6,"hands_required":1}
+      shield={"id":f"armor.{edition}.shield","name":loc("Щит","Shield"),"description":loc("Немагический щит. Даёт бонус +2 к КД.","Nonmagical shield. Grants a +2 bonus to AC."),"source":"next.dnd.su|dndvault.ru" if edition=="2024" else "5e14.dnd.su|dndvault.ru","tags":[f"edition_{edition}","equipment","nonmagical"],"category":"shield","armor_type":"shield","base_ac":None,"ac_bonus":2,"weight":6,"hands_required":1}
       (ROOT/"catalog"/"armor"/f"{edition}_shield.json").write_text(json.dumps(shield,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 
 def emit_ammunition():
     rows=[("arrow","Стрелы","Arrows", "arrow",20,1), ("bolt","Болты","Crossbow Bolts","bolt",20,1.5), ("sling_bullet","Снаряды для пращи","Sling Bullets","sling_bullet",20,1.5), ("needle","Иглы","Blowgun Needles","needle",50,1), ("firearm_bullet","Пули","Firearm Bullets","firearm_bullet",10,2)]
     for edition in ("2014","2024"):
       for slug,ru,en,atype,qty,total_weight in rows:
-        item={"id":f"ammunition.{edition}.{slug}","name":loc(ru,en),"source":"next.dnd.su|dndvault.ru" if edition=="2024" else "5e14.dnd.su|dndvault.ru","tags":[f"edition_{edition}","equipment","nonmagical"],"ammunition_type":atype,"consumption":{"quantity":1,"trigger":"on_attack"},"weight_per_unit":total_weight/qty,"purchase_quantity":qty,"stackable":True}
+        item={"id":f"ammunition.{edition}.{slug}","name":loc(ru,en),"description":loc("Боеприпасы для соответствующего оружия.","Ammunition for compatible weapons."),"source":"next.dnd.su|dndvault.ru" if edition=="2024" else "5e14.dnd.su|dndvault.ru","tags":[f"edition_{edition}","equipment","nonmagical"],"ammunition_type":atype,"consumption":{"quantity":1,"trigger":"on_attack"},"weight_per_unit":total_weight/qty,"purchase_quantity":qty,"stackable":True}
         (ROOT/"catalog"/"ammunition"/f"{edition}_{slug}.json").write_text(json.dumps(item,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 
 def emit_tools():
     tools=[("artisan","alchemists","Инструменты алхимика","Alchemist’s Supplies","intelligence",2),("artisan","brewers","Инструменты пивовара","Brewer’s Supplies","intelligence",9),("artisan","calligraphers","Инструменты каллиграфа","Calligrapher’s Supplies","dexterity",5),("artisan","carpenters","Инструменты плотника","Carpenter’s Tools","strength",6),("artisan","cartographers","Инструменты картографа","Cartographer’s Tools","wisdom",6),("artisan","cobblers","Инструменты сапожника","Cobbler’s Tools","dexterity",5),("artisan","cooks","Инструменты повара","Cook’s Utensils","wisdom",8),("artisan","glassblowers","Инструменты стеклодува","Glassblower’s Tools","intelligence",5),("artisan","jewelers","Инструменты ювелира","Jeweler’s Tools","intelligence",2),("artisan","leatherworkers","Инструменты кожевника","Leatherworker’s Tools","dexterity",5),("artisan","masons","Инструменты каменщика","Mason’s Tools","strength",8),("artisan","painters","Инструменты художника","Painter’s Supplies","wisdom",5),("artisan","potters","Инструменты гончара","Potter’s Tools","intelligence",3),("artisan","smiths","Инструменты кузнеца","Smith’s Tools","strength",8),("artisan","tinkers","Инструменты ремонтника","Tinker’s Tools","dexterity",10),("artisan","weavers","Инструменты ткача","Weaver’s Tools","dexterity",5),("artisan","woodcarvers","Инструменты резчика по дереву","Woodcarver’s Tools","dexterity",5),("other","disguise_kit","Набор для грима","Disguise Kit","charisma",3),("other","forgery_kit","Набор для фальсификации","Forgery Kit","dexterity",5),("other","herbalism_kit","Набор травника","Herbalism Kit","intelligence",3),("other","navigator_tools","Инструменты навигатора","Navigator’s Tools","wisdom",2),("other","poisoner_kit","Инструменты отравителя","Poisoner’s Kit","intelligence",2),("other","thieves_tools","Воровские инструменты","Thieves’ Tools","dexterity",1)]
     for edition in ("2014","2024"):
       for typ,slug,ru,en,ability,weight in tools:
-        item={"id":f"tool.{edition}.{slug}","name":loc(ru,en),"source":"next.dnd.su|dndvault.ru" if edition=="2024" else "5e14.dnd.su|dndvault.ru","tags":[f"edition_{edition}","equipment","tool"],"tool_type":typ,"ability":ability,"weight":weight,"edition":edition}
+        item={"id":f"tool.{edition}.{slug}","name":loc(ru,en),"description":loc("Инструмент для специализированных проверок и ремесла.","A tool used for specialized checks and crafting."),"source":"next.dnd.su|dndvault.ru" if edition=="2024" else "5e14.dnd.su|dndvault.ru","tags":[f"edition_{edition}","equipment","tool"],"tool_type":typ,"ability":ability,"weight":weight,"edition":edition}
         (ROOT/"catalog"/"tools"/f"{edition}_{slug}.json").write_text(json.dumps(item,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 
 def emit_equipment():
@@ -161,7 +162,7 @@ def emit_equipment():
     ]
     for edition in ("2014","2024"):
       for slug,ru,en,typ,weight in rows:
-        item={"id":f"equipment.{edition}.{slug}","name":loc(ru,en),"source":"next.dnd.su|dndvault.ru" if edition=="2024" else "5e14.dnd.su|dndvault.ru","tags":[f"edition_{edition}","equipment","nonmagical"],"equipment_type":typ,"weight":weight,"edition":edition}
+        item={"id":f"equipment.{edition}.{slug}","name":loc(ru,en),"description":loc("Немагическое снаряжение для приключений.","Nonmagical adventuring equipment."),"source":"next.dnd.su|dndvault.ru" if edition=="2024" else "5e14.dnd.su|dndvault.ru","tags":[f"edition_{edition}","equipment","nonmagical"],"equipment_type":typ,"weight":weight,"edition":edition}
         (ROOT/"catalog"/"equipment"/f"{edition}_{slug}.json").write_text(json.dumps(item,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 
 def canonicalize_catalog():
