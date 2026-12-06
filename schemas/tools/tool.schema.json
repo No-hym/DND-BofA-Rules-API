@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/No-hym/DND-BofA-Rules-API/schemas/tools/tool.schema.json",
+  "title": "Tool",
+  "allOf": [
+    {"$ref": "../common/object.schema.json"},
+    {
+      "type": "object",
+      "required": ["tool_type", "weight"],
+      "additionalProperties": false,
+      "properties": {
+        "tool_type": {"enum": ["artisan", "gaming_set", "musical_instrument", "other"]},
+        "ability": {"type": ["string", "null"], "minLength": 1},
+        "weight": {"type": "number", "minimum": 0},
+        "use": {"$ref": "../common/definitions.schema.json#/$defs/localized"},
+        "crafts": {"$ref": "../common/definitions.schema.json#/$defs/localized"},
+        "variants": {"$ref": "../common/definitions.schema.json#/$defs/localized"}
+      }
+    }
+  ]
+}

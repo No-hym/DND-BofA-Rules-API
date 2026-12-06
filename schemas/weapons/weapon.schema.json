@@ -18,6 +18,7 @@
         "attack_abilities": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
         "attack_bonus": {"type": "integer"},
         "damage_bonus": {"type": "integer"},
+        "range": {"$ref": "../common/definitions.schema.json#/$defs/range"},
         "reach": {"type": "number", "minimum": 0},
         "hands_required": {"type": "integer", "minimum": 1, "maximum": 4},
         "properties": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},

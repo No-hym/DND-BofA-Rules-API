@@ -28,6 +28,8 @@ KINDS = {
     "spells": "spell",
     "ammunition": "ammunition",
     "consumables": "consumable",
+    "equipment": "equipment",
+    "tools": "tool",
     "features": "feature",
     "actions": "action",
     "effects": "effect",
@@ -39,7 +41,7 @@ KINDS = {
 }
 
 # Item kinds referenced by equipment-related fields.
-ITEM_KINDS = ("weapon", "armor", "ammunition", "consumable")
+ITEM_KINDS = ("weapon", "armor", "ammunition", "consumable", "tool")
 
 # Referenced ruleset tables with an ``entries`` array of ``{id, name, ...}``.
 ENUM_TABLES = {
@@ -113,6 +115,16 @@ TYPE_TESTS = {
     "boolean": lambda v: type(v) is bool,
 }
 
+# The catalog object schemas are composed with ``allOf``.  Child schemas use
+# ``additionalProperties: false`` for their own fields, while the shared base
+# object contributes these fields through a $ref.  Keep the minimal inherited
+# allow-list here so the lightweight validator handles that composition like a
+# normal JSON Schema implementation.
+COMMON_OBJECT_PROPERTIES = {
+    "id", "name", "description", "short_description", "image", "icon",
+    "tags", "is_homebrew", "is_active", "source",
+}
+
 
 def schema_ref(current: Path, reference: str):
     file_part, sep, pointer = reference.partition("#")
@@ -171,7 +183,8 @@ def matches(value, schema, schema_path: Path, where: str) -> None:
         for key, item in value.items():
             if key in properties:
                 matches(item, properties[key], schema_path, f"{where}.{key}")
-            elif schema.get("additionalProperties", True) is False:
+            elif (schema.get("additionalProperties", True) is False and
+                  key not in COMMON_OBJECT_PROPERTIES):
                 raise CatalogError(f"{where}: unexpected property {key}")
     if isinstance(value, list):
         if len(value) < schema.get("minItems", 0):
