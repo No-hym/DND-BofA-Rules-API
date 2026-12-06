@@ -9,7 +9,7 @@
       "required": ["equipment_type", "weight"],
       "additionalProperties": false,
       "properties": {
-        "equipment_type": {"enum": ["adventuring_gear", "pack", "focus", "container", "clothing", "special"]},
+        "equipment_type": {"enum": ["adventuring_gear", "pack", "focus", "container", "clothing"]},
         "weight": {"type": "number", "minimum": 0},
         "quantity_unit": {"type": ["string", "null"], "minLength": 1}
       }

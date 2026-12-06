@@ -162,6 +162,8 @@ def emit_equipment():
     ]
     for edition in ("2014","2024"):
       for slug,ru,en,typ,weight in rows:
+        if typ == "special":
+            typ = "adventuring_gear"
         item={"id":f"equipment.{edition}.{slug}","name":loc(ru,en),"description":loc("Немагическое снаряжение для приключений.","Nonmagical adventuring equipment."),"source":"next.dnd.su|dndvault.ru" if edition=="2024" else "5e14.dnd.su|dndvault.ru","tags":[f"edition_{edition}","equipment","nonmagical"],"equipment_type":typ,"weight":weight,"edition":edition}
         (ROOT/"catalog"/"equipment"/f"{edition}_{slug}.json").write_text(json.dumps(item,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 
