@@ -853,10 +853,13 @@ def validate_semantics(ctx: Context):
         elif kind == "background":
             for increase in data.get("ability_score_increases", []):
                 ctx.ability(file, increase["ability"], "ability")
+            for ability in data.get("ability_score_options", []):
+                ctx.ability(file, ability, "ability score option")
             ctx.proficiencies(file, data.get("skill_proficiencies"))
             ctx.proficiencies(file, data.get("tool_proficiencies"))
             if data.get("feat_id"):
                 ctx.ref(file, data["feat_id"], "feat")
+            ctx.refs(file, data.get("feat_options"), "feat")
             ctx.refs(file, data.get("equipment_ids"), ITEM_KINDS)
             ctx.refs(file, data.get("feature_ids"), "feature")
             ctx.refs(file, data.get("action_ids"), "action")

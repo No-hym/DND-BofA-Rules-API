@@ -1,7 +1,7 @@
 {
   "id": "feat.great_weapon_fighting",
   "name": {
-    "ru": "Сражение тяжёлым оружием",
+    "ru": "Бой большим оружием",
     "en": "Great Weapon Fighting"
   },
   "short_description": {
@@ -13,7 +13,7 @@
     "en": "Prerequisite: Fighting Style feature. When rolling damage for an attack with a Melee weapon held in two hands, you can treat a 1 or 2 on a damage die as 3. The weapon must have the Two-Handed or Versatile property."
   },
   "source": "D&D Beyond Basic Rules (2024), Feats: https://www.dndbeyond.com/sources/dnd/br-2024/feats",
-  "category": "combat",
+  "category": "fighting_style",
   "requirements": [
     {
       "requirement_type": "feature",
@@ -22,9 +22,17 @@
   ],
   "repeatable": false,
   "tags": [
-    "source_category:fighting_style"
+    "source_category:fighting_style",
+    "theme:combat"
   ],
   "automation_mode": "manual",
   "is_homebrew": false,
-  "is_active": true
+  "is_active": true,
+  "source_category": "fighting_style",
+  "edition": 2024,
+  "prerequisite_text": "Fighting Style feature",
+  "catalog_summary_ru": "При атаке двуручным или универсальным рукопашным оружием, удерживаемым двумя руками, низкие результаты кубиков урона считаются тройками.",
+  "summary_needs_source_check": false,
+  "source_url": "https://www.dndbeyond.com/feats",
+  "catalog_source": "Player’s Handbook (2024), с. 209"
 }

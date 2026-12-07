@@ -1,7 +1,7 @@
 {
   "id": "feat.ability_score_improvement",
   "name": {
-    "ru": "Улучшение характеристик",
+    "ru": "Повышение характеристик",
     "en": "Ability Score Improvement"
   },
   "short_description": {
@@ -13,7 +13,7 @@
     "en": "Prerequisite: Character Level 4+. Increase one ability score by 2, or increase two chosen scores by 1 each. No score can exceed 20. You can choose this feat more than once."
   },
   "source": "D&D Beyond Basic Rules (2024), Feats: https://www.dndbeyond.com/sources/dnd/br-2024/feats",
-  "category": "universal",
+  "category": "general",
   "requirements": [
     {
       "requirement_type": "character_level",
@@ -23,9 +23,18 @@
   ],
   "repeatable": true,
   "tags": [
-    "source_category:general"
+    "source_category:general",
+    "theme:universal"
   ],
   "automation_mode": "manual",
   "is_homebrew": false,
-  "is_active": true
+  "is_active": true,
+  "source_category": "general",
+  "edition": 2024,
+  "source_minimum_level": 4,
+  "prerequisite_text": "Level 4+",
+  "catalog_summary_ru": "Повышает одну характеристику на 2 или две на 1, максимум до 20; черту можно брать неоднократно.",
+  "summary_needs_source_check": false,
+  "source_url": "https://www.dndbeyond.com/feats",
+  "catalog_source": "Player’s Handbook (2024), с. 202"
 }

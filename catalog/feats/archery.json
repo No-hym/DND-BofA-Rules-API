@@ -1,7 +1,7 @@
 {
   "id": "feat.archery",
   "name": {
-    "ru": "Стрельба",
+    "ru": "Стрельба из лука",
     "en": "Archery"
   },
   "short_description": {
@@ -13,7 +13,7 @@
     "en": "Prerequisite: Fighting Style feature. You gain a +2 bonus to attack rolls you make with Ranged weapons."
   },
   "source": "D&D Beyond Basic Rules (2024), Feats: https://www.dndbeyond.com/sources/dnd/br-2024/feats",
-  "category": "combat",
+  "category": "fighting_style",
   "requirements": [
     {
       "requirement_type": "feature",
@@ -22,9 +22,17 @@
   ],
   "repeatable": false,
   "tags": [
-    "source_category:fighting_style"
+    "source_category:fighting_style",
+    "theme:combat"
   ],
   "automation_mode": "manual",
   "is_homebrew": false,
-  "is_active": true
+  "is_active": true,
+  "source_category": "fighting_style",
+  "edition": 2024,
+  "prerequisite_text": "Fighting Style feature",
+  "catalog_summary_ru": "Даёт +2 к броскам атаки из дальнобойного оружия.",
+  "summary_needs_source_check": false,
+  "source_url": "https://www.dndbeyond.com/feats",
+  "catalog_source": "Player’s Handbook (2024), с. 209"
 }
