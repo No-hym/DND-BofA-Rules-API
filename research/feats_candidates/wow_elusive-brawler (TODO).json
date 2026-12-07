@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "feat_candidate.wow_elusive-brawler",
+  "name": {
+    "ru": "Elusive Brawler (TODO)",
+    "en": "Elusive Brawler (TODO)"
+  },
+  "original_name": "Elusive Brawler",
+  "record_type": "research_candidate_not_playable",
+  "verification_status": "candidate_needs_primary_source_check",
+  "source_facts": {
+    "source_code": "WoW",
+    "source_name": "World of Warcraft",
+    "edition_label": "2024",
+    "page": 45,
+    "category_label": "General",
+    "prerequisite_summary": "Level 4+, Dexterity 13+ and Wisdom 13+",
+    "prerequisite_facts": [
+      {
+        "level": 4,
+        "ab": [
+          {
+            "dex": 13,
+            "wis": 13
+          }
+        ]
+      }
+    ],
+    "ability_increase_summary": "Dex or Wis +1",
+    "ability_options": [
+      "dex",
+      "wis"
+    ],
+    "repeatable_claim": false,
+    "listed_in_srd": false,
+    "srd_name": null
+  },
+  "provenance": {
+    "repository": "WernerCD/dnd-feats",
+    "file": "data-src/other-feats.json",
+    "url": "https://github.com/WernerCD/dnd-feats/blob/main/data-src/other-feats.json",
+    "basis": "Secondary facts-only index. These details are leads for source review, not confirmed rules text."
+  },
+  "todo": {
+    "ru": "Проверить наличие и полные требования по первоисточнику; сверить редакцию и дубли; подготовить RU/EN описание и адаптацию к правилам BofA. До проверки не импортировать в игровой каталог.",
+    "en": "Verify existence and full prerequisites against the primary source; resolve edition and duplicates; prepare RU/EN description and BofA adaptation. Do not import into the playable catalog before verification."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "feat.boon_of_spell_recall",
+  "name": {
+    "ru": "Дар восстановления заклинаний",
+    "en": "Boon of Spell Recall"
+  },
+  "short_description": {
+    "ru": "Повышение магической характеристики и шанс не потратить ячейку заклинания 1–4 уровня.",
+    "en": "Increase a spellcasting ability and possibly preserve a level 1–4 spell slot."
+  },
+  "description": {
+    "ru": "Требование BofA: 20-й уровень одного класса и способность к заклинаниям. Увеличьте Интеллект, Мудрость или Харизму на 1, максимум до 30. Когда накладываете заклинание ячейкой 1–4 уровня, бросьте к4: если число совпало с уровнем ячейки, она не расходуется.",
+    "en": "BofA prerequisite: Class Level 20 in one class and Spellcasting. Increase Intelligence, Wisdom, or Charisma by 1, to a maximum of 30. When you cast a spell using a level 1–4 slot, roll 1d4. If the result equals the slot's level, the slot isn't expended."
+  },
+  "source": "D&D Beyond Basic Rules (2024), Feats: https://www.dndbeyond.com/sources/dnd/br-2024/feats",
+  "category": "magic",
+  "requirements": [
+    {
+      "requirement_type": "class_level",
+      "target": "any",
+      "operator": ">=",
+      "value": 20
+    },
+    {
+      "requirement_type": "feature",
+      "target": "Spellcasting"
+    }
+  ],
+  "repeatable": false,
+  "tags": [
+    "source_category:epic_boon"
+  ],
+  "automation_mode": "manual",
+  "is_homebrew": false,
+  "is_active": true
+}

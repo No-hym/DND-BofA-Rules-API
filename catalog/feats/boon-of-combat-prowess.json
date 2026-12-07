@@ -1,0 +1,32 @@
+{
+  "id": "feat.boon_of_combat_prowess",
+  "name": {
+    "ru": "Дар боевого мастерства",
+    "en": "Boon of Combat Prowess"
+  },
+  "short_description": {
+    "ru": "Повышение характеристики и возможность превратить промах атакой в попадание.",
+    "en": "Increase an ability score and turn a missed attack into a hit."
+  },
+  "description": {
+    "ru": "Требование BofA: 20-й уровень одного класса. Увеличьте одну характеристику на 1, максимум до 30. Когда промахиваетесь атакой, можете вместо промаха считать её попаданием; после этого свойство недоступно до начала вашего следующего хода.",
+    "en": "BofA prerequisite: Class Level 20 in one class. Increase one ability score by 1, to a maximum of 30. When you miss with an attack, you can make it hit instead. Once used, this benefit returns at the start of your next turn."
+  },
+  "source": "D&D Beyond Basic Rules (2024), Feats: https://www.dndbeyond.com/sources/dnd/br-2024/feats",
+  "category": "combat",
+  "requirements": [
+    {
+      "requirement_type": "class_level",
+      "target": "any",
+      "operator": ">=",
+      "value": 20
+    }
+  ],
+  "repeatable": false,
+  "tags": [
+    "source_category:epic_boon"
+  ],
+  "automation_mode": "manual",
+  "is_homebrew": false,
+  "is_active": true
+}

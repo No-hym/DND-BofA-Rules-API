@@ -1,0 +1,32 @@
+{
+  "id": "feat.boon_of_fate",
+  "name": {
+    "ru": "Дар судьбы",
+    "en": "Boon of Fate"
+  },
+  "short_description": {
+    "ru": "Повышение характеристики и бонус или помеха к тесту к20 рядом с вами.",
+    "en": "Increase an ability score and add a bonus or penalty to a nearby D20 Test."
+  },
+  "description": {
+    "ru": "Требование BofA: 20-й уровень одного класса. Увеличьте одну характеристику на 1, максимум до 30. Когда вы или существо в пределах 12 м преуспевает или проваливает тест к20, бросьте 2к4 и прибавьте сумму как бонус или вычтите её как штраф из результата. После применения свойство восстанавливается после броска инициативы, короткого или долгого отдыха.",
+    "en": "BofA prerequisite: Class Level 20 in one class. Increase one ability score by 1, to a maximum of 30. When you or a creature within 12 m succeeds or fails a D20 Test, roll 2d4 and add the total as a bonus or subtract it as a penalty. The benefit returns after you roll Initiative or finish a Short or Long Rest."
+  },
+  "source": "D&D Beyond Basic Rules (2024), Feats: https://www.dndbeyond.com/sources/dnd/br-2024/feats",
+  "category": "universal",
+  "requirements": [
+    {
+      "requirement_type": "class_level",
+      "target": "any",
+      "operator": ">=",
+      "value": 20
+    }
+  ],
+  "repeatable": false,
+  "tags": [
+    "source_category:epic_boon"
+  ],
+  "automation_mode": "manual",
+  "is_homebrew": false,
+  "is_active": true
+}
