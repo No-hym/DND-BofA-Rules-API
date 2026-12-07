@@ -1,0 +1,10 @@
+{
+  "id": "resource.aasimar_healing_hands",
+  "name": {"ru": "Целительные руки", "en": "Healing Hands"},
+  "description": {"ru": "Число применений равно бонусу мастерства; все применения восстанавливаются после долгого отдыха.", "en": "Uses equal Proficiency Bonus; all uses recover after a Long Rest."},
+  "source": "Player's Handbook 2024, Aasimar",
+  "owner_id": "species.aasimar",
+  "max_value_formula": {"type": "proficiency_bonus"},
+  "recovery_rules": [{"trigger": "long_rest"}],
+  "automation_mode": "manual"
+}

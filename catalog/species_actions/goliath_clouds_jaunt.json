@@ -1,0 +1,37 @@
+{
+  "id": "species_action.goliath_clouds_jaunt",
+  "name": {
+    "ru": "Облачный прыжок",
+    "en": "Cloud's Jaunt"
+  },
+  "description": {
+    "ru": "Бонусным действием телепортируйтесь на расстояние до 30 футов в свободное место, которое видите.",
+    "en": "As a Bonus Action, teleport up to 30 feet to an unoccupied space you can see."
+  },
+  "source": "Player's Handbook 2024, Goliath",
+  "species_id": "species.goliath",
+  "lineage_id": "lineage.goliath_cloud",
+  "activation_type": "bonus_action",
+  "action_category": "movement",
+  "range": {
+    "normal": 30
+  },
+  "targeting": {
+    "target_type": "point",
+    "requires_sight": true
+  },
+  "resource_costs": [
+    {
+      "resource_id": "resource.goliath_giant_ancestry",
+      "amount": 1
+    }
+  ],
+  "effects": [
+    {
+      "effect_type": "teleport",
+      "target": "self",
+      "value": 30
+    }
+  ],
+  "automation_mode": "manual"
+}

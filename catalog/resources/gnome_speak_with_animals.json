@@ -1,0 +1,10 @@
+{
+  "id": "resource.gnome_speak_with_animals",
+  "name": {"ru": "Speak with Animals — лесной гном", "en": "Forest Gnome Speak with Animals"},
+  "description": {"ru": "Бесплатные применения заклинания Speak with Animals равны бонусу мастерства; восстанавливаются после долгого отдыха. Заклинание также можно накладывать ячейками.", "en": "Free castings of Speak with Animals equal Proficiency Bonus and recover after a Long Rest. The spell can also be cast with spell slots."},
+  "source": "Player's Handbook 2024, Gnome",
+  "owner_id": "lineage.gnome_forest",
+  "max_value_formula": {"type": "proficiency_bonus"},
+  "recovery_rules": [{"trigger": "long_rest"}],
+  "automation_mode": "manual"
+}

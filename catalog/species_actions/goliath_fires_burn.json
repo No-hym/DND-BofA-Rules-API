@@ -1,0 +1,7 @@
+{
+  "id": "species_action.goliath_fires_burn", "name": {"ru":"Огненный ожог","en":"Fire's Burn"},
+  "description": {"ru":"Когда вы попадаете по существу броском атаки и наносите ему урон, добавьте 1d10 урона огнём.","en":"When you hit a creature with an attack roll and deal damage, deal an extra 1d10 Fire damage."},
+  "source":"Player's Handbook 2024, Goliath", "species_id":"species.goliath", "lineage_id":"lineage.goliath_fire",
+  "activation_type":"special", "action_category":"damage", "trigger":"When you hit with an attack roll and deal damage",
+  "resource_costs":[{"resource_id":"resource.goliath_giant_ancestry","amount":1}], "effects":[{"effect_type":"damage","target":"creature","formula":{"type":"dice","dice_count":1,"dice_sides":10}}], "automation_mode":"manual"
+}

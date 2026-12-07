@@ -1,0 +1,59 @@
+{
+  "description": {
+    "en": "Primeval forest lineage that enhances Speed and nature magic.",
+    "ru": "Наследие первобытных лесов усиливает скорость и природную магию."
+  },
+  "name": {
+    "en": "Wood Elf",
+    "ru": "Лесной эльф"
+  },
+  "id": "lineage.elf_wood",
+  "species_id": "species.elf",
+  "progression": [
+    {
+      "character_level": 1,
+      "feature_upgrades": [
+        {
+          "en": "Speed increases to 35 feet; you know Druidcraft.",
+          "ru": "Скорость увеличивается до 35 футов; знаете заговор Druidcraft."
+        }
+      ]
+    },
+    {
+      "character_level": 3,
+      "feature_upgrades": [
+        {
+          "en": "Learn Longstrider: one free use per Long Rest; you can also spend spell slots.",
+          "ru": "Изучаете Longstrider: одно бесплатное применение за долгий отдых; можно также тратить ячейки."
+        }
+      ]
+    },
+    {
+      "character_level": 5,
+      "feature_upgrades": [
+        {
+          "en": "Learn Pass without Trace: one free use per Long Rest; you can also spend spell slots.",
+          "ru": "Изучаете Pass without Trace: одно бесплатное применение за долгий отдых; можно также тратить ячейки."
+        }
+      ]
+    }
+  ],
+  "lineage_type": "elven_lineage",
+  "spellcasting_ability_options": [
+    "int",
+    "wis",
+    "cha"
+  ],
+  "movement_modifiers": [
+    {
+      "walk": 10.668
+    }
+  ],
+  "resource_ids": [
+    "resource.elf_wood_longstrider",
+    "resource.elf_wood_pass_without_trace"
+  ],
+  "source": "Player's Handbook 2024, Elf",
+  "automation_mode": "manual",
+  "edition": "2024"
+}

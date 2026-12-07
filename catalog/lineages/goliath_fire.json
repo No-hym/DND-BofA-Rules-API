@@ -1,0 +1,30 @@
+{
+  "id": "lineage.goliath_fire",
+  "name": {
+    "ru": "Огненный великан",
+    "en": "Fire Giant"
+  },
+  "description": {
+    "ru": "Огненное наследие: дополнительный урон огнём при попадании атакой.",
+    "en": "Fire Giant ancestry: extra fire damage when you hit with an attack."
+  },
+  "source": "Player's Handbook 2024, Goliath",
+  "species_id": "species.goliath",
+  "lineage_type": "giant_ancestry",
+  "automation_mode": "manual",
+  "progression": [
+    {
+      "character_level": 1,
+      "action_grants": [
+        "species_action.goliath_fires_burn"
+      ],
+      "feature_upgrades": [
+        {
+          "ru": "Огненное наследие: дополнительный урон огнём при попадании атакой.",
+          "en": "Fire Giant ancestry: extra fire damage when you hit with an attack."
+        }
+      ]
+    }
+  ],
+  "edition": "2024"
+}

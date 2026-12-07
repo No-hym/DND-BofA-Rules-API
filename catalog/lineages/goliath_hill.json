@@ -1,0 +1,30 @@
+{
+  "id": "lineage.goliath_hill",
+  "name": {
+    "ru": "Холмовой великан",
+    "en": "Hill Giant"
+  },
+  "description": {
+    "ru": "Холмовое наследие: при попадании атакой можно сбить цель с ног.",
+    "en": "Hill Giant ancestry: knock a creature prone when you hit it with an attack."
+  },
+  "source": "Player's Handbook 2024, Goliath",
+  "species_id": "species.goliath",
+  "lineage_type": "giant_ancestry",
+  "automation_mode": "manual",
+  "progression": [
+    {
+      "character_level": 1,
+      "action_grants": [
+        "species_action.goliath_hills_tumble"
+      ],
+      "feature_upgrades": [
+        {
+          "ru": "Холмовое наследие: при попадании атакой можно сбить цель с ног.",
+          "en": "Hill Giant ancestry: knock a creature prone when you hit it with an attack."
+        }
+      ]
+    }
+  ],
+  "edition": "2024"
+}

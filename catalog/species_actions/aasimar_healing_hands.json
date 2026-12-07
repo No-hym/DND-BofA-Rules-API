@@ -1,0 +1,39 @@
+{
+  "id": "species_action.aasimar_healing_hands",
+  "name": {
+    "ru": "Целительные руки",
+    "en": "Healing Hands"
+  },
+  "description": {
+    "ru": "Действием коснитесь существа и восстановите ему число хитов, равное числу d4 по бонусу мастерства. Применений — бонус мастерства за долгий отдых.",
+    "en": "As an action, touch a creature and restore Hit Points equal to a number of d4s equal to your Proficiency Bonus. Uses equal Proficiency Bonus per Long Rest."
+  },
+  "source": "Player's Handbook 2024, Aasimar",
+  "species_id": "species.aasimar",
+  "activation_type": "action",
+  "action_category": "healing",
+  "targeting": {
+    "requires_willing_target": true,
+    "target_type": "creature"
+  },
+  "resource_costs": [
+    {
+      "resource_id": "resource.aasimar_healing_hands",
+      "amount": 1
+    }
+  ],
+  "effects": [
+    {
+      "effect_type": "heal",
+      "target": "creature",
+      "formula": {
+        "type": "custom",
+        "description": {
+          "ru": "число d4, равное бонусу мастерства",
+          "en": "a number of d4s equal to Proficiency Bonus"
+        }
+      }
+    }
+  ],
+  "automation_mode": "manual"
+}

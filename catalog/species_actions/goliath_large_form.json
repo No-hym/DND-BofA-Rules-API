@@ -1,0 +1,52 @@
+{
+  "id": "species_action.goliath_large_form",
+  "name": {
+    "ru": "Крупная форма",
+    "en": "Large Form"
+  },
+  "description": {
+    "ru": "С 5-го уровня бонусным действием измените размер на Большой на 10 минут. Нужна достаточно просторная область. На время эффекта скорость увеличивается на 10 футов, и вы совершаете проверки Силы с преимуществом. Одно применение за долгий отдых.",
+    "en": "Starting at level 5, as a Bonus Action become Large for 10 minutes if there is room. Your Speed increases by 10 feet and you have Advantage on Strength checks. Once per Long Rest."
+  },
+  "source": "Player's Handbook 2024, Goliath",
+  "species_id": "species.goliath",
+  "activation_type": "bonus_action",
+  "action_category": "transformation",
+  "requirements": [
+    {
+      "requirement_type": "character_level",
+      "operator": ">=",
+      "value": 5
+    }
+  ],
+  "targeting": {
+    "target_type": "self"
+  },
+  "duration": {
+    "amount": 10,
+    "unit": "minute"
+  },
+  "resource_costs": [
+    {
+      "resource_id": "resource.goliath_large_form",
+      "amount": 1
+    }
+  ],
+  "effects": [
+    {
+      "effect_type": "transform",
+      "target": "self"
+    },
+    {
+      "effect_type": "grant_movement",
+      "target": "self",
+      "operation": "add",
+      "value": 10
+    },
+    {
+      "effect_type": "grant_advantage",
+      "target": "str_checks"
+    }
+  ],
+  "automation_mode": "manual"
+}

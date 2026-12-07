@@ -1,0 +1,7 @@
+{
+  "id": "species_action.goliath_storms_thunder", "name": {"ru":"Гром шторма","en":"Storm's Thunder"},
+  "description": {"ru":"Когда существо в пределах 60 футов наносит вам урон, реакцией нанесите ему 1d8 урона звуком.","en":"When a creature within 60 feet deals damage to you, use a Reaction to deal 1d8 Thunder damage to it."},
+  "source":"Player's Handbook 2024, Goliath", "species_id":"species.goliath", "lineage_id":"lineage.goliath_storm",
+  "activation_type":"reaction", "action_category":"damage", "trigger":"When a creature within 60 feet deals damage to you", "range":{"normal":60}, "targeting":{"target_type":"creature","max_targets":1},
+  "resource_costs":[{"resource_id":"resource.goliath_giant_ancestry","amount":1}], "effects":[{"effect_type":"damage","target":"creature","formula":{"type":"dice","dice_count":1,"dice_sides":8}}], "automation_mode":"manual"
+}

@@ -25,6 +25,7 @@ KINDS = {
     "subclasses": "subclass",
     "species": "species",
     "lineages": "lineage",
+    "species_actions": "species_action",
     "spells": "spell",
     "ammunition": "ammunition",
     "consumables": "consumable",
@@ -640,6 +641,15 @@ def validate_semantics(ctx: Context):
                 ctx.spell_grants(file, entry.get("spell_grants"))
                 ctx.resources(file, entry.get("resource_updates"))
         elif kind == "species":
+            if data.get("edition"):
+                ctx.member(file, data["edition"], {"2014", "2024"}, "edition")
+            for increase in data.get("ability_score_increases", []):
+                if increase.get("ability"):
+                    ctx.ability(file, increase["ability"], "ability score increase")
+                for ability in increase.get("options", []):
+                    ctx.ability(file, ability, "ability score increase option")
+                if increase.get("choose", 1) > len(increase.get("options", [increase.get("ability")])):
+                    raise CatalogError(f"{where}: ability score choice exceeds options")
             for size in data["size_options"]:
                 ctx.member(file, size, ctx.tables["creature_sizes"], "size")
             if data.get("default_size") is not None:
@@ -652,13 +662,13 @@ def validate_semantics(ctx: Context):
                 ctx.member(file, damage_type, ctx.tables["damage_types"], "damage type")
             ctx.refs(file, data.get("lineage_ids"), "lineage")
             ctx.refs(file, data.get("feature_ids"), "feature")
-            ctx.refs(file, data.get("action_ids"), "action")
+            ctx.refs(file, data.get("action_ids"), ("action", "species_action"))
             ctx.refs(file, data.get("resource_ids"), "resource")
             ctx.spell_grants(file, data.get("spell_grants"))
             ctx.choices(file, data.get("choice_groups"))
             creation = data.get("creation") or {}
             ctx.refs(file, creation.get("feature_grants"), "feature")
-            ctx.refs(file, creation.get("action_grants"), "action")
+            ctx.refs(file, creation.get("action_grants"), ("action", "species_action"))
             ctx.spell_grants(file, creation.get("spell_grants"))
             ctx.refs(file, creation.get("resource_grants"), "resource")
             ctx.refs(file, creation.get("feat_grants"), "feat")
@@ -666,17 +676,26 @@ def validate_semantics(ctx: Context):
                                    maximum=GLOBAL_MAX_LEVEL, key="character_level")
             for entry in data.get("progression", []):
                 ctx.refs(file, entry.get("feature_grants"), "feature")
-                ctx.refs(file, entry.get("action_grants"), "action")
+                ctx.refs(file, entry.get("action_grants"), ("action", "species_action"))
                 ctx.spell_grants(file, entry.get("spell_grants"))
                 for sense in entry.get("sense_updates", []):
                     ctx.member(file, sense["id"], ctx.tables["senses"], "sense")
         elif kind == "lineage":
+            if data.get("edition"):
+                ctx.member(file, data["edition"], {"2014", "2024"}, "edition")
+            for increase in data.get("ability_score_increases", []):
+                if increase.get("ability"):
+                    ctx.ability(file, increase["ability"], "ability score increase")
+                for ability in increase.get("options", []):
+                    ctx.ability(file, ability, "ability score increase option")
+                if increase.get("choose", 1) > len(increase.get("options", [increase.get("ability")])):
+                    raise CatalogError(f"{where}: ability score choice exceeds options")
             ctx.ref(file, data["species_id"], "species")
             ctx.member(file, data["lineage_type"], ctx.tables["lineage_types"],
                        "lineage type")
             ctx.requirements(file, data.get("requirements"))
             ctx.refs(file, data.get("feature_ids"), "feature")
-            ctx.refs(file, data.get("action_ids"), "action")
+            ctx.refs(file, data.get("action_ids"), ("action", "species_action"))
             ctx.refs(file, data.get("resource_ids"), "resource")
             ctx.spell_grants(file, data.get("spell_grants"))
             for ability in data.get("spellcasting_ability_options", []):
@@ -690,7 +709,7 @@ def validate_semantics(ctx: Context):
                                    maximum=GLOBAL_MAX_LEVEL, key="character_level")
             for entry in data.get("progression", []):
                 ctx.refs(file, entry.get("feature_grants"), "feature")
-                ctx.refs(file, entry.get("action_grants"), "action")
+                ctx.refs(file, entry.get("action_grants"), ("action", "species_action"))
                 ctx.spell_grants(file, entry.get("spell_grants"))
         elif kind == "spell":
             ctx.member(file, data["school"], ctx.tables["spell_schools"], "spell school")
@@ -785,7 +804,7 @@ def validate_semantics(ctx: Context):
             if data.get("stacking_rule"):
                 ctx.member(file, data["stacking_rule"], ctx.tables["stacking_rules"],
                            "stacking rule")
-        elif kind == "action":
+        elif kind in {"action", "species_action"}:
             ctx.member(file, data["activation_type"], ctx.tables["activation_types"],
                        "activation type")
             if data.get("action_category"):
@@ -797,6 +816,10 @@ def validate_semantics(ctx: Context):
                 ctx.ref(file, data["class_id"], "class")
             if data.get("subclass_id"):
                 ctx.ref(file, data["subclass_id"], "subclass")
+            if data.get("species_id"):
+                ctx.ref(file, data["species_id"], "species")
+            if data.get("lineage_id"):
+                ctx.ref(file, data["lineage_id"], "lineage")
             ctx.requirements(file, data.get("requirements"))
             ctx.targeting(file, data.get("targeting"))
             ctx.area(file, data.get("area"))

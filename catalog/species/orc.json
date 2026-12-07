@@ -1,17 +1,56 @@
 {
   "id": "species.orc",
-  "name": {"ru": "Орк", "en": "Orc"},
-  "description": {"ru": "Орки видят в темноте, могут совершать рывок бонусным действием и раз за долгий отдых удержаться на одном хите вместо падения до нуля.", "en": "Orcs see in darkness, can Dash as a Bonus Action, and once per Long Rest can stay at 1 Hit Point instead of dropping to zero."},
+  "name": {
+    "ru": "Орк",
+    "en": "Orc"
+  },
+  "description": {
+    "ru": "Орки видят в темноте, могут совершать рывок бонусным действием и раз за долгий отдых удержаться на одном хите вместо падения до нуля.",
+    "en": "Orcs see in darkness, can Dash as a Bonus Action, and once per Long Rest can stay at 1 Hit Point instead of dropping to zero."
+  },
   "source": "Basic Rules 2024, Character Origins: https://www.dndbeyond.com/sources/dnd/br-2024/character-origins#Orc",
   "creature_type": "humanoid",
-  "size_options": ["medium"],
+  "size_options": [
+    "medium"
+  ],
   "default_size": "medium",
-  "movement": {"walk": 9.144},
-  "senses": [{"id": "darkvision", "range": 36.576}],
+  "movement": {
+    "walk": 9.144
+  },
+  "senses": [
+    {
+      "id": "darkvision",
+      "range": 36.576
+    }
+  ],
   "lineage_required": false,
-  "progression": [{"character_level": 1, "feature_upgrades": [
-    {"ru": "Прилив адреналина. Рывок бонусным действием даёт временные хиты в количестве бонуса мастерства. Применений — бонус мастерства; восстанавливаются после короткого или долгого отдыха.", "en": "Adrenaline Rush. Dash as a Bonus Action grants Temporary Hit Points equal to Proficiency Bonus. Uses equal Proficiency Bonus, restored on a Short or Long Rest."},
-    {"ru": "Неумолимая стойкость. Если хиты опускаются до 0 без мгновенной смерти, можно оставить 1 хит. Один раз до долгого отдыха.", "en": "Relentless Endurance. When reduced to 0 Hit Points without instant death, remain at 1 Hit Point instead. Once per Long Rest."}
-  ]}],
-  "automation_mode": "manual"
+  "action_ids": [
+    "species_action.orc_adrenaline_rush",
+    "species_action.orc_relentless_endurance"
+  ],
+  "resource_ids": [
+    "resource.orc_adrenaline_rush",
+    "resource.orc_relentless_endurance"
+  ],
+  "progression": [
+    {
+      "character_level": 1,
+      "feature_upgrades": [
+        {
+          "ru": "Прилив адреналина. Рывок бонусным действием даёт временные хиты в количестве бонуса мастерства. Применений — бонус мастерства; восстанавливаются после короткого или долгого отдыха.",
+          "en": "Adrenaline Rush. Dash as a Bonus Action grants Temporary Hit Points equal to Proficiency Bonus. Uses equal Proficiency Bonus, restored on a Short or Long Rest."
+        },
+        {
+          "ru": "Неумолимая стойкость. Если хиты опускаются до 0 без мгновенной смерти, можно оставить 1 хит. Один раз до долгого отдыха.",
+          "en": "Relentless Endurance. When reduced to 0 Hit Points without instant death, remain at 1 Hit Point instead. Once per Long Rest."
+        }
+      ],
+      "action_grants": [
+        "species_action.orc_adrenaline_rush",
+        "species_action.orc_relentless_endurance"
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "edition": "2024"
 }

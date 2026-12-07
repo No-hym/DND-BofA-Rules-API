@@ -346,6 +346,21 @@
         "degree": {"enum": ["proficient", "expertise"]}
       }
     },
+    "ability_score_increase": {
+      "type": "object",
+      "required": ["amount"],
+      "additionalProperties": false,
+      "properties": {
+        "ability": {"type": "string", "minLength": 1},
+        "options": {"type": "array", "minItems": 2, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "choose": {"type": "integer", "minimum": 1},
+        "amount": {"type": "integer", "minimum": 1}
+      },
+      "oneOf": [
+        {"required": ["ability"], "not": {"anyOf": [{"required": ["options"]}, {"required": ["choose"]}]}},
+        {"required": ["options", "choose"], "not": {"required": ["ability"]}}
+      ]
+    },
     "choice_group": {
       "type": "object",
       "additionalProperties": false,

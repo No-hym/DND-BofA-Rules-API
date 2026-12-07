@@ -1,0 +1,18 @@
+{
+  "id": "species.minotaur",
+  "edition": "2014",
+  "name": {"ru": "Минотавр (MPMM)", "en": "Minotaur (MPMM)"},
+  "description": {"ru": "Гуманоид с мощными рогами и безошибочным чувством направления в лабиринтах.", "en": "A humanoid with powerful horns and an uncanny sense of direction in mazes."},
+  "source": "Mordenkainen Presents: Monsters of the Multiverse (2022)",
+  "creature_type": "humanoid",
+  "size_options": ["small", "medium"],
+  "default_size": "medium",
+  "movement": {"walk": 9.144},
+  "languages": ["common"],
+  "creation": {"choice_groups": [{"id": "minotaur_2022_language", "choose": 1, "options": ["any_language"]}]},
+  "ability_score_increases": [{"choose": 1, "amount": 2, "options": ["str", "dex", "con", "int", "wis", "cha"]}, {"choose": 1, "amount": 1, "options": ["str", "dex", "con", "int", "wis", "cha"]}],
+  "lineage_required": false,
+  "action_ids": ["species_action.minotaur_goring_rush", "species_action.minotaur_hammering_horns", "species_action.minotaur_horns"],
+  "progression": [{"character_level": 1, "action_grants": ["species_action.minotaur_goring_rush", "species_action.minotaur_hammering_horns", "species_action.minotaur_horns"], "feature_upgrades": [{"ru": "Рога: естественное оружие для безоружных ударов; при попадании наносят 1d6 + модификатор Силы колющего урона.", "en": "Horns: natural weapons for unarmed strikes; on a hit, they deal 1d6 + Strength modifier piercing damage."}, {"ru": "Натиск рогами: после действия Рывок и перемещения минимум на 20 футов в этот ход можете бонусным действием совершить рукопашную атаку рогами.", "en": "Goring Rush: after taking the Dash action and moving at least 20 feet on your turn, you can make a melee attack with your horns as a Bonus Action."}, {"ru": "Сокрушительные рога: после попадания рукопашной атакой в рамках действия Атака можете бонусным действием попытаться оттолкнуть цель в пределах 5 футов и размером не более чем на одну категорию больше вас. При провале спасброска Силы (Сл 8 + бонус мастерства + модификатор Силы) цель отталкивается на 10 футов.", "en": "Hammering Horns: after hitting with a melee attack as part of the Attack action, use a Bonus Action to push a target within 5 feet and no more than one size larger. On a failed Strength save (DC 8 + Proficiency Bonus + Strength modifier), it is pushed up to 10 feet."}, {"ru": "Память лабиринта: всегда знаете направление на север и совершаете с преимуществом проверки Мудрости (Выживание) для ориентирования или выслеживания.", "en": "Labyrinthine Recall: you always know north and have Advantage on Wisdom (Survival) checks to navigate or track."}]}],
+  "automation_mode": "manual"
+}

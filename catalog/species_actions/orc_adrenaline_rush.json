@@ -1,0 +1,13 @@
+{
+  "id": "species_action.orc_adrenaline_rush",
+  "name": {"ru": "Прилив адреналина", "en": "Adrenaline Rush"},
+  "description": {"ru": "Совершите Рывок бонусным действием и получите временные хиты, равные бонусу мастерства. Применений — бонус мастерства; все применения восстанавливаются после короткого или долгого отдыха.", "en": "Take the Dash action as a Bonus Action and gain Temporary Hit Points equal to your Proficiency Bonus. Uses equal Proficiency Bonus; regain all uses after a Short or Long Rest."},
+  "source": "Player's Handbook 2024, Orc",
+  "species_id": "species.orc",
+  "activation_type": "bonus_action",
+  "action_category": "movement",
+  "targeting": {"target_type": "self"},
+  "resource_costs": [{"resource_id": "resource.orc_adrenaline_rush", "amount": 1}],
+  "effects": [{"effect_type": "temporary_hp", "target": "self", "formula": {"type": "proficiency_bonus"}}],
+  "automation_mode": "manual"
+}

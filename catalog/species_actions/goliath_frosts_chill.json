@@ -1,0 +1,45 @@
+{
+  "id": "species_action.goliath_frosts_chill",
+  "name": {
+    "ru": "Морозная стужа",
+    "en": "Frost's Chill"
+  },
+  "description": {
+    "ru": "Когда вы попадаете по существу броском атаки и наносите ему урон, добавьте 1d6 урона холодом и уменьшите скорость цели на 10 футов до начала вашего следующего хода.",
+    "en": "When you hit a creature with an attack roll and deal damage, deal an extra 1d6 Cold damage and reduce its Speed by 10 feet until the start of your next turn."
+  },
+  "source": "Player's Handbook 2024, Goliath",
+  "species_id": "species.goliath",
+  "lineage_id": "lineage.goliath_frost",
+  "activation_type": "special",
+  "action_category": "damage",
+  "trigger": "When you hit with an attack roll and deal damage",
+  "resource_costs": [
+    {
+      "resource_id": "resource.goliath_giant_ancestry",
+      "amount": 1
+    }
+  ],
+  "effects": [
+    {
+      "effect_type": "damage",
+      "target": "creature",
+      "formula": {
+        "type": "dice",
+        "dice_count": 1,
+        "dice_sides": 6
+      }
+    },
+    {
+      "effect_type": "modify_speed",
+      "target": "speed_ft",
+      "operation": "add",
+      "value": -10,
+      "duration": {
+        "unit": "round",
+        "amount": 1
+      }
+    }
+  ],
+  "automation_mode": "manual"
+}

@@ -1,0 +1,57 @@
+{
+  "description": {
+    "en": "Infernal legacy: Fire resistance and innate magic.",
+    "ru": "Связь с Девятью Преисподними: сопротивление огню и врождённая магия."
+  },
+  "name": {
+    "en": "Infernal",
+    "ru": "Инфернальное наследие"
+  },
+  "id": "lineage.tiefling_infernal",
+  "species_id": "species.tiefling",
+  "progression": [
+    {
+      "character_level": 1,
+      "feature_upgrades": [
+        {
+          "en": "Resistance to Fire damage; you know Fire Bolt.",
+          "ru": "Сопротивление урону огнём; знаете заговор Fire Bolt."
+        }
+      ]
+    },
+    {
+      "character_level": 3,
+      "feature_upgrades": [
+        {
+          "en": "Learn Hellish Rebuke: one free use per Long Rest; you can also spend spell slots.",
+          "ru": "Изучаете Hellish Rebuke: одно бесплатное применение за долгий отдых; можно также тратить ячейки."
+        }
+      ]
+    },
+    {
+      "character_level": 5,
+      "feature_upgrades": [
+        {
+          "en": "Learn Darkness: one free use per Long Rest; you can also spend spell slots.",
+          "ru": "Изучаете Darkness: одно бесплатное применение за долгий отдых; можно также тратить ячейки."
+        }
+      ]
+    }
+  ],
+  "resistances": [
+    "fire"
+  ],
+  "lineage_type": "fiendish_legacy",
+  "spellcasting_ability_options": [
+    "int",
+    "wis",
+    "cha"
+  ],
+  "resource_ids": [
+    "resource.tiefling_infernal_hellish_rebuke",
+    "resource.tiefling_infernal_darkness"
+  ],
+  "source": "Player's Handbook 2024, Tiefling",
+  "automation_mode": "manual",
+  "edition": "2024"
+}

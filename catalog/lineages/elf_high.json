@@ -1,0 +1,54 @@
+{
+  "spellcasting_ability_options": [
+    "int",
+    "wis",
+    "cha"
+  ],
+  "id": "lineage.elf_high",
+  "species_id": "species.elf",
+  "progression": [
+    {
+      "character_level": 1,
+      "feature_upgrades": [
+        {
+          "en": "You know Prestidigitation and can replace it with another Wizard cantrip after a Long Rest.",
+          "ru": "Знаете заговор Prestidigitation; после долгого отдыха можете заменить его другим заговором из списка волшебника."
+        }
+      ]
+    },
+    {
+      "character_level": 3,
+      "feature_upgrades": [
+        {
+          "en": "Learn Detect Magic: one free use per Long Rest; you can also spend spell slots.",
+          "ru": "Изучаете Detect Magic: одно бесплатное применение за долгий отдых; можно также тратить ячейки."
+        }
+      ]
+    },
+    {
+      "character_level": 5,
+      "feature_upgrades": [
+        {
+          "en": "Learn Misty Step: one free use per Long Rest; you can also spend spell slots.",
+          "ru": "Изучаете Misty Step: одно бесплатное применение за долгий отдых; можно также тратить ячейки."
+        }
+      ]
+    }
+  ],
+  "name": {
+    "en": "High Elf",
+    "ru": "Высший эльф"
+  },
+  "description": {
+    "en": "Magic of crossings between the Feywild and the Material Plane.",
+    "ru": "Наследие магических переходов между Фейским миром и Материальным планом."
+  },
+  "lineage_type": "elven_lineage",
+  "resource_ids": [
+    "resource.elf_high_detect_magic",
+    "resource.elf_high_misty_step"
+  ],
+  "source": "Player's Handbook 2024, Elf",
+  "automation_mode": "manual",
+  "edition": "2024"
+}

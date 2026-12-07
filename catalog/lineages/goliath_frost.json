@@ -1,0 +1,30 @@
+{
+  "id": "lineage.goliath_frost",
+  "name": {
+    "ru": "Ледяной великан",
+    "en": "Frost Giant"
+  },
+  "description": {
+    "ru": "Ледяное наследие: дополнительный холодный урон и снижение скорости цели.",
+    "en": "Frost Giant ancestry: extra cold damage and reduced target Speed."
+  },
+  "source": "Player's Handbook 2024, Goliath",
+  "species_id": "species.goliath",
+  "lineage_type": "giant_ancestry",
+  "automation_mode": "manual",
+  "progression": [
+    {
+      "character_level": 1,
+      "action_grants": [
+        "species_action.goliath_frosts_chill"
+      ],
+      "feature_upgrades": [
+        {
+          "ru": "Ледяное наследие: дополнительный холодный урон и снижение скорости цели.",
+          "en": "Frost Giant ancestry: extra cold damage and reduced target Speed."
+        }
+      ]
+    }
+  ],
+  "edition": "2024"
+}

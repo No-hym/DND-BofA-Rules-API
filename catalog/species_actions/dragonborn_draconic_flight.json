@@ -1,0 +1,49 @@
+{
+  "id": "species_action.dragonborn_draconic_flight",
+  "name": {
+    "ru": "Драконьи крылья",
+    "en": "Draconic Flight"
+  },
+  "description": {
+    "ru": "С 5-го уровня бонусным действием получаете скорость полёта, равную скорости, на 10 минут. Применяется один раз до долгого отдыха.",
+    "en": "Starting at level 5, as a Bonus Action gain a Fly Speed equal to your Speed for 10 minutes. Once per Long Rest."
+  },
+  "source": "Player's Handbook 2024, Dragonborn",
+  "species_id": "species.dragonborn",
+  "activation_type": "bonus_action",
+  "action_category": "movement",
+  "requirements": [
+    {
+      "requirement_type": "character_level",
+      "operator": ">=",
+      "value": 5
+    }
+  ],
+  "targeting": {
+    "target_type": "self"
+  },
+  "duration": {
+    "amount": 10,
+    "unit": "minute"
+  },
+  "resource_costs": [
+    {
+      "resource_id": "resource.dragonborn_draconic_flight",
+      "amount": 1
+    }
+  ],
+  "effects": [
+    {
+      "effect_type": "grant_movement",
+      "target": "self",
+      "formula": {
+        "type": "custom",
+        "description": {
+          "ru": "Скорость полёта равна текущей скорости",
+          "en": "Fly Speed equals current Speed"
+        }
+      }
+    }
+  ],
+  "automation_mode": "manual"
+}

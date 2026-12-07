@@ -1,18 +1,46 @@
 {
   "id": "species.halfling",
-  "name": {"ru": "Полурослик", "en": "Halfling"},
-  "description": {"ru": "Полурослики храбры, удачливы и умеют прятаться за существами крупнее себя.", "en": "Halflings are brave and lucky and can hide behind larger creatures."},
+  "name": {
+    "ru": "Полурослик",
+    "en": "Halfling"
+  },
+  "description": {
+    "ru": "Полурослики храбры, удачливы и умеют прятаться за существами крупнее себя.",
+    "en": "Halflings are brave and lucky and can hide behind larger creatures."
+  },
   "source": "Basic Rules 2024, Character Origins: https://www.dndbeyond.com/sources/dnd/br-2024/character-origins#Halfling",
   "creature_type": "humanoid",
-  "size_options": ["small"],
+  "size_options": [
+    "small"
+  ],
   "default_size": "small",
-  "movement": {"walk": 9.144},
+  "movement": {
+    "walk": 9.144
+  },
   "lineage_required": false,
-  "progression": [{"character_level": 1, "feature_upgrades": [
-    {"ru": "Храбрость. Преимущество на спасброски против состояния «Испуган».", "en": "Brave. Advantage on saving throws to avoid or end Frightened."},
-    {"ru": "Ловкость полурослика. Можно проходить через пространство существа большего размера, но нельзя закончить движение в его пространстве.", "en": "Halfling Nimbleness. Move through the space of a larger creature, but do not stop there."},
-    {"ru": "Удача. При выпадении 1 на d20 в испытании d20 перебросьте кубик и используйте новый результат.", "en": "Luck. On a 1 on the d20 of a D20 Test, reroll and use the new result."},
-    {"ru": "Природная скрытность. Можно совершить действие «Засада», даже если вас скрывает только существо хотя бы на один размер больше.", "en": "Naturally Stealthy. You can Hide while obscured only by a creature at least one size larger."}
-  ]}],
-  "automation_mode": "manual"
+  "progression": [
+    {
+      "character_level": 1,
+      "feature_upgrades": [
+        {
+          "ru": "Храбрость. Преимущество на спасброски против состояния «Испуган».",
+          "en": "Brave. Advantage on saving throws to avoid or end Frightened."
+        },
+        {
+          "ru": "Ловкость полурослика. Можно проходить через пространство существа большего размера, но нельзя закончить движение в его пространстве.",
+          "en": "Halfling Nimbleness. Move through the space of a larger creature, but do not stop there."
+        },
+        {
+          "ru": "Удача. При выпадении 1 на d20 в испытании d20 перебросьте кубик и используйте новый результат.",
+          "en": "Luck. On a 1 on the d20 of a D20 Test, reroll and use the new result."
+        },
+        {
+          "ru": "Природная скрытность. Можно совершить действие «Засада», даже если вас скрывает только существо хотя бы на один размер больше.",
+          "en": "Naturally Stealthy. You can Hide while obscured only by a creature at least one size larger."
+        }
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "edition": "2024"
 }

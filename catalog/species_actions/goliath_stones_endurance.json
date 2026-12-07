@@ -1,0 +1,42 @@
+{
+  "id": "species_action.goliath_stones_endurance",
+  "name": {
+    "ru": "Каменная выносливость",
+    "en": "Stone's Endurance"
+  },
+  "description": {
+    "ru": "Когда вы получаете урон, реакцией уменьшите его на 1d12 + модификатор Телосложения.",
+    "en": "When you take damage, use a Reaction to reduce it by 1d12 + your Constitution modifier."
+  },
+  "source": "Player's Handbook 2024, Goliath",
+  "species_id": "species.goliath",
+  "lineage_id": "lineage.goliath_stone",
+  "activation_type": "reaction",
+  "action_category": "defense",
+  "trigger": "When you take damage",
+  "targeting": {
+    "target_type": "self"
+  },
+  "resource_costs": [
+    {
+      "resource_id": "resource.goliath_giant_ancestry",
+      "amount": 1
+    }
+  ],
+  "effects": [
+    {
+      "effect_type": "modify_damage",
+      "target": "damage_taken",
+      "formula": {
+        "type": "custom",
+        "dice_count": 1,
+        "dice_sides": 12,
+        "description": {
+          "ru": "1d12 + модификатор Телосложения",
+          "en": "1d12 + Constitution modifier"
+        }
+      }
+    }
+  ],
+  "automation_mode": "manual"
+}

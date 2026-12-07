@@ -1,0 +1,97 @@
+{
+  "id": "species.dragonborn",
+  "name": {
+    "ru": "Драконорождённый",
+    "en": "Dragonborn"
+  },
+  "description": {
+    "ru": "Гуманоид с драконьим происхождением: выбирает драконьего предка, который задаёт тип урона дыхания и сопротивления.",
+    "en": "A humanoid with draconic ancestry; the chosen dragon progenitor determines Breath Weapon and resistance damage types."
+  },
+  "source": "Player's Handbook 2024, Character Origins: https://www.dndbeyond.com/sources/dnd/br-2024/character-origins#Dragonborn",
+  "creature_type": "humanoid",
+  "size_options": [
+    "medium"
+  ],
+  "default_size": "medium",
+  "movement": {
+    "walk": 9.144
+  },
+  "senses": [
+    {
+      "id": "darkvision",
+      "range": 18.288
+    }
+  ],
+  "lineage_ids": [
+    "lineage.dragonborn_black",
+    "lineage.dragonborn_blue",
+    "lineage.dragonborn_brass",
+    "lineage.dragonborn_bronze",
+    "lineage.dragonborn_copper",
+    "lineage.dragonborn_gold",
+    "lineage.dragonborn_green",
+    "lineage.dragonborn_red",
+    "lineage.dragonborn_silver",
+    "lineage.dragonborn_white"
+  ],
+  "lineage_required": true,
+  "action_ids": [
+    "species_action.dragonborn_breath_weapon",
+    "species_action.dragonborn_draconic_flight"
+  ],
+  "resource_ids": [
+    "resource.dragonborn_breath_weapon",
+    "resource.dragonborn_draconic_flight"
+  ],
+  "progression": [
+    {
+      "character_level": 1,
+      "action_grants": [
+        "species_action.dragonborn_breath_weapon"
+      ],
+      "feature_upgrades": [
+        {
+          "ru": "Драконье наследие определяет тип урона Дыхательного оружия и сопротивления. Дыхание можно использовать вместо одной атаки в действии «Атака»; его урон растёт с уровнем.",
+          "en": "Draconic Ancestry sets the damage type for Breath Weapon and Damage Resistance. Replace one attack with a cone or line; damage increases with character level."
+        },
+        {
+          "ru": "Сопротивление урону, соответствующему выбранному предку.",
+          "en": "Resistance to the damage type associated with the chosen ancestor."
+        }
+      ]
+    },
+    {
+      "character_level": 5,
+      "action_grants": [
+        "species_action.dragonborn_draconic_flight"
+      ],
+      "feature_upgrades": [
+        {
+          "ru": "Драконьи крылья: временная скорость полёта на 10 минут.",
+          "en": "Draconic Flight: temporary Fly Speed for 10 minutes."
+        }
+      ]
+    },
+    {
+      "feature_upgrades": [
+        {
+          "en": "Breath Weapon damage increases to 3d10.",
+          "ru": "Дыхательное оружие: урон увеличивается до 3d10."
+        }
+      ],
+      "character_level": 11
+    },
+    {
+      "feature_upgrades": [
+        {
+          "en": "Breath Weapon damage increases to 4d10.",
+          "ru": "Дыхательное оружие: урон увеличивается до 4d10."
+        }
+      ],
+      "character_level": 17
+    }
+  ],
+  "automation_mode": "manual",
+  "edition": "2024"
+}

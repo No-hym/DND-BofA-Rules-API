@@ -1,0 +1,44 @@
+{
+  "id": "species_action.dwarf_stonecunning",
+  "name": {
+    "ru": "Знание камня",
+    "en": "Stonecunning"
+  },
+  "description": {
+    "ru": "Бонусным действием, находясь на камне или касаясь его, получите чувство вибрации на 60 футов на 10 минут. Число применений равно бонусу мастерства; все применения восстанавливаются после долгого отдыха.",
+    "en": "As a Bonus Action while on or touching stone, gain Tremorsense out to 60 feet for 10 minutes. Uses equal Proficiency Bonus; regain all uses after a Long Rest."
+  },
+  "source": "Player's Handbook 2024, Dwarf",
+  "species_id": "species.dwarf",
+  "activation_type": "bonus_action",
+  "action_category": "sense",
+  "targeting": {
+    "target_type": "self"
+  },
+  "duration": {
+    "amount": 10,
+    "unit": "minute"
+  },
+  "requirements": [
+    {
+      "requirement_type": "environment",
+      "target": "surface",
+      "operator": "is_or_touching",
+      "value": "stone"
+    }
+  ],
+  "resource_costs": [
+    {
+      "resource_id": "resource.dwarf_stonecunning",
+      "amount": 1
+    }
+  ],
+  "effects": [
+    {
+      "effect_type": "grant_sense",
+      "target": "tremorsense",
+      "value": 60
+    }
+  ],
+  "automation_mode": "manual"
+}

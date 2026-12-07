@@ -1,0 +1,20 @@
+{
+  "id": "species.goblin",
+  "edition": "2014",
+  "name": {"ru": "Гоблин (MPMM)", "en": "Goblin (MPMM)"},
+  "description": {"ru": "Маленький фейский гуманоид с тёмным зрением, ловкостью и способностью использовать слабости более крупных противников.", "en": "A Small fey humanoid with darkvision, nimbleness, and a knack for exploiting larger foes."},
+  "source": "Mordenkainen Presents: Monsters of the Multiverse (2022)",
+  "creature_type": "humanoid",
+  "size_options": ["small"],
+  "default_size": "small",
+  "movement": {"walk": 9.144},
+  "senses": [{"id": "darkvision", "range": 18.288}],
+  "languages": ["common"],
+  "creation": {"choice_groups": [{"id": "goblin_2022_language", "choose": 1, "options": ["any_language"]}]},
+  "ability_score_increases": [{"choose": 1, "amount": 2, "options": ["str", "dex", "con", "int", "wis", "cha"]}, {"choose": 1, "amount": 1, "options": ["str", "dex", "con", "int", "wis", "cha"]}],
+  "lineage_required": false,
+  "action_ids": ["species_action.goblin_fury_of_the_small", "species_action.goblin_nimble_escape"],
+  "resource_ids": ["resource.goblin_fury_of_the_small"],
+  "progression": [{"character_level": 1, "action_grants": ["species_action.goblin_fury_of_the_small", "species_action.goblin_nimble_escape"], "feature_upgrades": [{"ru": "Гоблиноид: вы также считаетесь гоблиноидом для эффектов, связанных с этим типом.", "en": "Goblinoid: you are also considered a Goblinoid for effects that refer to that creature tag."}, {"ru": "Тёмное зрение: видите в темноте на расстоянии до 60 футов в оттенках серого.", "en": "Darkvision: see in darkness out to 60 feet in shades of gray."}, {"ru": "Наследие фей: совершаете с преимуществом спасброски, чтобы избежать или прекратить состояние Очарован.", "en": "Fey Ancestry: you have Advantage on saving throws you make to avoid or end the Charmed condition."}, {"ru": "Ярость маленького: при нанесении урона существу большего размера можете добавить к урону бонус мастерства; число применений равно бонусу мастерства за долгий отдых.", "en": "Fury of the Small: when you damage a creature larger than you, add your Proficiency Bonus to the damage; uses equal Proficiency Bonus per Long Rest."}, {"ru": "Ловкое отступление: можете бонусным действием совершить действие Отход или Засада.", "en": "Nimble Escape: you can take the Disengage or Hide action as a Bonus Action."}]}],
+  "automation_mode": "manual"
+}

@@ -1,0 +1,60 @@
+{
+  "description": {
+    "en": "Underdark lineage: extended Darkvision and Drow magic.",
+    "ru": "Подземное наследие: увеличенное тёмное зрение и магия дроу."
+  },
+  "name": {
+    "en": "Drow",
+    "ru": "Дроу"
+  },
+  "id": "lineage.elf_drow",
+  "sense_modifiers": [
+    {
+      "range": 36.576,
+      "id": "darkvision"
+    }
+  ],
+  "species_id": "species.elf",
+  "progression": [
+    {
+      "character_level": 1,
+      "feature_upgrades": [
+        {
+          "en": "Darkvision increases to 120 feet; you know Dancing Lights.",
+          "ru": "Тёмное зрение увеличивается до 120 футов; знаете заговор Танцующие огоньки."
+        }
+      ]
+    },
+    {
+      "character_level": 3,
+      "feature_upgrades": [
+        {
+          "en": "Learn Faerie Fire: one free use per Long Rest; you can also spend spell slots.",
+          "ru": "Изучаете Faerie Fire: одно бесплатное применение за долгий отдых; можно также тратить ячейки."
+        }
+      ]
+    },
+    {
+      "character_level": 5,
+      "feature_upgrades": [
+        {
+          "en": "Learn Darkness: one free use per Long Rest; you can also spend spell slots.",
+          "ru": "Изучаете Darkness: одно бесплатное применение за долгий отдых; можно также тратить ячейки."
+        }
+      ]
+    }
+  ],
+  "lineage_type": "elven_lineage",
+  "spellcasting_ability_options": [
+    "int",
+    "wis",
+    "cha"
+  ],
+  "resource_ids": [
+    "resource.elf_drow_faerie_fire",
+    "resource.elf_drow_darkness"
+  ],
+  "source": "Player's Handbook 2024, Elf",
+  "automation_mode": "manual",
+  "edition": "2024"
+}

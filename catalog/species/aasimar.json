@@ -1,0 +1,76 @@
+{
+  "id": "species.aasimar",
+  "name": {
+    "ru": "Аасимар",
+    "en": "Aasimar"
+  },
+  "description": {
+    "ru": "Небожительское наследие проявляется сопротивлением урону, целительной силой и божественным откровением.",
+    "en": "Aasimar heritage grants damage resistance, healing, and a celestial revelation."
+  },
+  "source": "Player's Handbook 2024, Aasimar",
+  "creature_type": "humanoid",
+  "size_options": [
+    "small",
+    "medium"
+  ],
+  "default_size": "medium",
+  "movement": {
+    "walk": 9.144
+  },
+  "senses": [
+    {
+      "id": "darkvision",
+      "range": 18.288
+    }
+  ],
+  "lineage_required": false,
+  "action_ids": [
+    "species_action.aasimar_healing_hands",
+    "species_action.aasimar_celestial_revelation"
+  ],
+  "resource_ids": [
+    "resource.aasimar_healing_hands",
+    "resource.aasimar_celestial_revelation"
+  ],
+  "progression": [
+    {
+      "character_level": 1,
+      "action_grants": [
+        "species_action.aasimar_healing_hands"
+      ],
+      "feature_upgrades": [
+        {
+          "ru": "Небесное сопротивление. Сопротивление урону излучением и некротической энергией.",
+          "en": "Celestial Resistance. Resistance to Radiant and Necrotic damage."
+        },
+        {
+          "ru": "Целительные руки. Действием прикоснитесь к существу и восстановите ему количество хитов, равное числу d4 по бонусу мастерства.",
+          "en": "Healing Hands. As an action, touch a creature to restore Hit Points equal to a number of d4s equal to your Proficiency Bonus."
+        },
+        {
+          "ru": "Несущий свет. Вы знаете заговор Свет.",
+          "en": "Light Bearer. You know the Light cantrip."
+        }
+      ]
+    },
+    {
+      "character_level": 3,
+      "action_grants": [
+        "species_action.aasimar_celestial_revelation"
+      ],
+      "feature_upgrades": [
+        {
+          "ru": "Небесное откровение. Бонусным действием на 1 минуту проявите крылья, внутреннее сияние или некротический саван. Один раз до долгого отдыха.",
+          "en": "Celestial Revelation. As a Bonus Action, manifest Heavenly Wings, Inner Radiance, or Necrotic Shroud for 1 minute. Once per Long Rest."
+        }
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "resistances": [
+    "radiant",
+    "necrotic"
+  ],
+  "edition": "2024"
+}

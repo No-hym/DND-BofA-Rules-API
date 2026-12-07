@@ -1,0 +1,33 @@
+{
+  "id": "species_action.orc_relentless_endurance",
+  "name": {
+    "ru": "Неумолимая стойкость",
+    "en": "Relentless Endurance"
+  },
+  "description": {
+    "ru": "Когда ваши хиты опускаются до 0, но вы не погибаете мгновенно, вместо этого оставьте себе 1 хит. Восстанавливается после долгого отдыха.",
+    "en": "When reduced to 0 Hit Points without being killed outright, drop to 1 Hit Point instead. Regain the use after a Long Rest."
+  },
+  "source": "Player's Handbook 2024, Orc",
+  "species_id": "species.orc",
+  "activation_type": "reaction",
+  "action_category": "defense",
+  "trigger": "When you would be reduced to 0 Hit Points without being killed outright",
+  "targeting": {
+    "target_type": "self"
+  },
+  "resource_costs": [
+    {
+      "resource_id": "resource.orc_relentless_endurance",
+      "amount": 1
+    }
+  ],
+  "effects": [
+    {
+      "effect_type": "heal",
+      "target": "self",
+      "value": 1
+    }
+  ],
+  "automation_mode": "manual"
+}

@@ -1,0 +1,57 @@
+{
+  "description": {
+    "en": "Abyssal legacy: Poison resistance and innate magic.",
+    "ru": "Связь с Бездной: сопротивление яду и врождённая магия."
+  },
+  "name": {
+    "en": "Abyssal",
+    "ru": "Бездонное наследие"
+  },
+  "id": "lineage.tiefling_abyssal",
+  "species_id": "species.tiefling",
+  "progression": [
+    {
+      "character_level": 1,
+      "feature_upgrades": [
+        {
+          "en": "Resistance to Poison damage; you know Poison Spray.",
+          "ru": "Сопротивление урону ядом; знаете заговор Poison Spray."
+        }
+      ]
+    },
+    {
+      "character_level": 3,
+      "feature_upgrades": [
+        {
+          "en": "Learn Ray of Sickness: one free use per Long Rest; you can also spend spell slots.",
+          "ru": "Изучаете Ray of Sickness: одно бесплатное применение за долгий отдых; можно также тратить ячейки."
+        }
+      ]
+    },
+    {
+      "character_level": 5,
+      "feature_upgrades": [
+        {
+          "en": "Learn Hold Person: one free use per Long Rest; you can also spend spell slots.",
+          "ru": "Изучаете Hold Person: одно бесплатное применение за долгий отдых; можно также тратить ячейки."
+        }
+      ]
+    }
+  ],
+  "resistances": [
+    "poison"
+  ],
+  "lineage_type": "fiendish_legacy",
+  "spellcasting_ability_options": [
+    "int",
+    "wis",
+    "cha"
+  ],
+  "resource_ids": [
+    "resource.tiefling_abyssal_ray_of_sickness",
+    "resource.tiefling_abyssal_hold_person"
+  ],
+  "source": "Player's Handbook 2024, Tiefling",
+  "automation_mode": "manual",
+  "edition": "2024"
+}

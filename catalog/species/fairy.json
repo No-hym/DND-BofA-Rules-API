@@ -1,0 +1,22 @@
+{
+  "id": "species.fairy",
+  "edition": "2014",
+  "name": {"ru": "Фея (MPMM)", "en": "Fairy (MPMM)"},
+  "description": {"ru": "Фейский народ с крыльями и врождённой магией; версия правил из Monsters of the Multiverse.", "en": "A winged fey people with innate magic, using the Monsters of the Multiverse rules."},
+  "source": "Mordenkainen Presents: Monsters of the Multiverse (2022); originally The Wild Beyond the Witchlight (2021)",
+  "creature_type": "fey",
+  "size_options": ["small"],
+  "default_size": "small",
+  "movement": {"walk": 9.144, "fly": 9.144},
+  "languages": ["common"],
+  "creation": {"choice_groups": [{"id": "fairy_2022_language", "choose": 1, "options": ["any_language"]}, {"id": "fairy_spellcasting_ability", "choose": 1, "options": ["int", "wis", "cha"], "description": {"ru": "Выберите характеристику заклинаний: Интеллект, Мудрость или Харизма.", "en": "Choose Intelligence, Wisdom, or Charisma as your spellcasting ability."}}]},
+  "ability_score_increases": [{"choose": 1, "amount": 2, "options": ["str", "dex", "con", "int", "wis", "cha"]}, {"choose": 1, "amount": 1, "options": ["str", "dex", "con", "int", "wis", "cha"]}],
+  "lineage_required": false,
+  "resource_ids": ["resource.fairy_faerie_fire", "resource.fairy_enlarge_reduce"],
+  "progression": [
+    {"character_level": 1, "feature_upgrades": [{"ru": "Тип существа — Фея. Маленький размер.", "en": "Your creature type is Fey. Your size is Small."}, {"ru": "Полёт: скорость полёта равна скорости ходьбы; вы не можете летать в среднем или тяжёлом доспехе.", "en": "Flight: you have a flying speed equal to your walking speed, but you can't use it while wearing Medium or Heavy armor."}, {"ru": "Магия фей: знаете заговор Druidcraft. На 3-м уровне получаете Faerie Fire, на 5-м — Enlarge/Reduce; каждый раз можете бесплатно сотворить соответствующее заклинание один раз за долгий отдых, без материальных компонентов.", "en": "Fairy Magic: you know the Druidcraft cantrip. At character level 3 you gain Faerie Fire, and at level 5 Enlarge/Reduce; each can be cast once per Long Rest without material components."}]},
+    {"character_level": 3, "feature_upgrades": [{"ru": "Магия фей: получаете Faerie Fire и одно бесплатное сотворение за долгий отдых.", "en": "Fairy Magic: gain Faerie Fire and one free casting per Long Rest."}]},
+    {"character_level": 5, "feature_upgrades": [{"ru": "Магия фей: получаете Enlarge/Reduce и одно бесплатное сотворение за долгий отдых.", "en": "Fairy Magic: gain Enlarge/Reduce and one free casting per Long Rest."}]}
+  ],
+  "automation_mode": "manual"
+}

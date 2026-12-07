@@ -1,0 +1,15 @@
+{
+  "id": "species_action.dragonborn_breath_weapon",
+  "name": {"ru": "Дыхательное оружие", "en": "Breath Weapon"},
+  "description": {"ru": "Замените одну атаку действием «Атака» выдохом драконьей энергии: конус 15 футов или линия 30×5 футов. Ловкость против Сл 8 + модификатор Телосложения + бонус мастерства; при провале — урон типа предка, при успехе — половина. Урон растёт до 2d10 на 5-м, 3d10 на 11-м и 4d10 на 17-м уровне.", "en": "Replace one attack of the Attack action with a 15-foot Cone or 30-by-5-foot Line of draconic energy. Dexterity save against DC 8 + Constitution modifier + Proficiency Bonus; half damage on a success. Damage scales to 2d10 at level 5, 3d10 at level 11, and 4d10 at level 17."},
+  "source": "Player's Handbook 2024, Dragonborn",
+  "species_id": "species.dragonborn",
+  "activation_type": "attack_replacement",
+  "action_category": "damage",
+  "area": {"shape": "choice", "length": 30, "width": 5, "radius": 15, "origin_type": "self"},
+  "saving_throw": {"save_ability": "dex", "save_dc_formula": {"type": "custom", "description": {"ru": "8 + модификатор Телосложения + бонус мастерства", "en": "8 + Constitution modifier + Proficiency Bonus"}}, "on_save_success": {"damage": "half"}},
+  "resource_costs": [{"resource_id": "resource.dragonborn_breath_weapon", "amount": 1}],
+  "effects": [{"effect_type": "damage", "target": "area", "formula": {"type": "dice", "dice_count": 1, "dice_sides": 10, "description": {"ru": "Тип урона выбирается по драконьему предку.", "en": "Damage type is set by Draconic Ancestry."}}}],
+  "scaling": [{"level": 5, "formula": {"type": "dice", "dice_count": 2, "dice_sides": 10}}, {"level": 11, "formula": {"type": "dice", "dice_count": 3, "dice_sides": 10}}, {"level": 17, "formula": {"type": "dice", "dice_count": 4, "dice_sides": 10}}],
+  "automation_mode": "manual"
+}

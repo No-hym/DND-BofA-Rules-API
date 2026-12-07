@@ -1,0 +1,9 @@
+{
+  "id":"species.harengon","edition":"2014","name":{"ru":"Харенгон (MPMM)","en":"Harengon (MPMM)"},
+  "description":{"ru":"Заячий народ с быстрой реакцией, острым слухом и счастливой способностью отпрыгивать от опасности.","en":"A harefolk people with quick reflexes, keen senses, and a lucky knack for hopping out of danger."},
+  "source":"Mordenkainen Presents: Monsters of the Multiverse (2022); originally The Wild Beyond the Witchlight (2021)","creature_type":"humanoid","size_options":["small","medium"],"default_size":"medium","movement":{"walk":9.144},
+  "languages":["common"],"creation":{"choice_groups":[{"id":"harengon_2022_language","choose":1,"options":["any_language"]}]},"ability_score_increases":[{"choose":1,"amount":2,"options":["str","dex","con","int","wis","cha"]},{"choose":1,"amount":1,"options":["str","dex","con","int","wis","cha"]}],
+  "lineage_required":false,"action_ids":["species_action.harengon_lucky_footwork","species_action.harengon_rabbit_hop"],"resource_ids":["resource.harengon_rabbit_hop"],
+  "progression":[{"character_level":1,"action_grants":["species_action.harengon_lucky_footwork","species_action.harengon_rabbit_hop"],"feature_upgrades":[{"ru":"Заячья реакция: добавляйте бонус мастерства к броску инициативы.","en":"Hare-Trigger: add your Proficiency Bonus to initiative rolls."},{"ru":"Заячьи чувства: владение Восприятием.","en":"Leporine Senses: proficiency in Perception."},{"ru":"Счастливая работа ног: реакцией после провала спасброска Ловкости добавьте к результату d4, потенциально превратив провал в успех. Нельзя использовать, если вы лежите или ваша скорость равна 0.","en":"Lucky Footwork: after failing a Dexterity saving throw, use your Reaction to roll a d4 and add it to the save, potentially turning failure into success. You can't use it while prone or if your Speed is 0."}]}],
+  "automation_mode":"manual"
+}

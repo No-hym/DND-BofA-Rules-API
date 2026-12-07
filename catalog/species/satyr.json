@@ -1,0 +1,115 @@
+{
+  "id": "species.satyr",
+  "edition": "2014",
+  "name": {
+    "ru": "Сатир (MPMM)",
+    "en": "Satyr (MPMM)"
+  },
+  "description": {
+    "ru": "Фейский народ, прославившийся стойкостью к магии, лёгкими прыжками и любовью к музыке и праздникам.",
+    "en": "A fey people known for magical resilience, effortless leaps, music, and revelry."
+  },
+  "source": "Mordenkainen Presents: Monsters of the Multiverse (2022)",
+  "creature_type": "fey",
+  "size_options": [
+    "medium"
+  ],
+  "default_size": "medium",
+  "movement": {
+    "walk": 10.668
+  },
+  "languages": [
+    "common"
+  ],
+  "ability_score_increases": [
+    {
+      "choose": 1,
+      "amount": 2,
+      "options": [
+        "str",
+        "dex",
+        "con",
+        "int",
+        "wis",
+        "cha"
+      ]
+    },
+    {
+      "choose": 1,
+      "amount": 1,
+      "options": [
+        "str",
+        "dex",
+        "con",
+        "int",
+        "wis",
+        "cha"
+      ]
+    }
+  ],
+  "lineage_required": false,
+  "action_ids": [
+    "species_action.satyr_ram"
+  ],
+  "creation": {
+    "choice_groups": [
+      {
+        "id": "satyr_2022_language",
+        "choose": 1,
+        "options": [
+          "any_language"
+        ]
+      },
+      {
+        "id": "satyr_musical_instrument",
+        "choose": 1,
+        "options": [
+          "musical_instrument"
+        ],
+        "description": {
+          "ru": "Получите владение одним музыкальным инструментом на выбор.",
+          "en": "Choose one musical instrument proficiency."
+        }
+      },
+      {
+        "id": "satyr_skills",
+        "choose": 2,
+        "options": [
+          "performance",
+          "persuasion"
+        ],
+        "description": {
+          "ru": "Владение Выступлением и Убеждением.",
+          "en": "Proficiency in Performance and Persuasion."
+        }
+      }
+    ]
+  },
+  "progression": [
+    {
+      "character_level": 1,
+      "action_grants": [
+        "species_action.satyr_ram"
+      ],
+      "feature_upgrades": [
+        {
+          "ru": "Тип существа — Фея.",
+          "en": "Your creature type is Fey."
+        },
+        {
+          "ru": "Сопротивление магии: совершаете с преимуществом спасброски против заклинаний и других магических эффектов.",
+          "en": "Magic Resistance: you have Advantage on saving throws against spells and other magical effects."
+        },
+        {
+          "ru": "Весёлые прыжки: при прыжке в длину или высоту бросьте d8 и прибавьте результат к пройденному расстоянию; это расстояние обычно расходует перемещение.",
+          "en": "Mirthful Leaps: when you make a long or high jump, roll a d8 and add it to the distance covered; this extra distance costs movement as normal."
+        },
+        {
+          "ru": "Гуляка: владение Выступлением, Убеждением и одним музыкальным инструментом на выбор.",
+          "en": "Reveler: proficiency in Performance, Persuasion, and one musical instrument of your choice."
+        }
+      ]
+    }
+  ],
+  "automation_mode": "manual"
+}

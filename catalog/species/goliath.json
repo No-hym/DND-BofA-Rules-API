@@ -1,0 +1,79 @@
+{
+  "id": "species.goliath",
+  "name": {
+    "ru": "Голиаф",
+    "en": "Goliath"
+  },
+  "description": {
+    "ru": "Потомок великанов, выбирающий один дар гигантского предка; также способен временно увеличиваться в размерах.",
+    "en": "A descendant of giants who chooses one boon from a giant ancestor and can temporarily grow in size."
+  },
+  "source": "Player's Handbook 2024, Character Origins: https://www.dndbeyond.com/sources/dnd/br-2024/character-origins#Goliath",
+  "creature_type": "humanoid",
+  "size_options": [
+    "medium"
+  ],
+  "default_size": "medium",
+  "movement": {
+    "walk": 10.668
+  },
+  "lineage_ids": [
+    "lineage.goliath_cloud",
+    "lineage.goliath_fire",
+    "lineage.goliath_frost",
+    "lineage.goliath_hill",
+    "lineage.goliath_stone",
+    "lineage.goliath_storm"
+  ],
+  "lineage_required": true,
+  "action_ids": [
+    "species_action.goliath_clouds_jaunt",
+    "species_action.goliath_fires_burn",
+    "species_action.goliath_frosts_chill",
+    "species_action.goliath_hills_tumble",
+    "species_action.goliath_stones_endurance",
+    "species_action.goliath_storms_thunder",
+    "species_action.goliath_large_form"
+  ],
+  "resource_ids": [
+    "resource.goliath_giant_ancestry",
+    "resource.goliath_large_form"
+  ],
+  "progression": [
+    {
+      "character_level": 1,
+      "action_grants": [
+        "species_action.goliath_clouds_jaunt",
+        "species_action.goliath_fires_burn",
+        "species_action.goliath_frosts_chill",
+        "species_action.goliath_hills_tumble",
+        "species_action.goliath_stones_endurance",
+        "species_action.goliath_storms_thunder"
+      ],
+      "feature_upgrades": [
+        {
+          "ru": "Наследие великанов: выберите один дар предка. Применений дара — бонус мастерства за долгий отдых.",
+          "en": "Giant Ancestry: choose one giant's supernatural boon. Uses equal Proficiency Bonus per Long Rest."
+        },
+        {
+          "ru": "Могучее телосложение: преимущество на проверки для выхода из захвата; при расчёте грузоподъёмности считайтесь на размер больше.",
+          "en": "Powerful Build: advantage on checks to end the Grappled condition and count as one size larger for carrying capacity."
+        }
+      ]
+    },
+    {
+      "character_level": 5,
+      "action_grants": [
+        "species_action.goliath_large_form"
+      ],
+      "feature_upgrades": [
+        {
+          "ru": "Крупная форма: бонусным действием увеличьтесь до Большого размера на 10 минут; скорость +10 футов и преимущество на проверки Силы. Один раз за долгий отдых.",
+          "en": "Large Form: as a Bonus Action become Large for 10 minutes, gain 10 feet Speed and advantage on Strength checks. Once per Long Rest."
+        }
+      ]
+    }
+  ],
+  "automation_mode": "manual",
+  "edition": "2024"
+}

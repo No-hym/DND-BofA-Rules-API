@@ -1,0 +1,30 @@
+{
+  "id": "species_action.goliath_hills_tumble",
+  "name": {
+    "ru": "Падение холма",
+    "en": "Hill's Tumble"
+  },
+  "description": {
+    "ru": "Когда вы попадаете атакой по существу Большого размера или меньше и наносите урон, можете сбить его с ног.",
+    "en": "When you hit a Large or smaller creature with an attack and deal damage, you can knock it Prone."
+  },
+  "source": "Player's Handbook 2024, Goliath",
+  "species_id": "species.goliath",
+  "lineage_id": "lineage.goliath_hill",
+  "activation_type": "special",
+  "action_category": "condition",
+  "trigger": "When you hit a Large or smaller creature with an attack and deal damage",
+  "resource_costs": [
+    {
+      "resource_id": "resource.goliath_giant_ancestry",
+      "amount": 1
+    }
+  ],
+  "effects": [
+    {
+      "effect_type": "apply_condition",
+      "target": "creature"
+    }
+  ],
+  "automation_mode": "manual"
+}

@@ -1,0 +1,57 @@
+{
+  "description": {
+    "en": "Chthonic legacy: Necrotic resistance and innate magic.",
+    "ru": "Связь с мрачными Нижними планами: сопротивление некротической энергии и врождённая магия."
+  },
+  "name": {
+    "en": "Chthonic",
+    "ru": "Хтоническое наследие"
+  },
+  "id": "lineage.tiefling_chthonic",
+  "species_id": "species.tiefling",
+  "progression": [
+    {
+      "character_level": 1,
+      "feature_upgrades": [
+        {
+          "en": "Resistance to Necrotic damage; you know Chill Touch.",
+          "ru": "Сопротивление урону некротической энергией; знаете заговор Chill Touch."
+        }
+      ]
+    },
+    {
+      "character_level": 3,
+      "feature_upgrades": [
+        {
+          "en": "Learn False Life: one free use per Long Rest; you can also spend spell slots.",
+          "ru": "Изучаете False Life: одно бесплатное применение за долгий отдых; можно также тратить ячейки."
+        }
+      ]
+    },
+    {
+      "character_level": 5,
+      "feature_upgrades": [
+        {
+          "en": "Learn Ray of Enfeeblement: one free use per Long Rest; you can also spend spell slots.",
+          "ru": "Изучаете Ray of Enfeeblement: одно бесплатное применение за долгий отдых; можно также тратить ячейки."
+        }
+      ]
+    }
+  ],
+  "resistances": [
+    "necrotic"
+  ],
+  "lineage_type": "fiendish_legacy",
+  "spellcasting_ability_options": [
+    "int",
+    "wis",
+    "cha"
+  ],
+  "resource_ids": [
+    "resource.tiefling_chthonic_false_life",
+    "resource.tiefling_chthonic_ray_of_enfeeblement"
+  ],
+  "source": "Player's Handbook 2024, Tiefling",
+  "automation_mode": "manual",
+  "edition": "2024"
+}
