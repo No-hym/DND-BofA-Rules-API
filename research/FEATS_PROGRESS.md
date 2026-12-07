@@ -1,16 +1,8 @@
 # Feat catalog progress
 
-The API catalog contains only source-checked playable objects. Each feat is a separate file in `catalog/feats/`; the research index is not loaded by the package builder.
+The API catalog has 269 feat records from the user-provided `DND_FEATS_MASTER_CATALOG.md`: 35 Origin, 17 racial, 144 general, 32 Epic Boon, 15 Fighting Style, 13 Dragonmark, 9 Dark Gift, and 4 Planar Pact feats.
 
-## Confirmed catalog
+The 23 previously source-checked feats retain their bilingual descriptions and BofA requirements. The 246 new records contain the supplied Russian summaries, source citations, edition, and raw prerequisites. Their full rules text and non-level prerequisites still require primary-source adjudication. All mechanics are manual. A `summary_needs_source_check` flag marks the summaries originally carrying †.
 
-- 23 feats checked against official D&D Beyond 2024 feat materials: 17 Basic Rules feats and 6 additional Origin feats documented in the official 2024 PHB guide.
-- They use `automation_mode: manual`; descriptions are original bilingual summaries, with feat rules kept manual until their BofA automation and dependencies are available.
-- Epic Boon access follows the approved BofA rule: class level 20. Distances were converted at 5 ft = 1 m.
-
-## Research candidates
-
-- 247 unique-name candidate entries after resolving 49 repeated names to the latest edition/source, spanning 2014 and 2024 content. 49 older versions are recorded separately as superseded.
-- 224 entries still need primary-source review. Each has an individual JSON file in `research/feats_candidates/` with `(TODO)` in its filename and display name. These are non-playable research records based on a community facts-only index, contain no rules text, and are not guaranteed exhaustive.
-- Before adding any candidate to `catalog/feats/`, verify the full source wording and prerequisites, resolve duplicate/revised versions, and adapt mechanics to BofA rules without guessing.
+`feats_candidates.json` and `feats_candidates/` remain a historical research inventory from the earlier community index. They are not the current feat catalog and are not loaded into release packages.
 

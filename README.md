@@ -14,8 +14,11 @@
 - `dist/` — результат сборки (не коммитится).
 - [research/DND_SPECIES_MASTER_LIST.md](research/DND_SPECIES_MASTER_LIST.md) — предоставленный пользователем реестр видов и подвидов.
 - [research/species_inventory.json](research/species_inventory.json) — структурированный индекс 91 отдельной записи, источников и известных групп вариантов. Создаётся командой `python scripts/import_species_inventory.py`.
+- [research/DND_FEATS_MASTER_CATALOG.md](research/DND_FEATS_MASTER_CATALOG.md) — предоставленный каталог 269 черт; `node scripts/import_feats_catalog.mjs` переносит его в карточки `catalog/feats/`.
 
 Реестр видов имеет статус `research_inventory`: он предназначен для сверки источников и планирования наполнения. Из 91 записи четыре вида Basic Rules 2024 уже проверены по первоисточнику и добавлены в `catalog/species/`: дварф, орк, полурослик и человек. Их текстовые механики помечены `automation_mode: manual`. Остальные записи пока не входят в выпускной пакет; варианты PHB 2024, старые подрасы, самостоятельные виды MPMM и сеттинговые версии в индексе различаются.
+
+Каталог черт содержит 269 записей восьми категорий. У 23 ранее проверенных черт сохранены подробные двуязычные описания; остальные карточки содержат `catalog_summary_ru` из предоставленного каталога. `source_minimum_level` отражает исходный указатель, а `requirements` — только явно перенесённые ограничения уровня; другие условия сохранены в `prerequisite_text` и `species_prerequisite_text` для ручной проверки. Все черты имеют `automation_mode: manual`. Полный текст правил и точные условия следует сверять с указанным источником, особенно если `summary_needs_source_check` равно `true`.
 
 Категории (`kind`): `weapon`, `armor`, `class`, `subclass`, `species`, `lineage`, `spell`, `ammunition`, `consumable`, `feature`, `action`, `effect`, `resource`, `feat`, `background`, `spell_list`, `spellcasting_table`.
 

@@ -36,6 +36,21 @@ def _weapon(identifier: str, **overrides):
 
 
 class CatalogTests(unittest.TestCase):
+    def test_feat_catalog_matches_supplied_index(self):
+        feats = [json.loads(path.read_text(encoding="utf-8"))
+                 for path in (ROOT / "catalog" / "feats").glob("*.json")]
+        self.assertEqual(len(feats), 269)
+        self.assertEqual(len({feat["id"] for feat in feats}), 269)
+        self.assertEqual(len({feat["name"]["en"].casefold() for feat in feats}), 269)
+        self.assertEqual({category: sum(feat["source_category"] == category for feat in feats)
+                          for category in {feat["source_category"] for feat in feats}},
+                         {"origin": 35, "racial": 17, "general": 144,
+                          "epic_boon": 32, "fighting_style": 15,
+                          "dragonmark": 13, "dark_gift": 9, "planar_pact": 4})
+        self.assertTrue(all(feat["catalog_summary_ru"] and feat["source_url"]
+                            and feat["catalog_source"]
+                            and feat["automation_mode"] == "manual" for feat in feats))
+
     def test_species_research_inventory(self):
         inventory = json.loads((ROOT / "research" / "species_inventory.json").read_text(encoding="utf-8"))
         entries = inventory["entries"]

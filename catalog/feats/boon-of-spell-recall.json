@@ -1,7 +1,7 @@
 {
   "id": "feat.boon_of_spell_recall",
   "name": {
-    "ru": "Дар восстановления заклинаний",
+    "ru": "Дар возвращения заклинаний",
     "en": "Boon of Spell Recall"
   },
   "short_description": {
@@ -13,7 +13,7 @@
     "en": "BofA prerequisite: Class Level 20 in one class and Spellcasting. Increase Intelligence, Wisdom, or Charisma by 1, to a maximum of 30. When you cast a spell using a level 1–4 slot, roll 1d4. If the result equals the slot's level, the slot isn't expended."
   },
   "source": "D&D Beyond Basic Rules (2024), Feats: https://www.dndbeyond.com/sources/dnd/br-2024/feats",
-  "category": "magic",
+  "category": "epic_boon",
   "requirements": [
     {
       "requirement_type": "class_level",
@@ -28,9 +28,18 @@
   ],
   "repeatable": false,
   "tags": [
-    "source_category:epic_boon"
+    "source_category:epic_boon",
+    "theme:magic"
   ],
   "automation_mode": "manual",
   "is_homebrew": false,
-  "is_active": true
+  "is_active": true,
+  "source_category": "epic_boon",
+  "edition": 2024,
+  "source_minimum_level": 19,
+  "prerequisite_text": "Level 19+, Spellcasting feature",
+  "catalog_summary_ru": "При применении заклинания с ячейкой 1–4-го уровня бросок d4 может сохранить эту ячейку.",
+  "summary_needs_source_check": false,
+  "source_url": "https://www.dndbeyond.com/feats",
+  "catalog_source": "Player’s Handbook (2024), с. 211"
 }
