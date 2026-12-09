@@ -1,0 +1,48 @@
+{
+  "id": "spell.detect_thoughts",
+  "name": {
+    "ru": "Detect Thoughts",
+    "en": "Detect Thoughts"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы divination. Время: Action; дистанция: Self; длительность: Concentration, up to 1 minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Мудрости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 2 Divination (Bard, Sorcerer, Wizard). Casting time: Action; range: Self; duration: Concentration, up to 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#DetectThoughts",
+  "level": 2,
+  "school": "divination",
+  "spell_types": [
+    "divination"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "1 Copper Piece",
+          "ru": "Материальный компонент: 1 Copper Piece"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "saving_throw": {
+    "save_ability": "wis"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "spell.holy_weapon",
+  "name": {
+    "ru": "Holy Weapon",
+    "en": "Holy Weapon"
+  },
+  "description": {
+    "ru": "Заклинание 5 уровня школы evocation. Время: 1 Bonus Action; дистанция: Touch; длительность: 1 Hour. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Телосложения. Полные условия применения — по ссылке на источник.",
+    "en": "Level 5 evocation. Casting time: 1 Bonus Action; range: Touch; duration: 1 Hour. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/14874-holy-weapon",
+  "level": 5,
+  "school": "evocation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.cleric",
+    "class.paladin"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "concentration": true,
+  "saving_throw": {
+    "save_ability": "con"
+  }
+}

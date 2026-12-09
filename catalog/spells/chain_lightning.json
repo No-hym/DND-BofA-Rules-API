@@ -1,0 +1,59 @@
+{
+  "id": "spell.chain_lightning",
+  "name": {
+    "ru": "Chain Lightning",
+    "en": "Chain Lightning"
+  },
+  "description": {
+    "ru": "Заклинание 6 уровня школы evocation. Время: Action; дистанция: 150 feet; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 10к8 молнией; спасбросок Ловкости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 6 Evocation (Sorcerer, Wizard). Casting time: Action; range: 150 feet; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#ChainLightning",
+  "level": 6,
+  "school": "evocation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "three silver pins",
+          "ru": "Материальный компонент: three silver pins"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 150
+  },
+  "saving_throw": {
+    "save_ability": "dex",
+    "on_save_success": {
+      "damage": "half"
+    }
+  },
+  "damage": [
+    {
+      "dice_count": 10,
+      "dice_sides": 8,
+      "damage_type": "lightning"
+    }
+  ]
+}

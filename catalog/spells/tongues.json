@@ -1,0 +1,47 @@
+{
+  "id": "spell.tongues",
+  "name": {
+    "ru": "Tongues",
+    "en": "Tongues"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы divination. Время: Action; дистанция: Touch; длительность: 1 hour. Подробные правила — в официальном источнике.",
+    "en": "Level 3 Divination (Bard, Cleric, Sorcerer, Warlock, Wizard). Casting time: Action; range: Touch; duration: 1 hour. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Tongues",
+  "level": 3,
+  "school": "divination",
+  "spell_types": [
+    "divination"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.cleric",
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "materials": [
+      {
+        "description": {
+          "en": "a miniature ziggurat",
+          "ru": "Материальный компонент: a miniature ziggurat"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

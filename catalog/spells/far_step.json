@@ -1,0 +1,37 @@
+{
+  "id": "spell.far_step",
+  "name": {
+    "ru": "Far Step",
+    "en": "Far Step"
+  },
+  "description": {
+    "ru": "Заклинание 5 уровня школы conjuration. Время: 1 Bonus Action; дистанция: Self; длительность: 1 Minute. Подробные правила — в официальном источнике.",
+    "en": "Level 5 conjuration. Casting time: 1 Bonus Action; range: Self; duration: 1 Minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/14870-far-step",
+  "level": 5,
+  "school": "conjuration",
+  "spell_types": [
+    "movement"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false
+  },
+  "automation_mode": "manual",
+  "concentration": true
+}

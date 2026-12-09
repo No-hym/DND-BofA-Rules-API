@@ -1,0 +1,43 @@
+{
+  "id": "spell.elementalism",
+  "name": {
+    "ru": "Elementalism",
+    "en": "Elementalism"
+  },
+  "description": {
+    "ru": "Заклинание заговор школы transmutation. Время: Action; дистанция: 30 feet (5 ft. Square); длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: область cube размером 5 футов. Полные условия применения — по ссылке на источник.",
+    "en": "Transmutation Cantrip (Druid, Sorcerer, Wizard). Casting time: Action; range: 30 feet (5 ft. Square); duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Elementalism",
+  "level": 0,
+  "school": "transmutation",
+  "spell_types": [
+    "unclassified"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.druid",
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 30
+  },
+  "area": {
+    "shape": "cube",
+    "size": 5
+  }
+}

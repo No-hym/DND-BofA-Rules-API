@@ -1,0 +1,43 @@
+{
+  "id": "spell.wall_of_light",
+  "name": {
+    "ru": "Wall of Light",
+    "en": "Wall of Light"
+  },
+  "description": {
+    "ru": "Заклинание 5 уровня школы evocation. Время: 1 Action; дистанция: 120 ft.; длительность: 10 Minutes. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Телосложения. Полные условия применения — по ссылке на источник.",
+    "en": "Level 5 evocation. Casting time: 1 Action; range: 120 ft.; duration: 10 Minutes. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/14616-wall-of-light",
+  "level": 5,
+  "school": "evocation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 120
+  },
+  "concentration": true,
+  "saving_throw": {
+    "save_ability": "con"
+  }
+}

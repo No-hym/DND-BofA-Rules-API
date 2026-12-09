@@ -1,0 +1,45 @@
+{
+  "id": "spell.produce_flame",
+  "name": {
+    "ru": "Produce Flame",
+    "en": "Produce Flame"
+  },
+  "description": {
+    "ru": "Заклинание заговор школы conjuration. Время: Bonus Action; дистанция: Self; длительность: 10 minutes. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 1к8 огнём. Полные условия применения — по ссылке на источник.",
+    "en": "Conjuration Cantrip (Druid). Casting time: Bonus Action; range: Self; duration: 10 minutes. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#ProduceFlame",
+  "level": 0,
+  "school": "conjuration",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.druid"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "attack": {
+    "attack_type": "ranged"
+  },
+  "damage": [
+    {
+      "dice_count": 1,
+      "dice_sides": 8,
+      "damage_type": "fire"
+    }
+  ]
+}

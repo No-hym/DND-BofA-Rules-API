@@ -1,0 +1,37 @@
+{
+  "id": "spell.druid_grove",
+  "name": {
+    "ru": "Druid Grove",
+    "en": "Druid Grove"
+  },
+  "description": {
+    "ru": "Заклинание 6 уровня школы abjuration. Время: 10 Minutes; дистанция: Touch ( *); длительность: 24 Hours. Подробные правила — в официальном источнике.",
+    "en": "Level 6 abjuration. Casting time: 10 Minutes; range: Touch ( *); duration: 24 Hours. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/14834-druid-grove",
+  "level": 6,
+  "school": "abjuration",
+  "spell_types": [
+    "buff",
+    "debuff"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "hour",
+    "amount": 24
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.druid"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "concentration": false
+}

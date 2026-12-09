@@ -1,0 +1,41 @@
+{
+  "id": "spell.catnap",
+  "name": {
+    "ru": "Catnap",
+    "en": "Catnap"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы enchantment. Время: 1 Action; дистанция: 30 ft.; длительность: 10 Minutes. Подробные правила — в официальном источнике.",
+    "en": "Level 3 enchantment. Casting time: 1 Action; range: 30 ft.; duration: 10 Minutes. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/3360220-catnap",
+  "level": 3,
+  "school": "enchantment",
+  "spell_types": [
+    "unclassified"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.artificer",
+    "class.bard",
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": false,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 30
+  },
+  "concentration": false
+}

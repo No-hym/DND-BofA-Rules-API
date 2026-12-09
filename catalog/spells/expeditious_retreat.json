@@ -1,0 +1,38 @@
+{
+  "id": "spell.expeditious_retreat",
+  "name": {
+    "ru": "Expeditious Retreat",
+    "en": "Expeditious Retreat"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы transmutation. Время: Bonus Action; дистанция: Self; длительность: Concentration, up to 10 minutes. Подробные правила — в официальном источнике.",
+    "en": "Level 1 Transmutation (Sorcerer, Warlock, Wizard). Casting time: Bonus Action; range: Self; duration: Concentration, up to 10 minutes. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#ExpeditiousRetreat",
+  "level": 1,
+  "school": "transmutation",
+  "spell_types": [
+    "unclassified"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual"
+}

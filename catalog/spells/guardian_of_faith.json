@@ -1,0 +1,41 @@
+{
+  "id": "spell.guardian_of_faith",
+  "name": {
+    "ru": "Guardian of Faith",
+    "en": "Guardian of Faith"
+  },
+  "description": {
+    "ru": "Заклинание 4 уровня школы conjuration. Время: Action; дистанция: 30 feet; длительность: 8 hours. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Ловкости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 4 Conjuration (Cleric). Casting time: Action; range: 30 feet; duration: 8 hours. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#GuardianofFaith",
+  "level": 4,
+  "school": "conjuration",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 8
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.cleric"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 30
+  },
+  "saving_throw": {
+    "save_ability": "dex"
+  }
+}

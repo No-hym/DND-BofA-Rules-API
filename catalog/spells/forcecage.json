@@ -1,0 +1,51 @@
+{
+  "id": "spell.forcecage",
+  "name": {
+    "ru": "Forcecage",
+    "en": "Forcecage"
+  },
+  "description": {
+    "ru": "Заклинание 7 уровня школы evocation. Время: Action; дистанция: 100 feet; длительность: Concentration, up to 1 hour. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Харизмы. Полные условия применения — по ссылке на источник.",
+    "en": "Level 7 Evocation (Bard, Warlock, Wizard). Casting time: Action; range: 100 feet; duration: Concentration, up to 1 hour. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Forcecage",
+  "level": 7,
+  "school": "evocation",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "ruby dust worth 1,500+ GP, which the spell consumes",
+          "ru": "Материальный компонент: ruby dust worth 1,500+ GP, which the spell consumes"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 100
+  },
+  "saving_throw": {
+    "save_ability": "cha"
+  }
+}

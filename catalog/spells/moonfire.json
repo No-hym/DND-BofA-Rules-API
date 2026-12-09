@@ -1,0 +1,41 @@
+{
+  "id": "spell.moonfire",
+  "name": {
+    "ru": "Moonfire",
+    "en": "Moonfire"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы evocation. Время: 1 Bonus Action; дистанция: 60 ft.; длительность: 1 Round. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Ловкости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 1 evocation. Casting time: 1 Bonus Action; range: 60 ft.; duration: 1 Round. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/3415642-moonfire",
+  "level": 1,
+  "school": "evocation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "round",
+    "amount": 1
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.druid"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  },
+  "concentration": false,
+  "saving_throw": {
+    "save_ability": "dex"
+  }
+}

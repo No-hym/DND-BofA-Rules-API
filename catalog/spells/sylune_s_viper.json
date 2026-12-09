@@ -1,0 +1,39 @@
+{
+  "id": "spell.sylune_s_viper",
+  "name": {
+    "ru": "Syluné’s Viper",
+    "en": "Syluné’s Viper"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы conjuration. Время: 1 Bonus Action; дистанция: Self; длительность: 1 Hour. Подробные правила — в официальном источнике.",
+    "en": "Level 3 conjuration. Casting time: 1 Bonus Action; range: Self; duration: 1 Hour. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/3078519-sylunes-viper",
+  "level": 3,
+  "school": "conjuration",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.druid",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "concentration": false,
+  "attack": {
+    "attack_type": "ranged"
+  }
+}

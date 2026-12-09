@@ -1,0 +1,46 @@
+{
+  "id": "spell.illusory_script",
+  "name": {
+    "ru": "Illusory Script",
+    "en": "Illusory Script"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы illusion. Время: 1 minute or Ritual; дистанция: Touch; длительность: 10 days. Подробные правила — в официальном источнике.",
+    "en": "Level 1 Illusion (Bard, Warlock, Wizard). Casting time: 1 minute or Ritual; range: Touch; duration: 10 days. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#IllusoryScript",
+  "level": 1,
+  "school": "illusion",
+  "spell_types": [
+    "illusion"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "day",
+    "amount": 10
+  },
+  "concentration": false,
+  "ritual": true,
+  "class_ids": [
+    "class.bard",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": false,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "ink worth 10+ GP, which the spell consumes",
+          "ru": "Материальный компонент: ink worth 10+ GP, which the spell consumes"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

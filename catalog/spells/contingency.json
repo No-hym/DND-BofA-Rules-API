@@ -1,0 +1,44 @@
+{
+  "id": "spell.contingency",
+  "name": {
+    "ru": "Contingency",
+    "en": "Contingency"
+  },
+  "description": {
+    "ru": "Заклинание 6 уровня школы abjuration. Время: 10 minutes; дистанция: Self; длительность: 10 days. Подробные правила — в официальном источнике.",
+    "en": "Level 6 Abjuration (Wizard). Casting time: 10 minutes; range: Self; duration: 10 days. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Contingency",
+  "level": 6,
+  "school": "abjuration",
+  "spell_types": [
+    "utility"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "day",
+    "amount": 10
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a gem-encrusted statuette of yourself worth 1,500+ GP",
+          "ru": "Материальный компонент: a gem-encrusted statuette of yourself worth 1,500+ GP"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

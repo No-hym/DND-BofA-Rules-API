@@ -1,0 +1,43 @@
+{
+  "id": "spell.backlash",
+  "name": {
+    "ru": "Backlash",
+    "en": "Backlash"
+  },
+  "description": {
+    "ru": "Заклинание 4 уровня школы abjuration. Время: 1 Reaction *; дистанция: 60 ft.; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Телосложения. Полные условия применения — по ссылке на источник.",
+    "en": "Level 4 abjuration. Casting time: 1 Reaction *; range: 60 ft.; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/3078517-backlash",
+  "level": 4,
+  "school": "abjuration",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "reaction"
+  },
+  "activation_type": "reaction",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  },
+  "concentration": false,
+  "saving_throw": {
+    "save_ability": "con"
+  }
+}

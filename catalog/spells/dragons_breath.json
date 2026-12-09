@@ -1,0 +1,56 @@
+{
+  "id": "spell.dragons_breath",
+  "name": {
+    "ru": "Dragon’s Breath",
+    "en": "Dragon’s Breath"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы transmutation. Время: Bonus Action; дистанция: Touch; длительность: Concentration, up to 1 minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Ловкости; область cone размером 15 футов. Полные условия применения — по ссылке на источник.",
+    "en": "Level 2 Transmutation (Sorcerer, Wizard). Casting time: Bonus Action; range: Touch; duration: Concentration, up to 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#DragonsBreath",
+  "level": 2,
+  "school": "transmutation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a hot pepper",
+          "ru": "Материальный компонент: a hot pepper"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "saving_throw": {
+    "save_ability": "dex"
+  },
+  "area": {
+    "shape": "cone",
+    "size": 15
+  },
+  "upcasting": {
+    "enabled": true,
+    "base_slot_level": 2,
+    "extra_damage_dice": 1
+  }
+}

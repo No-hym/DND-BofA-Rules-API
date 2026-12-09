@@ -1,0 +1,36 @@
+{
+  "id": "spell.shield",
+  "name": {
+    "ru": "Shield",
+    "en": "Shield"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы abjuration. Время: Reaction, which you take when you are hit by an attack roll or targeted by the Magic Missile spell; дистанция: Self; длительность: 1 round. Подробные правила — в официальном источнике.",
+    "en": "Level 1 Abjuration (Sorcerer, Wizard). Casting time: Reaction, which you take when you are hit by an attack roll or targeted by the Magic Missile spell; range: Self; duration: 1 round. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Shield",
+  "level": 1,
+  "school": "abjuration",
+  "spell_types": [
+    "unclassified"
+  ],
+  "casting_time": {
+    "unit": "reaction"
+  },
+  "activation_type": "reaction",
+  "duration": {
+    "unit": "round",
+    "amount": 1
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual"
+}

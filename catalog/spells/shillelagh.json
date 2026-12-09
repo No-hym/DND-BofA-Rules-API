@@ -1,0 +1,46 @@
+{
+  "id": "spell.shillelagh",
+  "name": {
+    "ru": "Shillelagh",
+    "en": "Shillelagh"
+  },
+  "description": {
+    "ru": "Заклинание заговор школы transmutation. Время: Bonus Action; дистанция: Self; длительность: 1 minute. Подробные правила — в официальном источнике.",
+    "en": "Transmutation Cantrip (Druid). Casting time: Bonus Action; range: Self; duration: 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Shillelagh",
+  "level": 0,
+  "school": "transmutation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.druid"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "mistletoe",
+          "ru": "Материальный компонент: mistletoe"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "attack": {
+    "attack_type": "melee"
+  }
+}

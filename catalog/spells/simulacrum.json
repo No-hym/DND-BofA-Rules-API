@@ -1,0 +1,43 @@
+{
+  "id": "spell.simulacrum",
+  "name": {
+    "ru": "Simulacrum",
+    "en": "Simulacrum"
+  },
+  "description": {
+    "ru": "Заклинание 7 уровня школы illusion. Время: 12 hours; дистанция: Touch; длительность: Until dispelled. Подробные правила — в официальном источнике.",
+    "en": "Level 7 Illusion (Wizard). Casting time: 12 hours; range: Touch; duration: Until dispelled. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Simulacrum",
+  "level": 7,
+  "school": "illusion",
+  "spell_types": [
+    "illusion"
+  ],
+  "casting_time": {
+    "unit": "hour",
+    "amount": 12
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "special"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "powdered ruby worth 1,500+ GP, which the spell consumes",
+          "ru": "Материальный компонент: powdered ruby worth 1,500+ GP, which the spell consumes"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

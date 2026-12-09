@@ -1,0 +1,41 @@
+{
+  "id": "spell.scatter",
+  "name": {
+    "ru": "Scatter",
+    "en": "Scatter"
+  },
+  "description": {
+    "ru": "Заклинание 6 уровня школы conjuration. Время: 1 Action; дистанция: 30 ft.; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Мудрости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 6 conjuration. Casting time: 1 Action; range: 30 ft.; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/14593-scatter",
+  "level": 6,
+  "school": "conjuration",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer",
+    "class.warlock"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 30
+  },
+  "concentration": false,
+  "saving_throw": {
+    "save_ability": "wis"
+  }
+}

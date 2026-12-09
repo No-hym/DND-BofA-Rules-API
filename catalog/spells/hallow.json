@@ -1,0 +1,43 @@
+{
+  "id": "spell.hallow",
+  "name": {
+    "ru": "Hallow",
+    "en": "Hallow"
+  },
+  "description": {
+    "ru": "Заклинание 5 уровня школы abjuration. Время: 24 hours; дистанция: Touch; длительность: Until dispelled. Подробные правила — в официальном источнике.",
+    "en": "Level 5 Abjuration (Cleric). Casting time: 24 hours; range: Touch; duration: Until dispelled. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Hallow",
+  "level": 5,
+  "school": "abjuration",
+  "spell_types": [
+    "buff"
+  ],
+  "casting_time": {
+    "unit": "hour",
+    "amount": 24
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "special"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.cleric"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "incense worth 1,000+ GP, which the spell consumes",
+          "ru": "Материальный компонент: incense worth 1,000+ GP, which the spell consumes"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

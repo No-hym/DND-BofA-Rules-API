@@ -1,0 +1,66 @@
+{
+  "id": "spell.wall_of_fire",
+  "name": {
+    "ru": "Wall of Fire",
+    "en": "Wall of Fire"
+  },
+  "description": {
+    "ru": "Заклинание 4 уровня школы evocation. Время: Action; дистанция: 120 feet; длительность: Concentration, up to 1 minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 5к8 огнём; спасбросок Ловкости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 4 Evocation (Druid, Sorcerer, Wizard). Casting time: Action; range: 120 feet; duration: Concentration, up to 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#WallofFire",
+  "level": 4,
+  "school": "evocation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.druid",
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a piece of charcoal",
+          "ru": "Материальный компонент: a piece of charcoal"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 120
+  },
+  "saving_throw": {
+    "save_ability": "dex",
+    "on_save_success": {
+      "damage": "half"
+    }
+  },
+  "damage": [
+    {
+      "dice_count": 5,
+      "dice_sides": 8,
+      "damage_type": "fire"
+    }
+  ],
+  "upcasting": {
+    "enabled": true,
+    "base_slot_level": 4,
+    "extra_damage_dice": 1
+  }
+}

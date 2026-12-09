@@ -1,0 +1,47 @@
+{
+  "id": "spell.contact_other_plane",
+  "name": {
+    "ru": "Contact Other Plane",
+    "en": "Contact Other Plane"
+  },
+  "description": {
+    "ru": "Заклинание 5 уровня школы divination. Время: 1 minute or Ritual; дистанция: Self; длительность: 1 minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 6к6 психической энергией; спасбросок Интеллекта. Полные условия применения — по ссылке на источник.",
+    "en": "Level 5 Divination (Warlock, Wizard). Casting time: 1 minute or Ritual; range: Self; duration: 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#ContactOtherPlane",
+  "level": 5,
+  "school": "divination",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": false,
+  "ritual": true,
+  "class_ids": [
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false
+  },
+  "automation_mode": "manual",
+  "saving_throw": {
+    "save_ability": "int"
+  },
+  "damage": [
+    {
+      "dice_count": 6,
+      "dice_sides": 6,
+      "damage_type": "psychic"
+    }
+  ]
+}

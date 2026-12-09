@@ -1,0 +1,50 @@
+{
+  "id": "spell.harm",
+  "name": {
+    "ru": "Harm",
+    "en": "Harm"
+  },
+  "description": {
+    "ru": "Заклинание 6 уровня школы necromancy. Время: Action; дистанция: 60 feet; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 14к6 некротической энергией; спасбросок Телосложения. Полные условия применения — по ссылке на источник.",
+    "en": "Level 6 Necromancy (Cleric). Casting time: Action; range: 60 feet; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Harm",
+  "level": 6,
+  "school": "necromancy",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.cleric"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  },
+  "saving_throw": {
+    "save_ability": "con",
+    "on_save_success": {
+      "damage": "half"
+    }
+  },
+  "damage": [
+    {
+      "dice_count": 14,
+      "dice_sides": 6,
+      "damage_type": "necrotic"
+    }
+  ]
+}

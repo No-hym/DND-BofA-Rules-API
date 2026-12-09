@@ -1,0 +1,43 @@
+{
+  "id": "spell.antagonize",
+  "name": {
+    "ru": "Antagonize",
+    "en": "Antagonize"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы enchantment. Время: 1 Action; дистанция: 30 ft.; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Мудрости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 3 enchantment. Casting time: 1 Action; range: 30 ft.; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/2158656-antagonize",
+  "level": 3,
+  "school": "enchantment",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 30
+  },
+  "concentration": false,
+  "saving_throw": {
+    "save_ability": "wis"
+  }
+}

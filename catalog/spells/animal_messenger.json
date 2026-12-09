@@ -1,0 +1,51 @@
+{
+  "id": "spell.animal_messenger",
+  "name": {
+    "ru": "Animal Messenger",
+    "en": "Animal Messenger"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы enchantment. Время: Action or Ritual; дистанция: 30 feet; длительность: 24 hours. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Харизмы. Полные условия применения — по ссылке на источник.",
+    "en": "Level 2 Enchantment (Bard, Druid, Ranger). Casting time: Action or Ritual; range: 30 feet; duration: 24 hours. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#AnimalMessenger",
+  "level": 2,
+  "school": "enchantment",
+  "spell_types": [
+    "unclassified"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 24
+  },
+  "concentration": false,
+  "ritual": true,
+  "class_ids": [
+    "class.bard",
+    "class.druid",
+    "class.ranger"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a morsel of food",
+          "ru": "Материальный компонент: a morsel of food"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 30
+  },
+  "saving_throw": {
+    "save_ability": "cha"
+  }
+}

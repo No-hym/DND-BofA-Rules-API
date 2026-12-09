@@ -1,0 +1,44 @@
+{
+  "id": "spell.forbiddance",
+  "name": {
+    "ru": "Forbiddance",
+    "en": "Forbiddance"
+  },
+  "description": {
+    "ru": "Заклинание 6 уровня школы abjuration. Время: 10 minutes or Ritual; дистанция: Touch; длительность: 1 day. Подробные правила — в официальном источнике.",
+    "en": "Level 6 Abjuration (Cleric). Casting time: 10 minutes or Ritual; range: Touch; duration: 1 day. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Forbiddance",
+  "level": 6,
+  "school": "abjuration",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "day",
+    "amount": 1
+  },
+  "concentration": false,
+  "ritual": true,
+  "class_ids": [
+    "class.cleric"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "ruby dust worth 1,000+ GP",
+          "ru": "Материальный компонент: ruby dust worth 1,000+ GP"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

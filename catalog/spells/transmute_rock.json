@@ -1,0 +1,42 @@
+{
+  "id": "spell.transmute_rock",
+  "name": {
+    "ru": "Transmute Rock",
+    "en": "Transmute Rock"
+  },
+  "description": {
+    "ru": "Заклинание 5 уровня школы transmutation. Время: 1 Action; дистанция: 120 ft. (40 ft. *); длительность: Until Dispelled. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Ловкости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 5 transmutation. Casting time: 1 Action; range: 120 ft. (40 ft. *); duration: Until Dispelled. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/2403-transmute-rock",
+  "level": 5,
+  "school": "transmutation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "special"
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.artificer",
+    "class.druid",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 120
+  },
+  "concentration": false,
+  "saving_throw": {
+    "save_ability": "dex"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "spell.chill_touch",
+  "name": {
+    "ru": "Chill Touch",
+    "en": "Chill Touch"
+  },
+  "description": {
+    "ru": "Заклинание заговор школы necromancy. Время: Action; дистанция: Touch; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 1к10 некротической энергией. Полные условия применения — по ссылке на источник.",
+    "en": "Necromancy Cantrip (Sorcerer, Warlock, Wizard). Casting time: Action; range: Touch; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#ChillTouch",
+  "level": 0,
+  "school": "necromancy",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "attack": {
+    "attack_type": "melee"
+  },
+  "damage": [
+    {
+      "dice_count": 1,
+      "dice_sides": 10,
+      "damage_type": "necrotic"
+    }
+  ]
+}

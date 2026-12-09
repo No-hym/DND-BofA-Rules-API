@@ -1,0 +1,45 @@
+{
+  "id": "spell.identify",
+  "name": {
+    "ru": "Identify",
+    "en": "Identify"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы divination. Время: 1 minute or Ritual; дистанция: Touch; длительность: Instantaneous. Подробные правила — в официальном источнике.",
+    "en": "Level 1 Divination (Bard, Wizard). Casting time: 1 minute or Ritual; range: Touch; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Identify",
+  "level": 1,
+  "school": "divination",
+  "spell_types": [
+    "divination"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": true,
+  "class_ids": [
+    "class.bard",
+    "class.wizard",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a pearl worth 100+ GP",
+          "ru": "Материальный компонент: a pearl worth 100+ GP"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

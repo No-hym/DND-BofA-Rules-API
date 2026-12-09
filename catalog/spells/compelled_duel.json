@@ -1,0 +1,41 @@
+{
+  "id": "spell.compelled_duel",
+  "name": {
+    "ru": "Compelled Duel",
+    "en": "Compelled Duel"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы enchantment. Время: 1 Bonus Action; дистанция: 30 ft.; длительность: 1 Minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Мудрости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 1 enchantment. Casting time: 1 Bonus Action; range: 30 ft.; duration: 1 Minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/2618990-compelled-duel",
+  "level": 1,
+  "school": "enchantment",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.paladin"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 30
+  },
+  "concentration": true,
+  "saving_throw": {
+    "save_ability": "wis"
+  }
+}

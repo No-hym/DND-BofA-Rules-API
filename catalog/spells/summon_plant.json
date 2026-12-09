@@ -1,0 +1,39 @@
+{
+  "id": "spell.summon_plant",
+  "name": {
+    "ru": "Summon Plant",
+    "en": "Summon Plant"
+  },
+  "description": {
+    "ru": "Заклинание 5 уровня школы conjuration. Время: 1 Action; дистанция: 90 ft.; длительность: 1 Hour. Подробные правила — в официальном источнике.",
+    "en": "Level 5 conjuration. Casting time: 1 Action; range: 90 ft.; duration: 1 Hour. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/3360245-summon-plant",
+  "level": 5,
+  "school": "conjuration",
+  "spell_types": [
+    "summoning"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.druid",
+    "class.ranger"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 90
+  },
+  "concentration": true
+}

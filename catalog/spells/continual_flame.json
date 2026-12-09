@@ -1,0 +1,45 @@
+{
+  "id": "spell.continual_flame",
+  "name": {
+    "ru": "Continual Flame",
+    "en": "Continual Flame"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы evocation. Время: Action; дистанция: Touch; длительность: Until dispelled. Подробные правила — в официальном источнике.",
+    "en": "Level 2 Evocation (Cleric, Druid, Wizard). Casting time: Action; range: Touch; duration: Until dispelled. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#ContinualFlame",
+  "level": 2,
+  "school": "evocation",
+  "spell_types": [
+    "creation"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "special"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.cleric",
+    "class.druid",
+    "class.wizard",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "ruby dust worth 50+ GP, which the spell consumes",
+          "ru": "Материальный компонент: ruby dust worth 50+ GP, which the spell consumes"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

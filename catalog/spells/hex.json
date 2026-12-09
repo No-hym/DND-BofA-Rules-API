@@ -1,0 +1,53 @@
+{
+  "id": "spell.hex",
+  "name": {
+    "ru": "Hex",
+    "en": "Hex"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы enchantment. Время: Bonus Action; дистанция: 90 feet; длительность: Concentration, up to 1 hour. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 1к6 некротической энергией. Полные условия применения — по ссылке на источник.",
+    "en": "Level 1 Enchantment (Warlock). Casting time: Bonus Action; range: 90 feet; duration: Concentration, up to 1 hour. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Hex",
+  "level": 1,
+  "school": "enchantment",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.warlock"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "the petrified eye of a newt",
+          "ru": "Материальный компонент: the petrified eye of a newt"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 90
+  },
+  "damage": [
+    {
+      "dice_count": 1,
+      "dice_sides": 6,
+      "damage_type": "necrotic"
+    }
+  ]
+}

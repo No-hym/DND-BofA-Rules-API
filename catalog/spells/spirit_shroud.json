@@ -1,0 +1,38 @@
+{
+  "id": "spell.spirit_shroud",
+  "name": {
+    "ru": "Spirit Shroud",
+    "en": "Spirit Shroud"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы necromancy. Время: 1 Bonus Action; дистанция: Self; длительность: 1 Minute. Подробные правила — в официальном источнике.",
+    "en": "Level 3 necromancy. Casting time: 1 Bonus Action; range: Self; duration: 1 Minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/718581-spirit-shroud",
+  "level": 3,
+  "school": "necromancy",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.cleric",
+    "class.paladin",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "concentration": true
+}

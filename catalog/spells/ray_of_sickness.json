@@ -1,0 +1,53 @@
+{
+  "id": "spell.ray_of_sickness",
+  "name": {
+    "ru": "Ray of Sickness",
+    "en": "Ray of Sickness"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы necromancy. Время: Action; дистанция: 60 feet; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 2к8 ядом. Полные условия применения — по ссылке на источник.",
+    "en": "Level 1 Necromancy (Sorcerer, Wizard). Casting time: Action; range: 60 feet; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#RayofSickness",
+  "level": 1,
+  "school": "necromancy",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  },
+  "attack": {
+    "attack_type": "ranged"
+  },
+  "damage": [
+    {
+      "dice_count": 2,
+      "dice_sides": 8,
+      "damage_type": "poison"
+    }
+  ],
+  "upcasting": {
+    "enabled": true,
+    "base_slot_level": 1,
+    "extra_damage_dice": 1
+  }
+}

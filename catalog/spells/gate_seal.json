@@ -1,0 +1,41 @@
+{
+  "id": "spell.gate_seal",
+  "name": {
+    "ru": "Gate Seal",
+    "en": "Gate Seal"
+  },
+  "description": {
+    "ru": "Заклинание 4 уровня школы abjuration. Время: 1 Minute; дистанция: 60 ft. (30 ft. ); длительность: 24 Hours. Подробные правила — в официальном источнике.",
+    "en": "Level 4 abjuration. Casting time: 1 Minute; range: 60 ft. (30 ft. ); duration: 24 Hours. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/2119578-gate-seal",
+  "level": 4,
+  "school": "abjuration",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "hour",
+    "amount": 24
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  },
+  "concentration": false
+}

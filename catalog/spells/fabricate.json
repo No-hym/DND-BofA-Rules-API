@@ -1,0 +1,43 @@
+{
+  "id": "spell.fabricate",
+  "name": {
+    "ru": "Fabricate",
+    "en": "Fabricate"
+  },
+  "description": {
+    "ru": "Заклинание 4 уровня школы transmutation. Время: 10 minutes; дистанция: 120 feet; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: область cube размером 10 футов. Полные условия применения — по ссылке на источник.",
+    "en": "Level 4 Transmutation (Wizard). Casting time: 10 minutes; range: 120 feet; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Fabricate",
+  "level": 4,
+  "school": "transmutation",
+  "spell_types": [
+    "creation"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.wizard",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 120
+  },
+  "area": {
+    "shape": "cube",
+    "size": 10
+  }
+}

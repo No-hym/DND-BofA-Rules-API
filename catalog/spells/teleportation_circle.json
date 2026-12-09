@@ -1,0 +1,50 @@
+{
+  "id": "spell.teleportation_circle",
+  "name": {
+    "ru": "Teleportation Circle",
+    "en": "Teleportation Circle"
+  },
+  "description": {
+    "ru": "Заклинание 5 уровня школы conjuration. Время: 1 minute; дистанция: 10 feet; длительность: 1 round. Подробные правила — в официальном источнике.",
+    "en": "Level 5 Conjuration (Bard, Sorcerer, Warlock, Wizard). Casting time: 1 minute; range: 10 feet; duration: 1 round. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#TeleportationCircle",
+  "level": 5,
+  "school": "conjuration",
+  "spell_types": [
+    "movement"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "round",
+    "amount": 1
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "materials": [
+      {
+        "description": {
+          "en": "rare inks worth 50+ GP, which the spell consumes",
+          "ru": "Материальный компонент: rare inks worth 50+ GP, which the spell consumes"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 10
+  }
+}

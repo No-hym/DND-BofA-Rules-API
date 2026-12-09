@@ -1,0 +1,46 @@
+{
+  "id": "spell.regenerate",
+  "name": {
+    "ru": "Regenerate",
+    "en": "Regenerate"
+  },
+  "description": {
+    "ru": "Заклинание 7 уровня школы transmutation. Время: 1 minute; дистанция: Touch; длительность: 1 hour. Подробные правила — в официальном источнике.",
+    "en": "Level 7 Transmutation (Bard, Cleric, Druid). Casting time: 1 minute; range: Touch; duration: 1 hour. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Regenerate",
+  "level": 7,
+  "school": "transmutation",
+  "spell_types": [
+    "healing"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.cleric",
+    "class.druid"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a prayer wheel",
+          "ru": "Материальный компонент: a prayer wheel"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

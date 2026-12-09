@@ -1,0 +1,49 @@
+{
+  "id": "spell.enhance_ability",
+  "name": {
+    "ru": "Enhance Ability",
+    "en": "Enhance Ability"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы transmutation. Время: Action; дистанция: Touch; длительность: Concentration, up to 1 hour. Подробные правила — в официальном источнике.",
+    "en": "Level 2 Transmutation (Bard, Cleric, Druid, Ranger, Sorcerer, Wizard). Casting time: Action; range: Touch; duration: Concentration, up to 1 hour. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#EnhanceAbility",
+  "level": 2,
+  "school": "transmutation",
+  "spell_types": [
+    "buff"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.cleric",
+    "class.druid",
+    "class.ranger",
+    "class.sorcerer",
+    "class.wizard",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "fur or a feather",
+          "ru": "Материальный компонент: fur or a feather"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

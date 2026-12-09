@@ -1,0 +1,49 @@
+{
+  "id": "spell.heroes_feast",
+  "name": {
+    "ru": "Heroes’ Feast",
+    "en": "Heroes’ Feast"
+  },
+  "description": {
+    "ru": "Заклинание 6 уровня школы conjuration. Время: 10 minutes; дистанция: Self; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: область cube размером 10 футов. Полные условия применения — по ссылке на источник.",
+    "en": "Level 6 Conjuration (Bard, Cleric, Druid). Casting time: 10 minutes; range: Self; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#HeroesFeast",
+  "level": 6,
+  "school": "conjuration",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.cleric",
+    "class.druid"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a gem-encrusted bowl worth 1,000+ GP, which the spell consumes",
+          "ru": "Материальный компонент: a gem-encrusted bowl worth 1,000+ GP, which the spell consumes"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "area": {
+    "shape": "cube",
+    "size": 10
+  }
+}

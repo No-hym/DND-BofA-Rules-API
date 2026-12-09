@@ -1,0 +1,38 @@
+{
+  "id": "spell.giant_insect",
+  "name": {
+    "ru": "Giant Insect",
+    "en": "Giant Insect"
+  },
+  "description": {
+    "ru": "Заклинание 4 уровня школы conjuration. Время: Action; дистанция: 60 feet; длительность: Concentration, up to 10 minutes. Подробные правила — в официальном источнике.",
+    "en": "Level 4 Conjuration (Druid). Casting time: Action; range: 60 feet; duration: Concentration, up to 10 minutes. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#GiantInsect",
+  "level": 4,
+  "school": "conjuration",
+  "spell_types": [
+    "summoning"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.druid"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  }
+}

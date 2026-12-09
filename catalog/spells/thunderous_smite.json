@@ -1,0 +1,37 @@
+{
+  "id": "spell.thunderous_smite",
+  "name": {
+    "ru": "Thunderous Smite",
+    "en": "Thunderous Smite"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы evocation. Время: 1 Bonus Action *; дистанция: Self; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Силы. Полные условия применения — по ссылке на источник.",
+    "en": "Level 1 evocation. Casting time: 1 Bonus Action *; range: Self; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/2619182-thunderous-smite",
+  "level": 1,
+  "school": "evocation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.paladin"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false
+  },
+  "automation_mode": "manual",
+  "concentration": false,
+  "saving_throw": {
+    "save_ability": "str"
+  }
+}

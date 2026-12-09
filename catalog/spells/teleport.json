@@ -1,0 +1,47 @@
+{
+  "id": "spell.teleport",
+  "name": {
+    "ru": "Teleport",
+    "en": "Teleport"
+  },
+  "description": {
+    "ru": "Заклинание 7 уровня школы conjuration. Время: Action; дистанция: 10 feet; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 3к10 силовым полем. Полные условия применения — по ссылке на источник.",
+    "en": "Level 7 Conjuration (Bard, Sorcerer, Wizard). Casting time: Action; range: 10 feet; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Teleport",
+  "level": 7,
+  "school": "conjuration",
+  "spell_types": [
+    "damage",
+    "movement"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 10
+  },
+  "damage": [
+    {
+      "dice_count": 3,
+      "dice_sides": 10,
+      "damage_type": "force"
+    }
+  ]
+}

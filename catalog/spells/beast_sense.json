@@ -1,0 +1,36 @@
+{
+  "id": "spell.beast_sense",
+  "name": {
+    "ru": "Beast Sense",
+    "en": "Beast Sense"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы divination. Время: 1 Action; дистанция: Touch; длительность: 1 Hour. Подробные правила — в официальном источнике.",
+    "en": "Level 2 divination. Casting time: 1 Action; range: Touch; duration: 1 Hour. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/2618914-beast-sense",
+  "level": 2,
+  "school": "divination",
+  "spell_types": [
+    "divination"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "ritual": true,
+  "class_ids": [
+    "class.druid",
+    "class.ranger"
+  ],
+  "components": {
+    "verbal": false,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "concentration": true
+}

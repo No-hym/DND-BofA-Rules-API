@@ -1,0 +1,38 @@
+{
+  "id": "spell.serpent_sting",
+  "name": {
+    "ru": "Serpent Sting",
+    "en": "Serpent Sting"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы necromancy. Время: 1 Bonus Action *; дистанция: Self; длительность: 1 Minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Телосложения. Полные условия применения — по ссылке на источник.",
+    "en": "Level 3 necromancy. Casting time: 1 Bonus Action *; range: Self; duration: 1 Minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/3415667-serpent-sting",
+  "level": 3,
+  "school": "necromancy",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.ranger"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false
+  },
+  "automation_mode": "manual",
+  "concentration": false,
+  "saving_throw": {
+    "save_ability": "con"
+  }
+}

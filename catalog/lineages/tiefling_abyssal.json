@@ -53,5 +53,25 @@
   ],
   "source": "Player's Handbook 2024, Tiefling",
   "automation_mode": "manual",
-  "edition": "2024"
+  "edition": "2024",
+  "spell_grants": [
+    {
+      "spell_id": "spell.poison_spray",
+      "unlock_level": 1,
+      "mode": "known",
+      "allow_spell_slots": false
+    },
+    {
+      "spell_id": "spell.ray_of_sickness",
+      "unlock_level": 3,
+      "mode": "prepared",
+      "allow_spell_slots": true
+    },
+    {
+      "spell_id": "spell.hold_person",
+      "unlock_level": 5,
+      "mode": "prepared",
+      "allow_spell_slots": true
+    }
+  ]
 }

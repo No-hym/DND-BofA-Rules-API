@@ -1,0 +1,47 @@
+{
+  "id": "spell.greater_restoration",
+  "name": {
+    "ru": "Greater Restoration",
+    "en": "Greater Restoration"
+  },
+  "description": {
+    "ru": "Заклинание 5 уровня школы abjuration. Время: Action; дистанция: Touch; длительность: Instantaneous. Подробные правила — в официальном источнике.",
+    "en": "Level 5 Abjuration (Bard, Cleric, Druid, Paladin, Ranger). Casting time: Action; range: Touch; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#GreaterRestoration",
+  "level": 5,
+  "school": "abjuration",
+  "spell_types": [
+    "unclassified"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.cleric",
+    "class.druid",
+    "class.paladin",
+    "class.ranger",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "diamond dust worth 100+ GP, which the spell consumes",
+          "ru": "Материальный компонент: diamond dust worth 100+ GP, which the spell consumes"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

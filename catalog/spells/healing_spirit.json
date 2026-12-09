@@ -1,0 +1,39 @@
+{
+  "id": "spell.healing_spirit",
+  "name": {
+    "ru": "Healing Spirit",
+    "en": "Healing Spirit"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы conjuration. Время: 1 Bonus Action; дистанция: 60 ft. (5 ft. ); длительность: 1 Minute. Подробные правила — в официальном источнике.",
+    "en": "Level 2 conjuration. Casting time: 1 Bonus Action; range: 60 ft. (5 ft. ); duration: 1 Minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/14873-healing-spirit",
+  "level": 2,
+  "school": "conjuration",
+  "spell_types": [
+    "healing"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.druid",
+    "class.ranger"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  },
+  "concentration": true
+}

@@ -1,0 +1,38 @@
+{
+  "id": "spell.disguise_self",
+  "name": {
+    "ru": "Disguise Self",
+    "en": "Disguise Self"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы illusion. Время: Action; дистанция: Self; длительность: 1 hour. Подробные правила — в официальном источнике.",
+    "en": "Level 1 Illusion (Bard, Sorcerer, Wizard). Casting time: Action; range: Self; duration: 1 hour. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#DisguiseSelf",
+  "level": 1,
+  "school": "illusion",
+  "spell_types": [
+    "illusion"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.sorcerer",
+    "class.wizard",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "spell.move_earth",
+  "name": {
+    "ru": "Move Earth",
+    "en": "Move Earth"
+  },
+  "description": {
+    "ru": "Заклинание 6 уровня школы transmutation. Время: Action; дистанция: 120 feet; длительность: Concentration, up to 2 hours. Подробные правила — в официальном источнике.",
+    "en": "Level 6 Transmutation (Druid, Sorcerer, Wizard). Casting time: Action; range: 120 feet; duration: Concentration, up to 2 hours. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#MoveEarth",
+  "level": 6,
+  "school": "transmutation",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 2
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.druid",
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a miniature shovel",
+          "ru": "Материальный компонент: a miniature shovel"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 120
+  }
+}

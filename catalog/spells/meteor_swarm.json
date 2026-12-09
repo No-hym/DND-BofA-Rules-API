@@ -1,0 +1,55 @@
+{
+  "id": "spell.meteor_swarm",
+  "name": {
+    "ru": "Meteor Swarm",
+    "en": "Meteor Swarm"
+  },
+  "description": {
+    "ru": "Заклинание 9 уровня школы evocation. Время: Action; дистанция: 1 mile; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 20к6 огнём; спасбросок Ловкости; область sphere размером 40 футов. Полные условия применения — по ссылке на источник.",
+    "en": "Level 9 Evocation (Sorcerer, Wizard). Casting time: Action; range: 1 mile; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#MeteorSwarm",
+  "level": 9,
+  "school": "evocation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 5280
+  },
+  "saving_throw": {
+    "save_ability": "dex",
+    "on_save_success": {
+      "damage": "half"
+    }
+  },
+  "damage": [
+    {
+      "dice_count": 20,
+      "dice_sides": 6,
+      "damage_type": "fire"
+    }
+  ],
+  "area": {
+    "shape": "sphere",
+    "size": 40
+  }
+}

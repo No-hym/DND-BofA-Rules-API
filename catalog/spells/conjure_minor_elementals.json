@@ -1,0 +1,41 @@
+{
+  "id": "spell.conjure_minor_elementals",
+  "name": {
+    "ru": "Conjure Minor Elementals",
+    "en": "Conjure Minor Elementals"
+  },
+  "description": {
+    "ru": "Заклинание 4 уровня школы conjuration. Время: Action; дистанция: Self; длительность: Concentration, up to 10 minutes. Подробные правила — в официальном источнике.",
+    "en": "Level 4 Conjuration (Druid, Wizard). Casting time: Action; range: Self; duration: Concentration, up to 10 minutes. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#ConjureMinorElementals",
+  "level": 4,
+  "school": "conjuration",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.druid",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "upcasting": {
+    "enabled": true,
+    "base_slot_level": 4,
+    "extra_damage_dice": 2
+  }
+}

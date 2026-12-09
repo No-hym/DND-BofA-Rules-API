@@ -1,0 +1,47 @@
+{
+  "id": "spell.shield_of_faith",
+  "name": {
+    "ru": "Shield of Faith",
+    "en": "Shield of Faith"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы abjuration. Время: Bonus Action; дистанция: 60 feet; длительность: Concentration, up to 10 minutes. Подробные правила — в официальном источнике.",
+    "en": "Level 1 Abjuration (Cleric, Paladin). Casting time: Bonus Action; range: 60 feet; duration: Concentration, up to 10 minutes. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#ShieldofFaith",
+  "level": 1,
+  "school": "abjuration",
+  "spell_types": [
+    "buff"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.cleric",
+    "class.paladin"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a prayer scroll",
+          "ru": "Материальный компонент: a prayer scroll"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  }
+}

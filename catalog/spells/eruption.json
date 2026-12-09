@@ -1,0 +1,40 @@
+{
+  "id": "spell.eruption",
+  "name": {
+    "ru": "Eruption",
+    "en": "Eruption"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы evocation. Время: 1 Action; дистанция: 60 ft. (20 ft. ); длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Ловкости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 2 evocation. Casting time: 1 Action; range: 60 ft. (20 ft. ); duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/3415658-eruption",
+  "level": 2,
+  "school": "evocation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  },
+  "concentration": false,
+  "saving_throw": {
+    "save_ability": "dex"
+  }
+}

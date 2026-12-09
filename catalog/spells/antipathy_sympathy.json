@@ -1,0 +1,52 @@
+{
+  "id": "spell.antipathy_sympathy",
+  "name": {
+    "ru": "Antipathy/Sympathy",
+    "en": "Antipathy/Sympathy"
+  },
+  "description": {
+    "ru": "Заклинание 8 уровня школы enchantment. Время: 1 hour; дистанция: 60 feet; длительность: 10 days. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Мудрости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 8 Enchantment (Bard, Druid, Wizard). Casting time: 1 hour; range: 60 feet; duration: 10 days. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#AntipathySympathy",
+  "level": 8,
+  "school": "enchantment",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "day",
+    "amount": 10
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.druid",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a mix of vinegar and honey",
+          "ru": "Материальный компонент: a mix of vinegar and honey"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  },
+  "saving_throw": {
+    "save_ability": "wis"
+  }
+}

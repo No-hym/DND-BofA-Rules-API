@@ -1,0 +1,45 @@
+{
+  "id": "spell.guards_and_wards",
+  "name": {
+    "ru": "Guards and Wards",
+    "en": "Guards and Wards"
+  },
+  "description": {
+    "ru": "Заклинание 6 уровня школы abjuration. Время: 1 hour; дистанция: Touch; длительность: 24 hours. Подробные правила — в официальном источнике.",
+    "en": "Level 6 Abjuration (Bard, Wizard). Casting time: 1 hour; range: Touch; duration: 24 hours. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#GuardsandWards",
+  "level": 6,
+  "school": "abjuration",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "hour",
+    "amount": 24
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a silver rod worth 10+ GP",
+          "ru": "Материальный компонент: a silver rod worth 10+ GP"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

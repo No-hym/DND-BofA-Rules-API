@@ -1,0 +1,42 @@
+{
+  "id": "spell.counterspell",
+  "name": {
+    "ru": "Counterspell",
+    "en": "Counterspell"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы abjuration. Время: Reaction, which you take when you see a creature within 60 feet of yourself casting a spell with Verbal, Somatic, or Material components; дистанция: 60 feet; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Телосложения. Полные условия применения — по ссылке на источник.",
+    "en": "Level 3 Abjuration (Sorcerer, Warlock, Wizard). Casting time: Reaction, which you take when you see a creature within 60 feet of yourself casting a spell with Verbal, Somatic, or Material components; range: 60 feet; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Counterspell",
+  "level": 3,
+  "school": "abjuration",
+  "spell_types": [
+    "unclassified"
+  ],
+  "casting_time": {
+    "unit": "reaction"
+  },
+  "activation_type": "reaction",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": false,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  },
+  "saving_throw": {
+    "save_ability": "con"
+  }
+}

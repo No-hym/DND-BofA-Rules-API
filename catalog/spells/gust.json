@@ -1,0 +1,42 @@
+{
+  "id": "spell.gust",
+  "name": {
+    "ru": "Gust",
+    "en": "Gust"
+  },
+  "description": {
+    "ru": "Заклинание заговор школы transmutation. Время: 1 Action; дистанция: 30 ft.; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Силы. Полные условия применения — по ссылке на источник.",
+    "en": "Cantrip transmutation. Casting time: 1 Action; range: 30 ft.; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/2383-gust",
+  "level": 0,
+  "school": "transmutation",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.druid",
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 30
+  },
+  "concentration": false,
+  "saving_throw": {
+    "save_ability": "str"
+  }
+}

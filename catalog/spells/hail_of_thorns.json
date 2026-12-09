@@ -1,0 +1,37 @@
+{
+  "id": "spell.hail_of_thorns",
+  "name": {
+    "ru": "Hail of Thorns",
+    "en": "Hail of Thorns"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы conjuration. Время: 1 Bonus Action *; дистанция: Self; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Ловкости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 1 conjuration. Casting time: 1 Bonus Action *; range: Self; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/2618975-hail-of-thorns",
+  "level": 1,
+  "school": "conjuration",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.ranger"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false
+  },
+  "automation_mode": "manual",
+  "concentration": false,
+  "saving_throw": {
+    "save_ability": "dex"
+  }
+}

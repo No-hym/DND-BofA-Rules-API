@@ -1,0 +1,41 @@
+{
+  "id": "spell.astral_flood",
+  "name": {
+    "ru": "Astral Flood",
+    "en": "Astral Flood"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы evocation. Время: 1 Action; дистанция: Self (30 ft. *); длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Ловкости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 3 evocation. Casting time: 1 Action; range: Self (30 ft. *); duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/3269402-astral-flood",
+  "level": 3,
+  "school": "evocation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.cleric",
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "concentration": false,
+  "saving_throw": {
+    "save_ability": "dex"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "spell.infernal_calling",
+  "name": {
+    "ru": "Infernal Calling",
+    "en": "Infernal Calling"
+  },
+  "description": {
+    "ru": "Заклинание 5 уровня школы conjuration. Время: 1 Minute; дистанция: 90 ft.; длительность: 1 Hour. Подробные правила — в официальном источнике.",
+    "en": "Level 5 conjuration. Casting time: 1 Minute; range: 90 ft.; duration: 1 Hour. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/14877-infernal-calling",
+  "level": 5,
+  "school": "conjuration",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 90
+  },
+  "concentration": true
+}

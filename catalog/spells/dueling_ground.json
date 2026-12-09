@@ -1,0 +1,44 @@
+{
+  "id": "spell.dueling_ground",
+  "name": {
+    "ru": "Dueling Ground",
+    "en": "Dueling Ground"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы abjuration. Время: 10 Minutes; дистанция: Touch (15 ft. ); длительность: 1 Hour. Подробные правила — в официальном источнике.",
+    "en": "Level 2 abjuration. Casting time: 10 Minutes; range: Touch (15 ft. ); duration: 1 Hour. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/3360224-dueling-ground",
+  "level": 2,
+  "school": "abjuration",
+  "spell_types": [
+    "unclassified"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "ritual": true,
+  "class_ids": [
+    "class.artificer",
+    "class.bard",
+    "class.cleric",
+    "class.druid",
+    "class.paladin",
+    "class.ranger",
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "concentration": false
+}

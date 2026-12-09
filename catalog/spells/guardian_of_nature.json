@@ -1,0 +1,36 @@
+{
+  "id": "spell.guardian_of_nature",
+  "name": {
+    "ru": "Guardian of Nature",
+    "en": "Guardian of Nature"
+  },
+  "description": {
+    "ru": "Заклинание 4 уровня школы transmutation. Время: 1 Bonus Action; дистанция: Self; длительность: 1 Minute. Подробные правила — в официальном источнике.",
+    "en": "Level 4 transmutation. Casting time: 1 Bonus Action; range: Self; duration: 1 Minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/14872-guardian-of-nature",
+  "level": 4,
+  "school": "transmutation",
+  "spell_types": [
+    "buff"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.druid",
+    "class.ranger"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false
+  },
+  "automation_mode": "manual",
+  "concentration": true
+}

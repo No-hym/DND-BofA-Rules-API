@@ -1,0 +1,39 @@
+{
+  "id": "spell.galders_tower",
+  "name": {
+    "ru": "Galder's Tower",
+    "en": "Galder's Tower"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы conjuration. Время: 10 Minutes; дистанция: 30 ft.; длительность: 24 Hours. Подробные правила — в официальном источнике.",
+    "en": "Level 3 conjuration. Casting time: 10 Minutes; range: 30 ft.; duration: 24 Hours. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/92693-galders-tower",
+  "level": 3,
+  "school": "conjuration",
+  "spell_types": [
+    "utility"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "hour",
+    "amount": 24
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 30
+  },
+  "concentration": false
+}

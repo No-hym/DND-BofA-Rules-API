@@ -1,0 +1,38 @@
+{
+  "id": "spell.elemental_weapon",
+  "name": {
+    "ru": "Elemental Weapon",
+    "en": "Elemental Weapon"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы transmutation. Время: 1 Action; дистанция: Touch; длительность: 1 Hour. Подробные правила — в официальном источнике.",
+    "en": "Level 3 transmutation. Casting time: 1 Action; range: Touch; duration: 1 Hour. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/2619164-elemental-weapon",
+  "level": 3,
+  "school": "transmutation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.artificer",
+    "class.druid",
+    "class.paladin",
+    "class.ranger"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "concentration": true
+}

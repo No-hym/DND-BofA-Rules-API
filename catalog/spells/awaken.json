@@ -1,0 +1,44 @@
+{
+  "id": "spell.awaken",
+  "name": {
+    "ru": "Awaken",
+    "en": "Awaken"
+  },
+  "description": {
+    "ru": "Заклинание 5 уровня школы transmutation. Время: 8 hours; дистанция: Touch; длительность: Instantaneous. Подробные правила — в официальном источнике.",
+    "en": "Level 5 Transmutation (Bard, Druid). Casting time: 8 hours; range: Touch; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Awaken",
+  "level": 5,
+  "school": "transmutation",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "hour",
+    "amount": 8
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.druid"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "an agate worth 1,000+ GP, which the spell consumes",
+          "ru": "Материальный компонент: an agate worth 1,000+ GP, which the spell consumes"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

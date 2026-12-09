@@ -1,0 +1,47 @@
+{
+  "id": "spell.true_seeing",
+  "name": {
+    "ru": "True Seeing",
+    "en": "True Seeing"
+  },
+  "description": {
+    "ru": "Заклинание 6 уровня школы divination. Время: Action; дистанция: Touch; длительность: 1 hour. Подробные правила — в официальном источнике.",
+    "en": "Level 6 Divination (Bard, Cleric, Sorcerer, Warlock, Wizard). Casting time: Action; range: Touch; duration: 1 hour. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#TrueSeeing",
+  "level": 6,
+  "school": "divination",
+  "spell_types": [
+    "divination"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.cleric",
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "mushroom powder worth 25+ GP, which the spell consumes",
+          "ru": "Материальный компонент: mushroom powder worth 25+ GP, which the spell consumes"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "spell.control_weather",
+  "name": {
+    "ru": "Control Weather",
+    "en": "Control Weather"
+  },
+  "description": {
+    "ru": "Заклинание 8 уровня школы transmutation. Время: 10 minutes; дистанция: Self; длительность: Concentration, up to 8 hours. Подробные правила — в официальном источнике.",
+    "en": "Level 8 Transmutation (Cleric, Druid, Wizard). Casting time: 10 minutes; range: Self; duration: Concentration, up to 8 hours. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#ControlWeather",
+  "level": 8,
+  "school": "transmutation",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "hour",
+    "amount": 8
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.cleric",
+    "class.druid",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "burning incense",
+          "ru": "Материальный компонент: burning incense"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

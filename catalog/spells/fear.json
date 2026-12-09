@@ -1,0 +1,54 @@
+{
+  "id": "spell.fear",
+  "name": {
+    "ru": "Fear",
+    "en": "Fear"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы illusion. Время: Action; дистанция: Self; длительность: Concentration, up to 1 minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Мудрости; область cone размером 30 футов. Полные условия применения — по ссылке на источник.",
+    "en": "Level 3 Illusion (Bard, Sorcerer, Warlock, Wizard). Casting time: Action; range: Self; duration: Concentration, up to 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Fear",
+  "level": 3,
+  "school": "illusion",
+  "spell_types": [
+    "control",
+    "illusion"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a white feather",
+          "ru": "Материальный компонент: a white feather"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "saving_throw": {
+    "save_ability": "wis"
+  },
+  "area": {
+    "shape": "cone",
+    "size": 30
+  }
+}

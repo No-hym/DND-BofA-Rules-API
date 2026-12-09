@@ -1,0 +1,48 @@
+{
+  "id": "spell.faerie_fire",
+  "name": {
+    "ru": "Faerie Fire",
+    "en": "Faerie Fire"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы evocation. Время: Action; дистанция: 60 feet; длительность: Concentration, up to 1 minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Ловкости; область cube размером 20 футов. Полные условия применения — по ссылке на источник.",
+    "en": "Level 1 Evocation (Bard, Druid). Casting time: Action; range: 60 feet; duration: Concentration, up to 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#FaerieFire",
+  "level": 1,
+  "school": "evocation",
+  "spell_types": [
+    "buff",
+    "debuff"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.druid",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  },
+  "saving_throw": {
+    "save_ability": "dex"
+  },
+  "area": {
+    "shape": "cube",
+    "size": 20
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "spell.goodberry",
+  "name": {
+    "ru": "Goodberry",
+    "en": "Goodberry"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы conjuration. Время: Action; дистанция: Self; длительность: 24 hours. Подробные правила — в официальном источнике.",
+    "en": "Level 1 Conjuration (Druid, Ranger). Casting time: Action; range: Self; duration: 24 hours. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Goodberry",
+  "level": 1,
+  "school": "conjuration",
+  "spell_types": [
+    "healing"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 24
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.druid",
+    "class.ranger"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a sprig of mistletoe",
+          "ru": "Материальный компонент: a sprig of mistletoe"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

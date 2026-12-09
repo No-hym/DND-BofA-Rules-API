@@ -1,0 +1,49 @@
+{
+  "id": "spell.feather_fall",
+  "name": {
+    "ru": "Feather Fall",
+    "en": "Feather Fall"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы transmutation. Время: Reaction, which you take when you or a creature you can see within 60 feet of you falls; дистанция: 60 feet; длительность: 1 minute. Подробные правила — в официальном источнике.",
+    "en": "Level 1 Transmutation (Bard, Sorcerer, Wizard). Casting time: Reaction, which you take when you or a creature you can see within 60 feet of you falls; range: 60 feet; duration: 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#FeatherFall",
+  "level": 1,
+  "school": "transmutation",
+  "spell_types": [
+    "unclassified"
+  ],
+  "casting_time": {
+    "unit": "reaction"
+  },
+  "activation_type": "reaction",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.sorcerer",
+    "class.wizard",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "materials": [
+      {
+        "description": {
+          "en": "a small feather or piece of down",
+          "ru": "Материальный компонент: a small feather or piece of down"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  }
+}

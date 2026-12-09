@@ -1,0 +1,36 @@
+{
+  "id": "spell.heroism",
+  "name": {
+    "ru": "Heroism",
+    "en": "Heroism"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы enchantment. Время: Action; дистанция: Touch; длительность: Concentration, up to 1 minute. Подробные правила — в официальном источнике.",
+    "en": "Level 1 Enchantment (Bard, Paladin). Casting time: Action; range: Touch; duration: Concentration, up to 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Heroism",
+  "level": 1,
+  "school": "enchantment",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.paladin"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual"
+}

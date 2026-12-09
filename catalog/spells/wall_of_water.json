@@ -1,0 +1,40 @@
+{
+  "id": "spell.wall_of_water",
+  "name": {
+    "ru": "Wall of Water",
+    "en": "Wall of Water"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы evocation. Время: 1 Action; дистанция: 60 ft.; длительность: 10 Minutes. Подробные правила — в официальном источнике.",
+    "en": "Level 3 evocation. Casting time: 1 Action; range: 60 ft.; duration: 10 Minutes. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/2406-wall-of-water",
+  "level": 3,
+  "school": "evocation",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.druid",
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  },
+  "concentration": true
+}

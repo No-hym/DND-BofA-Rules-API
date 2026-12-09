@@ -1,0 +1,45 @@
+{
+  "id": "spell.charm_person",
+  "name": {
+    "ru": "Charm Person",
+    "en": "Charm Person"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы enchantment. Время: Action; дистанция: 30 feet; длительность: 1 hour. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Мудрости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 1 Enchantment (Bard, Druid, Sorcerer, Warlock, Wizard). Casting time: Action; range: 30 feet; duration: 1 hour. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#CharmPerson",
+  "level": 1,
+  "school": "enchantment",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.druid",
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 30
+  },
+  "saving_throw": {
+    "save_ability": "wis"
+  }
+}

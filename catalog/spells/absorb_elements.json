@@ -1,0 +1,39 @@
+{
+  "id": "spell.absorb_elements",
+  "name": {
+    "ru": "Absorb Elements",
+    "en": "Absorb Elements"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы abjuration. Время: 1 Reaction *; дистанция: Self; длительность: 1 Round. Подробные правила — в официальном источнике.",
+    "en": "Level 1 abjuration. Casting time: 1 Reaction *; range: Self; duration: 1 Round. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/2368-absorb-elements",
+  "level": 1,
+  "school": "abjuration",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "reaction"
+  },
+  "activation_type": "reaction",
+  "duration": {
+    "unit": "round",
+    "amount": 1
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.artificer",
+    "class.druid",
+    "class.ranger",
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": false,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "concentration": false
+}

@@ -1,0 +1,42 @@
+{
+  "id": "spell.command",
+  "name": {
+    "ru": "Command",
+    "en": "Command"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы enchantment. Время: Action; дистанция: 60 feet; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Мудрости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 1 Enchantment (Bard, Cleric, Paladin). Casting time: Action; range: 60 feet; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Command",
+  "level": 1,
+  "school": "enchantment",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.cleric",
+    "class.paladin"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  },
+  "saving_throw": {
+    "save_ability": "wis"
+  }
+}

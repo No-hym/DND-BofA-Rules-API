@@ -1,0 +1,56 @@
+{
+  "id": "spell.dream",
+  "name": {
+    "ru": "Dream",
+    "en": "Dream"
+  },
+  "description": {
+    "ru": "Заклинание 5 уровня школы illusion. Время: 1 minute; дистанция: Special; длительность: 8 hours. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 3к6 психической энергией; спасбросок Мудрости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 5 Illusion (Bard, Warlock, Wizard). Casting time: 1 minute; range: Special; duration: 8 hours. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Dream",
+  "level": 5,
+  "school": "illusion",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "hour",
+    "amount": 8
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a handful of sand",
+          "ru": "Материальный компонент: a handful of sand"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "saving_throw": {
+    "save_ability": "wis"
+  },
+  "damage": [
+    {
+      "dice_count": 3,
+      "dice_sides": 6,
+      "damage_type": "psychic"
+    }
+  ]
+}

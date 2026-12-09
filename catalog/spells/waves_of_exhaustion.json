@@ -1,0 +1,40 @@
+{
+  "id": "spell.waves_of_exhaustion",
+  "name": {
+    "ru": "Waves of Exhaustion",
+    "en": "Waves of Exhaustion"
+  },
+  "description": {
+    "ru": "Заклинание 5 уровня школы necromancy. Время: 1 Bonus Action; дистанция: Self (60 ft. ); длительность: 1 Minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Телосложения. Полные условия применения — по ссылке на источник.",
+    "en": "Level 5 necromancy. Casting time: 1 Bonus Action; range: Self (60 ft. ); duration: 1 Minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/3360249-waves-of-exhaustion",
+  "level": 5,
+  "school": "necromancy",
+  "spell_types": [
+    "unclassified"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "concentration": true,
+  "saving_throw": {
+    "save_ability": "con"
+  }
+}

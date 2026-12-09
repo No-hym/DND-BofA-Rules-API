@@ -1,0 +1,49 @@
+{
+  "id": "spell.gate",
+  "name": {
+    "ru": "Gate",
+    "en": "Gate"
+  },
+  "description": {
+    "ru": "Заклинание 9 уровня школы conjuration. Время: Action; дистанция: 60 feet; длительность: Concentration, up to 1 minute. Подробные правила — в официальном источнике.",
+    "en": "Level 9 Conjuration (Cleric, Sorcerer, Warlock, Wizard). Casting time: Action; range: 60 feet; duration: Concentration, up to 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Gate",
+  "level": 9,
+  "school": "conjuration",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.cleric",
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a diamond worth 5,000+ GP",
+          "ru": "Материальный компонент: a diamond worth 5,000+ GP"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  }
+}

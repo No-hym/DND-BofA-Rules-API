@@ -1,0 +1,50 @@
+{
+  "id": "spell.prayer_of_healing",
+  "name": {
+    "ru": "Prayer of Healing",
+    "en": "Prayer of Healing"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы abjuration. Время: 10 minutes; дистанция: 30 feet; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: восстановление 2к8 хитов. Полные условия применения — по ссылке на источник.",
+    "en": "Level 2 Abjuration (Cleric, Paladin). Casting time: 10 minutes; range: 30 feet; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#PrayerofHealing",
+  "level": 2,
+  "school": "abjuration",
+  "spell_types": [
+    "healing"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.cleric",
+    "class.paladin"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 30
+  },
+  "healing": [
+    {
+      "dice_count": 2,
+      "dice_sides": 8
+    }
+  ],
+  "upcasting": {
+    "enabled": true,
+    "base_slot_level": 2,
+    "extra_healing_dice": 1
+  }
+}

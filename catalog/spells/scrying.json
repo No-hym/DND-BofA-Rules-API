@@ -1,0 +1,51 @@
+{
+  "id": "spell.scrying",
+  "name": {
+    "ru": "Scrying",
+    "en": "Scrying"
+  },
+  "description": {
+    "ru": "Заклинание 5 уровня школы divination. Время: 10 minutes; дистанция: Self; длительность: Concentration, up to 10 minutes. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Мудрости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 5 Divination (Bard, Cleric, Druid, Warlock, Wizard). Casting time: 10 minutes; range: Self; duration: Concentration, up to 10 minutes. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Scrying",
+  "level": 5,
+  "school": "divination",
+  "spell_types": [
+    "divination"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.cleric",
+    "class.druid",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a focus worth 1,000+ GP, such as a crystal ball, mirror, or water-filled font",
+          "ru": "Материальный компонент: a focus worth 1,000+ GP, such as a crystal ball, mirror, or water-filled font"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "saving_throw": {
+    "save_ability": "wis"
+  }
+}

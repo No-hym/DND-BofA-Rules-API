@@ -1,0 +1,47 @@
+{
+  "id": "spell.wind_walk",
+  "name": {
+    "ru": "Wind Walk",
+    "en": "Wind Walk"
+  },
+  "description": {
+    "ru": "Заклинание 6 уровня школы transmutation. Время: 1 minute; дистанция: 30 feet; длительность: 8 hours. Подробные правила — в официальном источнике.",
+    "en": "Level 6 Transmutation (Druid). Casting time: 1 minute; range: 30 feet; duration: 8 hours. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#WindWalk",
+  "level": 6,
+  "school": "transmutation",
+  "spell_types": [
+    "buff"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "hour",
+    "amount": 8
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.druid"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a candle",
+          "ru": "Материальный компонент: a candle"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 30
+  }
+}

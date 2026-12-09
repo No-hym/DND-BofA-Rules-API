@@ -1,0 +1,50 @@
+{
+  "id": "spell.sanctuary",
+  "name": {
+    "ru": "Sanctuary",
+    "en": "Sanctuary"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы abjuration. Время: Bonus Action; дистанция: 30 feet; длительность: 1 minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Мудрости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 1 Abjuration (Cleric). Casting time: Bonus Action; range: 30 feet; duration: 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Sanctuary",
+  "level": 1,
+  "school": "abjuration",
+  "spell_types": [
+    "buff"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.cleric",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a shard of glass from a mirror",
+          "ru": "Материальный компонент: a shard of glass from a mirror"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 30
+  },
+  "saving_throw": {
+    "save_ability": "wis"
+  }
+}

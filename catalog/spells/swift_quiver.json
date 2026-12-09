@@ -1,0 +1,35 @@
+{
+  "id": "spell.swift_quiver",
+  "name": {
+    "ru": "Swift Quiver",
+    "en": "Swift Quiver"
+  },
+  "description": {
+    "ru": "Заклинание 5 уровня школы transmutation. Время: 1 Bonus Action; дистанция: Self; длительность: 1 Minute. Подробные правила — в официальном источнике.",
+    "en": "Level 5 transmutation. Casting time: 1 Bonus Action; range: Self; duration: 1 Minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/2619125-swift-quiver",
+  "level": 5,
+  "school": "transmutation",
+  "spell_types": [
+    "buff"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.ranger"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "concentration": true
+}

@@ -1,0 +1,44 @@
+{
+  "id": "spell.resurrection",
+  "name": {
+    "ru": "Resurrection",
+    "en": "Resurrection"
+  },
+  "description": {
+    "ru": "Заклинание 7 уровня школы necromancy. Время: 1 hour; дистанция: Touch; длительность: Instantaneous. Подробные правила — в официальном источнике.",
+    "en": "Level 7 Necromancy (Bard, Cleric). Casting time: 1 hour; range: Touch; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Resurrection",
+  "level": 7,
+  "school": "necromancy",
+  "spell_types": [
+    "healing"
+  ],
+  "casting_time": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.cleric"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a diamond worth 1,000+ GP, which the spell consumes",
+          "ru": "Материальный компонент: a diamond worth 1,000+ GP, which the spell consumes"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

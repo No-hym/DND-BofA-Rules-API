@@ -1,0 +1,39 @@
+{
+  "id": "spell.melfs_minute_meteors",
+  "name": {
+    "ru": "Melf's Minute Meteors",
+    "en": "Melf's Minute Meteors"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы evocation. Время: 1 Action; дистанция: Self; длительность: 10 Minutes. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Ловкости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 3 evocation. Casting time: 1 Action; range: Self; duration: 10 Minutes. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/2393-melfs-minute-meteors",
+  "level": 3,
+  "school": "evocation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "concentration": true,
+  "saving_throw": {
+    "save_ability": "dex"
+  }
+}

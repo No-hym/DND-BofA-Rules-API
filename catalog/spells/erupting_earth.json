@@ -1,0 +1,42 @@
+{
+  "id": "spell.erupting_earth",
+  "name": {
+    "ru": "Erupting Earth",
+    "en": "Erupting Earth"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы transmutation. Время: 1 Action; дистанция: 120 ft. (20 ft. ); длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Ловкости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 3 transmutation. Casting time: 1 Action; range: 120 ft. (20 ft. ); duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/2380-erupting-earth",
+  "level": 3,
+  "school": "transmutation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.druid",
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 120
+  },
+  "concentration": false,
+  "saving_throw": {
+    "save_ability": "dex"
+  }
+}

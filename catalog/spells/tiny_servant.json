@@ -1,0 +1,37 @@
+{
+  "id": "spell.tiny_servant",
+  "name": {
+    "ru": "Tiny Servant",
+    "en": "Tiny Servant"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы transmutation. Время: 1 Minute; дистанция: Touch; длительность: 8 Hours. Подробные правила — в официальном источнике.",
+    "en": "Level 3 transmutation. Casting time: 1 Minute; range: Touch; duration: 8 Hours. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/14614-tiny-servant",
+  "level": 3,
+  "school": "transmutation",
+  "spell_types": [
+    "utility"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "hour",
+    "amount": 8
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.artificer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "concentration": false
+}

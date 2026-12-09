@@ -1,0 +1,41 @@
+{
+  "id": "spell.spirit_lantern",
+  "name": {
+    "ru": "Spirit Lantern",
+    "en": "Spirit Lantern"
+  },
+  "description": {
+    "ru": "Заклинание 5 уровня школы necromancy. Время: 1 Action; дистанция: Self; длительность: 10 Minutes. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Телосложения. Полные условия применения — по ссылке на источник.",
+    "en": "Level 5 necromancy. Casting time: 1 Action; range: Self; duration: 10 Minutes. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/3360241-spirit-lantern",
+  "level": 5,
+  "school": "necromancy",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.artificer",
+    "class.cleric",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "concentration": false,
+  "saving_throw": {
+    "save_ability": "con"
+  }
+}

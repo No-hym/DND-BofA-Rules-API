@@ -1,0 +1,42 @@
+{
+  "id": "spell.psychic_scream",
+  "name": {
+    "ru": "Psychic Scream",
+    "en": "Psychic Scream"
+  },
+  "description": {
+    "ru": "Заклинание 9 уровня школы enchantment. Время: 1 Action; дистанция: 90 ft.; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Интеллекта. Полные условия применения — по ссылке на источник.",
+    "en": "Level 9 enchantment. Casting time: 1 Action; range: 90 ft.; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/14592-psychic-scream",
+  "level": 9,
+  "school": "enchantment",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.sorcerer",
+    "class.warlock"
+  ],
+  "components": {
+    "verbal": false,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 90
+  },
+  "concentration": false,
+  "saving_throw": {
+    "save_ability": "int"
+  }
+}

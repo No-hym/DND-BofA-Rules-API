@@ -1,0 +1,53 @@
+{
+  "id": "spell.enlarge_reduce",
+  "name": {
+    "ru": "Enlarge/Reduce",
+    "en": "Enlarge/Reduce"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы transmutation. Время: Action; дистанция: 30 feet; длительность: Concentration, up to 1 minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Телосложения. Полные условия применения — по ссылке на источник.",
+    "en": "Level 2 Transmutation (Bard, Druid, Sorcerer, Wizard). Casting time: Action; range: 30 feet; duration: Concentration, up to 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#EnlargeReduce",
+  "level": 2,
+  "school": "transmutation",
+  "spell_types": [
+    "buff"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.druid",
+    "class.sorcerer",
+    "class.wizard",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a pinch of powdered iron",
+          "ru": "Материальный компонент: a pinch of powdered iron"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 30
+  },
+  "saving_throw": {
+    "save_ability": "con"
+  }
+}

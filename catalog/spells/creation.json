@@ -1,0 +1,52 @@
+{
+  "id": "spell.creation",
+  "name": {
+    "ru": "Creation",
+    "en": "Creation"
+  },
+  "description": {
+    "ru": "Заклинание 5 уровня школы illusion. Время: 1 minute; дистанция: 30 feet; длительность: Special. Подробные правила — в официальном источнике. Проверенные параметры эффекта: область cube размером 5 футов. Полные условия применения — по ссылке на источник.",
+    "en": "Level 5 Illusion (Sorcerer, Wizard). Casting time: 1 minute; range: 30 feet; duration: Special. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Creation",
+  "level": 5,
+  "school": "illusion",
+  "spell_types": [
+    "creation"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "special"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer",
+    "class.wizard",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a paintbrush",
+          "ru": "Материальный компонент: a paintbrush"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 30
+  },
+  "area": {
+    "shape": "cube",
+    "size": 5
+  }
+}

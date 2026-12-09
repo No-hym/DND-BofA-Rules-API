@@ -1,0 +1,37 @@
+{
+  "id": "spell.greater_invisibility",
+  "name": {
+    "ru": "Greater Invisibility",
+    "en": "Greater Invisibility"
+  },
+  "description": {
+    "ru": "Заклинание 4 уровня школы illusion. Время: Action; дистанция: Touch; длительность: Concentration, up to 1 minute. Подробные правила — в официальном источнике.",
+    "en": "Level 4 Illusion (Bard, Sorcerer, Wizard). Casting time: Action; range: Touch; duration: Concentration, up to 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#GreaterInvisibility",
+  "level": 4,
+  "school": "illusion",
+  "spell_types": [
+    "illusion"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual"
+}

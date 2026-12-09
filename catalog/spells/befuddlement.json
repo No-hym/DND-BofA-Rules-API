@@ -1,0 +1,61 @@
+{
+  "id": "spell.befuddlement",
+  "name": {
+    "ru": "Befuddlement",
+    "en": "Befuddlement"
+  },
+  "description": {
+    "ru": "Заклинание 8 уровня школы enchantment. Время: Action; дистанция: 150 feet; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 10к12 психической энергией; спасбросок Интеллекта. Полные условия применения — по ссылке на источник.",
+    "en": "Level 8 Enchantment (Bard, Druid, Warlock, Wizard). Casting time: Action; range: 150 feet; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Befuddlement",
+  "level": 8,
+  "school": "enchantment",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.druid",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a key ring with no keys",
+          "ru": "Материальный компонент: a key ring with no keys"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 150
+  },
+  "saving_throw": {
+    "save_ability": "int",
+    "on_save_success": {
+      "damage": "half"
+    }
+  },
+  "damage": [
+    {
+      "dice_count": 10,
+      "dice_sides": 12,
+      "damage_type": "psychic"
+    }
+  ]
+}

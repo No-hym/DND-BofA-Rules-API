@@ -1,0 +1,44 @@
+{
+  "id": "spell.commune",
+  "name": {
+    "ru": "Commune",
+    "en": "Commune"
+  },
+  "description": {
+    "ru": "Заклинание 5 уровня школы divination. Время: 1 minute or Ritual; дистанция: Self; длительность: 1 minute. Подробные правила — в официальном источнике.",
+    "en": "Level 5 Divination (Cleric). Casting time: 1 minute or Ritual; range: Self; duration: 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Commune",
+  "level": 5,
+  "school": "divination",
+  "spell_types": [
+    "divination"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": false,
+  "ritual": true,
+  "class_ids": [
+    "class.cleric"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "incense",
+          "ru": "Материальный компонент: incense"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

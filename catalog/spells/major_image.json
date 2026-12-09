@@ -1,0 +1,53 @@
+{
+  "id": "spell.major_image",
+  "name": {
+    "ru": "Major Image",
+    "en": "Major Image"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы illusion. Время: Action; дистанция: 120 feet; длительность: Concentration, up to 10 minutes. Подробные правила — в официальном источнике. Проверенные параметры эффекта: область cube размером 20 футов. Полные условия применения — по ссылке на источник.",
+    "en": "Level 3 Illusion (Bard, Sorcerer, Warlock, Wizard). Casting time: Action; range: 120 feet; duration: Concentration, up to 10 minutes. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#MajorImage",
+  "level": 3,
+  "school": "illusion",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a bit of fleece",
+          "ru": "Материальный компонент: a bit of fleece"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 120
+  },
+  "area": {
+    "shape": "cube",
+    "size": 20
+  }
+}

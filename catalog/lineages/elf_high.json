@@ -50,5 +50,25 @@
   ],
   "source": "Player's Handbook 2024, Elf",
   "automation_mode": "manual",
-  "edition": "2024"
+  "edition": "2024",
+  "spell_grants": [
+    {
+      "spell_id": "spell.prestidigitation",
+      "unlock_level": 1,
+      "mode": "known",
+      "allow_spell_slots": false
+    },
+    {
+      "spell_id": "spell.detect_magic",
+      "unlock_level": 3,
+      "mode": "prepared",
+      "allow_spell_slots": true
+    },
+    {
+      "spell_id": "spell.misty_step",
+      "unlock_level": 5,
+      "mode": "prepared",
+      "allow_spell_slots": true
+    }
+  ]
 }

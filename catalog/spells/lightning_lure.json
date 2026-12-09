@@ -1,0 +1,40 @@
+{
+  "id": "spell.lightning_lure",
+  "name": {
+    "ru": "Lightning Lure",
+    "en": "Lightning Lure"
+  },
+  "description": {
+    "ru": "Заклинание заговор школы evocation. Время: 1 Action; дистанция: Self 15 ft.; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Силы. Полные условия применения — по ссылке на источник.",
+    "en": "Cantrip evocation. Casting time: 1 Action; range: Self 15 ft.; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/2412-lightning-lure",
+  "level": 0,
+  "school": "evocation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.artificer",
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false
+  },
+  "automation_mode": "manual",
+  "concentration": false,
+  "saving_throw": {
+    "save_ability": "str"
+  }
+}

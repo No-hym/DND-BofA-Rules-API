@@ -1,0 +1,42 @@
+{
+  "id": "spell.tashas_mind_whip",
+  "name": {
+    "ru": "Tasha's Mind Whip",
+    "en": "Tasha's Mind Whip"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы enchantment. Время: 1 Action; дистанция: 90 ft.; длительность: 1 Round. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Интеллекта. Полные условия применения — по ссылке на источник.",
+    "en": "Level 2 enchantment. Casting time: 1 Action; range: 90 ft.; duration: 1 Round. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/719959-tashas-mind-whip",
+  "level": 2,
+  "school": "enchantment",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "round",
+    "amount": 1
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 90
+  },
+  "concentration": false,
+  "saving_throw": {
+    "save_ability": "int"
+  }
+}

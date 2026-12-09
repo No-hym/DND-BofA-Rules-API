@@ -1,0 +1,44 @@
+{
+  "id": "spell.dominate_monster",
+  "name": {
+    "ru": "Dominate Monster",
+    "en": "Dominate Monster"
+  },
+  "description": {
+    "ru": "Заклинание 8 уровня школы enchantment. Время: Action; дистанция: 60 feet; длительность: Concentration, up to 1 hour. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Мудрости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 8 Enchantment (Bard, Sorcerer, Warlock, Wizard). Casting time: Action; range: 60 feet; duration: Concentration, up to 1 hour. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#DominateMonster",
+  "level": 8,
+  "school": "enchantment",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  },
+  "saving_throw": {
+    "save_ability": "wis"
+  }
+}

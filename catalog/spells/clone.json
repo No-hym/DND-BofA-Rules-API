@@ -1,0 +1,43 @@
+{
+  "id": "spell.clone",
+  "name": {
+    "ru": "Clone",
+    "en": "Clone"
+  },
+  "description": {
+    "ru": "Заклинание 8 уровня школы necromancy. Время: 1 hour; дистанция: Touch; длительность: Instantaneous. Подробные правила — в официальном источнике.",
+    "en": "Level 8 Necromancy (Wizard). Casting time: 1 hour; range: Touch; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Clone",
+  "level": 8,
+  "school": "necromancy",
+  "spell_types": [
+    "unclassified"
+  ],
+  "casting_time": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a diamond worth 1,000+ GP, which the spell consumes, and a sealable vessel worth 2,000+ GP that is large enough to hold the creature being cloned",
+          "ru": "Материальный компонент: a diamond worth 1,000+ GP, which the spell consumes, and a sealable vessel worth 2,000+ GP that is large enough to hold the creature being cloned"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

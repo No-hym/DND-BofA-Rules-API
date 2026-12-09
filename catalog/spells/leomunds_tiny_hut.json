@@ -1,0 +1,46 @@
+{
+  "id": "spell.leomunds_tiny_hut",
+  "name": {
+    "ru": "Leomund’s Tiny Hut",
+    "en": "Leomund’s Tiny Hut"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы evocation. Время: 1 Minute; дистанция: Self (10 ft. Sphere); длительность: 8 Hours. Подробные правила — в официальном источнике.",
+    "en": "Level 3 Evocation (Bard, Cleric, Wizard). Casting time: 1 Minute; range: Self (10 ft. Sphere); duration: 8 Hours. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#LeomundsTinyHut",
+  "level": 3,
+  "school": "evocation",
+  "spell_types": [
+    "utility"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "hour",
+    "amount": 8
+  },
+  "concentration": false,
+  "ritual": true,
+  "class_ids": [
+    "class.bard",
+    "class.cleric",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a crystal bead",
+          "ru": "Материальный компонент: a crystal bead"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

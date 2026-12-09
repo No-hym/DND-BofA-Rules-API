@@ -1,0 +1,43 @@
+{
+  "id": "spell.reincarnate",
+  "name": {
+    "ru": "Reincarnate",
+    "en": "Reincarnate"
+  },
+  "description": {
+    "ru": "Заклинание 5 уровня школы necromancy. Время: 1 hour; дистанция: Touch; длительность: Instantaneous. Подробные правила — в официальном источнике.",
+    "en": "Level 5 Necromancy (Druid). Casting time: 1 hour; range: Touch; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Reincarnate",
+  "level": 5,
+  "school": "necromancy",
+  "spell_types": [
+    "healing"
+  ],
+  "casting_time": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.druid"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "rare oils worth 1,000+ GP, which the spell consumes",
+          "ru": "Материальный компонент: rare oils worth 1,000+ GP, which the spell consumes"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

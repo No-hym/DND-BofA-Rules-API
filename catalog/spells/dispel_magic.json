@@ -1,0 +1,45 @@
+{
+  "id": "spell.dispel_magic",
+  "name": {
+    "ru": "Dispel Magic",
+    "en": "Dispel Magic"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы abjuration. Время: Action; дистанция: 120 feet; длительность: Instantaneous. Подробные правила — в официальном источнике.",
+    "en": "Level 3 Abjuration (Bard, Cleric, Druid, Paladin, Ranger, Sorcerer, Warlock, Wizard). Casting time: Action; range: 120 feet; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#DispelMagic",
+  "level": 3,
+  "school": "abjuration",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.cleric",
+    "class.druid",
+    "class.paladin",
+    "class.ranger",
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 120
+  }
+}

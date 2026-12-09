@@ -1,0 +1,54 @@
+{
+  "id": "spell.chromatic_orb",
+  "name": {
+    "ru": "Chromatic Orb",
+    "en": "Chromatic Orb"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы evocation. Время: Action; дистанция: 90 feet; длительность: Instantaneous. Подробные правила — в официальном источнике.",
+    "en": "Level 1 Evocation (Sorcerer, Wizard). Casting time: Action; range: 90 feet; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#ChromaticOrb",
+  "level": 1,
+  "school": "evocation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a diamond worth 50+ GP",
+          "ru": "Материальный компонент: a diamond worth 50+ GP"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 90
+  },
+  "attack": {
+    "attack_type": "ranged"
+  },
+  "upcasting": {
+    "enabled": true,
+    "base_slot_level": 1,
+    "extra_damage_dice": 1
+  }
+}

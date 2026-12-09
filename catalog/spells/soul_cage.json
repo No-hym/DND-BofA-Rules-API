@@ -1,0 +1,38 @@
+{
+  "id": "spell.soul_cage",
+  "name": {
+    "ru": "Soul Cage",
+    "en": "Soul Cage"
+  },
+  "description": {
+    "ru": "Заклинание 6 уровня школы necromancy. Время: 1 Reaction *; дистанция: 60 ft.; длительность: 8 Hours. Подробные правила — в официальном источнике.",
+    "en": "Level 6 necromancy. Casting time: 1 Reaction *; range: 60 ft.; duration: 8 Hours. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/14601-soul-cage",
+  "level": 6,
+  "school": "necromancy",
+  "spell_types": [
+    "buff"
+  ],
+  "casting_time": {
+    "unit": "reaction"
+  },
+  "activation_type": "reaction",
+  "duration": {
+    "unit": "hour",
+    "amount": 8
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.warlock"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  },
+  "concentration": false
+}

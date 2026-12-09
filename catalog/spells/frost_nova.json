@@ -1,0 +1,37 @@
+{
+  "id": "spell.frost_nova",
+  "name": {
+    "ru": "Frost Nova",
+    "en": "Frost Nova"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы evocation. Время: 1 Action; дистанция: Self (15 ft. ); длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Телосложения. Полные условия применения — по ссылке на источник.",
+    "en": "Level 1 evocation. Casting time: 1 Action; range: Self (15 ft. ); duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/3415670-frost-nova",
+  "level": 1,
+  "school": "evocation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "concentration": false,
+  "saving_throw": {
+    "save_ability": "con"
+  }
+}

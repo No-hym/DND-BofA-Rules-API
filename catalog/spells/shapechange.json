@@ -1,0 +1,44 @@
+{
+  "id": "spell.shapechange",
+  "name": {
+    "ru": "Shapechange",
+    "en": "Shapechange"
+  },
+  "description": {
+    "ru": "Заклинание 9 уровня школы transmutation. Время: Action; дистанция: Self; длительность: Concentration, up to 1 hour. Подробные правила — в официальном источнике.",
+    "en": "Level 9 Transmutation (Druid, Wizard). Casting time: Action; range: Self; duration: Concentration, up to 1 hour. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Shapechange",
+  "level": 9,
+  "school": "transmutation",
+  "spell_types": [
+    "unclassified"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.druid",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a jade circlet worth 1,500+ GP",
+          "ru": "Материальный компонент: a jade circlet worth 1,500+ GP"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

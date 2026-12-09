@@ -1,0 +1,54 @@
+{
+  "id": "spell.mass_cure_wounds",
+  "name": {
+    "ru": "Mass Cure Wounds",
+    "en": "Mass Cure Wounds"
+  },
+  "description": {
+    "ru": "Заклинание 5 уровня школы abjuration. Время: Action; дистанция: 60 feet; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: восстановление 5к8 хитов; область sphere размером 30 футов. Полные условия применения — по ссылке на источник.",
+    "en": "Level 5 Abjuration (Bard, Cleric, Druid). Casting time: Action; range: 60 feet; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#MassCureWounds",
+  "level": 5,
+  "school": "abjuration",
+  "spell_types": [
+    "healing"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.cleric",
+    "class.druid"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  },
+  "area": {
+    "shape": "sphere",
+    "size": 30
+  },
+  "upcasting": {
+    "enabled": true,
+    "base_slot_level": 5,
+    "extra_healing_dice": 1
+  },
+  "healing": [
+    {
+      "dice_count": 5,
+      "dice_sides": 8
+    }
+  ]
+}

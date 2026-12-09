@@ -1,0 +1,45 @@
+{
+  "id": "spell.augury",
+  "name": {
+    "ru": "Augury",
+    "en": "Augury"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы divination. Время: 1 minute or Ritual; дистанция: Self; длительность: Instantaneous. Подробные правила — в официальном источнике.",
+    "en": "Level 2 Divination (Cleric, Druid, Wizard). Casting time: 1 minute or Ritual; range: Self; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Augury",
+  "level": 2,
+  "school": "divination",
+  "spell_types": [
+    "divination"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": true,
+  "class_ids": [
+    "class.cleric",
+    "class.druid",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "specially marked sticks, bones, cards, or other divinatory tokens worth 25+ GP",
+          "ru": "Материальный компонент: specially marked sticks, bones, cards, or other divinatory tokens worth 25+ GP"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

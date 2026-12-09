@@ -1,0 +1,59 @@
+{
+  "id": "spell.spike_growth",
+  "name": {
+    "ru": "Spike Growth",
+    "en": "Spike Growth"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы transmutation. Время: Action; дистанция: 150 feet; длительность: Concentration, up to 10 minutes. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 2к4 колющий; область sphere размером 20 футов. Полные условия применения — по ссылке на источник.",
+    "en": "Level 2 Transmutation (Druid, Ranger). Casting time: Action; range: 150 feet; duration: Concentration, up to 10 minutes. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#SpikeGrowth",
+  "level": 2,
+  "school": "transmutation",
+  "spell_types": [
+    "control",
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.druid",
+    "class.ranger"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "seven thorns",
+          "ru": "Материальный компонент: seven thorns"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 150
+  },
+  "damage": [
+    {
+      "dice_count": 2,
+      "dice_sides": 4,
+      "damage_type": "piercing"
+    }
+  ],
+  "area": {
+    "shape": "sphere",
+    "size": 20
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "spell.barkskin",
+  "name": {
+    "ru": "Barkskin",
+    "en": "Barkskin"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы transmutation. Время: Bonus Action; дистанция: Touch; длительность: 1 hour. Подробные правила — в официальном источнике.",
+    "en": "Level 2 Transmutation (Druid, Ranger). Casting time: Bonus Action; range: Touch; duration: 1 hour. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Barkskin",
+  "level": 2,
+  "school": "transmutation",
+  "spell_types": [
+    "buff"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.druid",
+    "class.ranger"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a handful of bark",
+          "ru": "Материальный компонент: a handful of bark"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

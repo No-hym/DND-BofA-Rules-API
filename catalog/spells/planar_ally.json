@@ -1,0 +1,38 @@
+{
+  "id": "spell.planar_ally",
+  "name": {
+    "ru": "Planar Ally",
+    "en": "Planar Ally"
+  },
+  "description": {
+    "ru": "Заклинание 6 уровня школы conjuration. Время: 10 minutes; дистанция: 60 feet; длительность: Instantaneous. Подробные правила — в официальном источнике.",
+    "en": "Level 6 Conjuration (Cleric). Casting time: 10 minutes; range: 60 feet; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#PlanarAlly",
+  "level": 6,
+  "school": "conjuration",
+  "spell_types": [
+    "summoning"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.cleric"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  }
+}

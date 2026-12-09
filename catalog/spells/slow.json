@@ -1,0 +1,55 @@
+{
+  "id": "spell.slow",
+  "name": {
+    "ru": "Slow",
+    "en": "Slow"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы transmutation. Время: Action; дистанция: 120 feet; длительность: Concentration, up to 1 minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Мудрости; область cube размером 40 футов. Полные условия применения — по ссылке на источник.",
+    "en": "Level 3 Transmutation (Bard, Sorcerer, Wizard). Casting time: Action; range: 120 feet; duration: Concentration, up to 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Slow",
+  "level": 3,
+  "school": "transmutation",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a drop of molasses",
+          "ru": "Материальный компонент: a drop of molasses"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 120
+  },
+  "saving_throw": {
+    "save_ability": "wis"
+  },
+  "area": {
+    "shape": "cube",
+    "size": 40
+  }
+}

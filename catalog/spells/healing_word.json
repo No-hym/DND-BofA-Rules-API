@@ -1,0 +1,50 @@
+{
+  "id": "spell.healing_word",
+  "name": {
+    "ru": "Healing Word",
+    "en": "Healing Word"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы abjuration. Время: Bonus Action; дистанция: 60 feet; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: восстановление 2к4 хитов. Полные условия применения — по ссылке на источник.",
+    "en": "Level 1 Abjuration (Bard, Cleric, Druid). Casting time: Bonus Action; range: 60 feet; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#HealingWord",
+  "level": 1,
+  "school": "abjuration",
+  "spell_types": [
+    "healing"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.cleric",
+    "class.druid"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  },
+  "upcasting": {
+    "enabled": true,
+    "base_slot_level": 1,
+    "extra_healing_dice": 2
+  },
+  "healing": [
+    {
+      "dice_count": 2,
+      "dice_sides": 4
+    }
+  ]
+}

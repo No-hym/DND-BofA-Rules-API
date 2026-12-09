@@ -1,0 +1,56 @@
+{
+  "id": "spell.evards_black_tentacles",
+  "name": {
+    "ru": "Evard’s Black Tentacles",
+    "en": "Evard’s Black Tentacles"
+  },
+  "description": {
+    "ru": "Заклинание 4 уровня школы conjuration. Время: Action; дистанция: 90 feet (20 ft. Square); длительность: Concentration. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 3к6 дробящий; спасбросок Силы. Полные условия применения — по ссылке на источник.",
+    "en": "Level 4 Conjuration (Sorcerer, Wizard). Casting time: Action; range: 90 feet (20 ft. Square); duration: Concentration. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#EvardsBlackTentacles",
+  "level": 4,
+  "school": "conjuration",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "special"
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a tentacle",
+          "ru": "Материальный компонент: a tentacle"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 90
+  },
+  "saving_throw": {
+    "save_ability": "str"
+  },
+  "damage": [
+    {
+      "dice_count": 3,
+      "dice_sides": 6,
+      "damage_type": "bludgeoning"
+    }
+  ]
+}

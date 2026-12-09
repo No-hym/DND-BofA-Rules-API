@@ -1,0 +1,59 @@
+{
+  "id": "spell.delayed_blast_fireball",
+  "name": {
+    "ru": "Delayed Blast Fireball",
+    "en": "Delayed Blast Fireball"
+  },
+  "description": {
+    "ru": "Заклинание 7 уровня школы evocation. Время: Action; дистанция: 150 feet; длительность: Concentration, up to 1 minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Ловкости; область sphere размером 20 футов. Полные условия применения — по ссылке на источник.",
+    "en": "Level 7 Evocation (Sorcerer, Wizard). Casting time: Action; range: 150 feet; duration: Concentration, up to 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#DelayedBlastFireball",
+  "level": 7,
+  "school": "evocation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a ball of bat guano and sulfur",
+          "ru": "Материальный компонент: a ball of bat guano and sulfur"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 150
+  },
+  "saving_throw": {
+    "save_ability": "dex"
+  },
+  "area": {
+    "shape": "sphere",
+    "size": 20
+  },
+  "upcasting": {
+    "enabled": true,
+    "base_slot_level": 7,
+    "extra_damage_dice": 1
+  }
+}

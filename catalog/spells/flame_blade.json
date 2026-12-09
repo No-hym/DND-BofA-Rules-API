@@ -1,0 +1,52 @@
+{
+  "id": "spell.flame_blade",
+  "name": {
+    "ru": "Flame Blade",
+    "en": "Flame Blade"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы evocation. Время: Bonus Action; дистанция: Self; длительность: Concentration, up to 10 minutes. Подробные правила — в официальном источнике.",
+    "en": "Level 2 Evocation (Druid, Sorcerer). Casting time: Bonus Action; range: Self; duration: Concentration, up to 10 minutes. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#FlameBlade",
+  "level": 2,
+  "school": "evocation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.druid",
+    "class.sorcerer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a sumac leaf",
+          "ru": "Материальный компонент: a sumac leaf"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "attack": {
+    "attack_type": "melee"
+  },
+  "upcasting": {
+    "enabled": true,
+    "base_slot_level": 2,
+    "extra_damage_dice": 1
+  }
+}

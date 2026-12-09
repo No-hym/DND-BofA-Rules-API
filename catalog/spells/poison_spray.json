@@ -1,0 +1,51 @@
+{
+  "id": "spell.poison_spray",
+  "name": {
+    "ru": "Poison Spray",
+    "en": "Poison Spray"
+  },
+  "description": {
+    "ru": "Заклинание заговор школы necromancy. Время: Action; дистанция: 30 feet; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 1к12 ядом. Полные условия применения — по ссылке на источник.",
+    "en": "Necromancy Cantrip (Druid, Sorcerer, Warlock, Wizard). Casting time: Action; range: 30 feet; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#PoisonSpray",
+  "level": 0,
+  "school": "necromancy",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.druid",
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 30
+  },
+  "attack": {
+    "attack_type": "ranged"
+  },
+  "damage": [
+    {
+      "dice_count": 1,
+      "dice_sides": 12,
+      "damage_type": "poison"
+    }
+  ]
+}

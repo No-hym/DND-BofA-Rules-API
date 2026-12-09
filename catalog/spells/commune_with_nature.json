@@ -1,0 +1,36 @@
+{
+  "id": "spell.commune_with_nature",
+  "name": {
+    "ru": "Commune with Nature",
+    "en": "Commune with Nature"
+  },
+  "description": {
+    "ru": "Заклинание 5 уровня школы divination. Время: 1 minute or Ritual; дистанция: Self; длительность: Instantaneous. Подробные правила — в официальном источнике.",
+    "en": "Level 5 Divination (Druid, Ranger). Casting time: 1 minute or Ritual; range: Self; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#CommunewithNature",
+  "level": 5,
+  "school": "divination",
+  "spell_types": [
+    "divination"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": true,
+  "class_ids": [
+    "class.druid",
+    "class.ranger"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual"
+}

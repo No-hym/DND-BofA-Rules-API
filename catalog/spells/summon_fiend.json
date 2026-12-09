@@ -1,0 +1,38 @@
+{
+  "id": "spell.summon_fiend",
+  "name": {
+    "ru": "Summon Fiend",
+    "en": "Summon Fiend"
+  },
+  "description": {
+    "ru": "Заклинание 6 уровня школы conjuration. Время: 1 Action; дистанция: 90 ft.; длительность: 1 Hour. Подробные правила — в официальном источнике.",
+    "en": "Level 6 conjuration. Casting time: 1 Action; range: 90 ft.; duration: 1 Hour. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/2619117-summon-fiend",
+  "level": 6,
+  "school": "conjuration",
+  "spell_types": [
+    "summoning"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.warlock"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 90
+  },
+  "concentration": true
+}

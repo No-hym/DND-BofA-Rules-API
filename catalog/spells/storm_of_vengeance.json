@@ -1,0 +1,51 @@
+{
+  "id": "spell.storm_of_vengeance",
+  "name": {
+    "ru": "Storm of Vengeance",
+    "en": "Storm of Vengeance"
+  },
+  "description": {
+    "ru": "Заклинание 9 уровня школы conjuration. Время: Action; дистанция: 1 mile; длительность: Concentration, up to 1 minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 2к6 звуком; спасбросок Телосложения. Полные условия применения — по ссылке на источник.",
+    "en": "Level 9 Conjuration (Druid). Casting time: Action; range: 1 mile; duration: Concentration, up to 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#StormofVengeance",
+  "level": 9,
+  "school": "conjuration",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.druid"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 5280
+  },
+  "saving_throw": {
+    "save_ability": "con",
+    "on_save_success": {
+      "damage": "half"
+    }
+  },
+  "damage": [
+    {
+      "dice_count": 2,
+      "dice_sides": 6,
+      "damage_type": "thunder"
+    }
+  ]
+}

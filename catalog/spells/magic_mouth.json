@@ -1,0 +1,48 @@
+{
+  "id": "spell.magic_mouth",
+  "name": {
+    "ru": "Magic Mouth",
+    "en": "Magic Mouth"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы illusion. Время: 1 minute or Ritual; дистанция: 30 feet; длительность: Until dispelled. Подробные правила — в официальном источнике.",
+    "en": "Level 2 Illusion (Bard, Wizard). Casting time: 1 minute or Ritual; range: 30 feet; duration: Until dispelled. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#MagicMouth",
+  "level": 2,
+  "school": "illusion",
+  "spell_types": [
+    "illusion"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "special"
+  },
+  "concentration": false,
+  "ritual": true,
+  "class_ids": [
+    "class.bard",
+    "class.wizard",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "jade dust worth 10+ GP, which the spell consumes",
+          "ru": "Материальный компонент: jade dust worth 10+ GP, which the spell consumes"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 30
+  }
+}

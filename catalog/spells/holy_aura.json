@@ -1,0 +1,46 @@
+{
+  "id": "spell.holy_aura",
+  "name": {
+    "ru": "Holy Aura",
+    "en": "Holy Aura"
+  },
+  "description": {
+    "ru": "Заклинание 8 уровня школы abjuration. Время: Action; дистанция: Self; длительность: Concentration, up to 1 minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Телосложения. Полные условия применения — по ссылке на источник.",
+    "en": "Level 8 Abjuration (Cleric). Casting time: Action; range: Self; duration: Concentration, up to 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#HolyAura",
+  "level": 8,
+  "school": "abjuration",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.cleric"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a reliquary worth 1,000+ GP",
+          "ru": "Материальный компонент: a reliquary worth 1,000+ GP"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "saving_throw": {
+    "save_ability": "con"
+  }
+}

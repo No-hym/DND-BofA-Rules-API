@@ -1,0 +1,38 @@
+{
+  "id": "spell.mirage_arcane",
+  "name": {
+    "ru": "Mirage Arcane",
+    "en": "Mirage Arcane"
+  },
+  "description": {
+    "ru": "Заклинание 7 уровня школы illusion. Время: 10 minutes; дистанция: Sight; длительность: 10 days. Подробные правила — в официальном источнике.",
+    "en": "Level 7 Illusion (Bard, Druid, Wizard). Casting time: 10 minutes; range: Sight; duration: 10 days. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#MirageArcane",
+  "level": 7,
+  "school": "illusion",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "day",
+    "amount": 10
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.druid",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual"
+}

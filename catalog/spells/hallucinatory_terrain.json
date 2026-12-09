@@ -1,0 +1,54 @@
+{
+  "id": "spell.hallucinatory_terrain",
+  "name": {
+    "ru": "Hallucinatory Terrain",
+    "en": "Hallucinatory Terrain"
+  },
+  "description": {
+    "ru": "Заклинание 4 уровня школы illusion. Время: 10 minutes; дистанция: 300 feet; длительность: 24 hours. Подробные правила — в официальном источнике. Проверенные параметры эффекта: область cube размером 150 футов. Полные условия применения — по ссылке на источник.",
+    "en": "Level 4 Illusion (Bard, Druid, Warlock, Wizard). Casting time: 10 minutes; range: 300 feet; duration: 24 hours. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#HallucinatoryTerrain",
+  "level": 4,
+  "school": "illusion",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "hour",
+    "amount": 24
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.druid",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a mushroom",
+          "ru": "Материальный компонент: a mushroom"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 300
+  },
+  "area": {
+    "shape": "cube",
+    "size": 150
+  }
+}

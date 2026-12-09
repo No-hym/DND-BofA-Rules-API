@@ -1,0 +1,41 @@
+{
+  "id": "spell.spiritual_weapon",
+  "name": {
+    "ru": "Spiritual Weapon",
+    "en": "Spiritual Weapon"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы evocation. Время: Bonus Action; дистанция: 60 feet; длительность: Concentration, up to 1 minute. Подробные правила — в официальном источнике.",
+    "en": "Level 2 Evocation (Cleric). Casting time: Bonus Action; range: 60 feet; duration: Concentration, up to 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#SpiritualWeapon",
+  "level": 2,
+  "school": "evocation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.cleric"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  },
+  "attack": {
+    "attack_type": "melee"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "spell.sorcerous_burst",
+  "name": {
+    "ru": "Sorcerous Burst",
+    "en": "Sorcerous Burst"
+  },
+  "description": {
+    "ru": "Заклинание заговор школы evocation. Время: Action; дистанция: 120 feet; длительность: Instantaneous. Подробные правила — в официальном источнике.",
+    "en": "Evocation Cantrip (Sorcerer). Casting time: Action; range: 120 feet; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#SorcerousBurst",
+  "level": 0,
+  "school": "evocation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 120
+  },
+  "attack": {
+    "attack_type": "ranged"
+  }
+}

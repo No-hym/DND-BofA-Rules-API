@@ -1,0 +1,46 @@
+{
+  "id": "spell.find_the_path",
+  "name": {
+    "ru": "Find the Path",
+    "en": "Find the Path"
+  },
+  "description": {
+    "ru": "Заклинание 6 уровня школы divination. Время: 1 minute; дистанция: Self; длительность: Concentration, up to 1 day. Подробные правила — в официальном источнике.",
+    "en": "Level 6 Divination (Bard, Cleric, Druid). Casting time: 1 minute; range: Self; duration: Concentration, up to 1 day. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#FindthePath",
+  "level": 6,
+  "school": "divination",
+  "spell_types": [
+    "divination"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "day",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.cleric",
+    "class.druid"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a set of divination tools—such as cards or runes—worth 100+ GP",
+          "ru": "Материальный компонент: a set of divination tools—such as cards or runes—worth 100+ GP"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

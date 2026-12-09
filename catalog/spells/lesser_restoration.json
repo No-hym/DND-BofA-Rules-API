@@ -1,0 +1,39 @@
+{
+  "id": "spell.lesser_restoration",
+  "name": {
+    "ru": "Lesser Restoration",
+    "en": "Lesser Restoration"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы abjuration. Время: Bonus Action; дистанция: Touch; длительность: Instantaneous. Подробные правила — в официальном источнике.",
+    "en": "Level 2 Abjuration (Bard, Cleric, Druid, Paladin, Ranger). Casting time: Bonus Action; range: Touch; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#LesserRestoration",
+  "level": 2,
+  "school": "abjuration",
+  "spell_types": [
+    "healing"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.cleric",
+    "class.druid",
+    "class.paladin",
+    "class.ranger",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual"
+}

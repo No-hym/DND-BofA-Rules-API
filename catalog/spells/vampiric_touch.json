@@ -1,0 +1,52 @@
+{
+  "id": "spell.vampiric_touch",
+  "name": {
+    "ru": "Vampiric Touch",
+    "en": "Vampiric Touch"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы necromancy. Время: Action; дистанция: Self; длительность: Concentration, up to 1 minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 3к6 некротической энергией. Полные условия применения — по ссылке на источник.",
+    "en": "Level 3 Necromancy (Sorcerer, Warlock, Wizard). Casting time: Action; range: Self; duration: Concentration, up to 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#VampiricTouch",
+  "level": 3,
+  "school": "necromancy",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "attack": {
+    "attack_type": "melee"
+  },
+  "damage": [
+    {
+      "dice_count": 3,
+      "dice_sides": 6,
+      "damage_type": "necrotic"
+    }
+  ],
+  "upcasting": {
+    "enabled": true,
+    "base_slot_level": 3,
+    "extra_damage_dice": 1
+  }
+}

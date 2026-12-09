@@ -1,0 +1,56 @@
+{
+  "id": "spell.confusion",
+  "name": {
+    "ru": "Confusion",
+    "en": "Confusion"
+  },
+  "description": {
+    "ru": "Заклинание 4 уровня школы enchantment. Время: Action; дистанция: 90 feet; длительность: Concentration, up to 1 minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Мудрости; область sphere размером 10 футов. Полные условия применения — по ссылке на источник.",
+    "en": "Level 4 Enchantment (Bard, Druid, Sorcerer, Wizard). Casting time: Action; range: 90 feet; duration: Concentration, up to 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Confusion",
+  "level": 4,
+  "school": "enchantment",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.druid",
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "three nut shells",
+          "ru": "Материальный компонент: three nut shells"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 90
+  },
+  "saving_throw": {
+    "save_ability": "wis"
+  },
+  "area": {
+    "shape": "sphere",
+    "size": 10
+  }
+}

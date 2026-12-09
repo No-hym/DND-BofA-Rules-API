@@ -1,0 +1,47 @@
+{
+  "id": "spell.eldritch_blast",
+  "name": {
+    "ru": "Eldritch Blast",
+    "en": "Eldritch Blast"
+  },
+  "description": {
+    "ru": "Заклинание заговор школы evocation. Время: Action; дистанция: 120 feet; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 1к10 силовым полем. Полные условия применения — по ссылке на источник.",
+    "en": "Evocation Cantrip (Warlock). Casting time: Action; range: 120 feet; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#EldritchBlast",
+  "level": 0,
+  "school": "evocation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.warlock"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 120
+  },
+  "attack": {
+    "attack_type": "ranged"
+  },
+  "damage": [
+    {
+      "dice_count": 1,
+      "dice_sides": 10,
+      "damage_type": "force"
+    }
+  ]
+}

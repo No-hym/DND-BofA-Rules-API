@@ -1,0 +1,43 @@
+{
+  "id": "spell.seeming",
+  "name": {
+    "ru": "Seeming",
+    "en": "Seeming"
+  },
+  "description": {
+    "ru": "Заклинание 5 уровня школы illusion. Время: Action; дистанция: 30 feet; длительность: 8 hours. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Харизмы. Полные условия применения — по ссылке на источник.",
+    "en": "Level 5 Illusion (Bard, Sorcerer, Wizard). Casting time: Action; range: 30 feet; duration: 8 hours. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Seeming",
+  "level": 5,
+  "school": "illusion",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 8
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 30
+  },
+  "saving_throw": {
+    "save_ability": "cha"
+  }
+}

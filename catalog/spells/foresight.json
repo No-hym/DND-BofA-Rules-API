@@ -1,0 +1,47 @@
+{
+  "id": "spell.foresight",
+  "name": {
+    "ru": "Foresight",
+    "en": "Foresight"
+  },
+  "description": {
+    "ru": "Заклинание 9 уровня школы divination. Время: 1 minute; дистанция: Touch; длительность: 8 hours. Подробные правила — в официальном источнике.",
+    "en": "Level 9 Divination (Bard, Druid, Warlock, Wizard). Casting time: 1 minute; range: Touch; duration: 8 hours. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Foresight",
+  "level": 9,
+  "school": "divination",
+  "spell_types": [
+    "buff"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "hour",
+    "amount": 8
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.druid",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a hummingbird feather",
+          "ru": "Материальный компонент: a hummingbird feather"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

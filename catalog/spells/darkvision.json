@@ -1,0 +1,47 @@
+{
+  "id": "spell.darkvision",
+  "name": {
+    "ru": "Darkvision",
+    "en": "Darkvision"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы transmutation. Время: Action; дистанция: Touch; длительность: 8 hours. Подробные правила — в официальном источнике.",
+    "en": "Level 2 Transmutation (Druid, Ranger, Sorcerer, Wizard). Casting time: Action; range: Touch; duration: 8 hours. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Darkvision",
+  "level": 2,
+  "school": "transmutation",
+  "spell_types": [
+    "buff"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 8
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.druid",
+    "class.ranger",
+    "class.sorcerer",
+    "class.wizard",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a dried carrot",
+          "ru": "Материальный компонент: a dried carrot"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

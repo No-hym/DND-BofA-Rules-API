@@ -1,0 +1,53 @@
+{
+  "id": "spell.geas",
+  "name": {
+    "ru": "Geas",
+    "en": "Geas"
+  },
+  "description": {
+    "ru": "Заклинание 5 уровня школы enchantment. Время: 1 minute; дистанция: 60 feet; длительность: 30 days. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 5к10 психической энергией; спасбросок Мудрости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 5 Enchantment (Bard, Cleric, Druid, Paladin, Wizard). Casting time: 1 minute; range: 60 feet; duration: 30 days. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Geas",
+  "level": 5,
+  "school": "enchantment",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "day",
+    "amount": 30
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.cleric",
+    "class.druid",
+    "class.paladin",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  },
+  "saving_throw": {
+    "save_ability": "wis"
+  },
+  "damage": [
+    {
+      "dice_count": 5,
+      "dice_sides": 10,
+      "damage_type": "psychic"
+    }
+  ]
+}

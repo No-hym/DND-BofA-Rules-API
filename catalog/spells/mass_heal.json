@@ -1,0 +1,37 @@
+{
+  "id": "spell.mass_heal",
+  "name": {
+    "ru": "Mass Heal",
+    "en": "Mass Heal"
+  },
+  "description": {
+    "ru": "Заклинание 9 уровня школы abjuration. Время: Action; дистанция: 60 feet; длительность: Instantaneous. Подробные правила — в официальном источнике.",
+    "en": "Level 9 Abjuration (Cleric). Casting time: Action; range: 60 feet; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#MassHeal",
+  "level": 9,
+  "school": "abjuration",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.cleric"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  }
+}

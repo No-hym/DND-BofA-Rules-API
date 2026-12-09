@@ -1,0 +1,46 @@
+{
+  "id": "spell.magic_jar",
+  "name": {
+    "ru": "Magic Jar",
+    "en": "Magic Jar"
+  },
+  "description": {
+    "ru": "Заклинание 6 уровня школы necromancy. Время: 1 minute; дистанция: Self; длительность: Until dispelled. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Харизмы. Полные условия применения — по ссылке на источник.",
+    "en": "Level 6 Necromancy (Wizard). Casting time: 1 minute; range: Self; duration: Until dispelled. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#MagicJar",
+  "level": 6,
+  "school": "necromancy",
+  "spell_types": [
+    "unclassified"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "special"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a gem, crystal, or reliquary worth 500+ GP",
+          "ru": "Материальный компонент: a gem, crystal, or reliquary worth 500+ GP"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "saving_throw": {
+    "save_ability": "cha"
+  }
+}

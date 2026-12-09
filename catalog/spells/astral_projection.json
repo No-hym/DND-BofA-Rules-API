@@ -1,0 +1,48 @@
+{
+  "id": "spell.astral_projection",
+  "name": {
+    "ru": "Astral Projection",
+    "en": "Astral Projection"
+  },
+  "description": {
+    "ru": "Заклинание 9 уровня школы necromancy. Время: 1 hour; дистанция: 10 feet; длительность: Until dispelled. Подробные правила — в официальном источнике.",
+    "en": "Level 9 Necromancy (Cleric, Warlock, Wizard). Casting time: 1 hour; range: 10 feet; duration: Until dispelled. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#AstralProjection",
+  "level": 9,
+  "school": "necromancy",
+  "spell_types": [
+    "movement"
+  ],
+  "casting_time": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "special"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.cleric",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "for each of the spell’s targets, one jacinth worth 1,000+ GP and one silver bar worth 100+ GP, all of which the spell consumes",
+          "ru": "Материальный компонент: for each of the spell’s targets, one jacinth worth 1,000+ GP and one silver bar worth 100+ GP, all of which the spell consumes"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 10
+  }
+}

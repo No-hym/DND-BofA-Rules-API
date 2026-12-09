@@ -1,0 +1,42 @@
+{
+  "id": "spell.snare",
+  "name": {
+    "ru": "Snare",
+    "en": "Snare"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы abjuration. Время: 1 Minute; дистанция: Touch; длительность: 8 Hours. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Ловкости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 1 abjuration. Casting time: 1 Minute; range: Touch; duration: 8 Hours. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/14600-snare",
+  "level": 1,
+  "school": "abjuration",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "hour",
+    "amount": 8
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.artificer",
+    "class.druid",
+    "class.ranger",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": false,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "concentration": false,
+  "saving_throw": {
+    "save_ability": "dex"
+  }
+}

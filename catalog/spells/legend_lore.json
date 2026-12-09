@@ -1,0 +1,45 @@
+{
+  "id": "spell.legend_lore",
+  "name": {
+    "ru": "Legend Lore",
+    "en": "Legend Lore"
+  },
+  "description": {
+    "ru": "Заклинание 5 уровня школы divination. Время: 10 minutes; дистанция: Self; длительность: Instantaneous. Подробные правила — в официальном источнике.",
+    "en": "Level 5 Divination (Bard, Cleric, Wizard). Casting time: 10 minutes; range: Self; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#LegendLore",
+  "level": 5,
+  "school": "divination",
+  "spell_types": [
+    "utility"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.cleric",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "incense worth 250+ GP, which the spell consumes, and four ivory strips worth 50+ GP each",
+          "ru": "Материальный компонент: incense worth 250+ GP, which the spell consumes, and four ivory strips worth 50+ GP each"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

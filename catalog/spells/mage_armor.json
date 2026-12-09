@@ -1,0 +1,44 @@
+{
+  "id": "spell.mage_armor",
+  "name": {
+    "ru": "Mage Armor",
+    "en": "Mage Armor"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы abjuration. Время: Action; дистанция: Touch; длительность: 8 hours. Подробные правила — в официальном источнике.",
+    "en": "Level 1 Abjuration (Sorcerer, Wizard). Casting time: Action; range: Touch; duration: 8 hours. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#MageArmor",
+  "level": 1,
+  "school": "abjuration",
+  "spell_types": [
+    "buff"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 8
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a piece of cured leather",
+          "ru": "Материальный компонент: a piece of cured leather"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

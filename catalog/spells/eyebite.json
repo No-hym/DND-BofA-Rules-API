@@ -1,0 +1,41 @@
+{
+  "id": "spell.eyebite",
+  "name": {
+    "ru": "Eyebite",
+    "en": "Eyebite"
+  },
+  "description": {
+    "ru": "Заклинание 6 уровня школы necromancy. Время: Action; дистанция: Self; длительность: Concentration, up to 1 minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Мудрости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 6 Necromancy (Bard, Sorcerer, Warlock, Wizard). Casting time: Action; range: Self; duration: Concentration, up to 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Eyebite",
+  "level": 6,
+  "school": "necromancy",
+  "spell_types": [
+    "unclassified"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "saving_throw": {
+    "save_ability": "wis"
+  }
+}

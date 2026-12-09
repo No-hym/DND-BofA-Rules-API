@@ -1,0 +1,53 @@
+{
+  "id": "spell.alarm",
+  "name": {
+    "ru": "Alarm",
+    "en": "Alarm"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы abjuration. Время: 1 minute or Ritual; дистанция: 30 feet; длительность: 8 hours. Подробные правила — в официальном источнике. Проверенные параметры эффекта: область cube размером 20 футов. Полные условия применения — по ссылке на источник.",
+    "en": "Level 1 Abjuration (Ranger, Wizard). Casting time: 1 minute or Ritual; range: 30 feet; duration: 8 hours. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Alarm",
+  "level": 1,
+  "school": "abjuration",
+  "spell_types": [
+    "divination"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "hour",
+    "amount": 8
+  },
+  "concentration": false,
+  "ritual": true,
+  "class_ids": [
+    "class.ranger",
+    "class.wizard",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a bell and silver wire",
+          "ru": "Материальный компонент: a bell and silver wire"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 30
+  },
+  "area": {
+    "shape": "cube",
+    "size": 20
+  }
+}

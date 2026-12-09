@@ -1,0 +1,46 @@
+{
+  "id": "spell.fly",
+  "name": {
+    "ru": "Fly",
+    "en": "Fly"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы transmutation. Время: Action; дистанция: Touch; длительность: Concentration, up to 10 minutes. Подробные правила — в официальном источнике.",
+    "en": "Level 3 Transmutation (Sorcerer, Warlock, Wizard). Casting time: Action; range: Touch; duration: Concentration, up to 10 minutes. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Fly",
+  "level": 3,
+  "school": "transmutation",
+  "spell_types": [
+    "unclassified"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a feather",
+          "ru": "Материальный компонент: a feather"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

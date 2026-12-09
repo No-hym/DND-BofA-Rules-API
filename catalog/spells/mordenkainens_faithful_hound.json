@@ -1,0 +1,57 @@
+{
+  "id": "spell.mordenkainens_faithful_hound",
+  "name": {
+    "ru": "Mordenkainen’s Faithful Hound",
+    "en": "Mordenkainen’s Faithful Hound"
+  },
+  "description": {
+    "ru": "Заклинание 4 уровня школы conjuration. Время: Action; дистанция: 30 feet; длительность: 8 Hours. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 4к8 силовым полем; спасбросок Ловкости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 4 Conjuration (Wizard). Casting time: Action; range: 30 feet; duration: 8 Hours. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#MordenkainensFaithfulHound",
+  "level": 4,
+  "school": "conjuration",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 8
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.wizard",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a silver whistle",
+          "ru": "Материальный компонент: a silver whistle"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 30
+  },
+  "saving_throw": {
+    "save_ability": "dex"
+  },
+  "damage": [
+    {
+      "dice_count": 4,
+      "dice_sides": 8,
+      "damage_type": "force"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "spell.thunder_step",
+  "name": {
+    "ru": "Thunder Step",
+    "en": "Thunder Step"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы conjuration. Время: 1 Action; дистанция: 90 ft.; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Телосложения. Полные условия применения — по ссылке на источник.",
+    "en": "Level 3 conjuration. Casting time: 1 Action; range: 90 ft.; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/14613-thunder-step",
+  "level": 3,
+  "school": "conjuration",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 90
+  },
+  "concentration": false,
+  "saving_throw": {
+    "save_ability": "con"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "spell.searing_smite",
+  "name": {
+    "ru": "Searing Smite",
+    "en": "Searing Smite"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы evocation. Время: Bonus Action, which you take immediately after hitting a target with a Melee weapon or an Unarmed Strike; дистанция: Self; длительность: 1 minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 1к6 огнём; спасбросок Телосложения. Полные условия применения — по ссылке на источник.",
+    "en": "Level 1 Evocation (Paladin). Casting time: Bonus Action, which you take immediately after hitting a target with a Melee weapon or an Unarmed Strike; range: Self; duration: 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#SearingSmite",
+  "level": 1,
+  "school": "evocation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.paladin"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false
+  },
+  "automation_mode": "manual",
+  "saving_throw": {
+    "save_ability": "con"
+  },
+  "damage": [
+    {
+      "dice_count": 1,
+      "dice_sides": 6,
+      "damage_type": "fire"
+    }
+  ],
+  "upcasting": {
+    "enabled": true,
+    "base_slot_level": 1,
+    "extra_damage_dice": 1
+  }
+}

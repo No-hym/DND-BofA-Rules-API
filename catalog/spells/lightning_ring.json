@@ -1,0 +1,40 @@
+{
+  "id": "spell.lightning_ring",
+  "name": {
+    "ru": "Lightning Ring",
+    "en": "Lightning Ring"
+  },
+  "description": {
+    "ru": "Заклинание 8 уровня школы evocation. Время: 1 Bonus Action; дистанция: Self (10 ft. ); длительность: 10 Minutes. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Телосложения. Полные условия применения — по ссылке на источник.",
+    "en": "Level 8 evocation. Casting time: 1 Bonus Action; range: Self (10 ft. ); duration: 10 Minutes. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/3360235-lightning-ring",
+  "level": 8,
+  "school": "evocation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.druid",
+    "class.sorcerer",
+    "class.warlock"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "concentration": true,
+  "saving_throw": {
+    "save_ability": "con"
+  }
+}

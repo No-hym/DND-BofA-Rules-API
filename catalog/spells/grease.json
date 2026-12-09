@@ -1,0 +1,51 @@
+{
+  "id": "spell.grease",
+  "name": {
+    "ru": "Grease",
+    "en": "Grease"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы conjuration. Время: Action; дистанция: 60 feet; длительность: 1 minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Ловкости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 1 Conjuration (Sorcerer, Wizard). Casting time: Action; range: 60 feet; duration: 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Grease",
+  "level": 1,
+  "school": "conjuration",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer",
+    "class.wizard",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a bit of pork rind or butter",
+          "ru": "Материальный компонент: a bit of pork rind or butter"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  },
+  "saving_throw": {
+    "save_ability": "dex"
+  }
+}

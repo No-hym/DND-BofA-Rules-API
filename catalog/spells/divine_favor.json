@@ -1,0 +1,42 @@
+{
+  "id": "spell.divine_favor",
+  "name": {
+    "ru": "Divine Favor",
+    "en": "Divine Favor"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы transmutation. Время: Bonus Action; дистанция: Self; длительность: 1 minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 1к4 излучением. Полные условия применения — по ссылке на источник.",
+    "en": "Level 1 Transmutation (Paladin). Casting time: Bonus Action; range: Self; duration: 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#DivineFavor",
+  "level": 1,
+  "school": "transmutation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.paladin"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "damage": [
+    {
+      "dice_count": 1,
+      "dice_sides": 4,
+      "damage_type": "radiant"
+    }
+  ]
+}

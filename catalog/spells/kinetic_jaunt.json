@@ -1,0 +1,38 @@
+{
+  "id": "spell.kinetic_jaunt",
+  "name": {
+    "ru": "Kinetic Jaunt",
+    "en": "Kinetic Jaunt"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы transmutation. Время: 1 Bonus Action; дистанция: Self; длительность: 1 Minute. Подробные правила — в официальном источнике.",
+    "en": "Level 2 transmutation. Casting time: 1 Bonus Action; range: Self; duration: 1 Minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/1239803-kinetic-jaunt",
+  "level": 2,
+  "school": "transmutation",
+  "spell_types": [
+    "buff"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.artificer",
+    "class.bard",
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": false,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "concentration": true
+}

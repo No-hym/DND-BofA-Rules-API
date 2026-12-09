@@ -1,0 +1,40 @@
+{
+  "id": "spell.motivational_speech",
+  "name": {
+    "ru": "Motivational Speech",
+    "en": "Motivational Speech"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы enchantment. Время: 1 Minute; дистанция: 60 ft.; длительность: 1 Hour. Подробные правила — в официальном источнике.",
+    "en": "Level 3 enchantment. Casting time: 1 Minute; range: 60 ft.; duration: 1 Hour. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/188142-motivational-speech",
+  "level": 3,
+  "school": "enchantment",
+  "spell_types": [
+    "buff"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.cleric"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  },
+  "concentration": false
+}

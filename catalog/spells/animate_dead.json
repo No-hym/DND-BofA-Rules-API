@@ -1,0 +1,47 @@
+{
+  "id": "spell.animate_dead",
+  "name": {
+    "ru": "Animate Dead",
+    "en": "Animate Dead"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы necromancy. Время: 1 minute; дистанция: 10 feet; длительность: Instantaneous. Подробные правила — в официальном источнике.",
+    "en": "Level 3 Necromancy (Cleric, Wizard). Casting time: 1 minute; range: 10 feet; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#AnimateDead",
+  "level": 3,
+  "school": "necromancy",
+  "spell_types": [
+    "creation"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.cleric",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a drop of blood, a piece of flesh, and a pinch of bone dust",
+          "ru": "Материальный компонент: a drop of blood, a piece of flesh, and a pinch of bone dust"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 10
+  }
+}

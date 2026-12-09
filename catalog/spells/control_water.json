@@ -1,0 +1,61 @@
+{
+  "id": "spell.control_water",
+  "name": {
+    "ru": "Control Water",
+    "en": "Control Water"
+  },
+  "description": {
+    "ru": "Заклинание 4 уровня школы transmutation. Время: Action; дистанция: 300 feet; длительность: Concentration, up to 10 minutes. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 2к8 дробящий; спасбросок Силы. Полные условия применения — по ссылке на источник.",
+    "en": "Level 4 Transmutation (Cleric, Druid, Wizard). Casting time: Action; range: 300 feet; duration: Concentration, up to 10 minutes. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#ControlWater",
+  "level": 4,
+  "school": "transmutation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.cleric",
+    "class.druid",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a mixture of water and dust",
+          "ru": "Материальный компонент: a mixture of water and dust"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 300
+  },
+  "saving_throw": {
+    "save_ability": "str",
+    "on_save_success": {
+      "damage": "half"
+    }
+  },
+  "damage": [
+    {
+      "dice_count": 2,
+      "dice_sides": 8,
+      "damage_type": "bludgeoning"
+    }
+  ]
+}

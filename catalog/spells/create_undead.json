@@ -1,0 +1,48 @@
+{
+  "id": "spell.create_undead",
+  "name": {
+    "ru": "Create Undead",
+    "en": "Create Undead"
+  },
+  "description": {
+    "ru": "Заклинание 6 уровня школы necromancy. Время: 1 minute; дистанция: 10 feet; длительность: Instantaneous. Подробные правила — в официальном источнике.",
+    "en": "Level 6 Necromancy (Cleric, Warlock, Wizard). Casting time: 1 minute; range: 10 feet; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#CreateUndead",
+  "level": 6,
+  "school": "necromancy",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.cleric",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "one 150+ GP black onyx stone for each corpse",
+          "ru": "Материальный компонент: one 150+ GP black onyx stone for each corpse"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 10
+  }
+}

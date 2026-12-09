@@ -1,0 +1,59 @@
+{
+  "id": "spell.wall_of_thorns",
+  "name": {
+    "ru": "Wall of Thorns",
+    "en": "Wall of Thorns"
+  },
+  "description": {
+    "ru": "Заклинание 6 уровня школы conjuration. Время: Action; дистанция: 120 feet; длительность: Concentration, up to 10 minutes. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 7к8 колющий; спасбросок Ловкости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 6 Conjuration (Druid). Casting time: Action; range: 120 feet; duration: Concentration, up to 10 minutes. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#WallofThorns",
+  "level": 6,
+  "school": "conjuration",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.druid"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a handful of thorns",
+          "ru": "Материальный компонент: a handful of thorns"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 120
+  },
+  "saving_throw": {
+    "save_ability": "dex",
+    "on_save_success": {
+      "damage": "half"
+    }
+  },
+  "damage": [
+    {
+      "dice_count": 7,
+      "dice_sides": 8,
+      "damage_type": "piercing"
+    }
+  ]
+}

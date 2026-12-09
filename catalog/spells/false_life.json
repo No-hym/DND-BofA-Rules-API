@@ -1,0 +1,44 @@
+{
+  "id": "spell.false_life",
+  "name": {
+    "ru": "False Life",
+    "en": "False Life"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы necromancy. Время: Action; дистанция: Self; длительность: Instantaneous. Подробные правила — в официальном источнике.",
+    "en": "Level 1 Necromancy (Sorcerer, Wizard). Casting time: Action; range: Self; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#FalseLife",
+  "level": 1,
+  "school": "necromancy",
+  "spell_types": [
+    "buff"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer",
+    "class.wizard",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a drop of alcohol",
+          "ru": "Материальный компонент: a drop of alcohol"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

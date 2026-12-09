@@ -1,0 +1,39 @@
+{
+  "id": "spell.magic_weapon",
+  "name": {
+    "ru": "Magic Weapon",
+    "en": "Magic Weapon"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы transmutation. Время: Bonus Action; дистанция: Touch; длительность: 1 hour. Подробные правила — в официальном источнике.",
+    "en": "Level 2 Transmutation (Paladin, Ranger, Sorcerer, Wizard). Casting time: Bonus Action; range: Touch; duration: 1 hour. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#MagicWeapon",
+  "level": 2,
+  "school": "transmutation",
+  "spell_types": [
+    "buff"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.paladin",
+    "class.ranger",
+    "class.sorcerer",
+    "class.wizard",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual"
+}

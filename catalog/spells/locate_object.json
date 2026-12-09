@@ -1,0 +1,48 @@
+{
+  "id": "spell.locate_object",
+  "name": {
+    "ru": "Locate Object",
+    "en": "Locate Object"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы divination. Время: Action; дистанция: Self; длительность: Concentration, up to 10 minutes. Подробные правила — в официальном источнике.",
+    "en": "Level 2 Divination (Bard, Cleric, Druid, Paladin, Ranger, Wizard). Casting time: Action; range: Self; duration: Concentration, up to 10 minutes. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#LocateObject",
+  "level": 2,
+  "school": "divination",
+  "spell_types": [
+    "divination"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.cleric",
+    "class.druid",
+    "class.paladin",
+    "class.ranger",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a forked twig",
+          "ru": "Материальный компонент: a forked twig"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

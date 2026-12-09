@@ -1,0 +1,38 @@
+{
+  "id": "spell.arcane_pulse",
+  "name": {
+    "ru": "Arcane Pulse",
+    "en": "Arcane Pulse"
+  },
+  "description": {
+    "ru": "Заклинание заговор школы evocation. Время: 1 Action; дистанция: Self (10 ft. ); длительность: 1 Round. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Телосложения. Полные условия применения — по ссылке на источник.",
+    "en": "Cantrip evocation. Casting time: 1 Action; range: Self (10 ft. ); duration: 1 Round. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/3415684-arcane-pulse",
+  "level": 0,
+  "school": "evocation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "round",
+    "amount": 1
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "concentration": false,
+  "saving_throw": {
+    "save_ability": "con"
+  }
+}

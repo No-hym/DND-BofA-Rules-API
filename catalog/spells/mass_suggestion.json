@@ -1,0 +1,51 @@
+{
+  "id": "spell.mass_suggestion",
+  "name": {
+    "ru": "Mass Suggestion",
+    "en": "Mass Suggestion"
+  },
+  "description": {
+    "ru": "Заклинание 6 уровня школы enchantment. Время: Action; дистанция: 60 feet; длительность: 24 hours. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Мудрости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 6 Enchantment (Bard, Sorcerer, Wizard). Casting time: Action; range: 60 feet; duration: 24 hours. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#MassSuggestion",
+  "level": 6,
+  "school": "enchantment",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 24
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "materials": [
+      {
+        "description": {
+          "en": "a snake’s tongue",
+          "ru": "Материальный компонент: a snake’s tongue"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  },
+  "saving_throw": {
+    "save_ability": "wis"
+  }
+}

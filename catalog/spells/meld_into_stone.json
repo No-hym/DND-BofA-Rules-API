@@ -1,0 +1,44 @@
+{
+  "id": "spell.meld_into_stone",
+  "name": {
+    "ru": "Meld into Stone",
+    "en": "Meld into Stone"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы transmutation. Время: Action or Ritual; дистанция: Touch; длительность: 8 hours. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 6к6 силовым полем. Полные условия применения — по ссылке на источник.",
+    "en": "Level 3 Transmutation (Cleric, Druid, Ranger). Casting time: Action or Ritual; range: Touch; duration: 8 hours. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#MeldintoStone",
+  "level": 3,
+  "school": "transmutation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 8
+  },
+  "concentration": false,
+  "ritual": true,
+  "class_ids": [
+    "class.cleric",
+    "class.druid",
+    "class.ranger"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "damage": [
+    {
+      "dice_count": 6,
+      "dice_sides": 6,
+      "damage_type": "force"
+    }
+  ]
+}

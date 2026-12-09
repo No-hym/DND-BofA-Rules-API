@@ -1,0 +1,56 @@
+{
+  "id": "spell.weird",
+  "name": {
+    "ru": "Weird",
+    "en": "Weird"
+  },
+  "description": {
+    "ru": "Заклинание 9 уровня школы illusion. Время: Action; дистанция: 120 feet; длительность: Concentration, up to 1 minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 10к10 психической энергией; спасбросок Мудрости; область sphere размером 30 футов. Полные условия применения — по ссылке на источник.",
+    "en": "Level 9 Illusion (Warlock, Wizard). Casting time: Action; range: 120 feet; duration: Concentration, up to 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Weird",
+  "level": 9,
+  "school": "illusion",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 120
+  },
+  "saving_throw": {
+    "save_ability": "wis",
+    "on_save_success": {
+      "damage": "half"
+    }
+  },
+  "damage": [
+    {
+      "dice_count": 10,
+      "dice_sides": 10,
+      "damage_type": "psychic"
+    }
+  ],
+  "area": {
+    "shape": "sphere",
+    "size": 30
+  }
+}

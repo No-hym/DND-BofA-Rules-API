@@ -1,0 +1,50 @@
+{
+  "id": "spell.water_breathing",
+  "name": {
+    "ru": "Water Breathing",
+    "en": "Water Breathing"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы transmutation. Время: Action or Ritual; дистанция: 30 feet; длительность: 24 hours. Подробные правила — в официальном источнике.",
+    "en": "Level 3 Transmutation (Druid, Ranger, Sorcerer, Wizard). Casting time: Action or Ritual; range: 30 feet; duration: 24 hours. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#WaterBreathing",
+  "level": 3,
+  "school": "transmutation",
+  "spell_types": [
+    "buff"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 24
+  },
+  "concentration": false,
+  "ritual": true,
+  "class_ids": [
+    "class.druid",
+    "class.ranger",
+    "class.sorcerer",
+    "class.wizard",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a short reed",
+          "ru": "Материальный компонент: a short reed"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 30
+  }
+}

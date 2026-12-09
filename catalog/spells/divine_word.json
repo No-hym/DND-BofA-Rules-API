@@ -1,0 +1,40 @@
+{
+  "id": "spell.divine_word",
+  "name": {
+    "ru": "Divine Word",
+    "en": "Divine Word"
+  },
+  "description": {
+    "ru": "Заклинание 7 уровня школы evocation. Время: Bonus Action; дистанция: 30 feet; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Харизмы. Полные условия применения — по ссылке на источник.",
+    "en": "Level 7 Evocation (Cleric). Casting time: Bonus Action; range: 30 feet; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#DivineWord",
+  "level": 7,
+  "school": "evocation",
+  "spell_types": [
+    "unclassified"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.cleric"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 30
+  },
+  "saving_throw": {
+    "save_ability": "cha"
+  }
+}

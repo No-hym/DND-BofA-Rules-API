@@ -1,0 +1,47 @@
+{
+  "id": "spell.jump",
+  "name": {
+    "ru": "Jump",
+    "en": "Jump"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы transmutation. Время: Bonus Action; дистанция: Touch; длительность: 1 minute. Подробные правила — в официальном источнике.",
+    "en": "Level 1 Transmutation (Druid, Ranger, Sorcerer, Wizard). Casting time: Bonus Action; range: Touch; duration: 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Jump",
+  "level": 1,
+  "school": "transmutation",
+  "spell_types": [
+    "unclassified"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.druid",
+    "class.ranger",
+    "class.sorcerer",
+    "class.wizard",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a grasshopper’s hind leg",
+          "ru": "Материальный компонент: a grasshopper’s hind leg"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

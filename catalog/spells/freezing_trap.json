@@ -1,0 +1,41 @@
+{
+  "id": "spell.freezing_trap",
+  "name": {
+    "ru": "Freezing Trap",
+    "en": "Freezing Trap"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы evocation. Время: 1 Action; дистанция: 60 ft.; длительность: 1 Minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Телосложения. Полные условия применения — по ссылке на источник.",
+    "en": "Level 1 evocation. Casting time: 1 Action; range: 60 ft.; duration: 1 Minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/3415666-freezing-trap",
+  "level": 1,
+  "school": "evocation",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.ranger"
+  ],
+  "components": {
+    "verbal": false,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  },
+  "concentration": true,
+  "saving_throw": {
+    "save_ability": "con"
+  }
+}

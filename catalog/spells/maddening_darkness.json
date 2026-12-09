@@ -1,0 +1,41 @@
+{
+  "id": "spell.maddening_darkness",
+  "name": {
+    "ru": "Maddening Darkness",
+    "en": "Maddening Darkness"
+  },
+  "description": {
+    "ru": "Заклинание 8 уровня школы evocation. Время: 1 Action; дистанция: 150 ft. (60 ft. ); длительность: 10 Minutes. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Мудрости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 8 evocation. Casting time: 1 Action; range: 150 ft. (60 ft. ); duration: 10 Minutes. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/14881-maddening-darkness",
+  "level": 8,
+  "school": "evocation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.warlock"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 150
+  },
+  "concentration": true,
+  "saving_throw": {
+    "save_ability": "wis"
+  }
+}

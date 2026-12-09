@@ -1,0 +1,48 @@
+{
+  "id": "spell.mordenkainens_magnificent_mansion",
+  "name": {
+    "ru": "Mordenkainen’s Magnificent Mansion",
+    "en": "Mordenkainen’s Magnificent Mansion"
+  },
+  "description": {
+    "ru": "Заклинание 7 уровня школы conjuration. Время: 1 Minute; дистанция: 300 feet; длительность: 24 Hours. Подробные правила — в официальном источнике.",
+    "en": "Level 7 Conjuration (Bard, Wizard). Casting time: 1 Minute; range: 300 feet; duration: 24 Hours. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#MordenkainensMagnificentMansion",
+  "level": 7,
+  "school": "conjuration",
+  "spell_types": [
+    "unclassified"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "hour",
+    "amount": 24
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a miniature door worth 15+ GP",
+          "ru": "Материальный компонент: a miniature door worth 15+ GP"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 300
+  }
+}

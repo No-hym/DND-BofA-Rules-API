@@ -1,0 +1,42 @@
+{
+  "id": "spell.sequester",
+  "name": {
+    "ru": "Sequester",
+    "en": "Sequester"
+  },
+  "description": {
+    "ru": "Заклинание 7 уровня школы transmutation. Время: Action; дистанция: Touch; длительность: Until dispelled. Подробные правила — в официальном источнике.",
+    "en": "Level 7 Transmutation (Wizard). Casting time: Action; range: Touch; duration: Until dispelled. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Sequester",
+  "level": 7,
+  "school": "transmutation",
+  "spell_types": [
+    "unclassified"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "special"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "gem dust worth 5,000+ GP, which the spell consumes",
+          "ru": "Материальный компонент: gem dust worth 5,000+ GP, which the spell consumes"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "spell.ensnaring_strike",
+  "name": {
+    "ru": "Ensnaring Strike",
+    "en": "Ensnaring Strike"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы conjuration. Время: Bonus Action, which you take immediately after hitting a creature with a weapon; дистанция: Self; длительность: Concentration, up to 1 minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 1к6 колющий; спасбросок Силы. Полные условия применения — по ссылке на источник.",
+    "en": "Level 1 Conjuration (Ranger). Casting time: Bonus Action, which you take immediately after hitting a creature with a weapon; range: Self; duration: Concentration, up to 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#EnsnaringStrike",
+  "level": 1,
+  "school": "conjuration",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.ranger"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false
+  },
+  "automation_mode": "manual",
+  "saving_throw": {
+    "save_ability": "str"
+  },
+  "damage": [
+    {
+      "dice_count": 1,
+      "dice_sides": 6,
+      "damage_type": "piercing"
+    }
+  ],
+  "upcasting": {
+    "enabled": true,
+    "base_slot_level": 1,
+    "extra_damage_dice": 1
+  }
+}

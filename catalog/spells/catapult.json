@@ -1,0 +1,42 @@
+{
+  "id": "spell.catapult",
+  "name": {
+    "ru": "Catapult",
+    "en": "Catapult"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы transmutation. Время: 1 Action; дистанция: 60 ft.; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Ловкости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 1 transmutation. Casting time: 1 Action; range: 60 ft.; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/2372-catapult",
+  "level": 1,
+  "school": "transmutation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.artificer",
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": false,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  },
+  "concentration": false,
+  "saving_throw": {
+    "save_ability": "dex"
+  }
+}

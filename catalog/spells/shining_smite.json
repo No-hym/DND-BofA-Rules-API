@@ -1,0 +1,47 @@
+{
+  "id": "spell.shining_smite",
+  "name": {
+    "ru": "Shining Smite",
+    "en": "Shining Smite"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы transmutation. Время: Bonus Action; дистанция: Self; длительность: 1 Minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 2к6 излучением. Полные условия применения — по ссылке на источник.",
+    "en": "Level 2 Transmutation (Paladin). Casting time: Bonus Action; range: Self; duration: 1 Minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#ShiningSmite",
+  "level": 2,
+  "school": "transmutation",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.paladin"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false
+  },
+  "automation_mode": "manual",
+  "damage": [
+    {
+      "dice_count": 2,
+      "dice_sides": 6,
+      "damage_type": "radiant"
+    }
+  ],
+  "upcasting": {
+    "enabled": true,
+    "base_slot_level": 2,
+    "extra_damage_dice": 1
+  }
+}

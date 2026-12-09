@@ -1,0 +1,40 @@
+{
+  "id": "spell.demiplane",
+  "name": {
+    "ru": "Demiplane",
+    "en": "Demiplane"
+  },
+  "description": {
+    "ru": "Заклинание 8 уровня школы conjuration. Время: Action; дистанция: 60 feet; длительность: 1 hour. Подробные правила — в официальном источнике.",
+    "en": "Level 8 Conjuration (Sorcerer, Warlock, Wizard). Casting time: Action; range: 60 feet; duration: 1 hour. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Demiplane",
+  "level": 8,
+  "school": "conjuration",
+  "spell_types": [
+    "utility"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": false,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  }
+}

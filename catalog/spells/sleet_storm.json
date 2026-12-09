@@ -1,0 +1,55 @@
+{
+  "id": "spell.sleet_storm",
+  "name": {
+    "ru": "Sleet Storm",
+    "en": "Sleet Storm"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы conjuration. Время: Action; дистанция: 150 feet; длительность: Concentration, up to 1 minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Ловкости; область cylinder размером 20 футов. Полные условия применения — по ссылке на источник.",
+    "en": "Level 3 Conjuration (Druid, Sorcerer, Wizard). Casting time: Action; range: 150 feet; duration: Concentration, up to 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#SleetStorm",
+  "level": 3,
+  "school": "conjuration",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.druid",
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a miniature umbrella",
+          "ru": "Материальный компонент: a miniature umbrella"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 150
+  },
+  "saving_throw": {
+    "save_ability": "dex"
+  },
+  "area": {
+    "shape": "cylinder",
+    "size": 20
+  }
+}

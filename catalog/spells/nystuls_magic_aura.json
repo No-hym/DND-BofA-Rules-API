@@ -1,0 +1,43 @@
+{
+  "id": "spell.nystuls_magic_aura",
+  "name": {
+    "ru": "Nystul’s Magic Aura",
+    "en": "Nystul’s Magic Aura"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы illusion. Время: Action; дистанция: Touch; длительность: 24 Hours. Подробные правила — в официальном источнике.",
+    "en": "Level 2 Illusion (Wizard). Casting time: Action; range: Touch; duration: 24 Hours. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#NystulsMagicAura",
+  "level": 2,
+  "school": "illusion",
+  "spell_types": [
+    "illusion"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 24
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a small square of silk",
+          "ru": "Материальный компонент: a small square of silk"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

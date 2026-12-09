@@ -1,0 +1,48 @@
+{
+  "id": "spell.mending",
+  "name": {
+    "ru": "Mending",
+    "en": "Mending"
+  },
+  "description": {
+    "ru": "Заклинание заговор школы transmutation. Время: 1 minute; дистанция: Touch; длительность: Instantaneous. Подробные правила — в официальном источнике.",
+    "en": "Transmutation Cantrip (Bard, Cleric, Druid, Sorcerer, Wizard). Casting time: 1 minute; range: Touch; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Mending",
+  "level": 0,
+  "school": "transmutation",
+  "spell_types": [
+    "utility"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.cleric",
+    "class.druid",
+    "class.sorcerer",
+    "class.wizard",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "two lodestones",
+          "ru": "Материальный компонент: two lodestones"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

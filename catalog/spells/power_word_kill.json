@@ -1,0 +1,47 @@
+{
+  "id": "spell.power_word_kill",
+  "name": {
+    "ru": "Power Word Kill",
+    "en": "Power Word Kill"
+  },
+  "description": {
+    "ru": "Заклинание 9 уровня школы enchantment. Время: Action; дистанция: 60 feet; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 12к12 психической энергией. Полные условия применения — по ссылке на источник.",
+    "en": "Level 9 Enchantment (Bard, Sorcerer, Warlock, Wizard). Casting time: Action; range: 60 feet; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#PowerWordKill",
+  "level": 9,
+  "school": "enchantment",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  },
+  "damage": [
+    {
+      "dice_count": 12,
+      "dice_sides": 12,
+      "damage_type": "psychic"
+    }
+  ]
+}

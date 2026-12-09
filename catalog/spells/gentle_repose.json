@@ -1,0 +1,45 @@
+{
+  "id": "spell.gentle_repose",
+  "name": {
+    "ru": "Gentle Repose",
+    "en": "Gentle Repose"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы necromancy. Время: Action or Ritual; дистанция: Touch; длительность: 10 days. Подробные правила — в официальном источнике.",
+    "en": "Level 2 Necromancy (Cleric, Paladin, Wizard). Casting time: Action or Ritual; range: Touch; duration: 10 days. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#GentleRepose",
+  "level": 2,
+  "school": "necromancy",
+  "spell_types": [
+    "unclassified"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "day",
+    "amount": 10
+  },
+  "concentration": false,
+  "ritual": true,
+  "class_ids": [
+    "class.cleric",
+    "class.paladin",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "2 Copper Pieces, which the spell consumes",
+          "ru": "Материальный компонент: 2 Copper Pieces, which the spell consumes"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

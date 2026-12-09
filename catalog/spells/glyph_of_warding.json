@@ -1,0 +1,53 @@
+{
+  "id": "spell.glyph_of_warding",
+  "name": {
+    "ru": "Glyph of Warding",
+    "en": "Glyph of Warding"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы abjuration. Время: 1 hour; дистанция: Touch; длительность: Until dispelled or triggered. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Ловкости; область sphere размером 20 футов. Полные условия применения — по ссылке на источник.",
+    "en": "Level 3 Abjuration (Bard, Cleric, Wizard). Casting time: 1 hour; range: Touch; duration: Until dispelled or triggered. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#GlyphofWarding",
+  "level": 3,
+  "school": "abjuration",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "special"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.cleric",
+    "class.wizard",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "powdered diamond worth 200+ GP, which the spell consumes",
+          "ru": "Материальный компонент: powdered diamond worth 200+ GP, which the spell consumes"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "saving_throw": {
+    "save_ability": "dex"
+  },
+  "area": {
+    "shape": "sphere",
+    "size": 20
+  }
+}

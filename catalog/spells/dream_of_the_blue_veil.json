@@ -1,0 +1,41 @@
+{
+  "id": "spell.dream_of_the_blue_veil",
+  "name": {
+    "ru": "Dream of the Blue Veil",
+    "en": "Dream of the Blue Veil"
+  },
+  "description": {
+    "ru": "Заклинание 7 уровня школы conjuration. Время: 10 Minutes; дистанция: 20 ft.; длительность: 6 Hours. Подробные правила — в официальном источнике.",
+    "en": "Level 7 conjuration. Casting time: 10 Minutes; range: 20 ft.; duration: 6 Hours. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/717915-dream-of-the-blue-veil",
+  "level": 7,
+  "school": "conjuration",
+  "spell_types": [
+    "movement"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 10
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "hour",
+    "amount": 6
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.sorcerer",
+    "class.warlock"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 20
+  },
+  "concentration": false
+}

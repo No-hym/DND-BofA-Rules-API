@@ -1,0 +1,48 @@
+{
+  "id": "spell.haste",
+  "name": {
+    "ru": "Haste",
+    "en": "Haste"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы transmutation. Время: Action; дистанция: 30 feet; длительность: Concentration, up to 1 minute. Подробные правила — в официальном источнике.",
+    "en": "Level 3 Transmutation (Sorcerer, Wizard). Casting time: Action; range: 30 feet; duration: Concentration, up to 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Haste",
+  "level": 3,
+  "school": "transmutation",
+  "spell_types": [
+    "buff"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.sorcerer",
+    "class.wizard",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a shaving of licorice root",
+          "ru": "Материальный компонент: a shaving of licorice root"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 30
+  }
+}

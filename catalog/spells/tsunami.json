@@ -1,0 +1,52 @@
+{
+  "id": "spell.tsunami",
+  "name": {
+    "ru": "Tsunami",
+    "en": "Tsunami"
+  },
+  "description": {
+    "ru": "Заклинание 8 уровня школы conjuration. Время: 1 Minute; дистанция: 1 Mile; длительность: 6 Rounds. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 6к10 дробящий; спасбросок Силы. Полные условия применения — по ссылке на источник.",
+    "en": "Level 8 Conjuration (Druid). Casting time: 1 Minute; range: 1 Mile; duration: 6 Rounds. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Tsunami",
+  "level": 8,
+  "school": "conjuration",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "round",
+    "amount": 6
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.druid"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 5280
+  },
+  "saving_throw": {
+    "save_ability": "str",
+    "on_save_success": {
+      "damage": "half"
+    }
+  },
+  "damage": [
+    {
+      "dice_count": 6,
+      "dice_sides": 10,
+      "damage_type": "bludgeoning"
+    }
+  ]
+}

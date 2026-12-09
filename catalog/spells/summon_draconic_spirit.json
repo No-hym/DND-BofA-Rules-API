@@ -1,0 +1,40 @@
+{
+  "id": "spell.summon_draconic_spirit",
+  "name": {
+    "ru": "Summon Draconic Spirit",
+    "en": "Summon Draconic Spirit"
+  },
+  "description": {
+    "ru": "Заклинание 5 уровня школы conjuration. Время: 1 Action; дистанция: 60 ft.; длительность: 1 Hour. Подробные правила — в официальном источнике.",
+    "en": "Level 5 conjuration. Casting time: 1 Action; range: 60 ft.; duration: 1 Hour. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/1183868-summon-draconic-spirit",
+  "level": 5,
+  "school": "conjuration",
+  "spell_types": [
+    "summoning"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.druid",
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  },
+  "concentration": true
+}

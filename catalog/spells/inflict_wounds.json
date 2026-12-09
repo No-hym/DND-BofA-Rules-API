@@ -1,0 +1,52 @@
+{
+  "id": "spell.inflict_wounds",
+  "name": {
+    "ru": "Inflict Wounds",
+    "en": "Inflict Wounds"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы necromancy. Время: Action; дистанция: Touch; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 2к10 некротической энергией; спасбросок Телосложения. Полные условия применения — по ссылке на источник.",
+    "en": "Level 1 Necromancy (Cleric). Casting time: Action; range: Touch; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#InflictWounds",
+  "level": 1,
+  "school": "necromancy",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.cleric"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "saving_throw": {
+    "save_ability": "con",
+    "on_save_success": {
+      "damage": "half"
+    }
+  },
+  "damage": [
+    {
+      "dice_count": 2,
+      "dice_sides": 10,
+      "damage_type": "necrotic"
+    }
+  ],
+  "upcasting": {
+    "enabled": true,
+    "base_slot_level": 1,
+    "extra_damage_dice": 1
+  }
+}

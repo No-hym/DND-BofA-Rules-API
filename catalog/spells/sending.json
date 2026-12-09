@@ -1,0 +1,44 @@
+{
+  "id": "spell.sending",
+  "name": {
+    "ru": "Sending",
+    "en": "Sending"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы divination. Время: Action; дистанция: Unlimited; длительность: Instantaneous. Подробные правила — в официальном источнике.",
+    "en": "Level 3 Divination (Bard, Cleric, Wizard). Casting time: Action; range: Unlimited; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Sending",
+  "level": 3,
+  "school": "divination",
+  "spell_types": [
+    "divination"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.cleric",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a copper wire",
+          "ru": "Материальный компонент: a copper wire"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

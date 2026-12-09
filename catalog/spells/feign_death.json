@@ -1,0 +1,38 @@
+{
+  "id": "spell.feign_death",
+  "name": {
+    "ru": "Feign Death",
+    "en": "Feign Death"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы necromancy. Время: 1 Action; дистанция: Touch; длительность: 1 Hour. Подробные правила — в официальном источнике.",
+    "en": "Level 3 necromancy. Casting time: 1 Action; range: Touch; duration: 1 Hour. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/2618873-feign-death",
+  "level": 3,
+  "school": "necromancy",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "ritual": true,
+  "class_ids": [
+    "class.bard",
+    "class.cleric",
+    "class.druid",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "concentration": false
+}

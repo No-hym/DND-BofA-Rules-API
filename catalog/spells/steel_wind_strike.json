@@ -1,0 +1,41 @@
+{
+  "id": "spell.steel_wind_strike",
+  "name": {
+    "ru": "Steel Wind Strike",
+    "en": "Steel Wind Strike"
+  },
+  "description": {
+    "ru": "Заклинание 5 уровня школы conjuration. Время: 1 Action; дистанция: 30 ft.; длительность: Instantaneous. Подробные правила — в официальном источнике.",
+    "en": "Level 5 conjuration. Casting time: 1 Action; range: 30 ft.; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/2619087-steel-wind-strike",
+  "level": 5,
+  "school": "conjuration",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.ranger",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": false,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 30
+  },
+  "concentration": false,
+  "attack": {
+    "attack_type": "melee"
+  }
+}

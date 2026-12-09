@@ -1,0 +1,46 @@
+{
+  "id": "spell.see_invisibility",
+  "name": {
+    "ru": "See Invisibility",
+    "en": "See Invisibility"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы divination. Время: Action; дистанция: Self; длительность: 1 hour. Подробные правила — в официальном источнике.",
+    "en": "Level 2 Divination (Bard, Sorcerer, Wizard). Casting time: Action; range: Self; duration: 1 hour. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#SeeInvisibility",
+  "level": 2,
+  "school": "divination",
+  "spell_types": [
+    "divination"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.sorcerer",
+    "class.wizard",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a pinch of talc",
+          "ru": "Материальный компонент: a pinch of talc"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

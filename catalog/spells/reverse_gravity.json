@@ -1,0 +1,51 @@
+{
+  "id": "spell.reverse_gravity",
+  "name": {
+    "ru": "Reverse Gravity",
+    "en": "Reverse Gravity"
+  },
+  "description": {
+    "ru": "Заклинание 7 уровня школы transmutation. Время: Action; дистанция: 100 feet; длительность: Concentration, up to 1 minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Ловкости. Полные условия применения — по ссылке на источник.",
+    "en": "Level 7 Transmutation (Druid, Sorcerer, Wizard). Casting time: Action; range: 100 feet; duration: Concentration, up to 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#ReverseGravity",
+  "level": 7,
+  "school": "transmutation",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.druid",
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a lodestone and iron filings",
+          "ru": "Материальный компонент: a lodestone and iron filings"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 100
+  },
+  "saving_throw": {
+    "save_ability": "dex"
+  }
+}

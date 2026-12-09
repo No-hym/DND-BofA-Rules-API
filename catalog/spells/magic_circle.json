@@ -1,0 +1,53 @@
+{
+  "id": "spell.magic_circle",
+  "name": {
+    "ru": "Magic Circle",
+    "en": "Magic Circle"
+  },
+  "description": {
+    "ru": "Заклинание 3 уровня школы abjuration. Время: 1 minute; дистанция: 10 feet; длительность: 1 hour. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Харизмы. Полные условия применения — по ссылке на источник.",
+    "en": "Level 3 Abjuration (Cleric, Paladin, Warlock, Wizard). Casting time: 1 minute; range: 10 feet; duration: 1 hour. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#MagicCircle",
+  "level": 3,
+  "school": "abjuration",
+  "spell_types": [
+    "unclassified"
+  ],
+  "casting_time": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "activation_type": "special",
+  "duration": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.cleric",
+    "class.paladin",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "salt and powdered silver worth 100+ GP, which the spell consumes",
+          "ru": "Материальный компонент: salt and powdered silver worth 100+ GP, which the spell consumes"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 10
+  },
+  "saving_throw": {
+    "save_ability": "cha"
+  }
+}

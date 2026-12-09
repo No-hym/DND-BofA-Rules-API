@@ -1,0 +1,44 @@
+{
+  "id": "spell.rope_trick",
+  "name": {
+    "ru": "Rope Trick",
+    "en": "Rope Trick"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы transmutation. Время: Action; дистанция: Touch; длительность: 1 hour. Подробные правила — в официальном источнике.",
+    "en": "Level 2 Transmutation (Wizard). Casting time: Action; range: Touch; duration: 1 hour. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#RopeTrick",
+  "level": 2,
+  "school": "transmutation",
+  "spell_types": [
+    "utility"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.wizard",
+    "class.artificer"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a segment of rope",
+          "ru": "Материальный компонент: a segment of rope"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual"
+}

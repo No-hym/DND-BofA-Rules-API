@@ -1,0 +1,42 @@
+{
+  "id": "spell.vortex_warp",
+  "name": {
+    "ru": "Vortex Warp",
+    "en": "Vortex Warp"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы conjuration. Время: 1 Action; дистанция: 90 ft.; длительность: Instantaneous. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Телосложения. Полные условия применения — по ссылке на источник.",
+    "en": "Level 2 conjuration. Casting time: 1 Action; range: 90 ft.; duration: Instantaneous. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/spells/1239805-vortex-warp",
+  "level": 2,
+  "school": "conjuration",
+  "spell_types": [
+    "movement"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "instantaneous"
+  },
+  "ritual": false,
+  "class_ids": [
+    "class.artificer",
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 90
+  },
+  "concentration": false,
+  "saving_throw": {
+    "save_ability": "con"
+  }
+}

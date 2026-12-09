@@ -1,0 +1,63 @@
+{
+  "id": "spell.phantasmal_force",
+  "name": {
+    "ru": "Phantasmal Force",
+    "en": "Phantasmal Force"
+  },
+  "description": {
+    "ru": "Заклинание 2 уровня школы illusion. Время: Action; дистанция: 60 feet (10 ft. Square); длительность: 1 Minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 2к8 психической энергией; спасбросок Интеллекта; область cube размером 10 футов. Полные условия применения — по ссылке на источник.",
+    "en": "Level 2 Illusion (Bard, Sorcerer, Warlock, Wizard). Casting time: Action; range: 60 feet (10 ft. Square); duration: 1 Minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#PhantasmalForce",
+  "level": 2,
+  "school": "illusion",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.sorcerer",
+    "class.warlock",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a bit of fleece",
+          "ru": "Материальный компонент: a bit of fleece"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  },
+  "saving_throw": {
+    "save_ability": "int"
+  },
+  "damage": [
+    {
+      "dice_count": 2,
+      "dice_sides": 8,
+      "damage_type": "psychic"
+    }
+  ],
+  "area": {
+    "shape": "cube",
+    "size": 10
+  }
+}

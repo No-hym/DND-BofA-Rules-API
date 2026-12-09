@@ -1,0 +1,45 @@
+{
+  "id": "spell.hunters_mark",
+  "name": {
+    "ru": "Hunter’s Mark",
+    "en": "Hunter’s Mark"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы divination. Время: Bonus Action; дистанция: 90 feet; длительность: Concentration, up to 1 hour. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 1к6 силовым полем. Полные условия применения — по ссылке на источник.",
+    "en": "Level 1 Divination (Ranger). Casting time: Bonus Action; range: 90 feet; duration: Concentration, up to 1 hour. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#HuntersMark",
+  "level": 1,
+  "school": "divination",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "bonus_action"
+  },
+  "activation_type": "bonus_action",
+  "duration": {
+    "unit": "hour",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.ranger"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": false
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 90
+  },
+  "damage": [
+    {
+      "dice_count": 1,
+      "dice_sides": 6,
+      "damage_type": "force"
+    }
+  ]
+}

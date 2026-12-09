@@ -1,0 +1,55 @@
+{
+  "id": "spell.sleep",
+  "name": {
+    "ru": "Sleep",
+    "en": "Sleep"
+  },
+  "description": {
+    "ru": "Заклинание 1 уровня школы enchantment. Время: Action; дистанция: 60 feet; длительность: Concentration, up to 1 minute. Подробные правила — в официальном источнике. Проверенные параметры эффекта: спасбросок Мудрости; область sphere размером 5 футов. Полные условия применения — по ссылке на источник.",
+    "en": "Level 1 Enchantment (Bard, Sorcerer, Wizard). Casting time: Action; range: 60 feet; duration: Concentration, up to 1 minute. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Sleep",
+  "level": 1,
+  "school": "enchantment",
+  "spell_types": [
+    "control"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "minute",
+    "amount": 1
+  },
+  "concentration": true,
+  "ritual": false,
+  "class_ids": [
+    "class.bard",
+    "class.sorcerer",
+    "class.wizard"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "materials": [
+      {
+        "description": {
+          "en": "a pinch of sand or rose petals",
+          "ru": "Материальный компонент: a pinch of sand or rose petals"
+        }
+      }
+    ]
+  },
+  "automation_mode": "manual",
+  "range": {
+    "normal": 60
+  },
+  "saving_throw": {
+    "save_ability": "wis"
+  },
+  "area": {
+    "shape": "sphere",
+    "size": 5
+  }
+}

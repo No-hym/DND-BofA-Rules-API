@@ -1,0 +1,46 @@
+{
+  "id": "spell.contagion",
+  "name": {
+    "ru": "Contagion",
+    "en": "Contagion"
+  },
+  "description": {
+    "ru": "Заклинание 5 уровня школы necromancy. Время: Action; дистанция: Touch; длительность: 7 days. Подробные правила — в официальном источнике. Проверенные параметры эффекта: урон 11к8 некротической энергией; спасбросок Телосложения. Полные условия применения — по ссылке на источник.",
+    "en": "Level 5 Necromancy (Cleric, Druid). Casting time: Action; range: Touch; duration: 7 days. See the official source for full rules."
+  },
+  "source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Contagion",
+  "level": 5,
+  "school": "necromancy",
+  "spell_types": [
+    "damage"
+  ],
+  "casting_time": {
+    "unit": "action"
+  },
+  "activation_type": "action",
+  "duration": {
+    "unit": "day",
+    "amount": 7
+  },
+  "concentration": false,
+  "ritual": false,
+  "class_ids": [
+    "class.cleric",
+    "class.druid"
+  ],
+  "components": {
+    "verbal": true,
+    "somatic": true
+  },
+  "automation_mode": "manual",
+  "saving_throw": {
+    "save_ability": "con"
+  },
+  "damage": [
+    {
+      "dice_count": 11,
+      "dice_sides": 8,
+      "damage_type": "necrotic"
+    }
+  ]
+}
